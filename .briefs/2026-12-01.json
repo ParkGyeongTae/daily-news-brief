@@ -1,0 +1,507 @@
+{
+ "date": "2026-12-01",
+ "period": "11/28 06:00 ~ 12/01 06:00 KST",
+ "articles": [
+  {
+   "c": "KR",
+   "k": "econ",
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202611301120510247",
+   "evidence": "URL 20261130 11:20 KST",
+   "ko": "증안펀드, 기존 10.7조원 오늘부터 납입…출자금 증액도 합의",
+   "en": "Market stabilization fund starts receiving existing 10.7 trillion won today; contributors also agree to raise commitments",
+   "lines": [
+    [
+     "금융위원회는 30일 이억원 위원장 주재 긴급 점검회의에서 증안펀드 출자기관들이 이날부터 자금 납입을 개시한다고 밝혔다.",
+     "The Financial Services Commission said contributors to the market stabilization fund began paying in capital on the 30th, at an emergency meeting chaired by Chairman Lee Eog-weon."
+    ],
+    [
+     "대상은 기존 약정액 10조7600억원이며, 출자기관들은 펀드 규모를 늘리는 데도 합의했다.",
+     "The payments cover the existing 10.76 trillion won commitment, and contributors also agreed to expand the fund."
+    ],
+    [
+     "구체적 증액 목표는 밝히지 않았고, 실제 매수 여부와 시점은 투자관리위원회가 결정한다.",
+     "No specific target for the increase was given, and an investment management committee will decide whether and when to buy."
+    ]
+   ],
+   "ex": "`paying in capital` (pay in capital) 출자금을 납입하다 · `chaired by` ~가 주재한 · `investment management committee` 투자관리위원회"
+  },
+  {
+   "c": "KR",
+   "k": "econ",
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202611301604406485",
+   "evidence": "URL 20261130 16:04 KST",
+   "ko": "증안펀드 가동에 외국인 3.2조 매수…코스피 6.21% 급등, 5200선 회복",
+   "en": "Foreigners buy 3.2 trillion won as stabilization fund kicks in; KOSPI soars 6.21%, reclaims 5,200",
+   "lines": [
+    [
+     "30일 코스피는 전 거래일보다 305.49p(6.21%) 오른 5221.17로 마감하며 11거래일 만에 5200선을 회복했다.",
+     "The KOSPI closed up 305.49 points, or 6.21%, at 5,221.17 on the 30th, reclaiming the 5,200 level for the first time in 11 trading days."
+    ],
+    [
+     "외국인이 3조1736억원을 순매수했고, 삼성전자와 SK하이닉스는 각각 7%, 11%대 올랐다.",
+     "Foreign investors were net buyers of 3.1736 trillion won, while Samsung Electronics and SK hynix gained in the 7% and 11% range, respectively."
+    ],
+    [
+     "장중 코스피200 선물 급등으로 매수 사이드카가 발동됐다.",
+     "A buy-side sidecar was triggered as KOSPI 200 futures surged during the session."
+    ]
+   ],
+   "ex": "`kicks in` (kick in) 가동되다, 효력을 발휘하다 · `net buyers` (net buyer) 순매수 주체 · `buy-side sidecar` 매수 사이드카"
+  },
+  {
+   "c": "KR",
+   "k": "econ",
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202611291001435427",
+   "evidence": "URL 20261129 10:01 KST",
+   "ko": "금리 뛰는데 가계빚 급증…이달 가계대출 2.4조 더 늘어",
+   "en": "Household debt surges despite rising rates; household loans up another 2.4 trillion won this month",
+   "lines": [
+    [
+     "5대 시중은행 가계대출이 기준금리 인상기에도 이달 들어 2조4000억원 넘게 늘었다.",
+     "Household loans at the five major commercial banks rose by more than 2.4 trillion won this month, even as the base rate is being raised."
+    ],
+    [
+     "주식시장 등락과 맞물린 투자자금 수요가 신용대출 증가에 영향을 미쳤다는 분석이다.",
+     "Analysts say investment demand tied to stock market swings contributed to the rise in credit loans."
+    ]
+   ],
+   "ex": "`household loans` 가계대출 · `stock market swings` 주식시장 등락 · `credit loans` 신용대출"
+  },
+  {
+   "c": "KR",
+   "k": "pol",
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202611291712558258",
+   "evidence": "URL 20261129 17:12 KST",
+   "ko": "장동혁, 문경에서 '조희대 탄핵' 맞불…\"국민에 대드는 李 탄핵해야\"",
+   "en": "Jang Dong-hyuk counters 'Jo Hee-de impeachment' in Mungyeong: \"Lee, who talks back to the people, must be impeached\"",
+   "lines": [
+    [
+     "장동혁 국민의힘 대표는 29일 경북 문경에서 열린 조작기소 특검법 규탄대회에서 이재명 대통령 탄핵과 재판 재개를 촉구했다.",
+     "People Power Party leader Jang Dong-hyuk called for President Lee Jae-myung's impeachment and the resumption of his trials at a rally against the fabricated-indictment special counsel bill in Mungyeong, North Gyeongsang Province, on the 29th."
+    ],
+    [
+     "그는 이 대통령을 '주인을 무는 종'에 빗대며 탄핵이 해법이라고 주장했다.",
+     "Comparing the president to 'a servant who bites his master,' he argued that impeachment is the answer."
+    ],
+    [
+     "국민의힘은 민주당의 특검법 처리와 조희대 대법원장 탄핵 추진에 반발해 7일부터 전국 장외집회를 이어가고 있다.",
+     "The party has held rallies nationwide since the 7th in protest of the Democratic Party's passage of the special counsel bill and its push to impeach Chief Justice Jo Hee-de."
+    ]
+   ],
+   "ex": "`talks back to` (talk back to) ~에게 대들다 · `called for` (call for) 촉구하다 · `in protest of` ~에 항의해"
+  },
+  {
+   "c": "KR",
+   "k": "pol",
+   "media": "세계일보",
+   "url": "https://www.segye.com/newsView/20261129500836",
+   "evidence": "URL 20261129 (KST 전일 기간 내)",
+   "ko": "또 사과? 장외집회 개최?…국힘, 계엄사태 2년 앞두고 혼란·고심",
+   "en": "Apologize again? Hold a rally? PPP torn and agonizing ahead of the martial law's 2nd anniversary",
+   "lines": [
+    [
+     "국민의힘이 12·3 비상계엄 2년을 앞두고 추가 사과와 서울 장외집회 일정을 두고 고심하고 있다.",
+     "The People Power Party is weighing whether to apologize again and when to hold a Seoul rally ahead of the second anniversary of the Dec. 3 martial law declaration."
+    ],
+    [
+     "지도부는 추가 사과보다 민주당 대응을 우선한다는 입장이지만 당내 일부는 사과가 먼저라고 주장한다.",
+     "The leadership prioritizes countering the Democratic Party over another apology, but some in the party insist an apology must come first."
+    ]
+   ],
+   "ex": "`weighing whether` (weigh whether) ~할지 저울질하다 · `second anniversary` 2주년 · `come first` 우선하다"
+  },
+  {
+   "c": "KR",
+   "k": "soc",
+   "media": "한국일보",
+   "url": "https://www.hankookilbo.com/news/article/A2026113012500005354",
+   "evidence": "URL A20261130 12:50 KST",
+   "ko": "중학교 난입해 '무차별' 흉기 휘둘러... 범인은 '스토킹'으로 파면된 전 교육청 직원",
+   "en": "Man storms middle school, swings knife indiscriminately... attacker was ex-education office worker fired for stalking",
+   "lines": [
+    [
+     "30일 오전 10시쯤 세종시 소담동의 한 중학교 행정실과 보건실에서 30대 남성이 교직원 2명에게 흉기를 휘둘렀고 1명은 심정지 상태로 이송됐다.",
+     "Around 10 a.m. on the 30th, a man in his 30s attacked two staff members with a knife in the administration and nurse's offices of a middle school in Sodam-dong, Sejong, and one was taken to hospital in cardiac arrest."
+    ],
+    [
+     "피의자는 같은 학교 직원을 스토킹한 혐의로 벌금형을 받고 23일 파면된 전 세종시교육청 공무원으로, 현장에서 자해한 뒤 체포됐다.",
+     "The suspect, a former Sejong Office of Education official fined for stalking a staffer at the same school and dismissed on the 23rd, harmed himself at the scene and was arrested."
+    ],
+    [
+     "학생 피해는 없었으며 학교는 전교생을 조기 귀가시키고 2일까지 휴업한다.",
+     "No students were hurt, and the school sent all students home early and will stay closed through the 2nd."
+    ]
+   ],
+   "ex": "`in cardiac arrest` 심정지 상태로 · `harmed himself` (harm oneself) 자해하다 · `sent all students home` (send ~ home) 귀가시키다"
+  },
+  {
+   "c": "KR",
+   "k": "re",
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202611291323183654",
+   "evidence": "URL 20261129 13:23 KST",
+   "ko": "KB 상위 50위권 고가 아파트 3년 10개월만에 최대폭 하락",
+   "en": "KB's top 50 high-end apartments post biggest drop in 3 years and 10 months",
+   "lines": [
+    [
+     "KB부동산에 따르면 11월 KB선도아파트50지수는 전월보다 1.06% 떨어진 97.8을 기록했다.",
+     "According to KB Real Estate, the KB Leading Apartment 50 Index fell 1.06% from the previous month to 97.8 in November."
+    ],
+    [
+     "2023년 1월 이후 3년 10개월 만의 최대 하락 폭이다.",
+     "It was the largest decline in 3 years and 10 months, since January 2023."
+    ]
+   ],
+   "ex": "`high-end apartments` 고가 아파트 · `from the previous month` 전월 대비 · `largest decline` 최대 하락 폭"
+  },
+  {
+   "c": "KR",
+   "k": "mob",
+   "media": "ZDNet Korea",
+   "url": "https://zdnet.co.kr/view/?no=20261130092927",
+   "evidence": "URL 20261130 09:29 KST",
+   "ko": "티맵, 고속도로 로드킬 제보 서비스 도입",
+   "en": "TMAP introduces roadkill reporting service on expressways",
+   "lines": [
+    [
+     "티맵모빌리티는 운전자가 도로 상황을 알리는 소셜 제보에 '로드킬' 항목을 추가했다고 30일 밝혔다.",
+     "TMAP Mobility said on the 30th that it has added a 'roadkill' option to its social reporting feature, which lets drivers flag road conditions."
+    ],
+    [
+     "제보는 국립생태원 로드킬 정보시스템을 거쳐 한국도로공사 지사로 전달돼 사체 수거로 이어지고, 티맵 지도에도 표시된다.",
+     "Reports are routed through the National Institute of Ecology's roadkill information system to Korea Expressway Corporation branches for carcass removal, and also appear on the TMAP map."
+    ],
+    [
+     "기후에너지환경부는 고속도로 시범 운영 결과를 평가해 국도·지방도로 확대할 계획이다.",
+     "The Ministry of Climate, Energy and Environment plans to evaluate the expressway pilot and expand the service to national and local roads."
+    ]
+   ],
+   "ex": "`flag road conditions` (flag) 도로 상황을 알리다 · `routed through` (route through) ~를 거쳐 전달되다 · `carcass removal` 사체 수거"
+  },
+  {
+   "c": "US",
+   "k": "econ",
+   "media": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/articles/u-black-friday-online-spending-062456802.html",
+   "evidence": "Reuters 전재, 11/28(토, ET) 보도 = 11/28~29 KST 기간 내",
+   "ko": "미국 블랙프라이데이 온라인 소비 11% 늘어 사상 최대 131억달러",
+   "en": "U.S. Black Friday online spending jumps 11% to record $13.1 billion",
+   "lines": [
+    [
+     "어도비 애널리틱스에 따르면 27일 블랙프라이데이 미국 온라인 소비는 전년보다 11.1% 늘어난 131억달러로 사상 최대를 기록했다.",
+     "U.S. online spending on Black Friday, Nov. 27, rose 11.1% from a year earlier to a record $13.1 billion, according to Adobe Analytics."
+    ],
+    [
+     "어도비의 9월 전망치(약 129억달러)를 웃돌았고, AI 기반 경로의 소매 사이트 유입은 100% 늘었다.",
+     "That beat Adobe's September forecast of about $12.9 billion, and traffic to retail sites from AI-powered sources jumped 100%."
+    ]
+   ],
+   "ex": "`online spending` 온라인 소비 · `from a year earlier` 전년 대비 · `AI-powered sources` AI 기반 유입 경로"
+  },
+  {
+   "c": "US",
+   "k": "pol",
+   "media": "CBS News",
+   "url": "https://www.cbsnews.com/news/chris-van-hollen-chuck-schumer-senate-leadership-challenge/",
+   "evidence": "Face the Nation 11/29(일, ET) 방송 인터뷰 기사 = 11/29~30 KST 기간 내",
+   "ko": "반 홀런 \"슈머와 '첫 100일' 놓고 큰 이견 없어\"",
+   "en": "Van Hollen says there's not \"big disagreement on the first 100 days\" between him and Schumer",
+   "lines": [
+    [
+     "슈머 원내대표에게 도전한 크리스 반 홀런 상원의원은 29일 CBS '페이스 더 네이션'에서 첫 100일 의제를 두고 슈머와 큰 이견은 없을 것이라고 말했다.",
+     "Sen. Chris Van Hollen, who is challenging leader Chuck Schumer, said on CBS's 'Face the Nation' on the 29th that the two would not have a big disagreement on the first 100 days."
+    ],
+    [
+     "상원 민주당은 1일 비공개 투표로 지도부를 선출한다.",
+     "Senate Democrats will elect their leaders by secret ballot on the 1st."
+    ]
+   ],
+   "ex": "`big disagreement` 큰 이견 · `secret ballot` 비밀투표"
+  },
+  {
+   "c": "US",
+   "k": "soc",
+   "media": "CBS News",
+   "url": "https://www.cbsnews.com/philadelphia/news/shooting-at-philadelphia-christmas-village/",
+   "evidence": "사건 11/28(토) 밤 ET, 보도 11/28~29 ET = 기간 내",
+   "ko": "필라델피아 크리스마스 빌리지 인근서 흉기 든 남성 총격 사망",
+   "en": "Man with knife shot, killed near Philadelphia's Christmas Village, police say",
+   "lines": [
+    [
+     "28일 밤 필라델피아 러브파크 크리스마스 빌리지 인근에서 흉기를 든 남성이 일행을 상대로 강도를 시도하다 총에 맞아 숨졌다.",
+     "On the night of the 28th, a man with a knife was shot and killed while attempting to rob a group near the Christmas Village at LOVE Park in Philadelphia."
+    ],
+    [
+     "총을 쏜 21세 남성은 총기 휴대 허가가 있었고, 경찰은 정당방위로 보이지만 정당성 여부는 검찰이 판단한다고 밝혔다.",
+     "The 21-year-old shooter had a license to carry, and police said it appears to be self-defense, but the district attorney will decide whether it was justified."
+    ]
+   ],
+   "ex": "`shot and killed` (shoot and kill) 총을 쏴 숨지게 하다 · `license to carry` 총기 휴대 허가 · `self-defense` 정당방위"
+  },
+  {
+   "c": "US",
+   "k": "mob",
+   "media": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-30/tesla-shares-rise-on-report-spacex-takeover-is-drawing-near",
+   "evidence": "URL 2026-11-30, 본문에 11/30 12:30 p.m. ET 시세 기재 → 12/01 02:30 KST 이후·06:00 이전 보도",
+   "ko": "스페이스X의 테슬라 인수 임박 보도에 테슬라 주가 상승",
+   "en": "Tesla shares rise on report SpaceX takeover is drawing near",
+   "lines": [
+    [
+     "월스트리트저널은 29일 테슬라와 스페이스X가 전액 주식 방식의 합병을 위한 협상을 진전시키고 있다고 보도했다.",
+     "The Wall Street Journal reported on the 29th that Tesla and SpaceX are in advanced talks on an all-stock merger."
+    ],
+    [
+     "30일 테슬라 주가는 장중 최대 4.3% 올랐다가 뉴욕 시간 오후 12시 30분 기준 상승 폭을 2.4%로 줄였다.",
+     "Tesla shares climbed as much as 4.3% on the 30th before paring gains to 2.4% by 12:30 p.m. in New York."
+    ]
+   ],
+   "ex": "`drawing near` (draw near) 임박하다 · `advanced talks` 진전된 협상 · `paring gains` (pare gains) 상승 폭을 줄이다"
+  }
+ ],
+ "headlines": [
+  [
+   "코스피가 외국인 3조원대 순매수에 6.21% 급등한 5221.17로 마감하며 5200선을 회복했다",
+   "The KOSPI soared 6.21% to close at 5,221.17 on more than 3 trillion won in foreign net buying, reclaiming 5,200"
+  ],
+  [
+   "세종의 한 중학교에서 스토킹으로 파면된 전 교육청 공무원이 교직원 2명에게 흉기를 휘둘렀다",
+   "A former education office official fired for stalking attacked two staff members with a knife at a Sejong middle school"
+  ],
+  [
+   "테슬라와 스페이스X의 합병 협상이 진전됐다는 보도에 테슬라 주가가 장중 최대 4.3% 올랐다",
+   "Tesla shares rose as much as 4.3% intraday on a report that its merger talks with SpaceX have advanced"
+  ]
+ ],
+ "channels": {
+  "news": {
+   "channel": "C0C6NRNGE81",
+   "parent": {
+    "text": "📰 **Daily News Brief** | 2026-12-01 (화)\n_수집 기간: 11/28 06:00 ~ 12/01 06:00 KST_\n\n**오늘의 핵심**\n• 코스피가 외국인 3조원대 순매수에 6.21% 급등한 5221.17로 마감하며 5200선을 회복했다\n• 세종의 한 중학교에서 스토킹으로 파면된 전 교육청 공무원이 교직원 2명에게 흉기를 휘둘렀다\n• 테슬라와 스페이스X의 합병 협상이 진전됐다는 보도에 테슬라 주가가 장중 최대 4.3% 올랐다\n\n🧵 상세 뉴스는 스레드에서 분야별로 확인: 🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+    "len": 319,
+    "verified": true,
+    "posted": true,
+    "ts": "1796072953.302849"
+   },
+   "replies": [
+    {
+     "id": "news+KR+econ+1/1",
+     "country": "KR",
+     "category": "econ",
+     "text": "🇰🇷 **한국 · 💰 경제**\n**1. 증안펀드, 기존 10.7조원 오늘부터 납입…출자금 증액도 합의**\n• 금융위원회는 30일 이억원 위원장 주재 긴급 점검회의에서 증안펀드 출자기관들이 이날부터 자금 납입을 개시한다고 밝혔다.\n• 대상은 기존 약정액 10조7600억원이며, 출자기관들은 펀드 규모를 늘리는 데도 합의했다.\n• 구체적 증액 목표는 밝히지 않았고, 실제 매수 여부와 시점은 투자관리위원회가 결정한다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202611301120510247)\n\n**2. 증안펀드 가동에 외국인 3.2조 매수…코스피 6.21% 급등, 5200선 회복**\n• 30일 코스피는 전 거래일보다 305.49p(6.21%) 오른 5221.17로 마감하며 11거래일 만에 5200선을 회복했다.\n• 외국인이 3조1736억원을 순매수했고, 삼성전자와 SK하이닉스는 각각 7%, 11%대 올랐다.\n• 장중 코스피200 선물 급등으로 매수 사이드카가 발동됐다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202611301604406485)\n\n**3. 금리 뛰는데 가계빚 급증…이달 가계대출 2.4조 더 늘어**\n• 5대 시중은행 가계대출이 기준금리 인상기에도 이달 들어 2조4000억원 넘게 늘었다.\n• 주식시장 등락과 맞물린 투자자금 수요가 신용대출 증가에 영향을 미쳤다는 분석이다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202611291001435427)",
+     "len": 761,
+     "verified": true,
+     "posted": true,
+     "ts": "1796072966.095989"
+    },
+    {
+     "id": "news+KR+pol+1/1",
+     "country": "KR",
+     "category": "pol",
+     "text": "🇰🇷 **한국 · 🏛️ 정치**\n**1. 장동혁, 문경에서 '조희대 탄핵' 맞불…\"국민에 대드는 李 탄핵해야\"**\n• 장동혁 국민의힘 대표는 29일 경북 문경에서 열린 조작기소 특검법 규탄대회에서 이재명 대통령 탄핵과 재판 재개를 촉구했다.\n• 그는 이 대통령을 '주인을 무는 종'에 빗대며 탄핵이 해법이라고 주장했다.\n• 국민의힘은 민주당의 특검법 처리와 조희대 대법원장 탄핵 추진에 반발해 7일부터 전국 장외집회를 이어가고 있다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202611291712558258)\n\n**2. 또 사과? 장외집회 개최?…국힘, 계엄사태 2년 앞두고 혼란·고심**\n• 국민의힘이 12·3 비상계엄 2년을 앞두고 추가 사과와 서울 장외집회 일정을 두고 고심하고 있다.\n• 지도부는 추가 사과보다 민주당 대응을 우선한다는 입장이지만 당내 일부는 사과가 먼저라고 주장한다.\n🔗 [세계일보](https://www.segye.com/newsView/20261129500836)",
+     "len": 516,
+     "verified": true,
+     "posted": true,
+     "ts": "1796072970.067179"
+    },
+    {
+     "id": "news+KR+soc+1/1",
+     "country": "KR",
+     "category": "soc",
+     "text": "🇰🇷 **한국 · 👥 사회**\n**1. 중학교 난입해 '무차별' 흉기 휘둘러... 범인은 '스토킹'으로 파면된 전 교육청 직원**\n• 30일 오전 10시쯤 세종시 소담동의 한 중학교 행정실과 보건실에서 30대 남성이 교직원 2명에게 흉기를 휘둘렀고 1명은 심정지 상태로 이송됐다.\n• 피의자는 같은 학교 직원을 스토킹한 혐의로 벌금형을 받고 23일 파면된 전 세종시교육청 공무원으로, 현장에서 자해한 뒤 체포됐다.\n• 학생 피해는 없었으며 학교는 전교생을 조기 귀가시키고 2일까지 휴업한다.\n🔗 [한국일보](https://www.hankookilbo.com/news/article/A2026113012500005354)",
+     "len": 346,
+     "verified": true,
+     "posted": true,
+     "ts": "1796072972.937539"
+    },
+    {
+     "id": "news+KR+re+1/1",
+     "country": "KR",
+     "category": "re",
+     "text": "🇰🇷 **한국 · 🏠 부동산**\n**1. KB 상위 50위권 고가 아파트 3년 10개월만에 최대폭 하락**\n• KB부동산에 따르면 11월 KB선도아파트50지수는 전월보다 1.06% 떨어진 97.8을 기록했다.\n• 2023년 1월 이후 3년 10개월 만의 최대 하락 폭이다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202611291323183654)",
+     "len": 211,
+     "verified": true,
+     "posted": true,
+     "ts": "1796072974.969929"
+    },
+    {
+     "id": "news+KR+mob+1/1",
+     "country": "KR",
+     "category": "mob",
+     "text": "🇰🇷 **한국 · 🚗 모빌리티**\n**1. 티맵, 고속도로 로드킬 제보 서비스 도입**\n• 티맵모빌리티는 운전자가 도로 상황을 알리는 소셜 제보에 '로드킬' 항목을 추가했다고 30일 밝혔다.\n• 제보는 국립생태원 로드킬 정보시스템을 거쳐 한국도로공사 지사로 전달돼 사체 수거로 이어지고, 티맵 지도에도 표시된다.\n• 기후에너지환경부는 고속도로 시범 운영 결과를 평가해 국도·지방도로 확대할 계획이다.\n🔗 [ZDNet Korea](https://zdnet.co.kr/view/?no=20261130092927)",
+     "len": 284,
+     "verified": true,
+     "posted": true,
+     "ts": "1796072977.345289"
+    },
+    {
+     "id": "news+US+econ+1/1",
+     "country": "US",
+     "category": "econ",
+     "text": "🇺🇸 **미국 · 💰 경제**\n**1. 미국 블랙프라이데이 온라인 소비 11% 늘어 사상 최대 131억달러**\n• 어도비 애널리틱스에 따르면 27일 블랙프라이데이 미국 온라인 소비는 전년보다 11.1% 늘어난 131억달러로 사상 최대를 기록했다.\n• 어도비의 9월 전망치(약 129억달러)를 웃돌았고, AI 기반 경로의 소매 사이트 유입은 100% 늘었다.\n🔗 [Yahoo Finance](https://finance.yahoo.com/economy/articles/u-black-friday-online-spending-062456802.html)",
+     "len": 307,
+     "verified": true,
+     "posted": true,
+     "ts": "1796072982.241819"
+    },
+    {
+     "id": "news+US+pol+1/1",
+     "country": "US",
+     "category": "pol",
+     "text": "🇺🇸 **미국 · 🏛️ 정치**\n**1. 반 홀런 \"슈머와 '첫 100일' 놓고 큰 이견 없어\"**\n• 슈머 원내대표에게 도전한 크리스 반 홀런 상원의원은 29일 CBS '페이스 더 네이션'에서 첫 100일 의제를 두고 슈머와 큰 이견은 없을 것이라고 말했다.\n• 상원 민주당은 1일 비공개 투표로 지도부를 선출한다.\n🔗 [CBS News](https://www.cbsnews.com/news/chris-van-hollen-chuck-schumer-senate-leadership-challenge/)",
+     "len": 280,
+     "verified": true,
+     "posted": true,
+     "ts": "1796072984.478699"
+    },
+    {
+     "id": "news+US+soc+1/1",
+     "country": "US",
+     "category": "soc",
+     "text": "🇺🇸 **미국 · 👥 사회**\n**1. 필라델피아 크리스마스 빌리지 인근서 흉기 든 남성 총격 사망**\n• 28일 밤 필라델피아 러브파크 크리스마스 빌리지 인근에서 흉기를 든 남성이 일행을 상대로 강도를 시도하다 총에 맞아 숨졌다.\n• 총을 쏜 21세 남성은 총기 휴대 허가가 있었고, 경찰은 정당방위로 보이지만 정당성 여부는 검찰이 판단한다고 밝혔다.\n🔗 [CBS News](https://www.cbsnews.com/philadelphia/news/shooting-at-philadelphia-christmas-village/)",
+     "len": 297,
+     "verified": true,
+     "posted": true,
+     "ts": "1796072986.993329"
+    },
+    {
+     "id": "news+US+re+1/1",
+     "country": "US",
+     "category": "re",
+     "text": "🇺🇸 **미국 · 🏠 부동산**\n_해당 기간 새 기사 없음_",
+     "len": 33,
+     "verified": true,
+     "posted": true,
+     "ts": "1796072987.984039"
+    },
+    {
+     "id": "news+US+mob+1/1",
+     "country": "US",
+     "category": "mob",
+     "text": "🇺🇸 **미국 · 🚗 모빌리티**\n**1. 스페이스X의 테슬라 인수 임박 보도에 테슬라 주가 상승**\n• 월스트리트저널은 29일 테슬라와 스페이스X가 전액 주식 방식의 합병을 위한 협상을 진전시키고 있다고 보도했다.\n• 30일 테슬라 주가는 장중 최대 4.3% 올랐다가 뉴욕 시간 오후 12시 30분 기준 상승 폭을 2.4%로 줄였다.\n🔗 [Bloomberg](https://www.bloomberg.com/news/articles/2026-11-30/tesla-shares-rise-on-report-spacex-takeover-is-drawing-near)",
+     "len": 313,
+     "verified": true,
+     "posted": true,
+     "ts": "1796072990.286919"
+    }
+   ]
+  },
+  "english": {
+   "channel": "C0C6KR1MEEP",
+   "parent": {
+    "text": "📚 **Daily News English Brief** | 2026-12-01 (화)\n_수집 기간: 11/28 06:00 ~ 12/01 06:00 KST_\n\n**Today's Headlines / 오늘의 핵심**\n• The KOSPI soared 6.21% to close at 5,221.17 on more than 3 trillion won in foreign net buying, reclaiming 5,200\n  _코스피가 외국인 3조원대 순매수에 6.21% 급등한 5221.17로 마감하며 5200선을 회복했다_\n• A former education office official fired for stalking attacked two staff members with a knife at a Sejong middle school\n  _세종의 한 중학교에서 스토킹으로 파면된 전 교육청 공무원이 교직원 2명에게 흉기를 휘둘렀다_\n• Tesla shares rose as much as 4.3% intraday on a report that its merger talks with SpaceX have advanced\n  _테슬라와 스페이스X의 합병 협상이 진전됐다는 보도에 테슬라 주가가 장중 최대 4.3% 올랐다_\n\n🧵 Category threads / 스레드에서 분야별 확인: 🇰🇷 Korea·🇺🇸 US (Economy · Politics · Society · Real Estate · Mobility)",
+    "len": 736,
+    "verified": true,
+    "posted": true,
+    "ts": "1796073001.120699"
+   },
+   "replies": [
+    {
+     "id": "english+KR+econ+1/1",
+     "country": "KR",
+     "category": "econ",
+     "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n**1. Market stabilization fund starts receiving existing 10.7 trillion won today; contributors also agree to raise commitments**\n_증안펀드, 기존 10.7조원 오늘부터 납입…출자금 증액도 합의_\n• The Financial Services Commission said contributors to the market stabilization fund began paying in capital on the 30th, at an emergency meeting chaired by Chairman Lee Eog-weon.\n  _금융위원회는 30일 이억원 위원장 주재 긴급 점검회의에서 증안펀드 출자기관들이 이날부터 자금 납입을 개시한다고 밝혔다._\n• The payments cover the existing 10.76 trillion won commitment, and contributors also agreed to expand the fund.\n  _대상은 기존 약정액 10조7600억원이며, 출자기관들은 펀드 규모를 늘리는 데도 합의했다._\n• No specific target for the increase was given, and an investment management committee will decide whether and when to buy.\n  _구체적 증액 목표는 밝히지 않았고, 실제 매수 여부와 시점은 투자관리위원회가 결정한다._\n📝 `paying in capital` (pay in capital) 출자금을 납입하다 · `chaired by` ~가 주재한 · `investment management committee` 투자관리위원회\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202611301120510247)\n\n**2. Foreigners buy 3.2 trillion won as stabilization fund kicks in; KOSPI soars 6.21%, reclaims 5,200**\n_증안펀드 가동에 외국인 3.2조 매수…코스피 6.21% 급등, 5200선 회복_\n• The KOSPI closed up 305.49 points, or 6.21%, at 5,221.17 on the 30th, reclaiming the 5,200 level for the first time in 11 trading days.\n  _30일 코스피는 전 거래일보다 305.49p(6.21%) 오른 5221.17로 마감하며 11거래일 만에 5200선을 회복했다._\n• Foreign investors were net buyers of 3.1736 trillion won, while Samsung Electronics and SK hynix gained in the 7% and 11% range, respectively.\n  _외국인이 3조1736억원을 순매수했고, 삼성전자와 SK하이닉스는 각각 7%, 11%대 올랐다._\n• A buy-side sidecar was triggered as KOSPI 200 futures surged during the session.\n  _장중 코스피200 선물 급등으로 매수 사이드카가 발동됐다._\n📝 `kicks in` (kick in) 가동되다, 효력을 발휘하다 · `net buyers` (net buyer) 순매수 주체 · `buy-side sidecar` 매수 사이드카\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202611301604406485)\n\n**3. Household debt surges despite rising rates; household loans up another 2.4 trillion won this month**\n_금리 뛰는데 가계빚 급증…이달 가계대출 2.4조 더 늘어_\n• Household loans at the five major commercial banks rose by more than 2.4 trillion won this month, even as the base rate is being raised.\n  _5대 시중은행 가계대출이 기준금리 인상기에도 이달 들어 2조4000억원 넘게 늘었다._\n• Analysts say investment demand tied to stock market swings contributed to the rise in credit loans.\n  _주식시장 등락과 맞물린 투자자금 수요가 신용대출 증가에 영향을 미쳤다는 분석이다._\n📝 `household loans` 가계대출 · `stock market swings` 주식시장 등락 · `credit loans` 신용대출\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202611291001435427)",
+     "len": 2443,
+     "verified": true,
+     "posted": true,
+     "ts": "1796073012.974099"
+    },
+    {
+     "id": "english+KR+pol+1/1",
+     "country": "KR",
+     "category": "pol",
+     "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n**1. Jang Dong-hyuk counters 'Jo Hee-de impeachment' in Mungyeong: \"Lee, who talks back to the people, must be impeached\"**\n_장동혁, 문경에서 '조희대 탄핵' 맞불…\"국민에 대드는 李 탄핵해야\"_\n• People Power Party leader Jang Dong-hyuk called for President Lee Jae-myung's impeachment and the resumption of his trials at a rally against the fabricated-indictment special counsel bill in Mungyeong, North Gyeongsang Province, on the 29th.\n  _장동혁 국민의힘 대표는 29일 경북 문경에서 열린 조작기소 특검법 규탄대회에서 이재명 대통령 탄핵과 재판 재개를 촉구했다._\n• Comparing the president to 'a servant who bites his master,' he argued that impeachment is the answer.\n  _그는 이 대통령을 '주인을 무는 종'에 빗대며 탄핵이 해법이라고 주장했다._\n• The party has held rallies nationwide since the 7th in protest of the Democratic Party's passage of the special counsel bill and its push to impeach Chief Justice Jo Hee-de.\n  _국민의힘은 민주당의 특검법 처리와 조희대 대법원장 탄핵 추진에 반발해 7일부터 전국 장외집회를 이어가고 있다._\n📝 `talks back to` (talk back to) ~에게 대들다 · `called for` (call for) 촉구하다 · `in protest of` ~에 항의해\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202611291712558258)\n\n**2. Apologize again? Hold a rally? PPP torn and agonizing ahead of the martial law's 2nd anniversary**\n_또 사과? 장외집회 개최?…국힘, 계엄사태 2년 앞두고 혼란·고심_\n• The People Power Party is weighing whether to apologize again and when to hold a Seoul rally ahead of the second anniversary of the Dec. 3 martial law declaration.\n  _국민의힘이 12·3 비상계엄 2년을 앞두고 추가 사과와 서울 장외집회 일정을 두고 고심하고 있다._\n• The leadership prioritizes countering the Democratic Party over another apology, but some in the party insist an apology must come first.\n  _지도부는 추가 사과보다 민주당 대응을 우선한다는 입장이지만 당내 일부는 사과가 먼저라고 주장한다._\n📝 `weighing whether` (weigh whether) ~할지 저울질하다 · `second anniversary` 2주년 · `come first` 우선하다\n🔗 [세계일보](https://www.segye.com/newsView/20261129500836)",
+     "len": 1786,
+     "verified": true,
+     "posted": true,
+     "ts": "1796073019.902469"
+    },
+    {
+     "id": "english+KR+soc+1/1",
+     "country": "KR",
+     "category": "soc",
+     "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n**1. Man storms middle school, swings knife indiscriminately... attacker was ex-education office worker fired for stalking**\n_중학교 난입해 '무차별' 흉기 휘둘러... 범인은 '스토킹'으로 파면된 전 교육청 직원_\n• Around 10 a.m. on the 30th, a man in his 30s attacked two staff members with a knife in the administration and nurse's offices of a middle school in Sodam-dong, Sejong, and one was taken to hospital in cardiac arrest.\n  _30일 오전 10시쯤 세종시 소담동의 한 중학교 행정실과 보건실에서 30대 남성이 교직원 2명에게 흉기를 휘둘렀고 1명은 심정지 상태로 이송됐다._\n• The suspect, a former Sejong Office of Education official fined for stalking a staffer at the same school and dismissed on the 23rd, harmed himself at the scene and was arrested.\n  _피의자는 같은 학교 직원을 스토킹한 혐의로 벌금형을 받고 23일 파면된 전 세종시교육청 공무원으로, 현장에서 자해한 뒤 체포됐다._\n• No students were hurt, and the school sent all students home early and will stay closed through the 2nd.\n  _학생 피해는 없었으며 학교는 전교생을 조기 귀가시키고 2일까지 휴업한다._\n📝 `in cardiac arrest` 심정지 상태로 · `harmed himself` (harm oneself) 자해하다 · `sent all students home` (send ~ home) 귀가시키다\n🔗 [한국일보](https://www.hankookilbo.com/news/article/A2026113012500005354)",
+     "len": 1114,
+     "verified": true,
+     "posted": true,
+     "ts": "1796073024.459309"
+    },
+    {
+     "id": "english+KR+re+1/1",
+     "country": "KR",
+     "category": "re",
+     "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n**1. KB's top 50 high-end apartments post biggest drop in 3 years and 10 months**\n_KB 상위 50위권 고가 아파트 3년 10개월만에 최대폭 하락_\n• According to KB Real Estate, the KB Leading Apartment 50 Index fell 1.06% from the previous month to 97.8 in November.\n  _KB부동산에 따르면 11월 KB선도아파트50지수는 전월보다 1.06% 떨어진 97.8을 기록했다._\n• It was the largest decline in 3 years and 10 months, since January 2023.\n  _2023년 1월 이후 3년 10개월 만의 최대 하락 폭이다._\n📝 `high-end apartments` 고가 아파트 · `from the previous month` 전월 대비 · `largest decline` 최대 하락 폭\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202611291323183654)",
+     "len": 603,
+     "verified": true,
+     "posted": true,
+     "ts": "1796073027.392239"
+    },
+    {
+     "id": "english+KR+mob+1/1",
+     "country": "KR",
+     "category": "mob",
+     "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n**1. TMAP introduces roadkill reporting service on expressways**\n_티맵, 고속도로 로드킬 제보 서비스 도입_\n• TMAP Mobility said on the 30th that it has added a 'roadkill' option to its social reporting feature, which lets drivers flag road conditions.\n  _티맵모빌리티는 운전자가 도로 상황을 알리는 소셜 제보에 '로드킬' 항목을 추가했다고 30일 밝혔다._\n• Reports are routed through the National Institute of Ecology's roadkill information system to Korea Expressway Corporation branches for carcass removal, and also appear on the TMAP map.\n  _제보는 국립생태원 로드킬 정보시스템을 거쳐 한국도로공사 지사로 전달돼 사체 수거로 이어지고, 티맵 지도에도 표시된다._\n• The Ministry of Climate, Energy and Environment plans to evaluate the expressway pilot and expand the service to national and local roads.\n  _기후에너지환경부는 고속도로 시범 운영 결과를 평가해 국도·지방도로 확대할 계획이다._\n📝 `flag road conditions` (flag) 도로 상황을 알리다 · `routed through` (route through) ~를 거쳐 전달되다 · `carcass removal` 사체 수거\n🔗 [ZDNet Korea](https://zdnet.co.kr/view/?no=20261130092927)",
+     "len": 958,
+     "verified": true,
+     "posted": true,
+     "ts": "1796073031.302029"
+    },
+    {
+     "id": "english+US+econ+1/1",
+     "country": "US",
+     "category": "econ",
+     "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n**1. U.S. Black Friday online spending jumps 11% to record $13.1 billion**\n_미국 블랙프라이데이 온라인 소비 11% 늘어 사상 최대 131억달러_\n• U.S. online spending on Black Friday, Nov. 27, rose 11.1% from a year earlier to a record $13.1 billion, according to Adobe Analytics.\n  _어도비 애널리틱스에 따르면 27일 블랙프라이데이 미국 온라인 소비는 전년보다 11.1% 늘어난 131억달러로 사상 최대를 기록했다._\n• That beat Adobe's September forecast of about $12.9 billion, and traffic to retail sites from AI-powered sources jumped 100%.\n  _어도비의 9월 전망치(약 129억달러)를 웃돌았고, AI 기반 경로의 소매 사이트 유입은 100% 늘었다._\n📝 `online spending` 온라인 소비 · `from a year earlier` 전년 대비 · `AI-powered sources` AI 기반 유입 경로\n🔗 [Yahoo Finance](https://finance.yahoo.com/economy/articles/u-black-friday-online-spending-062456802.html)",
+     "len": 753,
+     "verified": true,
+     "posted": true,
+     "ts": "1796073037.324239"
+    },
+    {
+     "id": "english+US+pol+1/1",
+     "country": "US",
+     "category": "pol",
+     "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n**1. Van Hollen says there's not \"big disagreement on the first 100 days\" between him and Schumer**\n_반 홀런 \"슈머와 '첫 100일' 놓고 큰 이견 없어\"_\n• Sen. Chris Van Hollen, who is challenging leader Chuck Schumer, said on CBS's 'Face the Nation' on the 29th that the two would not have a big disagreement on the first 100 days.\n  _슈머 원내대표에게 도전한 크리스 반 홀런 상원의원은 29일 CBS '페이스 더 네이션'에서 첫 100일 의제를 두고 슈머와 큰 이견은 없을 것이라고 말했다._\n• Senate Democrats will elect their leaders by secret ballot on the 1st.\n  _상원 민주당은 1일 비공개 투표로 지도부를 선출한다._\n📝 `big disagreement` 큰 이견 · `secret ballot` 비밀투표\n🔗 [CBS News](https://www.cbsnews.com/news/chris-van-hollen-chuck-schumer-senate-leadership-challenge/)",
+     "len": 697,
+     "verified": true,
+     "posted": true,
+     "ts": "1796073040.704629"
+    },
+    {
+     "id": "english+US+soc+1/1",
+     "country": "US",
+     "category": "soc",
+     "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n**1. Man with knife shot, killed near Philadelphia's Christmas Village, police say**\n_필라델피아 크리스마스 빌리지 인근서 흉기 든 남성 총격 사망_\n• On the night of the 28th, a man with a knife was shot and killed while attempting to rob a group near the Christmas Village at LOVE Park in Philadelphia.\n  _28일 밤 필라델피아 러브파크 크리스마스 빌리지 인근에서 흉기를 든 남성이 일행을 상대로 강도를 시도하다 총에 맞아 숨졌다._\n• The 21-year-old shooter had a license to carry, and police said it appears to be self-defense, but the district attorney will decide whether it was justified.\n  _총을 쏜 21세 남성은 총기 휴대 허가가 있었고, 경찰은 정당방위로 보이지만 정당성 여부는 검찰이 판단한다고 밝혔다._\n📝 `shot and killed` (shoot and kill) 총을 쏴 숨지게 하다 · `license to carry` 총기 휴대 허가 · `self-defense` 정당방위\n🔗 [CBS News](https://www.cbsnews.com/philadelphia/news/shooting-at-philadelphia-christmas-village/)",
+     "len": 814,
+     "verified": true,
+     "posted": true,
+     "ts": "1796073044.345659"
+    },
+    {
+     "id": "english+US+re+1/1",
+     "country": "US",
+     "category": "re",
+     "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n_No new articles in this period / 해당 기간 새 기사 없음_",
+     "len": 85,
+     "verified": true,
+     "posted": true,
+     "ts": "1796073045.411929"
+    },
+    {
+     "id": "english+US+mob+1/1",
+     "country": "US",
+     "category": "mob",
+     "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n**1. Tesla shares rise on report SpaceX takeover is drawing near**\n_스페이스X의 테슬라 인수 임박 보도에 테슬라 주가 상승_\n• The Wall Street Journal reported on the 29th that Tesla and SpaceX are in advanced talks on an all-stock merger.\n  _월스트리트저널은 29일 테슬라와 스페이스X가 전액 주식 방식의 합병을 위한 협상을 진전시키고 있다고 보도했다._\n• Tesla shares climbed as much as 4.3% on the 30th before paring gains to 2.4% by 12:30 p.m. in New York.\n  _30일 테슬라 주가는 장중 최대 4.3% 올랐다가 뉴욕 시간 오후 12시 30분 기준 상승 폭을 2.4%로 줄였다._\n📝 `drawing near` (draw near) 임박하다 · `advanced talks` 진전된 협상 · `paring gains` (pare gains) 상승 폭을 줄이다\n🔗 [Bloomberg](https://www.bloomberg.com/news/articles/2026-11-30/tesla-shares-rise-on-report-spacex-takeover-is-drawing-near)",
+     "len": 716,
+     "verified": true,
+     "posted": true,
+     "ts": "1796073048.895739"
+    }
+   ]
+  }
+ },
+ "result": "완료"
+}
