@@ -1,0 +1,762 @@
+{
+ "date": "2026-12-02",
+ "period": "11/29 06:00 ~ 12/02 06:00 KST",
+ "articles": [
+  {
+   "country": "KR",
+   "category": "economy",
+   "title": "11월 수출 1216억 달러 '역대 최대'…반도체 비중 月 기준 첫 50% 돌파",
+   "title_en": "November exports hit a record $121.64 billion as chips top half of shipments for the first time",
+   "summary": [
+    "11월 수출은 1216억4000만달러로 전년 동월보다 100.2% 늘며 월 기준 사상 최대를 기록했다.",
+    "반도체 수출은 629억8000만달러로 264.9% 늘었고, 비중은 51.8%로 월 기준 처음 50%를 넘었다.",
+    "무역수지는 486억1000만달러 흑자였고, 1~11월 누적 수출은 1조518억달러다."
+   ],
+   "summary_en": [
+    "November exports jumped 100.2% from a year earlier to $121.64 billion, the highest monthly figure on record.",
+    "Semiconductor exports surged 264.9% to $62.98 billion, making up 51.8% of the total, the first time chips topped half in a month.",
+    "The trade surplus reached $48.61 billion, and cumulative exports for January through November totaled $1.0518 trillion."
+   ],
+   "media": "아주경제",
+   "url": "https://www.ajunews.com/view/20261201094136149",
+   "date_evidence": "URL 날짜 2026-12-01(09:41 KST), 기사 12/1 발표",
+   "expressions": [
+    [
+     "from a year earlier",
+     "",
+     "전년 대비"
+    ],
+    [
+     "making up",
+     "make up",
+     "~을 차지하다"
+    ],
+    [
+     "trade surplus",
+     "",
+     "무역수지 흑자"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "economy",
+   "title": "코스피 5284.58 마감…4거래일 연속 상승",
+   "title_en": "KOSPI closes at 5,284.58, rising for a fourth straight session",
+   "summary": [
+    "1일 코스피는 전 거래일보다 63.41p(1.21%) 오른 5284.58로 마감했다.",
+    "장중 상승폭을 일부 반납해 5300선 안착에는 실패했고, 코스닥은 0.66% 내린 731.72로 마감했다."
+   ],
+   "summary_en": [
+    "On the 1st, the KOSPI closed at 5,284.58, up 63.41 points, or 1.21%, from the previous session.",
+    "It pared some intraday gains and failed to settle above 5,300, while the KOSDAQ fell 0.66% to 731.72."
+   ],
+   "media": "머니투데이",
+   "url": "https://mt.co.kr/stock/2026/12/01/2026120115180487777",
+   "date_evidence": "URL 2026/12/01 15:18 KST",
+   "expressions": [
+    [
+     "pared",
+     "pare",
+     "(상승폭 등을) 줄이다"
+    ],
+    [
+     "intraday gains",
+     "",
+     "장중 상승분"
+    ],
+    [
+     "settle above",
+     "",
+     "~ 위에 안착하다"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "politics",
+   "title": "여야, 자정 넘긴 심야 담판도 '빈손'…예산안 법정 시한 당일 오전 재협상",
+   "title_en": "Rival parties come away empty-handed from talks past midnight, resume budget talks on deadline morning",
+   "summary": [
+    "여야 원내지도부는 2일 새벽까지 내년도 예산안을 협상했지만 최종 합의에 이르지 못했다.",
+    "최대 쟁점은 162조3000억원 규모의 미래대응기금이며, 여야는 2일 오전 다시 만나 협상을 재개한다.",
+    "정부 원안은 본회의에 자동 부의됐고, 민주당은 법정 시한인 2일을 넘기지 않겠다는 입장이다."
+   ],
+   "summary_en": [
+    "Floor leaders of the rival parties negotiated next year's budget into the early hours of the 2nd but failed to reach a final deal.",
+    "The main sticking point is the 162.3 trillion won Future Response Fund, and the parties will meet again on the morning of the 2nd.",
+    "The government's original bill was automatically sent to the plenary session, and the Democratic Party vows not to miss the legal deadline of the 2nd."
+   ],
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612020124171837",
+   "date_evidence": "URL 2026-12-02 01:24 KST",
+   "expressions": [
+    [
+     "empty-handed",
+     "",
+     "빈손으로"
+    ],
+    [
+     "sticking point",
+     "",
+     "쟁점, 걸림돌"
+    ],
+    [
+     "legal deadline",
+     "",
+     "법정 시한"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "society",
+   "title": "접근금지 풀린 지 49일 만에 담 넘어… 피습 교직원은 끝내 사망",
+   "title_en": "Attacker scaled school wall 49 days after no-contact order lapsed; stabbed staff member dies",
+   "summary": [
+    "지난달 30일 세종의 한 중학교에서 흉기에 찔린 교직원이 1일 끝내 숨졌다.",
+    "피의자에 대한 법원의 접근금지 잠정조치는 10월 12일 끝났고, 경찰은 연장이나 전자장치 부착을 신청하지 않은 것으로 전해졌다.",
+    "경찰은 피의자에 대해 살인 등 혐의로 구속영장을 신청했다."
+   ],
+   "summary_en": [
+    "A staff member stabbed at a Sejong middle school on the 30th of last month died on the 1st.",
+    "The court's provisional no-contact order against the suspect expired on Oct. 12, and police reportedly did not seek an extension or electronic monitoring.",
+    "Police have sought an arrest warrant for the suspect on charges including murder."
+   ],
+   "media": "서울신문",
+   "url": "https://www.seoul.co.kr/news/society/accident/2026/12/02/20261202010003",
+   "date_evidence": "URL 2026/12/02 (KST, 조간)",
+   "expressions": [
+    [
+     "no-contact order",
+     "",
+     "접근금지 명령"
+    ],
+    [
+     "electronic monitoring",
+     "",
+     "전자감독(전자장치 부착)"
+    ],
+    [
+     "arrest warrant",
+     "",
+     "구속영장"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "society",
+   "title": "대전서 30대 여성 흉기 피습 사망…긴급체포 남성 “금품 노렸다”",
+   "title_en": "Woman in her 30s stabbed to death in Daejeon; arrested man says he was after valuables",
+   "summary": [
+    "1일 오후 6시 10분쯤 대전 서구 도안동 도로변에서 30대 여성이 흉기에 찔려 숨졌다.",
+    "경찰은 차량으로 달아난 30대 남성을 약 2시간 뒤 청주에서 살인 혐의로 긴급체포했다.",
+    "남성은 금품을 노렸다는 취지로 진술했고, 경찰은 두 사람의 관계를 확인하지 못했다고 밝혔다."
+   ],
+   "summary_en": [
+    "A woman in her 30s was stabbed to death on a roadside in Doan-dong, Seo-gu, Daejeon, at around 6:10 p.m. on the 1st.",
+    "Police made an emergency arrest of a man in his 30s who fled by car, catching him in Cheongju about two hours later on a murder charge.",
+    "The man told police he was after valuables, and police said they had found no relationship between the two."
+   ],
+   "media": "서울신문",
+   "url": "https://seoul.co.kr/news/society/2026/12/02/20261202500002",
+   "date_evidence": "URL 2026/12/02, 12/1 저녁 사건",
+   "expressions": [
+    [
+     "stabbed to death",
+     "stab to death",
+     "흉기에 찔려 숨지다"
+    ],
+    [
+     "emergency arrest",
+     "",
+     "긴급체포"
+    ],
+    [
+     "was after",
+     "be after",
+     "~을 노리다"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "realestate",
+   "title": "李대통령 \"핵심지, 황당할 정도로 떨어져…집값 급락하면 공공매입\"",
+   "title_en": "President Lee: prime-area prices have fallen absurdly; public sector will buy homes if prices plunge",
+   "summary": [
+    "이재명 대통령은 핵심지 집값이 황당할 정도로 떨어졌다고 말했다.",
+    "그는 집값이 일정 수준 이하로 급락하면 공공이 주택을 사들여 매입임대를 대폭 늘리는 방안을 내부적으로 검토하고 있다고 밝혔다."
+   ],
+   "summary_en": [
+    "President Lee Jae-myung said home prices in prime areas have fallen to an absurd degree.",
+    "He said the government is internally reviewing a plan for the public sector to buy homes and expand purchase-and-lease housing if prices plunge below a certain level."
+   ],
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202611291829473752",
+   "date_evidence": "URL 2026-11-29 18:29 KST",
+   "expressions": [
+    [
+     "prime areas",
+     "",
+     "핵심지, 노른자 지역"
+    ],
+    [
+     "internally reviewing",
+     "internally review",
+     "내부 검토하다"
+    ],
+    [
+     "purchase-and-lease housing",
+     "",
+     "매입임대주택"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "realestate",
+   "title": "강남 집값 내리는데 전셋값은 오른다…재건축 이주 수요까지",
+   "title_en": "Gangnam home prices fall while jeonse prices rise, with redevelopment relocations adding demand",
+   "summary": [
+    "강남구·서초구 아파트값은 16주 연속 내렸지만, 강남구 전셋값은 개포·수서동을 중심으로 0.14% 올랐다.",
+    "내년 개포주공 6·7단지(1960가구)와 은마아파트(4424가구)가 이주를 추진하고 있어 전세 수요를 키울 수 있다는 분석이다."
+   ],
+   "summary_en": [
+    "Apartment prices in Gangnam and Seocho fell for a 16th consecutive week, but Gangnam jeonse prices rose 0.14%, led by Gaepo and Suseo.",
+    "Gaepo Jugong Complexes 6 and 7 (1,960 units) and Eunma Apartments (4,424 units) are pursuing relocations next year, which could fuel jeonse demand, analysts say."
+   ],
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202611301426253964",
+   "date_evidence": "URL 2026-11-30 14:26 KST",
+   "expressions": [
+    [
+     "consecutive week",
+     "",
+     "연속 주(週)"
+    ],
+    [
+     "led by",
+     "",
+     "~이 주도하여, ~을 중심으로"
+    ],
+    [
+     "fuel",
+     "",
+     "부추기다, 키우다"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "mobility",
+   "title": "시흥·검단·계양서 강남 직행…광역버스 6개 노선 신설",
+   "title_en": "Six new intercity bus routes to link Siheung, Geomdan and Gyeyang directly with Gangnam",
+   "summary": [
+    "대도시권광역교통위원회는 시흥·양주·화성·평택과 인천 검단·계양에서 서울을 잇는 광역버스 6개 노선을 신설한다고 30일 밝혔다.",
+    "준공영제 5개와 민영제 1개 노선으로, 운송사업자 선정과 면허 발급 등을 거쳐 내년 중 모두 운행을 시작할 계획이다."
+   ],
+   "summary_en": [
+    "The Metropolitan Transport Commission said on the 30th it will add six intercity bus routes linking Siheung, Yangju, Hwaseong, Pyeongtaek and Incheon's Geomdan and Gyeyang with Seoul.",
+    "The five semi-public routes and one private route are set to begin service next year after operator selection and licensing."
+   ],
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202611300822187301",
+   "date_evidence": "URL 2026-11-30 08:22 KST",
+   "expressions": [
+    [
+     "intercity bus routes",
+     "",
+     "광역버스 노선"
+    ],
+    [
+     "semi-public",
+     "",
+     "준공영(제)의"
+    ],
+    [
+     "begin service",
+     "",
+     "운행을 시작하다"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "economy",
+   "title": "AI주 반등에도 S&P500·나스닥 2008년 이후 최악의 11월",
+   "title_en": "AI stocks rebound, but S&P 500 and Nasdaq post worst November since 2008",
+   "summary": [
+    "11월 30일 S&P500은 0.65% 오른 7344.73, 나스닥은 1.45% 오른 24479.21로 마감했다.",
+    "그러나 11월 한 달간 S&P500은 3.1%, 나스닥은 3.8% 떨어져 2008년 이후 최악의 11월을 기록했다."
+   ],
+   "summary_en": [
+    "On Nov. 30, the S&P 500 rose 0.65% to close at 7,344.73, and the Nasdaq climbed 1.45% to 24,479.21.",
+    "For the month, however, the S&P 500 fell 3.1% and the Nasdaq lost 3.8%, posting their worst November since 2008."
+   ],
+   "media": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-30-215805349.html",
+   "date_evidence": "제목 'Stock Market Today, Nov. 30', 11/30 ET 장 마감 기사 (KST 12/1 새벽, 기간 내)",
+   "expressions": [
+    [
+     "For the month",
+     "",
+     "월간 기준으로"
+    ],
+    [
+     "posting",
+     "post",
+     "(실적·기록을) 내다, 기록하다"
+    ],
+    [
+     "to close at",
+     "close at",
+     "~로 마감하다"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "economy",
+   "title": "미국 10월 구인 건수, 2년여 만에 최대",
+   "title_en": "U.S. job openings rise to highest level in more than two years in October",
+   "summary": [
+    "10월 미국 구인 건수는 21만4000건 늘어난 774만건으로 2024년 5월 이후 가장 많았다.",
+    "다우존스 전망치 740만건을 웃돌았지만, 채용은 오히려 줄었다."
+   ],
+   "summary_en": [
+    "U.S. job openings rose by 214,000 to 7.74 million in October, the most since May 2024.",
+    "The figure topped the Dow Jones estimate of 7.4 million, even as hiring declined."
+   ],
+   "media": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+   "date_evidence": "URL 2026/12/01, JOLTS 12/1 10:00 ET 발표 (KST 12/2 00:00, 기간 내)",
+   "expressions": [
+    [
+     "job openings",
+     "",
+     "구인 건수"
+    ],
+    [
+     "topped",
+     "top",
+     "웃돌다"
+    ],
+    [
+     "even as",
+     "",
+     "~하는 와중에도"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "economy",
+   "title": "미국 11월 제조업 활동, 고용·신규 주문 늘며 견조",
+   "title_en": "U.S. manufacturing activity holds strong on a pickup in hiring and new orders",
+   "summary": [
+    "11월 ISM 제조업지수는 55.4로 전월보다 0.1포인트 내렸지만 11개월 연속 확장 국면을 이어갔다.",
+    "고용과 신규 주문이 늘었고, 지수는 시장 예상치를 소폭 웃돌았다."
+   ],
+   "summary_en": [
+    "The ISM manufacturing index slipped 0.1 point to 55.4 in November but stayed in expansion territory for an 11th straight month.",
+    "Hiring and new orders picked up, and the reading came in slightly above economists' expectations."
+   ],
+   "media": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-factory-activity-holds-strong-on-pickup-in-new-orders-hiring",
+   "date_evidence": "URL 2026-12-01, ISM 12/1 10:00 ET 발표 (KST 12/2 00:00, 기간 내)",
+   "expressions": [
+    [
+     "expansion territory",
+     "",
+     "확장 국면"
+    ],
+    [
+     "picked up",
+     "pick up",
+     "늘어나다, 회복되다"
+    ],
+    [
+     "came in",
+     "come in",
+     "(지표가) ~로 나오다"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "politics",
+   "title": "슈머, 밴 홀런 도전 물리치고 상원 다수당 원내대표 선출",
+   "title_en": "Schumer elected Senate majority leader, defeating progressive challenge from Van Hollen",
+   "summary": [
+    "상원 민주당은 1일 비밀투표로 척 슈머 의원을 차기 의회 원내대표로 선출했다.",
+    "소식통에 따르면 표결 결과는 38대 12로, 진보 진영이 지지한 크리스 밴 홀런 의원의 도전을 물리쳤다.",
+    "민주당은 1월 슈머가 원내대표에 오르면 상원에서 56대 44 다수당이 된다."
+   ],
+   "summary_en": [
+    "Senate Democrats on the 1st elected Sen. Chuck Schumer as their leader for the next Congress in a secret ballot.",
+    "The vote was 38-12, according to sources, fending off a challenge from Sen. Chris Van Hollen, who was backed by progressives.",
+    "Democrats will hold a 56-44 Senate majority when Schumer takes over as majority leader in January."
+   ],
+   "media": "CBS News",
+   "url": "https://www.cbsnews.com/news/chuck-schumer-senate-majority-leader-democrats-chris-van-hollen/",
+   "date_evidence": "CNBC·NPR·Time URL 2026/12/01, 12/1(화) 오전 의원총회 표결(젠슨 황 9시 조사와 같은 라이브 블로그) → 12/1 16:00 ET 이전",
+   "expressions": [
+    [
+     "secret ballot",
+     "",
+     "비밀투표"
+    ],
+    [
+     "fending off",
+     "fend off",
+     "물리치다, 막아내다"
+    ],
+    [
+     "takes over",
+     "take over",
+     "(직책을) 맡다"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "politics",
+   "title": "젠슨 황, 하원 비공개 조사서 \"개인적으로 심각한 실수…기밀 정보는 안 줘\"",
+   "title_en": "Jensen Huang tells lawmakers he made serious mistakes in his personal life but shared no confidential information",
+   "summary": [
+    "젠슨 황 엔비디아 CEO는 1일 하원 외교위원회·중국특별위원회 지도부의 비공개 조사에서 앨리스 황에게 민감하거나 기밀인 정보를 주지 않았다고 밝혔다.",
+    "그는 개인적으로 심각한 실수를 했다고 인정하면서도, 엔비디아는 모든 수출 통제와 국가안보 관련 법을 준수했다고 말했다.",
+    "황 CEO는 3일 상원 은행위원회 공개 청문회에서도 증언할 예정이다."
+   ],
+   "summary_en": [
+    "Nvidia CEO Jensen Huang told leaders of the House Foreign Affairs and China select committees in a closed-door interview on the 1st that he gave no sensitive or confidential information to Alice Huang.",
+    "He admitted making serious mistakes in his personal life but said Nvidia has complied with all applicable export control and national security laws.",
+    "Huang is scheduled to testify at a public Senate Banking Committee hearing on the 3rd."
+   ],
+   "media": "CBS News",
+   "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/",
+   "date_evidence": "12/1 09:00 ET 시작 비공개 조사 기사 (KST 12/1 23:00 이후·12/2 06:00 이전)",
+   "expressions": [
+    [
+     "closed-door",
+     "",
+     "비공개의"
+    ],
+    [
+     "complied with",
+     "comply with",
+     "준수하다"
+    ],
+    [
+     "export control",
+     "",
+     "수출 통제"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "society",
+   "title": "알래스카 인근 규모 7.4 강진…쓰나미 경보 내렸다 해제",
+   "title_en": "Strong 7.4-magnitude earthquake near Alaska prompts brief tsunami warning",
+   "summary": [
+    "29일 오후 6시 7분(알래스카 시간)쯤 알류샨 열도 인근에서 규모 7.4 지진이 발생해 일부 지역에 쓰나미 경보가 내려졌다가 해제됐다.",
+    "부상이나 피해 보고는 없었고, 워싱턴주 일부 해안 카운티에서는 사이렌이 잘못 울렸다."
+   ],
+   "summary_en": [
+    "A magnitude 7.4 earthquake struck near the Aleutian Islands around 6:07 p.m. Alaska time on the 29th, triggering a tsunami warning for parts of the area that was later lifted.",
+    "No injuries or damage were reported, while sirens went off by mistake in some coastal counties in Washington state."
+   ],
+   "media": "CNN",
+   "url": "https://edition.cnn.com/2026/11/30/us/alaska-earthquake-california-aftershocks-cnn-hnk",
+   "date_evidence": "URL 2026/11/30, 지진 11/29 18:07 AKST(=11/30 12:07 KST) 이후 기사",
+   "expressions": [
+    [
+     "triggering",
+     "trigger",
+     "촉발하다, 발령되게 하다"
+    ],
+    [
+     "went off",
+     "go off",
+     "(경보·사이렌이) 울리다"
+    ],
+    [
+     "coastal counties",
+     "",
+     "해안 카운티"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "mobility",
+   "title": "웨이모, 자율주행 시스템에 AMD 칩 탑재",
+   "title_en": "Waymo taps AMD chips to power its autonomous driving system",
+   "summary": [
+    "웨이모는 1일 AMD와 다년 계약을 맺고 자율주행 시스템의 차량 탑재 컴퓨터에 AMD 임베디드 프로세서를 쓰기로 했다.",
+    "계약 규모와 기간은 공개되지 않았고, AMD 주가는 이날 7% 넘게 올랐다."
+   ],
+   "summary_en": [
+    "Waymo on the 1st signed a multiyear deal with AMD to use its embedded processors in the onboard computers running its self-driving system.",
+    "The financial terms and length of the deal were not disclosed, and AMD shares rose more than 7% that day."
+   ],
+   "media": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-01/waymo-taps-amd-chips-to-power-its-autonomous-driving-system",
+   "date_evidence": "URL 2026-12-01, 12/1 장중 발표(Yahoo 'AMD stock climbs' 16:44 UTC=11:44 ET) → 16:00 ET 이전",
+   "expressions": [
+    [
+     "multiyear deal",
+     "",
+     "다년 계약"
+    ],
+    [
+     "onboard computers",
+     "",
+     "차량 탑재 컴퓨터"
+    ],
+    [
+     "financial terms",
+     "",
+     "(금액 등) 계약 조건"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "mobility",
+   "title": "FAA 청장, 전국 운항 중지 사태 후 첫 의회 증언",
+   "title_en": "FAA head to testify before Congress for the first time since nationwide ground stop",
+   "summary": [
+    "브라이언 베드퍼드 FAA 청장과 숀 더피 교통장관이 이번 주 의회에서 지난달 전국 운항 중지 사태 이후 항공관제 시스템에 대해 증언한다.",
+    "당시 운항 중지로 한 주말에만 1만8000편 넘는 항공편이 취소됐고, 베드퍼드 청장은 노후 관제 시스템 개선 예산 증액을 요청할 것으로 예상된다."
+   ],
+   "summary_en": [
+    "FAA Administrator Bryan Bedford and Transportation Secretary Sean Duffy will testify before Congress this week on air traffic control after last month's nationwide ground stop.",
+    "The ground stop led to more than 18,000 flight cancellations in one weekend, and Bedford is expected to ask Congress for more funding to update the aging system."
+   ],
+   "media": "NPR",
+   "url": "https://www.npr.org/2026/12/01/nx-s1-6058051/faa-head-to-testify-before-congress-for-first-time-since-nationwide-ground-stop",
+   "date_evidence": "URL 2026/12/01, 12/1 아침 Up First 브리핑에 포함된 기사 → 16:00 ET 이전",
+   "expressions": [
+    [
+     "ground stop",
+     "",
+     "(전면) 운항 중지"
+    ],
+    [
+     "air traffic control",
+     "",
+     "항공관제"
+    ],
+    [
+     "flight cancellations",
+     "",
+     "항공편 취소"
+    ]
+   ]
+  }
+ ],
+ "headlines": [
+  {
+   "ko": "11월 수출이 1216억4000만달러로 월 기준 사상 최대를 기록했고 반도체 비중이 처음 50%를 넘었다",
+   "en": "November exports hit a record monthly high of $121.64 billion, with chips making up over half for the first time"
+  },
+  {
+   "ko": "여야가 2일 새벽까지 예산안을 협상했지만 미래대응기금 이견으로 합의하지 못했다",
+   "en": "Rival parties negotiated the budget into the early hours of the 2nd but could not agree on the Future Response Fund"
+  },
+  {
+   "ko": "젠슨 황 엔비디아 CEO가 하원 비공개 조사에서 앨리스 황에게 기밀 정보를 주지 않았다고 밝혔다",
+   "en": "Nvidia CEO Jensen Huang told a closed-door House interview he gave no confidential information to Alice Huang"
+  }
+ ],
+ "channels": {
+  "news": {
+   "channel": "C0C6NRNGE81",
+   "parent": {
+    "text": "📰 **Daily News Brief** | 2026-12-02 (수)\n_수집 기간: 11/29 06:00 ~ 12/02 06:00 KST_\n\n**오늘의 핵심**\n• 11월 수출이 1216억4000만달러로 월 기준 사상 최대를 기록했고 반도체 비중이 처음 50%를 넘었다\n• 여야가 2일 새벽까지 예산안을 협상했지만 미래대응기금 이견으로 합의하지 못했다\n• 젠슨 황 엔비디아 CEO가 하원 비공개 조사에서 앨리스 황에게 기밀 정보를 주지 않았다고 밝혔다\n\n🧵 상세 뉴스는 스레드에서 분야별로 확인: 🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+    "length": 318,
+    "verified": true,
+    "ts": "1796159435.288499",
+    "status": "posted"
+   },
+   "replies": [
+    {
+     "id": "news+KR+economy+1/1",
+     "text": "🇰🇷 **한국 · 💰 경제**\n**1. 11월 수출 1216억 달러 '역대 최대'…반도체 비중 月 기준 첫 50% 돌파**\n• 11월 수출은 1216억4000만달러로 전년 동월보다 100.2% 늘며 월 기준 사상 최대를 기록했다.\n• 반도체 수출은 629억8000만달러로 264.9% 늘었고, 비중은 51.8%로 월 기준 처음 50%를 넘었다.\n• 무역수지는 486억1000만달러 흑자였고, 1~11월 누적 수출은 1조518억달러다.\n🔗 [아주경제](https://www.ajunews.com/view/20261201094136149)\n\n**2. 코스피 5284.58 마감…4거래일 연속 상승**\n• 1일 코스피는 전 거래일보다 63.41p(1.21%) 오른 5284.58로 마감했다.\n• 장중 상승폭을 일부 반납해 5300선 안착에는 실패했고, 코스닥은 0.66% 내린 731.72로 마감했다.\n🔗 [머니투데이](https://mt.co.kr/stock/2026/12/01/2026120115180487777)",
+     "length": 510,
+     "verified": true,
+     "ts": "1796159445.741449",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+politics+1/1",
+     "text": "🇰🇷 **한국 · 🏛️ 정치**\n**1. 여야, 자정 넘긴 심야 담판도 '빈손'…예산안 법정 시한 당일 오전 재협상**\n• 여야 원내지도부는 2일 새벽까지 내년도 예산안을 협상했지만 최종 합의에 이르지 못했다.\n• 최대 쟁점은 162조3000억원 규모의 미래대응기금이며, 여야는 2일 오전 다시 만나 협상을 재개한다.\n• 정부 원안은 본회의에 자동 부의됐고, 민주당은 법정 시한인 2일을 넘기지 않겠다는 입장이다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612020124171837)",
+     "length": 290,
+     "verified": true,
+     "ts": "1796159448.342129",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+society+1/1",
+     "text": "🇰🇷 **한국 · 👥 사회**\n**1. 접근금지 풀린 지 49일 만에 담 넘어… 피습 교직원은 끝내 사망**\n• 지난달 30일 세종의 한 중학교에서 흉기에 찔린 교직원이 1일 끝내 숨졌다.\n• 피의자에 대한 법원의 접근금지 잠정조치는 10월 12일 끝났고, 경찰은 연장이나 전자장치 부착을 신청하지 않은 것으로 전해졌다.\n• 경찰은 피의자에 대해 살인 등 혐의로 구속영장을 신청했다.\n🔗 [서울신문](https://www.seoul.co.kr/news/society/accident/2026/12/02/20261202010003)\n\n**2. 대전서 30대 여성 흉기 피습 사망…긴급체포 남성 “금품 노렸다”**\n• 1일 오후 6시 10분쯤 대전 서구 도안동 도로변에서 30대 여성이 흉기에 찔려 숨졌다.\n• 경찰은 차량으로 달아난 30대 남성을 약 2시간 뒤 청주에서 살인 혐의로 긴급체포했다.\n• 남성은 금품을 노렸다는 취지로 진술했고, 경찰은 두 사람의 관계를 확인하지 못했다고 밝혔다.\n🔗 [서울신문](https://seoul.co.kr/news/society/2026/12/02/20261202500002)",
+     "length": 567,
+     "verified": true,
+     "ts": "1796159452.458839",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+realestate+1/1",
+     "text": "🇰🇷 **한국 · 🏠 부동산**\n**1. 李대통령 \"핵심지, 황당할 정도로 떨어져…집값 급락하면 공공매입\"**\n• 이재명 대통령은 핵심지 집값이 황당할 정도로 떨어졌다고 말했다.\n• 그는 집값이 일정 수준 이하로 급락하면 공공이 주택을 사들여 매입임대를 대폭 늘리는 방안을 내부적으로 검토하고 있다고 밝혔다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202611291829473752)\n\n**2. 강남 집값 내리는데 전셋값은 오른다…재건축 이주 수요까지**\n• 강남구·서초구 아파트값은 16주 연속 내렸지만, 강남구 전셋값은 개포·수서동을 중심으로 0.14% 올랐다.\n• 내년 개포주공 6·7단지(1960가구)와 은마아파트(4424가구)가 이주를 추진하고 있어 전세 수요를 키울 수 있다는 분석이다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202611301426253964)",
+     "length": 466,
+     "verified": true,
+     "ts": "1796159456.046699",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+mobility+1/1",
+     "text": "🇰🇷 **한국 · 🚗 모빌리티**\n**1. 시흥·검단·계양서 강남 직행…광역버스 6개 노선 신설**\n• 대도시권광역교통위원회는 시흥·양주·화성·평택과 인천 검단·계양에서 서울을 잇는 광역버스 6개 노선을 신설한다고 30일 밝혔다.\n• 준공영제 5개와 민영제 1개 노선으로, 운송사업자 선정과 면허 발급 등을 거쳐 내년 중 모두 운행을 시작할 계획이다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202611300822187301)",
+     "length": 255,
+     "verified": true,
+     "ts": "1796159458.273339",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+economy+1/1",
+     "text": "🇺🇸 **미국 · 💰 경제**\n**1. AI주 반등에도 S&P500·나스닥 2008년 이후 최악의 11월**\n• 11월 30일 S&P500은 0.65% 오른 7344.73, 나스닥은 1.45% 오른 24479.21로 마감했다.\n• 그러나 11월 한 달간 S&P500은 3.1%, 나스닥은 3.8% 떨어져 2008년 이후 최악의 11월을 기록했다.\n🔗 [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-30-215805349.html)\n\n**2. 미국 10월 구인 건수, 2년여 만에 최대**\n• 10월 미국 구인 건수는 21만4000건 늘어난 774만건으로 2024년 5월 이후 가장 많았다.\n• 다우존스 전망치 740만건을 웃돌았지만, 채용은 오히려 줄었다.\n🔗 [CNBC](https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html)\n\n**3. 미국 11월 제조업 활동, 고용·신규 주문 늘며 견조**\n• 11월 ISM 제조업지수는 55.4로 전월보다 0.1포인트 내렸지만 11개월 연속 확장 국면을 이어갔다.\n• 고용과 신규 주문이 늘었고, 지수는 시장 예상치를 소폭 웃돌았다.\n🔗 [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-01/us-factory-activity-holds-strong-on-pickup-in-new-orders-hiring)",
+     "length": 778,
+     "verified": true,
+     "ts": "1796159462.829129",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+politics+1/1",
+     "text": "🇺🇸 **미국 · 🏛️ 정치**\n**1. 슈머, 밴 홀런 도전 물리치고 상원 다수당 원내대표 선출**\n• 상원 민주당은 1일 비밀투표로 척 슈머 의원을 차기 의회 원내대표로 선출했다.\n• 소식통에 따르면 표결 결과는 38대 12로, 진보 진영이 지지한 크리스 밴 홀런 의원의 도전을 물리쳤다.\n• 민주당은 1월 슈머가 원내대표에 오르면 상원에서 56대 44 다수당이 된다.\n🔗 [CBS News](https://www.cbsnews.com/news/chuck-schumer-senate-majority-leader-democrats-chris-van-hollen/)\n\n**2. 젠슨 황, 하원 비공개 조사서 \"개인적으로 심각한 실수…기밀 정보는 안 줘\"**\n• 젠슨 황 엔비디아 CEO는 1일 하원 외교위원회·중국특별위원회 지도부의 비공개 조사에서 앨리스 황에게 민감하거나 기밀인 정보를 주지 않았다고 밝혔다.\n• 그는 개인적으로 심각한 실수를 했다고 인정하면서도, 엔비디아는 모든 수출 통제와 국가안보 관련 법을 준수했다고 말했다.\n• 황 CEO는 3일 상원 은행위원회 공개 청문회에서도 증언할 예정이다.\n🔗 [CBS News](https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/)",
+     "length": 666,
+     "verified": true,
+     "ts": "1796159467.261989",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+society+1/1",
+     "text": "🇺🇸 **미국 · 👥 사회**\n**1. 알래스카 인근 규모 7.4 강진…쓰나미 경보 내렸다 해제**\n• 29일 오후 6시 7분(알래스카 시간)쯤 알류샨 열도 인근에서 규모 7.4 지진이 발생해 일부 지역에 쓰나미 경보가 내려졌다가 해제됐다.\n• 부상이나 피해 보고는 없었고, 워싱턴주 일부 해안 카운티에서는 사이렌이 잘못 울렸다.\n🔗 [CNN](https://edition.cnn.com/2026/11/30/us/alaska-earthquake-california-aftershocks-cnn-hnk)",
+     "length": 280,
+     "verified": true,
+     "ts": "1796159469.731789",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+realestate+1/1",
+     "text": "🇺🇸 **미국 · 🏠 부동산**\n_해당 기간 새 기사 없음_",
+     "length": 33,
+     "verified": true,
+     "ts": "1796159470.777019",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+mobility+1/1",
+     "text": "🇺🇸 **미국 · 🚗 모빌리티**\n**1. 웨이모, 자율주행 시스템에 AMD 칩 탑재**\n• 웨이모는 1일 AMD와 다년 계약을 맺고 자율주행 시스템의 차량 탑재 컴퓨터에 AMD 임베디드 프로세서를 쓰기로 했다.\n• 계약 규모와 기간은 공개되지 않았고, AMD 주가는 이날 7% 넘게 올랐다.\n🔗 [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-01/waymo-taps-amd-chips-to-power-its-autonomous-driving-system)\n\n**2. FAA 청장, 전국 운항 중지 사태 후 첫 의회 증언**\n• 브라이언 베드퍼드 FAA 청장과 숀 더피 교통장관이 이번 주 의회에서 지난달 전국 운항 중지 사태 이후 항공관제 시스템에 대해 증언한다.\n• 당시 운항 중지로 한 주말에만 1만8000편 넘는 항공편이 취소됐고, 베드퍼드 청장은 노후 관제 시스템 개선 예산 증액을 요청할 것으로 예상된다.\n🔗 [NPR](https://www.npr.org/2026/12/01/nx-s1-6058051/faa-head-to-testify-before-congress-for-first-time-since-nationwide-ground-stop)",
+     "length": 624,
+     "verified": true,
+     "ts": "1796159474.748949",
+     "status": "posted"
+    }
+   ]
+  },
+  "english": {
+   "channel": "C0C6KR1MEEP",
+   "parent": {
+    "text": "📚 **Daily News English Brief** | 2026-12-02 (수)\n_수집 기간: 11/29 06:00 ~ 12/02 06:00 KST_\n\n**Today's Headlines / 오늘의 핵심**\n• November exports hit a record monthly high of $121.64 billion, with chips making up over half for the first time\n  _11월 수출이 1216억4000만달러로 월 기준 사상 최대를 기록했고 반도체 비중이 처음 50%를 넘었다_\n• Rival parties negotiated the budget into the early hours of the 2nd but could not agree on the Future Response Fund\n  _여야가 2일 새벽까지 예산안을 협상했지만 미래대응기금 이견으로 합의하지 못했다_\n• Nvidia CEO Jensen Huang told a closed-door House interview he gave no confidential information to Alice Huang\n  _젠슨 황 엔비디아 CEO가 하원 비공개 조사에서 앨리스 황에게 기밀 정보를 주지 않았다고 밝혔다_\n\n🧵 Category threads / 스레드에서 분야별 확인: 🇰🇷 Korea·🇺🇸 US (Economy · Politics · Society · Real Estate · Mobility)",
+    "length": 739,
+    "verified": true,
+    "ts": "1796159492.101179",
+    "status": "posted"
+   },
+   "replies": [
+    {
+     "id": "english+KR+economy+1/1",
+     "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n**1. November exports hit a record $121.64 billion as chips top half of shipments for the first time**\n_11월 수출 1216억 달러 '역대 최대'…반도체 비중 月 기준 첫 50% 돌파_\n• November exports jumped 100.2% from a year earlier to $121.64 billion, the highest monthly figure on record.\n  _11월 수출은 1216억4000만달러로 전년 동월보다 100.2% 늘며 월 기준 사상 최대를 기록했다._\n• Semiconductor exports surged 264.9% to $62.98 billion, making up 51.8% of the total, the first time chips topped half in a month.\n  _반도체 수출은 629억8000만달러로 264.9% 늘었고, 비중은 51.8%로 월 기준 처음 50%를 넘었다._\n• The trade surplus reached $48.61 billion, and cumulative exports for January through November totaled $1.0518 trillion.\n  _무역수지는 486억1000만달러 흑자였고, 1~11월 누적 수출은 1조518억달러다._\n📝 `from a year earlier` 전년 대비 · `making up` (make up) ~을 차지하다 · `trade surplus` 무역수지 흑자\n🔗 [아주경제](https://www.ajunews.com/view/20261201094136149)\n\n**2. KOSPI closes at 5,284.58, rising for a fourth straight session**\n_코스피 5284.58 마감…4거래일 연속 상승_\n• On the 1st, the KOSPI closed at 5,284.58, up 63.41 points, or 1.21%, from the previous session.\n  _1일 코스피는 전 거래일보다 63.41p(1.21%) 오른 5284.58로 마감했다._\n• It pared some intraday gains and failed to settle above 5,300, while the KOSDAQ fell 0.66% to 731.72.\n  _장중 상승폭을 일부 반납해 5300선 안착에는 실패했고, 코스닥은 0.66% 내린 731.72로 마감했다._\n📝 `pared` (pare) (상승폭 등을) 줄이다 · `intraday gains` 장중 상승분 · `settle above` ~ 위에 안착하다\n🔗 [머니투데이](https://mt.co.kr/stock/2026/12/01/2026120115180487777)",
+     "length": 1439,
+     "verified": true,
+     "ts": "1796159500.966939",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+politics+1/1",
+     "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n**1. Rival parties come away empty-handed from talks past midnight, resume budget talks on deadline morning**\n_여야, 자정 넘긴 심야 담판도 '빈손'…예산안 법정 시한 당일 오전 재협상_\n• Floor leaders of the rival parties negotiated next year's budget into the early hours of the 2nd but failed to reach a final deal.\n  _여야 원내지도부는 2일 새벽까지 내년도 예산안을 협상했지만 최종 합의에 이르지 못했다._\n• The main sticking point is the 162.3 trillion won Future Response Fund, and the parties will meet again on the morning of the 2nd.\n  _최대 쟁점은 162조3000억원 규모의 미래대응기금이며, 여야는 2일 오전 다시 만나 협상을 재개한다._\n• The government's original bill was automatically sent to the plenary session, and the Democratic Party vows not to miss the legal deadline of the 2nd.\n  _정부 원안은 본회의에 자동 부의됐고, 민주당은 법정 시한인 2일을 넘기지 않겠다는 입장이다._\n📝 `empty-handed` 빈손으로 · `sticking point` 쟁점, 걸림돌 · `legal deadline` 법정 시한\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612020124171837)",
+     "length": 913,
+     "verified": true,
+     "ts": "1796159504.937359",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+society+1/1",
+     "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n**1. Attacker scaled school wall 49 days after no-contact order lapsed; stabbed staff member dies**\n_접근금지 풀린 지 49일 만에 담 넘어… 피습 교직원은 끝내 사망_\n• A staff member stabbed at a Sejong middle school on the 30th of last month died on the 1st.\n  _지난달 30일 세종의 한 중학교에서 흉기에 찔린 교직원이 1일 끝내 숨졌다._\n• The court's provisional no-contact order against the suspect expired on Oct. 12, and police reportedly did not seek an extension or electronic monitoring.\n  _피의자에 대한 법원의 접근금지 잠정조치는 10월 12일 끝났고, 경찰은 연장이나 전자장치 부착을 신청하지 않은 것으로 전해졌다._\n• Police have sought an arrest warrant for the suspect on charges including murder.\n  _경찰은 피의자에 대해 살인 등 혐의로 구속영장을 신청했다._\n📝 `no-contact order` 접근금지 명령 · `electronic monitoring` 전자감독(전자장치 부착) · `arrest warrant` 구속영장\n🔗 [서울신문](https://www.seoul.co.kr/news/society/accident/2026/12/02/20261202010003)\n\n**2. Woman in her 30s stabbed to death in Daejeon; arrested man says he was after valuables**\n_대전서 30대 여성 흉기 피습 사망…긴급체포 남성 “금품 노렸다”_\n• A woman in her 30s was stabbed to death on a roadside in Doan-dong, Seo-gu, Daejeon, at around 6:10 p.m. on the 1st.\n  _1일 오후 6시 10분쯤 대전 서구 도안동 도로변에서 30대 여성이 흉기에 찔려 숨졌다._\n• Police made an emergency arrest of a man in his 30s who fled by car, catching him in Cheongju about two hours later on a murder charge.\n  _경찰은 차량으로 달아난 30대 남성을 약 2시간 뒤 청주에서 살인 혐의로 긴급체포했다._\n• The man told police he was after valuables, and police said they had found no relationship between the two.\n  _남성은 금품을 노렸다는 취지로 진술했고, 경찰은 두 사람의 관계를 확인하지 못했다고 밝혔다._\n📝 `stabbed to death` (stab to death) 흉기에 찔려 숨지다 · `emergency arrest` 긴급체포 · `was after` (be after) ~을 노리다\n🔗 [서울신문](https://seoul.co.kr/news/society/2026/12/02/20261202500002)",
+     "length": 1682,
+     "verified": true,
+     "ts": "1796159511.738179",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+realestate+1/1",
+     "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n**1. President Lee: prime-area prices have fallen absurdly; public sector will buy homes if prices plunge**\n_李대통령 \"핵심지, 황당할 정도로 떨어져…집값 급락하면 공공매입\"_\n• President Lee Jae-myung said home prices in prime areas have fallen to an absurd degree.\n  _이재명 대통령은 핵심지 집값이 황당할 정도로 떨어졌다고 말했다._\n• He said the government is internally reviewing a plan for the public sector to buy homes and expand purchase-and-lease housing if prices plunge below a certain level.\n  _그는 집값이 일정 수준 이하로 급락하면 공공이 주택을 사들여 매입임대를 대폭 늘리는 방안을 내부적으로 검토하고 있다고 밝혔다._\n📝 `prime areas` 핵심지, 노른자 지역 · `internally reviewing` (internally review) 내부 검토하다 · `purchase-and-lease housing` 매입임대주택\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202611291829473752)\n\n**2. Gangnam home prices fall while jeonse prices rise, with redevelopment relocations adding demand**\n_강남 집값 내리는데 전셋값은 오른다…재건축 이주 수요까지_\n• Apartment prices in Gangnam and Seocho fell for a 16th consecutive week, but Gangnam jeonse prices rose 0.14%, led by Gaepo and Suseo.\n  _강남구·서초구 아파트값은 16주 연속 내렸지만, 강남구 전셋값은 개포·수서동을 중심으로 0.14% 올랐다._\n• Gaepo Jugong Complexes 6 and 7 (1,960 units) and Eunma Apartments (4,424 units) are pursuing relocations next year, which could fuel jeonse demand, analysts say.\n  _내년 개포주공 6·7단지(1960가구)와 은마아파트(4424가구)가 이주를 추진하고 있어 전세 수요를 키울 수 있다는 분석이다._\n📝 `consecutive week` 연속 주(週) · `led by` ~이 주도하여, ~을 중심으로 · `fuel` 부추기다, 키우다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202611301426253964)",
+     "length": 1453,
+     "verified": true,
+     "ts": "1796159517.847739",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+mobility+1/1",
+     "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n**1. Six new intercity bus routes to link Siheung, Geomdan and Gyeyang directly with Gangnam**\n_시흥·검단·계양서 강남 직행…광역버스 6개 노선 신설_\n• The Metropolitan Transport Commission said on the 30th it will add six intercity bus routes linking Siheung, Yangju, Hwaseong, Pyeongtaek and Incheon's Geomdan and Gyeyang with Seoul.\n  _대도시권광역교통위원회는 시흥·양주·화성·평택과 인천 검단·계양에서 서울을 잇는 광역버스 6개 노선을 신설한다고 30일 밝혔다._\n• The five semi-public routes and one private route are set to begin service next year after operator selection and licensing.\n  _준공영제 5개와 민영제 1개 노선으로, 운송사업자 선정과 면허 발급 등을 거쳐 내년 중 모두 운행을 시작할 계획이다._\n📝 `intercity bus routes` 광역버스 노선 · `semi-public` 준공영(제)의 · `begin service` 운행을 시작하다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202611300822187301)",
+     "length": 765,
+     "verified": true,
+     "ts": "1796159521.592239",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+economy+1/1",
+     "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n**1. AI stocks rebound, but S&P 500 and Nasdaq post worst November since 2008**\n_AI주 반등에도 S&P500·나스닥 2008년 이후 최악의 11월_\n• On Nov. 30, the S&P 500 rose 0.65% to close at 7,344.73, and the Nasdaq climbed 1.45% to 24,479.21.\n  _11월 30일 S&P500은 0.65% 오른 7344.73, 나스닥은 1.45% 오른 24479.21로 마감했다._\n• For the month, however, the S&P 500 fell 3.1% and the Nasdaq lost 3.8%, posting their worst November since 2008.\n  _그러나 11월 한 달간 S&P500은 3.1%, 나스닥은 3.8% 떨어져 2008년 이후 최악의 11월을 기록했다._\n📝 `For the month` 월간 기준으로 · `posting` (post) (실적·기록을) 내다, 기록하다 · `to close at` (close at) ~로 마감하다\n🔗 [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-30-215805349.html)\n\n**2. U.S. job openings rise to highest level in more than two years in October**\n_미국 10월 구인 건수, 2년여 만에 최대_\n• U.S. job openings rose by 214,000 to 7.74 million in October, the most since May 2024.\n  _10월 미국 구인 건수는 21만4000건 늘어난 774만건으로 2024년 5월 이후 가장 많았다._\n• The figure topped the Dow Jones estimate of 7.4 million, even as hiring declined.\n  _다우존스 전망치 740만건을 웃돌았지만, 채용은 오히려 줄었다._\n📝 `job openings` 구인 건수 · `topped` (top) 웃돌다 · `even as` ~하는 와중에도\n🔗 [CNBC](https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html)\n\n**3. U.S. manufacturing activity holds strong on a pickup in hiring and new orders**\n_미국 11월 제조업 활동, 고용·신규 주문 늘며 견조_\n• The ISM manufacturing index slipped 0.1 point to 55.4 in November but stayed in expansion territory for an 11th straight month.\n  _11월 ISM 제조업지수는 55.4로 전월보다 0.1포인트 내렸지만 11개월 연속 확장 국면을 이어갔다._\n• Hiring and new orders picked up, and the reading came in slightly above economists' expectations.\n  _고용과 신규 주문이 늘었고, 지수는 시장 예상치를 소폭 웃돌았다._\n📝 `expansion territory` 확장 국면 · `picked up` (pick up) 늘어나다, 회복되다 · `came in` (come in) (지표가) ~로 나오다\n🔗 [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-01/us-factory-activity-holds-strong-on-pickup-in-new-orders-hiring)",
+     "length": 1919,
+     "verified": true,
+     "ts": "1796159529.425179",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+politics+1/1",
+     "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n**1. Schumer elected Senate majority leader, defeating progressive challenge from Van Hollen**\n_슈머, 밴 홀런 도전 물리치고 상원 다수당 원내대표 선출_\n• Senate Democrats on the 1st elected Sen. Chuck Schumer as their leader for the next Congress in a secret ballot.\n  _상원 민주당은 1일 비밀투표로 척 슈머 의원을 차기 의회 원내대표로 선출했다._\n• The vote was 38-12, according to sources, fending off a challenge from Sen. Chris Van Hollen, who was backed by progressives.\n  _소식통에 따르면 표결 결과는 38대 12로, 진보 진영이 지지한 크리스 밴 홀런 의원의 도전을 물리쳤다._\n• Democrats will hold a 56-44 Senate majority when Schumer takes over as majority leader in January.\n  _민주당은 1월 슈머가 원내대표에 오르면 상원에서 56대 44 다수당이 된다._\n📝 `secret ballot` 비밀투표 · `fending off` (fend off) 물리치다, 막아내다 · `takes over` (take over) (직책을) 맡다\n🔗 [CBS News](https://www.cbsnews.com/news/chuck-schumer-senate-majority-leader-democrats-chris-van-hollen/)\n\n**2. Jensen Huang tells lawmakers he made serious mistakes in his personal life but shared no confidential information**\n_젠슨 황, 하원 비공개 조사서 \"개인적으로 심각한 실수…기밀 정보는 안 줘\"_\n• Nvidia CEO Jensen Huang told leaders of the House Foreign Affairs and China select committees in a closed-door interview on the 1st that he gave no sensitive or confidential information to Alice Huang.\n  _젠슨 황 엔비디아 CEO는 1일 하원 외교위원회·중국특별위원회 지도부의 비공개 조사에서 앨리스 황에게 민감하거나 기밀인 정보를 주지 않았다고 밝혔다._\n• He admitted making serious mistakes in his personal life but said Nvidia has complied with all applicable export control and national security laws.\n  _그는 개인적으로 심각한 실수를 했다고 인정하면서도, 엔비디아는 모든 수출 통제와 국가안보 관련 법을 준수했다고 말했다._\n• Huang is scheduled to testify at a public Senate Banking Committee hearing on the 3rd.\n  _황 CEO는 3일 상원 은행위원회 공개 청문회에서도 증언할 예정이다._\n📝 `closed-door` 비공개의 · `complied with` (comply with) 준수하다 · `export control` 수출 통제\n🔗 [CBS News](https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/)",
+     "length": 1868,
+     "verified": true,
+     "ts": "1796159536.656289",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+society+1/1",
+     "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n**1. Strong 7.4-magnitude earthquake near Alaska prompts brief tsunami warning**\n_알래스카 인근 규모 7.4 강진…쓰나미 경보 내렸다 해제_\n• A magnitude 7.4 earthquake struck near the Aleutian Islands around 6:07 p.m. Alaska time on the 29th, triggering a tsunami warning for parts of the area that was later lifted.\n  _29일 오후 6시 7분(알래스카 시간)쯤 알류샨 열도 인근에서 규모 7.4 지진이 발생해 일부 지역에 쓰나미 경보가 내려졌다가 해제됐다._\n• No injuries or damage were reported, while sirens went off by mistake in some coastal counties in Washington state.\n  _부상이나 피해 보고는 없었고, 워싱턴주 일부 해안 카운티에서는 사이렌이 잘못 울렸다._\n📝 `triggering` (trigger) 촉발하다, 발령되게 하다 · `went off` (go off) (경보·사이렌이) 울리다 · `coastal counties` 해안 카운티\n🔗 [CNN](https://edition.cnn.com/2026/11/30/us/alaska-earthquake-california-aftershocks-cnn-hnk)",
+     "length": 774,
+     "verified": true,
+     "ts": "1796159540.532549",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+realestate+1/1",
+     "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n_No new articles in this period / 해당 기간 새 기사 없음_",
+     "length": 85,
+     "verified": true,
+     "ts": "1796159541.528869",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+mobility+1/1",
+     "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n**1. Waymo taps AMD chips to power its autonomous driving system**\n_웨이모, 자율주행 시스템에 AMD 칩 탑재_\n• Waymo on the 1st signed a multiyear deal with AMD to use its embedded processors in the onboard computers running its self-driving system.\n  _웨이모는 1일 AMD와 다년 계약을 맺고 자율주행 시스템의 차량 탑재 컴퓨터에 AMD 임베디드 프로세서를 쓰기로 했다._\n• The financial terms and length of the deal were not disclosed, and AMD shares rose more than 7% that day.\n  _계약 규모와 기간은 공개되지 않았고, AMD 주가는 이날 7% 넘게 올랐다._\n📝 `multiyear deal` 다년 계약 · `onboard computers` 차량 탑재 컴퓨터 · `financial terms` (금액 등) 계약 조건\n🔗 [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-01/waymo-taps-amd-chips-to-power-its-autonomous-driving-system)\n\n**2. FAA head to testify before Congress for the first time since nationwide ground stop**\n_FAA 청장, 전국 운항 중지 사태 후 첫 의회 증언_\n• FAA Administrator Bryan Bedford and Transportation Secretary Sean Duffy will testify before Congress this week on air traffic control after last month's nationwide ground stop.\n  _브라이언 베드퍼드 FAA 청장과 숀 더피 교통장관이 이번 주 의회에서 지난달 전국 운항 중지 사태 이후 항공관제 시스템에 대해 증언한다._\n• The ground stop led to more than 18,000 flight cancellations in one weekend, and Bedford is expected to ask Congress for more funding to update the aging system.\n  _당시 운항 중지로 한 주말에만 1만8000편 넘는 항공편이 취소됐고, 베드퍼드 청장은 노후 관제 시스템 개선 예산 증액을 요청할 것으로 예상된다._\n📝 `ground stop` (전면) 운항 중지 · `air traffic control` 항공관제 · `flight cancellations` 항공편 취소\n🔗 [NPR](https://www.npr.org/2026/12/01/nx-s1-6058051/faa-head-to-testify-before-congress-for-first-time-since-nationwide-ground-stop)",
+     "length": 1566,
+     "verified": true,
+     "ts": "1796159547.846229",
+     "status": "posted"
+    }
+   ]
+  }
+ }
+}
