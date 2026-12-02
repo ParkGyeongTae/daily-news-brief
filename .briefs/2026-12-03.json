@@ -1,0 +1,690 @@
+{
+ "date": "2026-12-03",
+ "period": "11/30 06:00 ~ 12/03 06:00 KST",
+ "articles": [
+  {
+   "country": "KR",
+   "category": "경제",
+   "title": "11월 물가 2.7%↑…신선식품 5년여 만에 최대 하락",
+   "en_title": "November inflation rises 2.7% as fresh food prices post biggest drop in over five years",
+   "ko": [
+    "국가데이터처에 따르면 11월 소비자물가는 전년 동월보다 2.7% 올라 석 달 연속 상승폭이 줄었다.",
+    "신선식품지수는 7.4% 내려 2021년 10월 이후 가장 크게 떨어졌다.",
+    "반면 근원물가는 2.9% 올라 전월보다 상승폭이 커졌다."
+   ],
+   "en": [
+    "Consumer prices rose 2.7% from a year earlier in November, Statistics Korea said, the third straight month of slower gains.",
+    "The fresh food index fell 7.4%, the steepest decline since October 2021.",
+    "Core inflation, however, picked up to 2.9% from the previous month."
+   ],
+   "ex": [
+    [
+     "`third straight month`",
+     "3개월 연속"
+    ],
+    [
+     "`steepest decline`",
+     "가장 큰 하락"
+    ],
+    [
+     "`picked up` (pick up)",
+     "(속도·수치가) 높아지다"
+    ]
+   ],
+   "src": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612020823141175",
+   "evidence": "URL 202612020823 (12/02 08:23 KST)"
+  },
+  {
+   "country": "KR",
+   "category": "경제",
+   "title": "코스피 5거래일 연속 상승…14거래일 만에 5300선 회복",
+   "en_title": "KOSPI rises for a fifth straight session, reclaiming 5,300 for the first time in 14 trading days",
+   "ko": [
+    "2일 코스피는 전 거래일보다 1.22% 오른 5348.86으로 마감해 14거래일 만에 5300선을 회복했다.",
+    "외국인이 순매수에 나섰고, 개인과 기관은 순매도했다."
+   ],
+   "en": [
+    "The KOSPI closed up 1.22% at 5,348.86 on the 2nd, back above 5,300 for the first time in 14 trading days.",
+    "Foreign investors were net buyers, while individuals and institutions were net sellers."
+   ],
+   "ex": [
+    [
+     "`closed up` (close up)",
+     "상승 마감하다"
+    ],
+    [
+     "`net buyers`",
+     "순매수자"
+    ],
+    [
+     "`trading days`",
+     "거래일"
+    ]
+   ],
+   "src": "아주경제",
+   "url": "https://www.ajunews.com/view/20261202162621976",
+   "evidence": "URL 20261202162621 (12/02 16:26 KST)"
+  },
+  {
+   "country": "KR",
+   "category": "정치",
+   "title": "825조 내년도 예산안 국회 통과…정부안보다 4.1조 증액·국채 5조 추가 감축",
+   "en_title": "National Assembly passes 825 trillion won budget, adding 4.1 trillion won to the government plan and cutting 5 trillion won more in bonds",
+   "ko": [
+    "국회는 2일 본회의에서 정부안보다 4조1000억원가량 늘어난 825조원 규모의 내년도 예산안을 의결했다.",
+    "법정 처리 시한을 지켰고, 미래대응기금 신설 법안도 함께 통과됐다.",
+    "국채 발행은 정부안보다 5조원 줄였다."
+   ],
+   "en": [
+    "The National Assembly approved next year's 825 trillion won budget in a plenary session on the 2nd, about 4.1 trillion won above the government's plan.",
+    "Lawmakers met the legal deadline and also passed a bill creating the Future Response Fund.",
+    "Government bond issuance was cut by 5 trillion won from the government's proposal."
+   ],
+   "ex": [
+    [
+     "`plenary session`",
+     "본회의"
+    ],
+    [
+     "`met the legal deadline` (meet the legal deadline)",
+     "법정 시한을 지키다"
+    ],
+    [
+     "`bond issuance`",
+     "채권 발행"
+    ]
+   ],
+   "src": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612022312455618",
+   "evidence": "URL 202612022312 (12/02 23:12 KST)"
+  },
+  {
+   "country": "KR",
+   "category": "정치",
+   "title": "장동혁, 계엄 2년 하루 전 '조작기소 특검' 집중…사과 메시지 안 낸다",
+   "en_title": "On the eve of martial law's second anniversary, Jang Dong-hyuk focuses on 'fabricated indictment' probe and issues no apology",
+   "ko": [
+    "장동혁 국민의힘 대표는 12·3 비상계엄 2년 하루 전인 2일 조작기소 특검법과 부정선거 문제에 집중했다.",
+    "그는 3일 계엄 관련 메시지를 내지 않을 예정이며, 다시 사과하라는 요구에도 선을 그었다."
+   ],
+   "en": [
+    "People Power Party leader Jang Dong-hyuk on the 2nd, a day before the second anniversary of the Dec. 3 martial law, focused on the special counsel bill over fabricated indictments and election fraud claims.",
+    "He plans to issue no statement on martial law on the 3rd and has drawn a line against calls for another apology."
+   ],
+   "ex": [
+    [
+     "`special counsel`",
+     "특별검사"
+    ],
+    [
+     "`drawn a line against` (draw a line against)",
+     "~에 선을 긋다"
+    ],
+    [
+     "`issue no statement`",
+     "입장을 내지 않다"
+    ]
+   ],
+   "src": "경향신문",
+   "url": "https://www.khan.co.kr/article/202612021706001/",
+   "evidence": "URL 202612021706 (12/02 17:06 KST)"
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "title": "전주서 유치원 통학버스·SUV 충돌…어린이 등 22명 중경상",
+   "en_title": "Kindergarten bus and SUV collide in Jeonju, injuring 22 including children",
+   "ko": [
+    "2일 오후 2시 39분쯤 전주시 덕진구 우아동 도로에서 원생 19명 등 21명이 탄 유치원 버스와 SUV가 충돌했다.",
+    "원생 1명과 SUV 탑승자 2명이 중상, 19명이 경상을 입었다.",
+    "SUV 운전자는 졸음운전으로 중앙선을 침범했다고 진술했다."
+   ],
+   "en": [
+    "A kindergarten bus carrying 21 people, including 19 children, collided with an SUV on a road in Uah-dong, Deokjin-gu, Jeonju, around 2:39 p.m. on the 2nd.",
+    "One child and two SUV occupants were seriously injured, while 19 others suffered minor injuries.",
+    "The SUV driver told police he had dozed off at the wheel and crossed the center line."
+   ],
+   "ex": [
+    [
+     "`seriously injured`",
+     "중상을 입은"
+    ],
+    [
+     "`dozed off at the wheel` (doze off at the wheel)",
+     "졸음운전을 하다"
+    ],
+    [
+     "`center line`",
+     "중앙선"
+    ]
+   ],
+   "src": "세계일보",
+   "url": "https://www.segye.com/newsView/20261202516389",
+   "evidence": "URL 20261202, 사고 12/02 14:39 KST"
+  },
+  {
+   "country": "KR",
+   "category": "부동산",
+   "title": "실거주 1주택자 종부세 14억까지 면제…종부세법 개정안 국회 통과",
+   "en_title": "Owner-occupiers of a single home exempt from property tax up to 1.4 billion won as revision passes",
+   "ko": [
+    "2일 국회를 통과한 종부세법 개정안에 따라 내년부터 실거주 1주택자의 기본공제액은 12억원에서 14억원으로 오른다.",
+    "비거주 1주택자는 12억원이 유지되지만, 공시가격 14억원 이하이면 종부세를 내지 않는다."
+   ],
+   "en": [
+    "Under the comprehensive real estate tax revision passed by the National Assembly on the 2nd, the basic deduction for owner-occupiers of a single home rises from 1.2 billion won to 1.4 billion won next year.",
+    "Non-resident single-home owners keep the 1.2 billion won deduction but pay no tax if the officially assessed price is 1.4 billion won or less."
+   ],
+   "ex": [
+    [
+     "`basic deduction`",
+     "기본공제"
+    ],
+    [
+     "`owner-occupiers`",
+     "실거주 소유자"
+    ],
+    [
+     "`officially assessed price`",
+     "공시가격"
+    ]
+   ],
+   "src": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612022130578940",
+   "evidence": "URL 202612022130 (12/02 21:30 KST)"
+  },
+  {
+   "country": "KR",
+   "category": "부동산",
+   "title": "내년 서울 집값 3% 이하 상승 전망…건설투자는 6년 만에 반등",
+   "en_title": "Seoul home prices seen rising 3% or less next year, while construction investment rebounds for the first time in six years",
+   "ko": [
+    "대한건설정책연구원은 1일 내년 서울 주택가격 상승률이 3% 이하에 그칠 것으로 전망했다.",
+    "금리 인상과 대출 규제, 다주택자 매물 증가가 상승세를 누를 요인으로 꼽혔다.",
+    "내년 건설투자는 2.5% 늘어난 271조5000억원으로 6년 만에 증가할 것으로 봤다."
+   ],
+   "en": [
+    "The Construction Policy Institute of Korea forecast on the 1st that Seoul home prices will rise 3% or less next year.",
+    "Rate hikes, lending curbs and more listings from multiple-home owners were cited as factors that will cap gains.",
+    "It expects construction investment to grow 2.5% to 271.5 trillion won next year, the first increase in six years."
+   ],
+   "ex": [
+    [
+     "`lending curbs`",
+     "대출 규제"
+    ],
+    [
+     "`cap gains`",
+     "상승세를 억제하다"
+    ],
+    [
+     "`construction investment`",
+     "건설투자"
+    ]
+   ],
+   "src": "아주경제",
+   "url": "https://www.ajunews.com/view/20261201151607450",
+   "evidence": "URL 20261201151607 (12/01 15:16 KST)"
+  },
+  {
+   "country": "KR",
+   "category": "모빌리티",
+   "title": "국산 전기차 점유율 50% 붕괴…정부, 생산세액공제·자율주행 전방위 지원",
+   "en_title": "Domestic EV market share falls below 50%, prompting government production tax credits and autonomous driving support",
+   "ko": [
+    "국산 전기차의 내수 점유율이 50% 아래로 떨어지자 정부가 전기차 산업 경쟁력 강화방안을 발표했다.",
+    "전기차 생산세액공제 세부 기준을 마련하고 핵심부품도 공제 대상에 넣는다.",
+    "택시·버스 주행 영상데이터를 자율주행 AI 학습에 쓸 수 있도록 규제도 완화한다."
+   ],
+   "en": [
+    "With domestic EVs' share of the home market falling below 50%, the government unveiled a plan to boost the EV industry's competitiveness.",
+    "It will set detailed rules for an EV production tax credit and extend eligibility to key components.",
+    "It will also ease rules so taxi and bus driving footage can be used to train autonomous driving AI."
+   ],
+   "ex": [
+    [
+     "`home market`",
+     "국내 시장"
+    ],
+    [
+     "`production tax credit`",
+     "생산세액공제"
+    ],
+    [
+     "`driving footage`",
+     "주행 영상"
+    ]
+   ],
+   "src": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612010935467145",
+   "evidence": "URL 202612010935 (12/01 09:35 KST)"
+  },
+  {
+   "country": "US",
+   "category": "경제",
+   "title": "'오마하의 현인' 워런 버핏 96세로 별세",
+   "en_title": "Warren Buffett, 'Oracle of Omaha,' dies at 96",
+   "ko": [
+    "버크셔해서웨이는 명예회장 워런 버핏이 1일 평화롭게 세상을 떠났다고 발표했다.",
+    "버핏은 60년간 버크셔를 이끌었고 2025년 말 CEO에서 물러났다."
+   ],
+   "en": [
+    "Berkshire Hathaway said its chairman emeritus Warren Buffett passed away peacefully on the 1st.",
+    "Buffett ran Berkshire for six decades and stepped down as CEO at the end of 2025."
+   ],
+   "ex": [
+    [
+     "`chairman emeritus`",
+     "명예회장"
+    ],
+    [
+     "`passed away` (pass away)",
+     "세상을 떠나다"
+    ],
+    [
+     "`stepped down` (step down)",
+     "물러나다"
+    ]
+   ],
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96",
+   "evidence": "URL 2026-12-01, 미국 12/01(화) 별세 발표 = KST 12/01 14:00~12/02 14:00"
+  },
+  {
+   "country": "US",
+   "category": "경제",
+   "title": "미국 11월 민간 고용 7만6000명 증가…예상치 근접",
+   "en_title": "US private payrolls rise by 76,000 in November, close to expectations",
+   "ko": [
+    "ADP에 따르면 11월 미국 민간 고용은 7만6000명 늘어 시장 예상에 근접했다.",
+    "10월 증가 폭은 8만6000명에서 6만7000명으로 하향 조정됐다."
+   ],
+   "en": [
+    "U.S. private employers added 76,000 jobs in November, close to market expectations, according to ADP.",
+    "October's gain was revised down to 67,000 from 86,000."
+   ],
+   "ex": [
+    [
+     "`private employers`",
+     "민간 고용주"
+    ],
+    [
+     "`revised down` (revise down)",
+     "하향 조정하다"
+    ]
+   ],
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+   "evidence": "URL 2026/12/02, ADP 발표 12/02 08:15 ET = 12/02 22:15 KST"
+  },
+  {
+   "country": "US",
+   "category": "정치",
+   "title": "미 하원, 초당적 인허가 개혁법 통과…트럼프 서명만 남아",
+   "en_title": "House passes bipartisan permitting reform package, sending it to Trump's desk",
+   "ko": [
+    "미 하원은 1일 에너지·인프라 사업 인허가 절차를 간소화하는 법안을 찬성 249표, 반대 176표로 통과시켜 트럼프 대통령에게 보냈다.",
+    "법안은 환경영향평가(NEPA) 범위와 소송을 제한하고 대형 에너지 사업 착수 기간을 줄이는 내용이다.",
+    "트럼프 대통령은 서명하겠다고 밝혔다."
+   ],
+   "en": [
+    "The House on the 1st voted 249-176 to pass a bill streamlining permits for energy and infrastructure projects, sending it to President Trump.",
+    "The bill narrows NEPA environmental reviews, limits litigation and shortens the timeline to start big energy projects.",
+    "Trump has said he will sign it."
+   ],
+   "ex": [
+    [
+     "`streamlining permits` (streamline permits)",
+     "인허가를 간소화하다"
+    ],
+    [
+     "`environmental reviews`",
+     "환경영향평가"
+    ],
+    [
+     "`limits litigation` (limit litigation)",
+     "소송을 제한하다"
+    ]
+   ],
+   "src": "Deseret News",
+   "url": "https://www.deseret.com/politics/2026/12/01/house-passes-major-permitting-reform-bill/",
+   "evidence": "URL 2026/12/01, 하원 표결 12/01 ET"
+  },
+  {
+   "country": "US",
+   "category": "사회",
+   "title": "뉴저지서 총격범이 어린이 2명·경찰관 살해 후 총격전 끝에 사망",
+   "en_title": "New Jersey man kills 2 children and a police officer, then dies in gunfight",
+   "ko": [
+    "2일 새벽 뉴저지 오션카운티에서 40세 남성이 가정집에 총을 쏴 어린이 2명을 숨지게 하고 성인 2명을 다치게 했다.",
+    "그는 자신의 차를 세운 바니개트 타운십 경찰관 에반 샌즈도 살해한 뒤 레이시 타운십에서 경찰과 총격전 끝에 숨졌다."
+   ],
+   "en": [
+    "Early on the 2nd in Ocean County, New Jersey, a 40-year-old man opened fire at a home, killing two children and wounding two adults.",
+    "He also killed Barnegat Township police officer Evan Sands, who had pulled him over, before dying in a shootout with police in Lacey Township."
+   ],
+   "ex": [
+    [
+     "`opened fire` (open fire)",
+     "총격을 가하다"
+    ],
+    [
+     "`pulled him over` (pull over)",
+     "(차를) 세우다"
+    ],
+    [
+     "`shootout`",
+     "총격전"
+    ]
+   ],
+   "src": "NBC News",
+   "url": "https://www.nbcnews.com/news/us-news/new-jersey-man-kills-2-children-police-officer-dies-gunfight-authoriti-rcna612370",
+   "evidence": "사건 12/02 ET 새벽(약 01:00 ET=12/02 15:00 KST), 검찰 발표 12/02 오전 ET 동일자 보도"
+  },
+  {
+   "country": "US",
+   "category": "부동산",
+   "title": "미국 모기지 재융자 수요 13% 급감…금리 잠시 내렸는데도",
+   "en_title": "Mortgage refinance demand plunges 13%, even as rates briefly fall back",
+   "ko": [
+    "MBA에 따르면 지난주 재융자 신청은 13% 줄었고 전체 모기지 신청은 3.6% 감소했다.",
+    "30년 고정 평균 계약금리는 7.38%에서 7.28%로 내렸지만, 재융자 지수는 2025년 1월 이후 가장 낮았다."
+   ],
+   "en": [
+    "Refinance applications fell 13% last week and total mortgage applications dropped 3.6%, according to the MBA.",
+    "The average 30-year fixed contract rate eased to 7.28% from 7.38%, but the refinance index hit its slowest pace since January 2025."
+   ],
+   "ex": [
+    [
+     "`mortgage applications`",
+     "모기지 신청"
+    ],
+    [
+     "`30-year fixed`",
+     "30년 고정금리"
+    ],
+    [
+     "`slowest pace`",
+     "가장 느린 속도"
+    ]
+   ],
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/mortgage-refinance-demand-plunges-13percent-even-as-rates-briefly-fall-back.html",
+   "evidence": "URL 2026/12/02, MBA 주간 발표 12/02 07:00 ET = 12/02 21:00 KST"
+  },
+  {
+   "country": "US",
+   "category": "모빌리티",
+   "title": "FAA 청장 \"라우터 부실 설치가 전국 운항 중지 원인\"",
+   "en_title": "FAA chief says botched router installation caused nationwide ground stop",
+   "ko": [
+    "브라이언 베드퍼드 FAA 청장은 1일 하원 청문회에서 새 항공관제 라우터의 부실 설치가 지난달 전국 운항 중지의 예비 근본 원인이라고 밝혔다.",
+    "그는 관제 시스템 현대화에 자금이 더 필요하다고 거듭 강조했고, 행정부는 약 500억달러를 요구하고 있다."
+   ],
+   "en": [
+    "FAA Administrator Bryan Bedford told a House hearing on the 1st that a bad installation of a new air traffic control router was the preliminary root cause of last month's nationwide ground stop.",
+    "He repeatedly said the FAA needs more funding to modernize the system, and the administration is seeking about $50 billion."
+   ],
+   "ex": [
+    [
+     "`root cause`",
+     "근본 원인"
+    ],
+    [
+     "`ground stop`",
+     "전면 이륙 중지"
+    ],
+    [
+     "`air traffic control`",
+     "항공관제"
+    ]
+   ],
+   "src": "NPR",
+   "url": "https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control",
+   "evidence": "URL 2026/12/01, 하원 청문회 12/01 ET"
+  }
+ ],
+ "headlines": [
+  {
+   "ko": "국회가 825조원 규모 내년도 예산안을 법정 시한 내 통과시키고 미래대응기금을 신설했다",
+   "en": "The National Assembly passed an 825 trillion won budget by the legal deadline and created the Future Response Fund"
+  },
+  {
+   "ko": "'오마하의 현인' 워런 버핏이 96세로 별세했다",
+   "en": "Warren Buffett, the 'Oracle of Omaha,' has died at 96"
+  },
+  {
+   "ko": "11월 소비자물가가 2.7% 올라 석 달 연속 상승폭이 줄었다",
+   "en": "Consumer prices rose 2.7% in November, slowing for a third consecutive month"
+  }
+ ],
+ "channels": {
+  "news": {
+   "channel": "C0C6NRNGE81",
+   "parent": {
+    "text": "📰 **Daily News Brief** | 2026-12-03 (목)\n_수집 기간: 11/30 06:00 ~ 12/03 06:00 KST_\n\n**오늘의 핵심**\n• 국회가 825조원 규모 내년도 예산안을 법정 시한 내 통과시키고 미래대응기금을 신설했다\n• '오마하의 현인' 워런 버핏이 96세로 별세했다\n• 11월 소비자물가가 2.7% 올라 석 달 연속 상승폭이 줄었다\n\n🧵 상세 뉴스는 스레드에서 분야별로 확인: 🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+    "len": 272,
+    "verified": true,
+    "ts": "1796245765.059459",
+    "status": "posted",
+    "link": "https://w1791107191-jny771144.slack.com/archives/C0C6NRNGE81/p1796245765059459"
+   },
+   "replies": [
+    {
+     "id": "news+KR+경제+1/1",
+     "country": "KR",
+     "category": "경제",
+     "text": "🇰🇷 **한국 · 💰 경제**\n**1. 11월 물가 2.7%↑…신선식품 5년여 만에 최대 하락**\n• 국가데이터처에 따르면 11월 소비자물가는 전년 동월보다 2.7% 올라 석 달 연속 상승폭이 줄었다.\n• 신선식품지수는 7.4% 내려 2021년 10월 이후 가장 크게 떨어졌다.\n• 반면 근원물가는 2.9% 올라 전월보다 상승폭이 커졌다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612020823141175)\n\n**2. 코스피 5거래일 연속 상승…14거래일 만에 5300선 회복**\n• 2일 코스피는 전 거래일보다 1.22% 오른 5348.86으로 마감해 14거래일 만에 5300선을 회복했다.\n• 외국인이 순매수에 나섰고, 개인과 기관은 순매도했다.\n🔗 [아주경제](https://www.ajunews.com/view/20261202162621976)",
+     "len": 441,
+     "verified": true,
+     "ts": "1796245776.871989",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+정치+1/1",
+     "country": "KR",
+     "category": "정치",
+     "text": "🇰🇷 **한국 · 🏛️ 정치**\n**1. 825조 내년도 예산안 국회 통과…정부안보다 4.1조 증액·국채 5조 추가 감축**\n• 국회는 2일 본회의에서 정부안보다 4조1000억원가량 늘어난 825조원 규모의 내년도 예산안을 의결했다.\n• 법정 처리 시한을 지켰고, 미래대응기금 신설 법안도 함께 통과됐다.\n• 국채 발행은 정부안보다 5조원 줄였다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612022312455618)\n\n**2. 장동혁, 계엄 2년 하루 전 '조작기소 특검' 집중…사과 메시지 안 낸다**\n• 장동혁 국민의힘 대표는 12·3 비상계엄 2년 하루 전인 2일 조작기소 특검법과 부정선거 문제에 집중했다.\n• 그는 3일 계엄 관련 메시지를 내지 않을 예정이며, 다시 사과하라는 요구에도 선을 그었다.\n🔗 [경향신문](https://www.khan.co.kr/article/202612021706001/)",
+     "len": 475,
+     "verified": true,
+     "ts": "1796245780.371769",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+사회+1/1",
+     "country": "KR",
+     "category": "사회",
+     "text": "🇰🇷 **한국 · 👥 사회**\n**1. 전주서 유치원 통학버스·SUV 충돌…어린이 등 22명 중경상**\n• 2일 오후 2시 39분쯤 전주시 덕진구 우아동 도로에서 원생 19명 등 21명이 탄 유치원 버스와 SUV가 충돌했다.\n• 원생 1명과 SUV 탑승자 2명이 중상, 19명이 경상을 입었다.\n• SUV 운전자는 졸음운전으로 중앙선을 침범했다고 진술했다.\n🔗 [세계일보](https://www.segye.com/newsView/20261202516389)",
+     "len": 255,
+     "verified": true,
+     "ts": "1796245782.633329",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+부동산+1/1",
+     "country": "KR",
+     "category": "부동산",
+     "text": "🇰🇷 **한국 · 🏠 부동산**\n**1. 실거주 1주택자 종부세 14억까지 면제…종부세법 개정안 국회 통과**\n• 2일 국회를 통과한 종부세법 개정안에 따라 내년부터 실거주 1주택자의 기본공제액은 12억원에서 14억원으로 오른다.\n• 비거주 1주택자는 12억원이 유지되지만, 공시가격 14억원 이하이면 종부세를 내지 않는다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612022130578940)\n\n**2. 내년 서울 집값 3% 이하 상승 전망…건설투자는 6년 만에 반등**\n• 대한건설정책연구원은 1일 내년 서울 주택가격 상승률이 3% 이하에 그칠 것으로 전망했다.\n• 금리 인상과 대출 규제, 다주택자 매물 증가가 상승세를 누를 요인으로 꼽혔다.\n• 내년 건설투자는 2.5% 늘어난 271조5000억원으로 6년 만에 증가할 것으로 봤다.\n🔗 [아주경제](https://www.ajunews.com/view/20261201151607450)",
+     "len": 490,
+     "verified": true,
+     "ts": "1796245786.144239",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+모빌리티+1/1",
+     "country": "KR",
+     "category": "모빌리티",
+     "text": "🇰🇷 **한국 · 🚗 모빌리티**\n**1. 국산 전기차 점유율 50% 붕괴…정부, 생산세액공제·자율주행 전방위 지원**\n• 국산 전기차의 내수 점유율이 50% 아래로 떨어지자 정부가 전기차 산업 경쟁력 강화방안을 발표했다.\n• 전기차 생산세액공제 세부 기준을 마련하고 핵심부품도 공제 대상에 넣는다.\n• 택시·버스 주행 영상데이터를 자율주행 AI 학습에 쓸 수 있도록 규제도 완화한다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612010935467145)",
+     "len": 274,
+     "verified": true,
+     "ts": "1796245788.452409",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+경제+1/1",
+     "country": "US",
+     "category": "경제",
+     "text": "🇺🇸 **미국 · 💰 경제**\n**1. '오마하의 현인' 워런 버핏 96세로 별세**\n• 버크셔해서웨이는 명예회장 워런 버핏이 1일 평화롭게 세상을 떠났다고 발표했다.\n• 버핏은 60년간 버크셔를 이끌었고 2025년 말 CEO에서 물러났다.\n🔗 [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96)\n\n**2. 미국 11월 민간 고용 7만6000명 증가…예상치 근접**\n• ADP에 따르면 11월 미국 민간 고용은 7만6000명 늘어 시장 예상에 근접했다.\n• 10월 증가 폭은 8만6000명에서 6만7000명으로 하향 조정됐다.\n🔗 [CNBC](https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html)",
+     "len": 506,
+     "verified": true,
+     "ts": "1796245796.897799",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+정치+1/1",
+     "country": "US",
+     "category": "정치",
+     "text": "🇺🇸 **미국 · 🏛️ 정치**\n**1. 미 하원, 초당적 인허가 개혁법 통과…트럼프 서명만 남아**\n• 미 하원은 1일 에너지·인프라 사업 인허가 절차를 간소화하는 법안을 찬성 249표, 반대 176표로 통과시켜 트럼프 대통령에게 보냈다.\n• 법안은 환경영향평가(NEPA) 범위와 소송을 제한하고 대형 에너지 사업 착수 기간을 줄이는 내용이다.\n• 트럼프 대통령은 서명하겠다고 밝혔다.\n🔗 [Deseret News](https://www.deseret.com/politics/2026/12/01/house-passes-major-permitting-reform-bill/)",
+     "len": 321,
+     "verified": true,
+     "ts": "1796245799.416749",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+사회+1/1",
+     "country": "US",
+     "category": "사회",
+     "text": "🇺🇸 **미국 · 👥 사회**\n**1. 뉴저지서 총격범이 어린이 2명·경찰관 살해 후 총격전 끝에 사망**\n• 2일 새벽 뉴저지 오션카운티에서 40세 남성이 가정집에 총을 쏴 어린이 2명을 숨지게 하고 성인 2명을 다치게 했다.\n• 그는 자신의 차를 세운 바니개트 타운십 경찰관 에반 샌즈도 살해한 뒤 레이시 타운십에서 경찰과 총격전 끝에 숨졌다.\n🔗 [NBC News](https://www.nbcnews.com/news/us-news/new-jersey-man-kills-2-children-police-officer-dies-gunfight-authoriti-rcna612370)",
+     "len": 327,
+     "verified": true,
+     "ts": "1796245802.033419",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+부동산+1/1",
+     "country": "US",
+     "category": "부동산",
+     "text": "🇺🇸 **미국 · 🏠 부동산**\n**1. 미국 모기지 재융자 수요 13% 급감…금리 잠시 내렸는데도**\n• MBA에 따르면 지난주 재융자 신청은 13% 줄었고 전체 모기지 신청은 3.6% 감소했다.\n• 30년 고정 평균 계약금리는 7.38%에서 7.28%로 내렸지만, 재융자 지수는 2025년 1월 이후 가장 낮았다.\n🔗 [CNBC](https://www.cnbc.com/2026/12/02/mortgage-refinance-demand-plunges-13percent-even-as-rates-briefly-fall-back.html)",
+     "len": 300,
+     "verified": true,
+     "ts": "1796245804.322789",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+모빌리티+1/1",
+     "country": "US",
+     "category": "모빌리티",
+     "text": "🇺🇸 **미국 · 🚗 모빌리티**\n**1. FAA 청장 \"라우터 부실 설치가 전국 운항 중지 원인\"**\n• 브라이언 베드퍼드 FAA 청장은 1일 하원 청문회에서 새 항공관제 라우터의 부실 설치가 지난달 전국 운항 중지의 예비 근본 원인이라고 밝혔다.\n• 그는 관제 시스템 현대화에 자금이 더 필요하다고 거듭 강조했고, 행정부는 약 500억달러를 요구하고 있다.\n🔗 [NPR](https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control)",
+     "len": 317,
+     "verified": true,
+     "ts": "1796245806.707759",
+     "status": "posted"
+    }
+   ]
+  },
+  "english": {
+   "channel": "C0C6KR1MEEP",
+   "parent": {
+    "text": "📚 **Daily News English Brief** | 2026-12-03 (목)\n_수집 기간: 11/30 06:00 ~ 12/03 06:00 KST_\n\n**Today's Headlines / 오늘의 핵심**\n• The National Assembly passed an 825 trillion won budget by the legal deadline and created the Future Response Fund\n  _국회가 825조원 규모 내년도 예산안을 법정 시한 내 통과시키고 미래대응기금을 신설했다_\n• Warren Buffett, the 'Oracle of Omaha,' has died at 96\n  _'오마하의 현인' 워런 버핏이 96세로 별세했다_\n• Consumer prices rose 2.7% in November, slowing for a third consecutive month\n  _11월 소비자물가가 2.7% 올라 석 달 연속 상승폭이 줄었다_\n\n🧵 Category threads / 스레드에서 분야별 확인: 🇰🇷 Korea·🇺🇸 US (Economy · Politics · Society · Real Estate · Mobility)",
+    "len": 600,
+    "verified": true,
+    "ts": "1796245817.556259",
+    "status": "posted",
+    "link": "https://w1791107191-jny771144.slack.com/archives/C0C6KR1MEEP/p1796245817556259"
+   },
+   "replies": [
+    {
+     "id": "english+KR+경제+1/1",
+     "country": "KR",
+     "category": "경제",
+     "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n**1. November inflation rises 2.7% as fresh food prices post biggest drop in over five years**\n_11월 물가 2.7%↑…신선식품 5년여 만에 최대 하락_\n• Consumer prices rose 2.7% from a year earlier in November, Statistics Korea said, the third straight month of slower gains.\n  _국가데이터처에 따르면 11월 소비자물가는 전년 동월보다 2.7% 올라 석 달 연속 상승폭이 줄었다._\n• The fresh food index fell 7.4%, the steepest decline since October 2021.\n  _신선식품지수는 7.4% 내려 2021년 10월 이후 가장 크게 떨어졌다._\n• Core inflation, however, picked up to 2.9% from the previous month.\n  _반면 근원물가는 2.9% 올라 전월보다 상승폭이 커졌다._\n📝 `third straight month` 3개월 연속 · `steepest decline` 가장 큰 하락 · `picked up` (pick up) (속도·수치가) 높아지다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612020823141175)\n\n**2. KOSPI rises for a fifth straight session, reclaiming 5,300 for the first time in 14 trading days**\n_코스피 5거래일 연속 상승…14거래일 만에 5300선 회복_\n• The KOSPI closed up 1.22% at 5,348.86 on the 2nd, back above 5,300 for the first time in 14 trading days.\n  _2일 코스피는 전 거래일보다 1.22% 오른 5348.86으로 마감해 14거래일 만에 5300선을 회복했다._\n• Foreign investors were net buyers, while individuals and institutions were net sellers.\n  _외국인이 순매수에 나섰고, 개인과 기관은 순매도했다._\n📝 `closed up` (close up) 상승 마감하다 · `net buyers` 순매수자 · `trading days` 거래일\n🔗 [아주경제](https://www.ajunews.com/view/20261202162621976)",
+     "len": 1300,
+     "verified": true,
+     "ts": "1796245826.407579",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+정치+1/1",
+     "country": "KR",
+     "category": "정치",
+     "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n**1. National Assembly passes 825 trillion won budget, adding 4.1 trillion won to the government plan and cutting 5 trillion won more in bonds**\n_825조 내년도 예산안 국회 통과…정부안보다 4.1조 증액·국채 5조 추가 감축_\n• The National Assembly approved next year's 825 trillion won budget in a plenary session on the 2nd, about 4.1 trillion won above the government's plan.\n  _국회는 2일 본회의에서 정부안보다 4조1000억원가량 늘어난 825조원 규모의 내년도 예산안을 의결했다._\n• Lawmakers met the legal deadline and also passed a bill creating the Future Response Fund.\n  _법정 처리 시한을 지켰고, 미래대응기금 신설 법안도 함께 통과됐다._\n• Government bond issuance was cut by 5 trillion won from the government's proposal.\n  _국채 발행은 정부안보다 5조원 줄였다._\n📝 `plenary session` 본회의 · `met the legal deadline` (meet the legal deadline) 법정 시한을 지키다 · `bond issuance` 채권 발행\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612022312455618)\n\n**2. On the eve of martial law's second anniversary, Jang Dong-hyuk focuses on 'fabricated indictment' probe and issues no apology**\n_장동혁, 계엄 2년 하루 전 '조작기소 특검' 집중…사과 메시지 안 낸다_\n• People Power Party leader Jang Dong-hyuk on the 2nd, a day before the second anniversary of the Dec. 3 martial law, focused on the special counsel bill over fabricated indictments and election fraud claims.\n  _장동혁 국민의힘 대표는 12·3 비상계엄 2년 하루 전인 2일 조작기소 특검법과 부정선거 문제에 집중했다._\n• He plans to issue no statement on martial law on the 3rd and has drawn a line against calls for another apology.\n  _그는 3일 계엄 관련 메시지를 내지 않을 예정이며, 다시 사과하라는 요구에도 선을 그었다._\n📝 `special counsel` 특별검사 · `drawn a line against` (draw a line against) ~에 선을 긋다 · `issue no statement` 입장을 내지 않다\n🔗 [경향신문](https://www.khan.co.kr/article/202612021706001/)",
+     "len": 1654,
+     "verified": true,
+     "ts": "1796245832.684479",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+사회+1/1",
+     "country": "KR",
+     "category": "사회",
+     "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n**1. Kindergarten bus and SUV collide in Jeonju, injuring 22 including children**\n_전주서 유치원 통학버스·SUV 충돌…어린이 등 22명 중경상_\n• A kindergarten bus carrying 21 people, including 19 children, collided with an SUV on a road in Uah-dong, Deokjin-gu, Jeonju, around 2:39 p.m. on the 2nd.\n  _2일 오후 2시 39분쯤 전주시 덕진구 우아동 도로에서 원생 19명 등 21명이 탄 유치원 버스와 SUV가 충돌했다._\n• One child and two SUV occupants were seriously injured, while 19 others suffered minor injuries.\n  _원생 1명과 SUV 탑승자 2명이 중상, 19명이 경상을 입었다._\n• The SUV driver told police he had dozed off at the wheel and crossed the center line.\n  _SUV 운전자는 졸음운전으로 중앙선을 침범했다고 진술했다._\n📝 `seriously injured` 중상을 입은 · `dozed off at the wheel` (doze off at the wheel) 졸음운전을 하다 · `center line` 중앙선\n🔗 [세계일보](https://www.segye.com/newsView/20261202516389)",
+     "len": 809,
+     "verified": true,
+     "ts": "1796245836.460149",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+부동산+1/1",
+     "country": "KR",
+     "category": "부동산",
+     "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n**1. Owner-occupiers of a single home exempt from property tax up to 1.4 billion won as revision passes**\n_실거주 1주택자 종부세 14억까지 면제…종부세법 개정안 국회 통과_\n• Under the comprehensive real estate tax revision passed by the National Assembly on the 2nd, the basic deduction for owner-occupiers of a single home rises from 1.2 billion won to 1.4 billion won next year.\n  _2일 국회를 통과한 종부세법 개정안에 따라 내년부터 실거주 1주택자의 기본공제액은 12억원에서 14억원으로 오른다._\n• Non-resident single-home owners keep the 1.2 billion won deduction but pay no tax if the officially assessed price is 1.4 billion won or less.\n  _비거주 1주택자는 12억원이 유지되지만, 공시가격 14억원 이하이면 종부세를 내지 않는다._\n📝 `basic deduction` 기본공제 · `owner-occupiers` 실거주 소유자 · `officially assessed price` 공시가격\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612022130578940)\n\n**2. Seoul home prices seen rising 3% or less next year, while construction investment rebounds for the first time in six years**\n_내년 서울 집값 3% 이하 상승 전망…건설투자는 6년 만에 반등_\n• The Construction Policy Institute of Korea forecast on the 1st that Seoul home prices will rise 3% or less next year.\n  _대한건설정책연구원은 1일 내년 서울 주택가격 상승률이 3% 이하에 그칠 것으로 전망했다._\n• Rate hikes, lending curbs and more listings from multiple-home owners were cited as factors that will cap gains.\n  _금리 인상과 대출 규제, 다주택자 매물 증가가 상승세를 누를 요인으로 꼽혔다._\n• It expects construction investment to grow 2.5% to 271.5 trillion won next year, the first increase in six years.\n  _내년 건설투자는 2.5% 늘어난 271조5000억원으로 6년 만에 증가할 것으로 봤다._\n📝 `lending curbs` 대출 규제 · `cap gains` 상승세를 억제하다 · `construction investment` 건설투자\n🔗 [아주경제](https://www.ajunews.com/view/20261201151607450)",
+     "len": 1622,
+     "verified": true,
+     "ts": "1796245842.642279",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+모빌리티+1/1",
+     "country": "KR",
+     "category": "모빌리티",
+     "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n**1. Domestic EV market share falls below 50%, prompting government production tax credits and autonomous driving support**\n_국산 전기차 점유율 50% 붕괴…정부, 생산세액공제·자율주행 전방위 지원_\n• With domestic EVs' share of the home market falling below 50%, the government unveiled a plan to boost the EV industry's competitiveness.\n  _국산 전기차의 내수 점유율이 50% 아래로 떨어지자 정부가 전기차 산업 경쟁력 강화방안을 발표했다._\n• It will set detailed rules for an EV production tax credit and extend eligibility to key components.\n  _전기차 생산세액공제 세부 기준을 마련하고 핵심부품도 공제 대상에 넣는다._\n• It will also ease rules so taxi and bus driving footage can be used to train autonomous driving AI.\n  _택시·버스 주행 영상데이터를 자율주행 AI 학습에 쓸 수 있도록 규제도 완화한다._\n📝 `home market` 국내 시장 · `production tax credit` 생산세액공제 · `driving footage` 주행 영상\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612010935467145)",
+     "len": 844,
+     "verified": true,
+     "ts": "1796245846.173739",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+경제+1/1",
+     "country": "US",
+     "category": "경제",
+     "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n**1. Warren Buffett, 'Oracle of Omaha,' dies at 96**\n_'오마하의 현인' 워런 버핏 96세로 별세_\n• Berkshire Hathaway said its chairman emeritus Warren Buffett passed away peacefully on the 1st.\n  _버크셔해서웨이는 명예회장 워런 버핏이 1일 평화롭게 세상을 떠났다고 발표했다._\n• Buffett ran Berkshire for six decades and stepped down as CEO at the end of 2025.\n  _버핏은 60년간 버크셔를 이끌었고 2025년 말 CEO에서 물러났다._\n📝 `chairman emeritus` 명예회장 · `passed away` (pass away) 세상을 떠나다 · `stepped down` (step down) 물러나다\n🔗 [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96)\n\n**2. US private payrolls rise by 76,000 in November, close to expectations**\n_미국 11월 민간 고용 7만6000명 증가…예상치 근접_\n• U.S. private employers added 76,000 jobs in November, close to market expectations, according to ADP.\n  _ADP에 따르면 11월 미국 민간 고용은 7만6000명 늘어 시장 예상에 근접했다._\n• October's gain was revised down to 67,000 from 86,000.\n  _10월 증가 폭은 8만6000명에서 6만7000명으로 하향 조정됐다._\n📝 `private employers` 민간 고용주 · `revised down` (revise down) 하향 조정하다\n🔗 [CNBC](https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html)",
+     "len": 1157,
+     "verified": true,
+     "ts": "1796245854.050679",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+정치+1/1",
+     "country": "US",
+     "category": "정치",
+     "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n**1. House passes bipartisan permitting reform package, sending it to Trump's desk**\n_미 하원, 초당적 인허가 개혁법 통과…트럼프 서명만 남아_\n• The House on the 1st voted 249-176 to pass a bill streamlining permits for energy and infrastructure projects, sending it to President Trump.\n  _미 하원은 1일 에너지·인프라 사업 인허가 절차를 간소화하는 법안을 찬성 249표, 반대 176표로 통과시켜 트럼프 대통령에게 보냈다._\n• The bill narrows NEPA environmental reviews, limits litigation and shortens the timeline to start big energy projects.\n  _법안은 환경영향평가(NEPA) 범위와 소송을 제한하고 대형 에너지 사업 착수 기간을 줄이는 내용이다._\n• Trump has said he will sign it.\n  _트럼프 대통령은 서명하겠다고 밝혔다._\n📝 `streamlining permits` (streamline permits) 인허가를 간소화하다 · `environmental reviews` 환경영향평가 · `limits litigation` (limit litigation) 소송을 제한하다\n🔗 [Deseret News](https://www.deseret.com/politics/2026/12/01/house-passes-major-permitting-reform-bill/)",
+     "len": 862,
+     "verified": true,
+     "ts": "1796245857.774129",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+사회+1/1",
+     "country": "US",
+     "category": "사회",
+     "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n**1. New Jersey man kills 2 children and a police officer, then dies in gunfight**\n_뉴저지서 총격범이 어린이 2명·경찰관 살해 후 총격전 끝에 사망_\n• Early on the 2nd in Ocean County, New Jersey, a 40-year-old man opened fire at a home, killing two children and wounding two adults.\n  _2일 새벽 뉴저지 오션카운티에서 40세 남성이 가정집에 총을 쏴 어린이 2명을 숨지게 하고 성인 2명을 다치게 했다._\n• He also killed Barnegat Township police officer Evan Sands, who had pulled him over, before dying in a shootout with police in Lacey Township.\n  _그는 자신의 차를 세운 바니개트 타운십 경찰관 에반 샌즈도 살해한 뒤 레이시 타운십에서 경찰과 총격전 끝에 숨졌다._\n📝 `opened fire` (open fire) 총격을 가하다 · `pulled him over` (pull over) (차를) 세우다 · `shootout` 총격전\n🔗 [NBC News](https://www.nbcnews.com/news/us-news/new-jersey-man-kills-2-children-police-officer-dies-gunfight-authoriti-rcna612370)",
+     "len": 798,
+     "verified": true,
+     "ts": "1796245861.534619",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+부동산+1/1",
+     "country": "US",
+     "category": "부동산",
+     "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n**1. Mortgage refinance demand plunges 13%, even as rates briefly fall back**\n_미국 모기지 재융자 수요 13% 급감…금리 잠시 내렸는데도_\n• Refinance applications fell 13% last week and total mortgage applications dropped 3.6%, according to the MBA.\n  _MBA에 따르면 지난주 재융자 신청은 13% 줄었고 전체 모기지 신청은 3.6% 감소했다._\n• The average 30-year fixed contract rate eased to 7.28% from 7.38%, but the refinance index hit its slowest pace since January 2025.\n  _30년 고정 평균 계약금리는 7.38%에서 7.28%로 내렸지만, 재융자 지수는 2025년 1월 이후 가장 낮았다._\n📝 `mortgage applications` 모기지 신청 · `30-year fixed` 30년 고정금리 · `slowest pace` 가장 느린 속도\n🔗 [CNBC](https://www.cnbc.com/2026/12/02/mortgage-refinance-demand-plunges-13percent-even-as-rates-briefly-fall-back.html)",
+     "len": 728,
+     "verified": true,
+     "ts": "1796245864.924749",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+모빌리티+1/1",
+     "country": "US",
+     "category": "모빌리티",
+     "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n**1. FAA chief says botched router installation caused nationwide ground stop**\n_FAA 청장 \"라우터 부실 설치가 전국 운항 중지 원인\"_\n• FAA Administrator Bryan Bedford told a House hearing on the 1st that a bad installation of a new air traffic control router was the preliminary root cause of last month's nationwide ground stop.\n  _브라이언 베드퍼드 FAA 청장은 1일 하원 청문회에서 새 항공관제 라우터의 부실 설치가 지난달 전국 운항 중지의 예비 근본 원인이라고 밝혔다._\n• He repeatedly said the FAA needs more funding to modernize the system, and the administration is seeking about $50 billion.\n  _그는 관제 시스템 현대화에 자금이 더 필요하다고 거듭 강조했고, 행정부는 약 500억달러를 요구하고 있다._\n📝 `root cause` 근본 원인 · `ground stop` 전면 이륙 중지 · `air traffic control` 항공관제\n🔗 [NPR](https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control)",
+     "len": 810,
+     "verified": true,
+     "ts": "1796245868.436589",
+     "status": "posted"
+    }
+   ]
+  }
+ }
+}
