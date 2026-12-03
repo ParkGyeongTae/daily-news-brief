@@ -1,0 +1,660 @@
+{
+ "date": "2026-12-04",
+ "period": "12/01 06:00 ~ 12/04 06:00 KST",
+ "articles": [
+  {
+   "country": "KR",
+   "category": "경제",
+   "title": "코스피 6거래일 연속 상승…한 달 만에 5500선 탈환",
+   "title_en": "KOSPI Rises for Sixth Straight Day, Reclaiming 5,500 for First Time in a Month",
+   "summary": [
+    "3일 코스피는 169.41p(3.17%) 오른 5518.27로 마감해 11월 4일 이후 약 한 달 만에 5500선 위에서 마감했다.",
+    "외국인과 기관이 각각 1조1501억원, 7652억원을 순매수했고, 6거래일간 지수는 17.47% 올랐다.",
+    "코스닥도 3.27% 오른 756.13으로 마감했다."
+   ],
+   "summary_en": [
+    "The KOSPI closed up 169.41 points, or 3.17%, at 5,518.27 on the 3rd, finishing above 5,500 for the first time since Nov. 4.",
+    "Foreigners and institutions were net buyers of 1.1501 trillion won and 765.2 billion won, respectively, lifting the index 17.47% over six sessions.",
+    "The KOSDAQ also closed up 3.27% at 756.13."
+   ],
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612031553469900",
+   "expressions": [
+    [
+     "net buyers",
+     "순매수자"
+    ],
+    [
+     "finishing above",
+     "~위에서 마감하다"
+    ],
+    [
+     "lifting",
+     "(lift) 끌어올리다"
+    ]
+   ],
+   "date_evidence": "검색 결과: 2026-12-03 장 마감시황(fn마감시황), 12/03 KST 장 마감 후 기사"
+  },
+  {
+   "country": "KR",
+   "category": "정치",
+   "title": "李 대통령 \"내란 가담자 철저 단죄…개헌 등 제도적 장치 마련\"",
+   "title_en": "President Lee: \"Insurrection Participants Will Be Thoroughly Punished; Constitutional Amendment and Other Safeguards Will Follow\"",
+   "summary": [
+    "이재명 대통령은 12·3 비상계엄 2년인 3일 국회에서 열린 제1회 국민주권의 날 기념식에서 내란의 완전한 종식을 약속했다.",
+    "그는 내란 가담자를 철저히 단죄하고 개헌 등 제도적 장치를 마련하겠다고 밝혔다.",
+    "장동혁 대표 등 국민의힘 의원 대부분은 행사에 불참했다."
+   ],
+   "summary_en": [
+    "President Lee Jae-myung pledged to fully end the insurrection at the first National Sovereignty Day ceremony at the National Assembly on the 3rd, two years after the Dec. 3 martial law.",
+    "He vowed to thoroughly punish those who took part in the insurrection and to put in place institutional safeguards, including a constitutional amendment.",
+    "Most People Power Party lawmakers, including leader Jang Dong-hyuk, skipped the event."
+   ],
+   "media": "서울신문",
+   "url": "https://www.seoul.co.kr/news/politics/2026/12/03/20261203500296",
+   "expressions": [
+    [
+     "put in place",
+     "마련하다"
+    ],
+    [
+     "institutional safeguards",
+     "제도적 장치"
+    ],
+    [
+     "skipped the event",
+     "(skip) 행사에 불참하다"
+    ]
+   ],
+   "date_evidence": "검색 결과: 12/03 국민주권의 날 기념식 당일 보도, URL 2026/12/03"
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "title": "침몰 해광호, 화재 흔적·조타실 소실 확인…실종자 7명 못 찾아",
+   "title_en": "Sunken Fishing Boat Haegwang Shows Fire Marks and Missing Wheelhouse; Seven Crew Still Missing",
+   "summary": [
+    "태안해경은 수중 영상 분석 결과 10월 침몰한 7.93t급 어선 해광호 선체 왼쪽에서 화재 추정 흔적을 확인했다.",
+    "선체는 오른쪽으로 기울어 가라앉아 있었고 조타실은 확인되지 않았다.",
+    "한국인 3명과 인도네시아인 4명 등 실종 선원 7명은 아직 찾지 못했다."
+   ],
+   "summary_en": [
+    "The Taean Coast Guard found suspected fire marks on the left side of the 7.93-ton fishing boat Haegwang, which sank in October, after analyzing underwater footage.",
+    "The hull lay tilted to the right on the seabed, and the wheelhouse could not be found.",
+    "The seven missing crew members, three Koreans and four Indonesians, have yet to be found."
+   ],
+   "media": "서울신문",
+   "url": "https://www.seoul.co.kr/news/society/2026/12/03/20261203500302",
+   "expressions": [
+    [
+     "suspected fire marks",
+     "화재 추정 흔적"
+    ],
+    [
+     "underwater footage",
+     "수중 영상"
+    ],
+    [
+     "have yet to be found",
+     "아직 발견되지 않다"
+    ]
+   ],
+   "date_evidence": "검색 결과: 12/02~12/03 해경 수중영상 분석 발표 보도, URL 2026/12/03"
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "title": "강릉 산불 7시간 만에 주불 진화…축구장 53개 면적 피해",
+   "title_en": "Gangneung Wildfire's Main Blaze Put Out After Seven Hours, Burning an Area of 53 Soccer Fields",
+   "summary": [
+    "1일 오전 3시 9분쯤 강릉시 성산면 야산에서 난 불이 약 7시간 만에 주불 진화됐다.",
+    "피해 면적은 약 38㏊로 축구장 53개 규모이며, 인명 피해는 없었다.",
+    "건조한 날씨와 강풍 속에 요양원 입소자 등 주민 수백 명이 대피했다."
+   ],
+   "summary_en": [
+    "A fire that broke out on a hillside in Seongsan-myeon, Gangneung, at around 3:09 a.m. on the 1st had its main blaze put out in about seven hours.",
+    "About 38 hectares, the size of 53 soccer fields, burned, with no injuries or deaths.",
+    "Hundreds of residents, including nursing home patients, were evacuated amid dry weather and strong winds."
+   ],
+   "media": "경향신문",
+   "url": "https://www.khan.co.kr/article/202612011028001/",
+   "expressions": [
+    [
+     "broke out",
+     "(break out) 발생하다"
+    ],
+    [
+     "main blaze",
+     "주불"
+    ],
+    [
+     "were evacuated",
+     "(evacuate) 대피하다"
+    ]
+   ],
+   "date_evidence": "검색 결과: 12/01 03:09 KST 발화, 10:05 KST 주불 진화 후 [속보] 기사 → 12/01 10:05 KST 이후 발행(기간 시작 06:00 이후)"
+  },
+  {
+   "country": "KR",
+   "category": "부동산",
+   "title": "서울 아파트값 95주 만에 하락 전환…강남3구 약세 한강벨트로 확산",
+   "title_en": "Seoul Apartment Prices Fall for First Time in 95 Weeks as Gangnam Weakness Spreads to Han River Belt",
+   "summary": [
+    "한국부동산원에 따르면 11월 다섯째 주(30일 기준) 서울 아파트 매매가격은 0.01% 내려 95주 만에 하락했다.",
+    "송파구(-0.57%)·강남구(-0.35%)·서초구(-0.28%)의 낙폭이 컸고 강동·성동·용산 등 한강벨트도 하락했다.",
+    "서울 전셋값은 0.09% 올라 상승세를 이어갔다."
+   ],
+   "summary_en": [
+    "According to the Korea Real Estate Board, Seoul apartment prices fell 0.01% in the fifth week of November, as of the 30th, the first drop in 95 weeks.",
+    "Songpa (-0.57%), Gangnam (-0.35%) and Seocho (-0.28%) posted the steepest declines, while Han River belt districts such as Gangdong, Seongdong and Yongsan also fell.",
+    "Seoul jeonse prices rose 0.09%, extending their upward trend."
+   ],
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612031822229948",
+   "expressions": [
+    [
+     "as of",
+     "~기준"
+    ],
+    [
+     "steepest declines",
+     "가장 큰 낙폭"
+    ],
+    [
+     "extending their upward trend",
+     "(extend) 상승세를 이어가다"
+    ]
+   ],
+   "date_evidence": "검색 결과: 한국부동산원 12/03 발표 주간 통계 보도"
+  },
+  {
+   "country": "KR",
+   "category": "부동산",
+   "title": "전세대출 막자 신축 전세 반토막…6·27 대책 부작용 현실화",
+   "title_en": "New-Build Jeonse Supply Halved After Loan Curbs as Side Effects of June 27 Measures Materialize",
+   "summary": [
+    "6·27 대책으로 조건부 전세대출이 금지된 뒤 신축 전세 공급이 크게 줄었다는 분석이 나왔다.",
+    "서울 신축 전세 물량 비율은 1년 새 9.50%에서 4.44%로 떨어졌다."
+   ],
+   "summary_en": [
+    "An analysis found that new-build jeonse supply has dropped sharply since conditional jeonse loans were banned under the June 27 measures.",
+    "The share of new-build jeonse listings in Seoul fell from 9.50% to 4.44% in a year."
+   ],
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612031819374326",
+   "expressions": [
+    [
+     "new-build",
+     "신축의"
+    ],
+    [
+     "conditional jeonse loans",
+     "조건부 전세대출"
+    ],
+    [
+     "listings",
+     "매물"
+    ]
+   ],
+   "date_evidence": "검색 결과: 12/03 부동산 기사(전세대출 규제 효과 분석)"
+  },
+  {
+   "country": "KR",
+   "category": "모빌리티",
+   "title": "카카오모빌리티, 사우디서 주차앱 '디리야 파킹' 출시…첫 해외 진출",
+   "title_en": "Kakao Mobility Launches 'Diriyah Parking' App in Saudi Arabia, Its First Overseas Expansion",
+   "summary": [
+    "카카오모빌리티는 11월 29일 사우디 디리야 프로젝트 전용 주차 앱 '디리야 파킹'을 출시했다.",
+    "우선 디리야컴퍼니가 운영하는 주차장 3곳, 약 5000면에 적용된다.",
+    "실시간 주차 공간·요금 확인과 자동결제를 지원하고, 지하 주차장에서는 블루투스와 정밀 지도로 길을 안내한다."
+   ],
+   "summary_en": [
+    "Kakao Mobility launched 'Diriyah Parking,' a dedicated parking app for Saudi Arabia's Diriyah project, on Nov. 29.",
+    "It will first cover three parking lots with about 5,000 spaces run by Diriyah Company.",
+    "It offers real-time parking availability, fees and automatic payment, and guides drivers in underground garages using Bluetooth and precision maps."
+   ],
+   "media": "서울경제TV",
+   "url": "https://www.sentv.co.kr/article/view/sentv202612020235",
+   "expressions": [
+    [
+     "dedicated parking app",
+     "전용 주차 앱"
+    ],
+    [
+     "parking availability",
+     "주차 가능 공간"
+    ],
+    [
+     "automatic payment",
+     "자동결제"
+    ]
+   ],
+   "date_evidence": "검색 결과: 12/02 보도(기사 ID sentv20261202), 11/29 출시 발표 후속"
+  },
+  {
+   "country": "US",
+   "category": "경제",
+   "title": "다우지수 7거래일 연속 상승…2025년 5월 이후 최장",
+   "title_en": "Dow Rises for Seventh Straight Session, Its Longest Winning Streak Since May 2025",
+   "summary": [
+    "2일 뉴욕증시에서 다우지수는 0.63% 오른 51,257.32로 마감해 7거래일 연속 상승했다.",
+    "기술주에서 헬스케어·금융주로 자금이 이동하며 S&P500은 0.04%, 나스닥은 0.45% 내렸다."
+   ],
+   "summary_en": [
+    "The Dow closed up 0.63% at 51,257.32 on the 2nd, posting its seventh consecutive gain.",
+    "As investors rotated out of tech into health care and financial stocks, the S&P 500 slipped 0.04% and the Nasdaq fell 0.45%."
+   ],
+   "media": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
+   "expressions": [
+    [
+     "Winning Streak",
+     "연승 행진"
+    ],
+    [
+     "rotated out of",
+     "(rotate out of) ~에서 자금을 빼 옮기다"
+    ],
+    [
+     "slipped",
+     "(slip) 소폭 하락하다"
+    ]
+   ],
+   "date_evidence": "검색 결과: 12/02 ET 장 마감 라이브 업데이트(URL 12/01 ET 개설) = KST 12/02~12/03 오전, 기간 내"
+  },
+  {
+   "country": "US",
+   "category": "정치",
+   "title": "미 상원, 엡스타인 파일 공개 강제법 만장일치 통과…트럼프에 송부",
+   "title_en": "Senate Unanimously Passes Bill to Force Release of Epstein Files, Sending It to Trump's Desk",
+   "summary": [
+    "미 상원은 2일 법무부에 제프리 엡스타인 관련 파일을 추가 공개하도록 강제하는 법안을 만장일치로 통과시켰다.",
+    "하원은 전날 찬성 419표, 반대 4표로 법안을 처리했으며, 트럼프 대통령의 서명 여부는 불확실하다."
+   ],
+   "summary_en": [
+    "The Senate on the 2nd unanimously passed a bill compelling the Justice Department to release more files related to Jeffrey Epstein.",
+    "The House had passed it the day before by a 419-4 vote, and it is unclear whether President Trump will sign it."
+   ],
+   "media": "NPR",
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
+   "expressions": [
+    [
+     "Trump's Desk",
+     "(대통령 책상) 서명 대기 단계"
+    ],
+    [
+     "compelling",
+     "(compel) 강제하다"
+    ]
+   ],
+   "date_evidence": "검색 결과: NPR 12/02 ET 기사 = KST 12/02 14:00~12/03 14:00, 기간 내"
+  },
+  {
+   "country": "US",
+   "category": "정치",
+   "title": "미 대법원, AR-15 소총 금지법 위헌 여부 심리…보수 대법관들 회의적",
+   "title_en": "Supreme Court Hears Challenge to AR-15 Bans as Conservative Justices Appear Skeptical",
+   "summary": [
+    "미 연방대법원은 코네티컷·일리노이주의 AR-15 계열 반자동 소총 금지법이 헌법에 어긋나는지를 두고 구두변론을 열었다.",
+    "보수 성향 대법관들이 금지법에 회의적인 태도를 보였지만 최종 입장은 불분명하며, 판결은 내년 여름까지 나올 예정이다."
+   ],
+   "summary_en": [
+    "The Supreme Court heard oral arguments on whether Connecticut and Illinois bans on AR-15-style semiautomatic rifles violate the Constitution.",
+    "Conservative justices appeared skeptical of the bans, though their final stance remains unclear, with a ruling expected by summer."
+   ],
+   "media": "NPR",
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
+   "expressions": [
+    [
+     "oral arguments",
+     "구두변론"
+    ],
+    [
+     "appeared skeptical",
+     "(appear skeptical) 회의적인 태도를 보이다"
+    ],
+    [
+     "final stance",
+     "최종 입장"
+    ]
+   ],
+   "date_evidence": "검색 결과: NPR 12/02 ET 기사 = KST 12/02 14:00~12/03 14:00, 기간 내"
+  },
+  {
+   "country": "US",
+   "category": "사회",
+   "title": "남부 캘리포니아 폭우로 홍수·토석류…1명 사망 추정",
+   "title_en": "Massive Storm Brings Flooding and Debris Flows to Southern California; One Presumed Dead",
+   "summary": [
+    "1일 남부 캘리포니아에 강력한 폭풍이 덮쳐 LA·벤투라 카운티 일대에 홍수와 토석류가 발생했다.",
+    "1명이 토석류에 휩쓸려 실종돼 사망한 것으로 추정되며, 수십 명이 구조됐다."
+   ],
+   "summary_en": [
+    "A massive storm hit Southern California on the 1st, unleashing floods and debris flows across Los Angeles and Ventura counties.",
+    "One person swept away by a debris flow is missing and presumed dead, and dozens were rescued."
+   ],
+   "media": "NPR",
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6060507/massive-storm-brings-flooding-and-debris-flows-to-southern-california",
+   "expressions": [
+    [
+     "debris flows",
+     "토석류"
+    ],
+    [
+     "swept away",
+     "(sweep away) 휩쓸어 가다"
+    ],
+    [
+     "presumed dead",
+     "사망 추정"
+    ]
+   ],
+   "date_evidence": "검색 결과: NPR 12/02 ET 기사 = KST 12/02 14:00~12/03 14:00, 기간 내"
+  },
+  {
+   "country": "US",
+   "category": "부동산",
+   "title": "리얼터닷컴 \"내년 모기지 금리 평균 6.9%…주택 판매 1995년 이후 최저\"",
+   "title_en": "Realtor.com Forecasts 6.9% Average Mortgage Rate Next Year, With Home Sales at Lowest Since 1995",
+   "summary": [
+    "리얼터닷컴은 2027년 30년 고정 모기지 금리가 평균 6.9%로 올해 예상치 6.6%보다 높을 것으로 전망했다.",
+    "기존 주택 중위 가격은 1.2% 오른 약 42만3000달러, 판매량은 2.9% 줄어든 389만 건으로 1995년 이후 최저가 될 것으로 내다봤다."
+   ],
+   "summary_en": [
+    "Realtor.com expects the 30-year fixed mortgage rate to average 6.9% in 2027, up from an expected 6.6% this year.",
+    "It projects the median existing-home price will rise 1.2% to about $423,000, while sales fall 2.9% to 3.89 million, the lowest since 1995."
+   ],
+   "media": "Inman",
+   "url": "https://www.inman.com/2026/12/02/2027-housing-market-forecast-buyers-leverage/",
+   "expressions": [
+    [
+     "30-year fixed mortgage rate",
+     "30년 고정 모기지 금리"
+    ],
+    [
+     "median existing-home price",
+     "기존 주택 중위 가격"
+    ]
+   ],
+   "date_evidence": "검색 결과: 12/02 ET 발표(보도자료 2026-12-02), Inman URL 2026/12/02 = KST 12/02 14:00~12/03 14:00"
+  },
+  {
+   "country": "US",
+   "category": "모빌리티",
+   "title": "현대차 계열 모셔널, 라스베이거스 로보택시서 안전요원 뺐다…우버 앱으로 운행",
+   "title_en": "Hyundai-Backed Motional Pulls Safety Drivers From Las Vegas Robotaxis on Uber App",
+   "summary": [
+    "현대차그룹이 투자한 모셔널은 라스베이거스에서 우버 앱으로 운행하는 로보택시에서 안전요원을 없애고 완전 무인 운행을 시작했다.",
+    "우버 이용자는 추가 요금 없이 배정될 수 있으며 원하지 않으면 거절할 수 있다.",
+    "죽스에 이어 모셔널이 합류하며 라스베이거스는 우버에서 완전 무인 파트너 두 곳을 이용할 수 있는 미국 첫 도시가 됐다."
+   ],
+   "summary_en": [
+    "Motional, backed by Hyundai Motor Group, has removed safety operators from its robotaxis on the Uber app in Las Vegas, going fully driverless.",
+    "Uber riders may be matched with one at no extra cost and can decline the ride.",
+    "With Motional joining Zoox, Las Vegas becomes the first U.S. city where riders can access two fully driverless partners through Uber."
+   ],
+   "media": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+   "expressions": [
+    [
+     "backed by",
+     "~의 투자를 받은"
+    ],
+    [
+     "going fully driverless",
+     "(go driverless) 완전 무인화하다"
+    ],
+    [
+     "at no extra cost",
+     "추가 요금 없이"
+    ]
+   ],
+   "date_evidence": "검색 결과: TechCrunch·Bloomberg 12/02 ET 기사 = KST 12/02 14:00~12/03 14:00"
+  },
+  {
+   "country": "US",
+   "category": "모빌리티",
+   "title": "웨이모, 10대 로보택시 이용 6개 도시로 확대",
+   "title_en": "Waymo Opens Its Robotaxi Service to Teens in Six More Cities",
+   "summary": [
+    "웨이모는 10대 전용 계정 프로그램을 댈러스·휴스턴·마이애미·올랜도·샌안토니오·탬파 등 6개 도시로 확대한다.",
+    "10대 계정은 부모나 보호자 계정과 연결해야 한다."
+   ],
+   "summary_en": [
+    "Waymo is expanding its teen account program to six more cities: Dallas, Houston, Miami, Orlando, San Antonio and Tampa.",
+    "Teen accounts must be linked to a parent or guardian."
+   ],
+   "media": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
+   "expressions": [
+    [
+     "linked to",
+     "(link to) ~에 연결되다"
+    ],
+    [
+     "parent or guardian",
+     "부모 또는 보호자"
+    ]
+   ],
+   "date_evidence": "검색 결과: TechCrunch 12/02 ET 기사 = KST 12/02 14:00~12/03 14:00"
+  }
+ ],
+ "headlines": [
+  {
+   "ko": "서울 아파트값이 95주 만에 하락 전환했고 강남3구 약세가 한강벨트로 번졌다",
+   "en": "Seoul apartment prices fell for the first time in 95 weeks as weakness in Gangnam's three districts spread to the Han River belt"
+  },
+  {
+   "ko": "코스피가 6거래일 연속 올라 한 달 만에 5500선을 탈환했다",
+   "en": "The KOSPI rose for a sixth straight session, reclaiming 5,500 for the first time in a month"
+  },
+  {
+   "ko": "현대차 계열 모셔널이 라스베이거스에서 우버 앱 로보택시를 완전 무인으로 전환했다",
+   "en": "Hyundai-backed Motional switched its Uber-app robotaxis in Las Vegas to fully driverless operation"
+  }
+ ],
+ "channels": {
+  "news": {
+   "channel": "C0C6NRNGE81",
+   "parent": {
+    "text": "📰 **Daily News Brief** | 2026-12-04 (금)\n_수집 기간: 12/01 06:00 ~ 12/04 06:00 KST_\n\n**오늘의 핵심**\n• 서울 아파트값이 95주 만에 하락 전환했고 강남3구 약세가 한강벨트로 번졌다\n• 코스피가 6거래일 연속 올라 한 달 만에 5500선을 탈환했다\n• 현대차 계열 모셔널이 라스베이거스에서 우버 앱 로보택시를 완전 무인으로 전환했다\n\n🧵 상세 뉴스는 스레드에서 분야별로 확인: 🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+    "verified": true,
+    "ts": "1796332156.118409",
+    "status": "posted"
+   },
+   "replies": [
+    {
+     "id": "news+KR+경제+1/1",
+     "country": "KR",
+     "category": "경제",
+     "text": "🇰🇷 **한국 · 💰 경제**\n**1. 코스피 6거래일 연속 상승…한 달 만에 5500선 탈환**\n• 3일 코스피는 169.41p(3.17%) 오른 5518.27로 마감해 11월 4일 이후 약 한 달 만에 5500선 위에서 마감했다.\n• 외국인과 기관이 각각 1조1501억원, 7652억원을 순매수했고, 6거래일간 지수는 17.47% 올랐다.\n• 코스닥도 3.27% 오른 756.13으로 마감했다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612031553469900)",
+     "verified": true,
+     "ts": "1796332168.074199",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+정치+1/1",
+     "country": "KR",
+     "category": "정치",
+     "text": "🇰🇷 **한국 · 🏛️ 정치**\n**1. 李 대통령 \"내란 가담자 철저 단죄…개헌 등 제도적 장치 마련\"**\n• 이재명 대통령은 12·3 비상계엄 2년인 3일 국회에서 열린 제1회 국민주권의 날 기념식에서 내란의 완전한 종식을 약속했다.\n• 그는 내란 가담자를 철저히 단죄하고 개헌 등 제도적 장치를 마련하겠다고 밝혔다.\n• 장동혁 대표 등 국민의힘 의원 대부분은 행사에 불참했다.\n🔗 [서울신문](https://www.seoul.co.kr/news/politics/2026/12/03/20261203500296)",
+     "verified": true,
+     "ts": "1796332169.840879",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+사회+1/1",
+     "country": "KR",
+     "category": "사회",
+     "text": "🇰🇷 **한국 · 👥 사회**\n**1. 침몰 해광호, 화재 흔적·조타실 소실 확인…실종자 7명 못 찾아**\n• 태안해경은 수중 영상 분석 결과 10월 침몰한 7.93t급 어선 해광호 선체 왼쪽에서 화재 추정 흔적을 확인했다.\n• 선체는 오른쪽으로 기울어 가라앉아 있었고 조타실은 확인되지 않았다.\n• 한국인 3명과 인도네시아인 4명 등 실종 선원 7명은 아직 찾지 못했다.\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/03/20261203500302)\n\n**2. 강릉 산불 7시간 만에 주불 진화…축구장 53개 면적 피해**\n• 1일 오전 3시 9분쯤 강릉시 성산면 야산에서 난 불이 약 7시간 만에 주불 진화됐다.\n• 피해 면적은 약 38㏊로 축구장 53개 규모이며, 인명 피해는 없었다.\n• 건조한 날씨와 강풍 속에 요양원 입소자 등 주민 수백 명이 대피했다.\n🔗 [경향신문](https://www.khan.co.kr/article/202612011028001/)",
+     "verified": true,
+     "ts": "1796332177.953479",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+부동산+1/1",
+     "country": "KR",
+     "category": "부동산",
+     "text": "🇰🇷 **한국 · 🏠 부동산**\n**1. 서울 아파트값 95주 만에 하락 전환…강남3구 약세 한강벨트로 확산**\n• 한국부동산원에 따르면 11월 다섯째 주(30일 기준) 서울 아파트 매매가격은 0.01% 내려 95주 만에 하락했다.\n• 송파구(-0.57%)·강남구(-0.35%)·서초구(-0.28%)의 낙폭이 컸고 강동·성동·용산 등 한강벨트도 하락했다.\n• 서울 전셋값은 0.09% 올라 상승세를 이어갔다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612031822229948)\n\n**2. 전세대출 막자 신축 전세 반토막…6·27 대책 부작용 현실화**\n• 6·27 대책으로 조건부 전세대출이 금지된 뒤 신축 전세 공급이 크게 줄었다는 분석이 나왔다.\n• 서울 신축 전세 물량 비율은 1년 새 9.50%에서 4.44%로 떨어졌다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612031819374326)",
+     "verified": true,
+     "ts": "1796332181.466339",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+모빌리티+1/1",
+     "country": "KR",
+     "category": "모빌리티",
+     "text": "🇰🇷 **한국 · 🚗 모빌리티**\n**1. 카카오모빌리티, 사우디서 주차앱 '디리야 파킹' 출시…첫 해외 진출**\n• 카카오모빌리티는 11월 29일 사우디 디리야 프로젝트 전용 주차 앱 '디리야 파킹'을 출시했다.\n• 우선 디리야컴퍼니가 운영하는 주차장 3곳, 약 5000면에 적용된다.\n• 실시간 주차 공간·요금 확인과 자동결제를 지원하고, 지하 주차장에서는 블루투스와 정밀 지도로 길을 안내한다.\n🔗 [서울경제TV](https://www.sentv.co.kr/article/view/sentv202612020235)",
+     "verified": true,
+     "ts": "1796332183.832929",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+경제+1/1",
+     "country": "US",
+     "category": "경제",
+     "text": "🇺🇸 **미국 · 💰 경제**\n**1. 다우지수 7거래일 연속 상승…2025년 5월 이후 최장**\n• 2일 뉴욕증시에서 다우지수는 0.63% 오른 51,257.32로 마감해 7거래일 연속 상승했다.\n• 기술주에서 헬스케어·금융주로 자금이 이동하며 S&P500은 0.04%, 나스닥은 0.45% 내렸다.\n🔗 [CNBC](https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html)",
+     "verified": true,
+     "ts": "1796332189.183589",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+정치+1/1",
+     "country": "US",
+     "category": "정치",
+     "text": "🇺🇸 **미국 · 🏛️ 정치**\n**1. 미 상원, 엡스타인 파일 공개 강제법 만장일치 통과…트럼프에 송부**\n• 미 상원은 2일 법무부에 제프리 엡스타인 관련 파일을 추가 공개하도록 강제하는 법안을 만장일치로 통과시켰다.\n• 하원은 전날 찬성 419표, 반대 4표로 법안을 처리했으며, 트럼프 대통령의 서명 여부는 불확실하다.\n🔗 [NPR](https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress)\n\n**2. 미 대법원, AR-15 소총 금지법 위헌 여부 심리…보수 대법관들 회의적**\n• 미 연방대법원은 코네티컷·일리노이주의 AR-15 계열 반자동 소총 금지법이 헌법에 어긋나는지를 두고 구두변론을 열었다.\n• 보수 성향 대법관들이 금지법에 회의적인 태도를 보였지만 최종 입장은 불분명하며, 판결은 내년 여름까지 나올 예정이다.\n🔗 [NPR](https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois)",
+     "verified": true,
+     "ts": "1796332193.000389",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+사회+1/1",
+     "country": "US",
+     "category": "사회",
+     "text": "🇺🇸 **미국 · 👥 사회**\n**1. 남부 캘리포니아 폭우로 홍수·토석류…1명 사망 추정**\n• 1일 남부 캘리포니아에 강력한 폭풍이 덮쳐 LA·벤투라 카운티 일대에 홍수와 토석류가 발생했다.\n• 1명이 토석류에 휩쓸려 실종돼 사망한 것으로 추정되며, 수십 명이 구조됐다.\n🔗 [NPR](https://www.npr.org/2026/12/02/nx-s1-6060507/massive-storm-brings-flooding-and-debris-flows-to-southern-california)",
+     "verified": true,
+     "ts": "1796332195.092159",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+부동산+1/1",
+     "country": "US",
+     "category": "부동산",
+     "text": "🇺🇸 **미국 · 🏠 부동산**\n**1. 리얼터닷컴 \"내년 모기지 금리 평균 6.9%…주택 판매 1995년 이후 최저\"**\n• 리얼터닷컴은 2027년 30년 고정 모기지 금리가 평균 6.9%로 올해 예상치 6.6%보다 높을 것으로 전망했다.\n• 기존 주택 중위 가격은 1.2% 오른 약 42만3000달러, 판매량은 2.9% 줄어든 389만 건으로 1995년 이후 최저가 될 것으로 내다봤다.\n🔗 [Inman](https://www.inman.com/2026/12/02/2027-housing-market-forecast-buyers-leverage/)",
+     "verified": true,
+     "ts": "1796332201.198489",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+모빌리티+1/1",
+     "country": "US",
+     "category": "모빌리티",
+     "text": "🇺🇸 **미국 · 🚗 모빌리티**\n**1. 현대차 계열 모셔널, 라스베이거스 로보택시서 안전요원 뺐다…우버 앱으로 운행**\n• 현대차그룹이 투자한 모셔널은 라스베이거스에서 우버 앱으로 운행하는 로보택시에서 안전요원을 없애고 완전 무인 운행을 시작했다.\n• 우버 이용자는 추가 요금 없이 배정될 수 있으며 원하지 않으면 거절할 수 있다.\n• 죽스에 이어 모셔널이 합류하며 라스베이거스는 우버에서 완전 무인 파트너 두 곳을 이용할 수 있는 미국 첫 도시가 됐다.\n🔗 [TechCrunch](https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/)\n\n**2. 웨이모, 10대 로보택시 이용 6개 도시로 확대**\n• 웨이모는 10대 전용 계정 프로그램을 댈러스·휴스턴·마이애미·올랜도·샌안토니오·탬파 등 6개 도시로 확대한다.\n• 10대 계정은 부모나 보호자 계정과 연결해야 한다.\n🔗 [TechCrunch](https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/)",
+     "verified": true,
+     "ts": "1796332204.985449",
+     "status": "posted"
+    }
+   ]
+  },
+  "english": {
+   "channel": "C0C6KR1MEEP",
+   "parent": {
+    "text": "📚 **Daily News English Brief** | 2026-12-04 (금)\n_수집 기간: 12/01 06:00 ~ 12/04 06:00 KST_\n\n**Today's Headlines / 오늘의 핵심**\n• Seoul apartment prices fell for the first time in 95 weeks as weakness in Gangnam's three districts spread to the Han River belt\n  _서울 아파트값이 95주 만에 하락 전환했고 강남3구 약세가 한강벨트로 번졌다_\n• The KOSPI rose for a sixth straight session, reclaiming 5,500 for the first time in a month\n  _코스피가 6거래일 연속 올라 한 달 만에 5500선을 탈환했다_\n• Hyundai-backed Motional switched its Uber-app robotaxis in Las Vegas to fully driverless operation\n  _현대차 계열 모셔널이 라스베이거스에서 우버 앱 로보택시를 완전 무인으로 전환했다_\n\n🧵 Category threads / 스레드에서 분야별 확인: 🇰🇷 Korea·🇺🇸 US (Economy · Politics · Society · Real Estate · Mobility)",
+    "verified": true,
+    "ts": "1796332217.189939",
+    "status": "posted"
+   },
+   "replies": [
+    {
+     "id": "english+KR+경제+1/1",
+     "country": "KR",
+     "category": "경제",
+     "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n**1. KOSPI Rises for Sixth Straight Day, Reclaiming 5,500 for First Time in a Month**\n_코스피 6거래일 연속 상승…한 달 만에 5500선 탈환_\n• The KOSPI closed up 169.41 points, or 3.17%, at 5,518.27 on the 3rd, finishing above 5,500 for the first time since Nov. 4.\n  _3일 코스피는 169.41p(3.17%) 오른 5518.27로 마감해 11월 4일 이후 약 한 달 만에 5500선 위에서 마감했다._\n• Foreigners and institutions were net buyers of 1.1501 trillion won and 765.2 billion won, respectively, lifting the index 17.47% over six sessions.\n  _외국인과 기관이 각각 1조1501억원, 7652억원을 순매수했고, 6거래일간 지수는 17.47% 올랐다._\n• The KOSDAQ also closed up 3.27% at 756.13.\n  _코스닥도 3.27% 오른 756.13으로 마감했다._\n📝 `net buyers` 순매수자 · `finishing above` ~위에서 마감하다 · `lifting` (lift) 끌어올리다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612031553469900)",
+     "verified": true,
+     "ts": "1796332230.509849",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+정치+1/1",
+     "country": "KR",
+     "category": "정치",
+     "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n**1. President Lee: \"Insurrection Participants Will Be Thoroughly Punished; Constitutional Amendment and Other Safeguards Will Follow\"**\n_李 대통령 \"내란 가담자 철저 단죄…개헌 등 제도적 장치 마련\"_\n• President Lee Jae-myung pledged to fully end the insurrection at the first National Sovereignty Day ceremony at the National Assembly on the 3rd, two years after the Dec. 3 martial law.\n  _이재명 대통령은 12·3 비상계엄 2년인 3일 국회에서 열린 제1회 국민주권의 날 기념식에서 내란의 완전한 종식을 약속했다._\n• He vowed to thoroughly punish those who took part in the insurrection and to put in place institutional safeguards, including a constitutional amendment.\n  _그는 내란 가담자를 철저히 단죄하고 개헌 등 제도적 장치를 마련하겠다고 밝혔다._\n• Most People Power Party lawmakers, including leader Jang Dong-hyuk, skipped the event.\n  _장동혁 대표 등 국민의힘 의원 대부분은 행사에 불참했다._\n📝 `put in place` 마련하다 · `institutional safeguards` 제도적 장치 · `skipped the event` (skip) 행사에 불참하다\n🔗 [서울신문](https://www.seoul.co.kr/news/politics/2026/12/03/20261203500296)",
+     "verified": true,
+     "ts": "1796332234.286679",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+사회+1/1",
+     "country": "KR",
+     "category": "사회",
+     "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n**1. Sunken Fishing Boat Haegwang Shows Fire Marks and Missing Wheelhouse; Seven Crew Still Missing**\n_침몰 해광호, 화재 흔적·조타실 소실 확인…실종자 7명 못 찾아_\n• The Taean Coast Guard found suspected fire marks on the left side of the 7.93-ton fishing boat Haegwang, which sank in October, after analyzing underwater footage.\n  _태안해경은 수중 영상 분석 결과 10월 침몰한 7.93t급 어선 해광호 선체 왼쪽에서 화재 추정 흔적을 확인했다._\n• The hull lay tilted to the right on the seabed, and the wheelhouse could not be found.\n  _선체는 오른쪽으로 기울어 가라앉아 있었고 조타실은 확인되지 않았다._\n• The seven missing crew members, three Koreans and four Indonesians, have yet to be found.\n  _한국인 3명과 인도네시아인 4명 등 실종 선원 7명은 아직 찾지 못했다._\n📝 `suspected fire marks` 화재 추정 흔적 · `underwater footage` 수중 영상 · `have yet to be found` 아직 발견되지 않다\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/03/20261203500302)\n\n**2. Gangneung Wildfire's Main Blaze Put Out After Seven Hours, Burning an Area of 53 Soccer Fields**\n_강릉 산불 7시간 만에 주불 진화…축구장 53개 면적 피해_\n• A fire that broke out on a hillside in Seongsan-myeon, Gangneung, at around 3:09 a.m. on the 1st had its main blaze put out in about seven hours.\n  _1일 오전 3시 9분쯤 강릉시 성산면 야산에서 난 불이 약 7시간 만에 주불 진화됐다._\n• About 38 hectares, the size of 53 soccer fields, burned, with no injuries or deaths.\n  _피해 면적은 약 38㏊로 축구장 53개 규모이며, 인명 피해는 없었다._\n• Hundreds of residents, including nursing home patients, were evacuated amid dry weather and strong winds.\n  _건조한 날씨와 강풍 속에 요양원 입소자 등 주민 수백 명이 대피했다._\n📝 `broke out` (break out) 발생하다 · `main blaze` 주불 · `were evacuated` (evacuate) 대피하다\n🔗 [경향신문](https://www.khan.co.kr/article/202612011028001/)",
+     "verified": true,
+     "ts": "1796332240.783069",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+부동산+1/1",
+     "country": "KR",
+     "category": "부동산",
+     "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n**1. Seoul Apartment Prices Fall for First Time in 95 Weeks as Gangnam Weakness Spreads to Han River Belt**\n_서울 아파트값 95주 만에 하락 전환…강남3구 약세 한강벨트로 확산_\n• According to the Korea Real Estate Board, Seoul apartment prices fell 0.01% in the fifth week of November, as of the 30th, the first drop in 95 weeks.\n  _한국부동산원에 따르면 11월 다섯째 주(30일 기준) 서울 아파트 매매가격은 0.01% 내려 95주 만에 하락했다._\n• Songpa (-0.57%), Gangnam (-0.35%) and Seocho (-0.28%) posted the steepest declines, while Han River belt districts such as Gangdong, Seongdong and Yongsan also fell.\n  _송파구(-0.57%)·강남구(-0.35%)·서초구(-0.28%)의 낙폭이 컸고 강동·성동·용산 등 한강벨트도 하락했다._\n• Seoul jeonse prices rose 0.09%, extending their upward trend.\n  _서울 전셋값은 0.09% 올라 상승세를 이어갔다._\n📝 `as of` ~기준 · `steepest declines` 가장 큰 낙폭 · `extending their upward trend` (extend) 상승세를 이어가다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612031822229948)\n\n**2. New-Build Jeonse Supply Halved After Loan Curbs as Side Effects of June 27 Measures Materialize**\n_전세대출 막자 신축 전세 반토막…6·27 대책 부작용 현실화_\n• An analysis found that new-build jeonse supply has dropped sharply since conditional jeonse loans were banned under the June 27 measures.\n  _6·27 대책으로 조건부 전세대출이 금지된 뒤 신축 전세 공급이 크게 줄었다는 분석이 나왔다._\n• The share of new-build jeonse listings in Seoul fell from 9.50% to 4.44% in a year.\n  _서울 신축 전세 물량 비율은 1년 새 9.50%에서 4.44%로 떨어졌다._\n📝 `new-build` 신축의 · `conditional jeonse loans` 조건부 전세대출 · `listings` 매물\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612031819374326)",
+     "verified": true,
+     "ts": "1796332250.573729",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+모빌리티+1/1",
+     "country": "KR",
+     "category": "모빌리티",
+     "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n**1. Kakao Mobility Launches 'Diriyah Parking' App in Saudi Arabia, Its First Overseas Expansion**\n_카카오모빌리티, 사우디서 주차앱 '디리야 파킹' 출시…첫 해외 진출_\n• Kakao Mobility launched 'Diriyah Parking,' a dedicated parking app for Saudi Arabia's Diriyah project, on Nov. 29.\n  _카카오모빌리티는 11월 29일 사우디 디리야 프로젝트 전용 주차 앱 '디리야 파킹'을 출시했다._\n• It will first cover three parking lots with about 5,000 spaces run by Diriyah Company.\n  _우선 디리야컴퍼니가 운영하는 주차장 3곳, 약 5000면에 적용된다._\n• It offers real-time parking availability, fees and automatic payment, and guides drivers in underground garages using Bluetooth and precision maps.\n  _실시간 주차 공간·요금 확인과 자동결제를 지원하고, 지하 주차장에서는 블루투스와 정밀 지도로 길을 안내한다._\n📝 `dedicated parking app` 전용 주차 앱 · `parking availability` 주차 가능 공간 · `automatic payment` 자동결제\n🔗 [서울경제TV](https://www.sentv.co.kr/article/view/sentv202612020235)",
+     "verified": true,
+     "ts": "1796332254.537429",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+경제+1/1",
+     "country": "US",
+     "category": "경제",
+     "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n**1. Dow Rises for Seventh Straight Session, Its Longest Winning Streak Since May 2025**\n_다우지수 7거래일 연속 상승…2025년 5월 이후 최장_\n• The Dow closed up 0.63% at 51,257.32 on the 2nd, posting its seventh consecutive gain.\n  _2일 뉴욕증시에서 다우지수는 0.63% 오른 51,257.32로 마감해 7거래일 연속 상승했다._\n• As investors rotated out of tech into health care and financial stocks, the S&P 500 slipped 0.04% and the Nasdaq fell 0.45%.\n  _기술주에서 헬스케어·금융주로 자금이 이동하며 S&P500은 0.04%, 나스닥은 0.45% 내렸다._\n📝 `Winning Streak` 연승 행진 · `rotated out of` (rotate out of) ~에서 자금을 빼 옮기다 · `slipped` (slip) 소폭 하락하다\n🔗 [CNBC](https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html)",
+     "verified": true,
+     "ts": "1796332257.753019",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+정치+1/1",
+     "country": "US",
+     "category": "정치",
+     "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n**1. Senate Unanimously Passes Bill to Force Release of Epstein Files, Sending It to Trump's Desk**\n_미 상원, 엡스타인 파일 공개 강제법 만장일치 통과…트럼프에 송부_\n• The Senate on the 2nd unanimously passed a bill compelling the Justice Department to release more files related to Jeffrey Epstein.\n  _미 상원은 2일 법무부에 제프리 엡스타인 관련 파일을 추가 공개하도록 강제하는 법안을 만장일치로 통과시켰다._\n• The House had passed it the day before by a 419-4 vote, and it is unclear whether President Trump will sign it.\n  _하원은 전날 찬성 419표, 반대 4표로 법안을 처리했으며, 트럼프 대통령의 서명 여부는 불확실하다._\n📝 `Trump's Desk` (대통령 책상) 서명 대기 단계 · `compelling` (compel) 강제하다\n🔗 [NPR](https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress)\n\n**2. Supreme Court Hears Challenge to AR-15 Bans as Conservative Justices Appear Skeptical**\n_미 대법원, AR-15 소총 금지법 위헌 여부 심리…보수 대법관들 회의적_\n• The Supreme Court heard oral arguments on whether Connecticut and Illinois bans on AR-15-style semiautomatic rifles violate the Constitution.\n  _미 연방대법원은 코네티컷·일리노이주의 AR-15 계열 반자동 소총 금지법이 헌법에 어긋나는지를 두고 구두변론을 열었다._\n• Conservative justices appeared skeptical of the bans, though their final stance remains unclear, with a ruling expected by summer.\n  _보수 성향 대법관들이 금지법에 회의적인 태도를 보였지만 최종 입장은 불분명하며, 판결은 내년 여름까지 나올 예정이다._\n📝 `oral arguments` 구두변론 · `appeared skeptical` (appear skeptical) 회의적인 태도를 보이다 · `final stance` 최종 입장\n🔗 [NPR](https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois)",
+     "verified": true,
+     "ts": "1796332270.704639",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+사회+1/1",
+     "country": "US",
+     "category": "사회",
+     "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n**1. Massive Storm Brings Flooding and Debris Flows to Southern California; One Presumed Dead**\n_남부 캘리포니아 폭우로 홍수·토석류…1명 사망 추정_\n• A massive storm hit Southern California on the 1st, unleashing floods and debris flows across Los Angeles and Ventura counties.\n  _1일 남부 캘리포니아에 강력한 폭풍이 덮쳐 LA·벤투라 카운티 일대에 홍수와 토석류가 발생했다._\n• One person swept away by a debris flow is missing and presumed dead, and dozens were rescued.\n  _1명이 토석류에 휩쓸려 실종돼 사망한 것으로 추정되며, 수십 명이 구조됐다._\n📝 `debris flows` 토석류 · `swept away` (sweep away) 휩쓸어 가다 · `presumed dead` 사망 추정\n🔗 [NPR](https://www.npr.org/2026/12/02/nx-s1-6060507/massive-storm-brings-flooding-and-debris-flows-to-southern-california)",
+     "verified": true,
+     "ts": "1796332273.604719",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+부동산+1/1",
+     "country": "US",
+     "category": "부동산",
+     "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n**1. Realtor.com Forecasts 6.9% Average Mortgage Rate Next Year, With Home Sales at Lowest Since 1995**\n_리얼터닷컴 \"내년 모기지 금리 평균 6.9%…주택 판매 1995년 이후 최저\"_\n• Realtor.com expects the 30-year fixed mortgage rate to average 6.9% in 2027, up from an expected 6.6% this year.\n  _리얼터닷컴은 2027년 30년 고정 모기지 금리가 평균 6.9%로 올해 예상치 6.6%보다 높을 것으로 전망했다._\n• It projects the median existing-home price will rise 1.2% to about $423,000, while sales fall 2.9% to 3.89 million, the lowest since 1995.\n  _기존 주택 중위 가격은 1.2% 오른 약 42만3000달러, 판매량은 2.9% 줄어든 389만 건으로 1995년 이후 최저가 될 것으로 내다봤다._\n📝 `30-year fixed mortgage rate` 30년 고정 모기지 금리 · `median existing-home price` 기존 주택 중위 가격\n🔗 [Inman](https://www.inman.com/2026/12/02/2027-housing-market-forecast-buyers-leverage/)",
+     "verified": true,
+     "ts": "1796332277.376289",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+모빌리티+1/1",
+     "country": "US",
+     "category": "모빌리티",
+     "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n**1. Hyundai-Backed Motional Pulls Safety Drivers From Las Vegas Robotaxis on Uber App**\n_현대차 계열 모셔널, 라스베이거스 로보택시서 안전요원 뺐다…우버 앱으로 운행_\n• Motional, backed by Hyundai Motor Group, has removed safety operators from its robotaxis on the Uber app in Las Vegas, going fully driverless.\n  _현대차그룹이 투자한 모셔널은 라스베이거스에서 우버 앱으로 운행하는 로보택시에서 안전요원을 없애고 완전 무인 운행을 시작했다._\n• Uber riders may be matched with one at no extra cost and can decline the ride.\n  _우버 이용자는 추가 요금 없이 배정될 수 있으며 원하지 않으면 거절할 수 있다._\n• With Motional joining Zoox, Las Vegas becomes the first U.S. city where riders can access two fully driverless partners through Uber.\n  _죽스에 이어 모셔널이 합류하며 라스베이거스는 우버에서 완전 무인 파트너 두 곳을 이용할 수 있는 미국 첫 도시가 됐다._\n📝 `backed by` ~의 투자를 받은 · `going fully driverless` (go driverless) 완전 무인화하다 · `at no extra cost` 추가 요금 없이\n🔗 [TechCrunch](https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/)\n\n**2. Waymo Opens Its Robotaxi Service to Teens in Six More Cities**\n_웨이모, 10대 로보택시 이용 6개 도시로 확대_\n• Waymo is expanding its teen account program to six more cities: Dallas, Houston, Miami, Orlando, San Antonio and Tampa.\n  _웨이모는 10대 전용 계정 프로그램을 댈러스·휴스턴·마이애미·올랜도·샌안토니오·탬파 등 6개 도시로 확대한다._\n• Teen accounts must be linked to a parent or guardian.\n  _10대 계정은 부모나 보호자 계정과 연결해야 한다._\n📝 `linked to` (link to) ~에 연결되다 · `parent or guardian` 부모 또는 보호자\n🔗 [TechCrunch](https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/)",
+     "verified": true,
+     "ts": "1796332283.852619",
+     "status": "posted"
+    }
+   ]
+  }
+ }
+}
