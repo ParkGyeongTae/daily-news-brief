@@ -1,0 +1,862 @@
+{
+ "date": "2026-12-05",
+ "period": "2026-12-02 06:00 ~ 2026-12-05 06:00 KST",
+ "articles": [
+  {
+   "country": "KR",
+   "category": "economy",
+   "title_ko": "오픈AI 매출 둔화 우려에 코스피 5% 급락…7거래일 만에 하락",
+   "title_en": "KOSPI plunges 5% on OpenAI revenue worries, snapping a six-day rally",
+   "summary_ko": [
+    "4일 코스피는 276.72p(5.01%) 내린 5241.55로 마감해 7거래일 만에 하락 전환했다.",
+    "오픈AI의 11월 말 연환산 매출이 내부 목표보다 약 20% 낮았다는 미국 언론 보도가 AI 우려를 키웠다.",
+    "외국인은 1조3378억원을 순매도하며 6거래일 만에 매도 우위로 돌아섰고, 코스닥은 5.92% 내린 711.39로 마감했다."
+   ],
+   "summary_en": [
+    "The KOSPI fell 276.72 points, or 5.01%, to close at 5,241.55 on the 4th, its first decline in seven sessions.",
+    "A U.S. media report that OpenAI's annualized revenue at the end of November was about 20% below its internal target fueled AI worries.",
+    "Foreigners net sold 1.3378 trillion won, turning net sellers for the first time in six sessions, and the KOSDAQ closed down 5.92% at 711.39."
+   ],
+   "expressions": [
+    [
+     "snapping",
+     "snap",
+     "끊다"
+    ],
+    [
+     "annualized revenue",
+     null,
+     "연환산 매출"
+    ],
+    [
+     "net sold",
+     "net sell",
+     "순매도하다"
+    ]
+   ],
+   "source": "아주경제",
+   "url": "https://www.ajunews.com/view/20261204155938040",
+   "date_evidence": "URL 20261204155938 = 2026-12-04 15:59 KST (마감시황)"
+  },
+  {
+   "country": "KR",
+   "category": "economy",
+   "title_ko": "원·달러 환율 1321원…26개월 만에 최저",
+   "title_en": "Won-dollar rate falls to 1,321, the lowest in 26 months",
+   "summary_ko": [
+    "3일 원·달러 환율은 전 거래일보다 4.9원 내린 1321.3원에 주간거래를 마쳐 약 2년 2개월 만에 가장 낮았다.",
+    "반도체 수출 대금 유입과 외국인의 코스피 순매수, 한국은행의 기준금리 인상이 원화 강세 요인으로 꼽혔다."
+   ],
+   "summary_en": [
+    "The won-dollar exchange rate ended daytime trading on the 3rd at 1,321.3, down 4.9 won from the previous session and the lowest in about two years and two months.",
+    "Inflows of chip export proceeds, foreign net buying of the KOSPI and the Bank of Korea's rate hike were cited as drivers of the won's strength."
+   ],
+   "expressions": [
+    [
+     "daytime trading",
+     null,
+     "주간거래"
+    ],
+    [
+     "export proceeds",
+     null,
+     "수출 대금"
+    ],
+    [
+     "rate hike",
+     null,
+     "금리 인상"
+    ]
+   ],
+   "source": "경향신문",
+   "url": "https://www.khan.co.kr/article/202612032015005",
+   "date_evidence": "URL 202612032015 = 2026-12-03 20:15 KST"
+  },
+  {
+   "country": "KR",
+   "category": "politics",
+   "title_ko": "與, '2037년 65세 정년' 법안 발의…노사 합의 못해 처리는 불투명",
+   "title_en": "Ruling party submits bill to raise retirement age to 65 by 2037, but passage uncertain without labor-management deal",
+   "summary_ko": [
+    "민주당은 3일 법정 정년을 2029년 61세로 올린 뒤 2년마다 1세씩 높여 2037년 65세로 만드는 고령자고용법 개정안을 발의했다.",
+    "2028년부터 정년퇴직자가 희망하면 기업이 원칙적으로 재고용하도록 했다.",
+    "경영계와 노동계가 모두 반발해 연내 처리는 쉽지 않을 전망이다."
+   ],
+   "summary_en": [
+    "The Democratic Party on the 3rd submitted a bill revising the Elderly Employment Act to raise the legal retirement age to 61 in 2029, then by one year every two years to 65 in 2037.",
+    "From 2028, companies would in principle be required to rehire retirees who wish to keep working.",
+    "With both business and labor pushing back, passage within the year is seen as difficult."
+   ],
+   "expressions": [
+    [
+     "retirement age",
+     null,
+     "정년"
+    ],
+    [
+     "in principle",
+     null,
+     "원칙적으로"
+    ],
+    [
+     "pushing back",
+     "push back",
+     "반발하다"
+    ]
+   ],
+   "source": "서울신문",
+   "url": "https://www.seoul.co.kr/news/politics/congress/2026/12/04/20261204005001",
+   "date_evidence": "URL 날짜 2026/12/04 (KST 매체, 경계일 아님)"
+  },
+  {
+   "country": "KR",
+   "category": "politics",
+   "title_ko": "이 대통령 지지율 40%…민주 37%·국민의힘 28% [한국갤럽]",
+   "title_en": "President Lee's approval at 40%; Democrats 37%, People Power Party 28% [Gallup Korea]",
+   "summary_ko": [
+    "한국갤럽 조사에서 이재명 대통령의 국정 지지율은 40%로 나타났다.",
+    "정당 지지도는 민주당 37%, 국민의힘 28%, 조국혁신당 4% 순이었다.",
+    "장래 정치 지도자 선호도는 한동훈 10%, 오세훈 8%, 조국 6% 순이었다."
+   ],
+   "summary_en": [
+    "In a Gallup Korea poll, President Lee Jae-myung's job approval rating came in at 40%.",
+    "Party support stood at 37% for the Democratic Party, 28% for the People Power Party and 4% for the Rebuilding Korea Party.",
+    "In preferences for future political leaders, Han Dong-hoon led with 10%, followed by Oh Se-hoon at 8% and Cho Kuk at 6%."
+   ],
+   "expressions": [
+    [
+     "approval rating",
+     null,
+     "지지율"
+    ],
+    [
+     "came in at",
+     "come in at",
+     "~로 나타나다"
+    ],
+    [
+     "followed by",
+     null,
+     "뒤이어"
+    ]
+   ],
+   "source": "경향신문",
+   "url": "https://khan.co.kr/article/202612041042001",
+   "date_evidence": "URL 202612041042 = 2026-12-04 10:42 KST"
+  },
+  {
+   "country": "KR",
+   "category": "society",
+   "title_ko": "세종 중학교 흉기 살인 피의자는 35세 김건학…신상 공개",
+   "title_en": "Sejong middle school killing suspect identified as Kim Geon-hak, 35",
+   "summary_ko": [
+    "세종경찰청은 4일 신상정보 공개 심의위원회를 열고 피의자 김건학(35)의 이름·나이·얼굴을 공개했다.",
+    "김씨는 지난달 30일 세종시 한 중학교에 무단으로 들어가 행정실 직원을 숨지게 하고 보건교사에게 중상을 입힌 혐의를 받는다.",
+    "유족은 보복 위험이 우려됐는데도 교육청·경찰·학교가 대비하지 않았다고 주장했다."
+   ],
+   "summary_en": [
+    "The Sejong Police Agency held a disclosure review committee on the 4th and released the name, age and face of suspect Kim Geon-hak, 35.",
+    "Kim is accused of entering a Sejong middle school without permission on Nov. 30, killing an administrative staffer and seriously injuring a school nurse.",
+    "The bereaved family claimed the education office, police and school failed to prepare despite concerns over the risk of retaliation."
+   ],
+   "expressions": [
+    [
+     "without permission",
+     null,
+     "무단으로"
+    ],
+    [
+     "bereaved family",
+     null,
+     "유족"
+    ],
+    [
+     "risk of retaliation",
+     null,
+     "보복 위험"
+    ]
+   ],
+   "source": "세계일보",
+   "url": "https://www.segye.com/newsView/20261204513940",
+   "date_evidence": "URL 20261204 + 본문 '4일' 공개 (KST 매체, 경계일 아님)"
+  },
+  {
+   "country": "KR",
+   "category": "society",
+   "title_ko": "휴게소에 두고 온 지갑 찾으려다…고속도로 4㎞ 역주행 80대 부부 참변",
+   "title_en": "Couple in their 80s killed after driving 4 km the wrong way on expressway to retrieve wallet left at rest stop",
+   "summary_ko": [
+    "1일 밤 강원 원주 영동고속도로 문막나들목 인근에서 80대 부부가 탄 승용차가 역주행하다 시외버스와 정면충돌해 부부가 숨졌다.",
+    "부부는 휴게소에 두고 온 지갑을 찾으러 되돌아가려다 진출로로 잘못 진입해 약 4㎞를 역주행한 것으로 전해졌다."
+   ],
+   "summary_en": [
+    "On the night of the 1st, a car carrying a couple in their 80s drove the wrong way near the Munmak interchange of the Yeongdong Expressway in Wonju, Gangwon Province, and collided head-on with an intercity bus, killing both.",
+    "The couple reportedly tried to turn back for a wallet left at a rest stop, mistakenly entered via an exit ramp and drove about 4 km the wrong way."
+   ],
+   "expressions": [
+    [
+     "collided head-on",
+     "collide head-on",
+     "정면충돌하다"
+    ],
+    [
+     "intercity bus",
+     null,
+     "시외버스"
+    ],
+    [
+     "exit ramp",
+     null,
+     "진출로"
+    ]
+   ],
+   "source": "서울신문",
+   "url": "https://www.seoul.co.kr/news/society/2026/12/04/20261204500007",
+   "date_evidence": "URL 날짜 2026/12/04 (KST 매체, 경계일 아님)"
+  },
+  {
+   "country": "KR",
+   "category": "realestate",
+   "title_ko": "경기도 아파트 전세 매물 1년 새 33% 감소…전셋값 5.7%↑",
+   "title_en": "Gyeonggi apartment jeonse listings down 33% in a year; jeonse prices up 5.7%",
+   "summary_ko": [
+    "경기도와 경기연구원은 4일 도내 아파트 전세 매물이 지난해보다 33% 줄었다고 밝혔다.",
+    "최근 1년간 도내 주택 전셋값은 5.7% 올라 같은 기간 집값 상승률(5.4%)을 웃돌았고, 월셋값도 5.4% 올랐다.",
+    "신규 주택 공급과 기존 임대 매물이 함께 줄고 계약 갱신이 늘어난 점이 원인으로 꼽혔다."
+   ],
+   "summary_en": [
+    "Gyeonggi Province and the Gyeonggi Research Institute said on the 4th that apartment jeonse listings in the province fell 33% from a year earlier.",
+    "Over the past year, home jeonse prices in the province rose 5.7%, outpacing home price growth of 5.4% in the same period, while monthly rents also rose 5.4%.",
+    "Shrinking new housing supply and existing rental listings, along with more contract renewals, were cited as causes."
+   ],
+   "expressions": [
+    [
+     "outpacing",
+     "outpace",
+     "웃돌다"
+    ],
+    [
+     "rental listings",
+     null,
+     "임대 매물"
+    ],
+    [
+     "contract renewals",
+     null,
+     "계약 갱신"
+    ]
+   ],
+   "source": "경향신문",
+   "url": "https://www.khan.co.kr/article/202612041115011/",
+   "date_evidence": "URL 202612041115 = 2026-12-04 11:15 KST"
+  },
+  {
+   "country": "KR",
+   "category": "mobility",
+   "title_ko": "5차 국가철도망 신규사업 103조6000억원…GTX-D·E·F 모두 반영",
+   "title_en": "5th national rail plan earmarks 103.6 trillion won for new projects, including GTX-D, E and F",
+   "summary_ko": [
+    "국토교통부는 4일 공청회에서 2026~2035년 제5차 국가철도망 구축계획 수립안을 공개했다.",
+    "신규사업은 103조6000억원으로 4차 계획(43조원)의 2.4배이자 역대 최대이며, GTX-D·E·F 노선이 모두 포함됐다.",
+    "국토부는 철도산업위원회 심의를 거쳐 이달 중 계획을 수립·고시할 예정이다."
+   ],
+   "summary_en": [
+    "The Ministry of Land, Infrastructure and Transport unveiled its draft 5th National Railway Network Plan for 2026–2035 at a public hearing on the 4th.",
+    "New projects total 103.6 trillion won, 2.4 times the 4th plan's 43 trillion won and a record, with all of the GTX-D, E and F lines included.",
+    "The ministry plans to finalize and announce the plan this month after review by the Railway Industry Committee."
+   ],
+   "expressions": [
+    [
+     "earmarks",
+     "earmark",
+     "(예산을) 배정하다"
+    ],
+    [
+     "public hearing",
+     null,
+     "공청회"
+    ],
+    [
+     "finalize and announce",
+     null,
+     "수립·고시하다"
+    ]
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612041145578572",
+   "date_evidence": "URL 202612041145 = 2026-12-04 11:45 KST"
+  },
+  {
+   "country": "KR",
+   "category": "mobility",
+   "title_ko": "택시업계, '면허 기반 한국형 자율주행택시' 도입 논의 본격화",
+   "title_en": "Taxi industry steps up talks on 'license-based Korean robotaxis'",
+   "summary_ko": [
+    "택시 노사 관계자 등은 2일 여의도에서 택시면허 기반 한국형 자율주행택시 도입을 위한 정책 토론회를 열었다.",
+    "기존 법인택시회사가 운송사업자 지위를 유지하며 자율주행 서비스를 운영할 수 있을지가 주요 쟁점으로 제시됐다."
+   ],
+   "summary_en": [
+    "Taxi labor and management officials held a policy forum in Yeouido on the 2nd on introducing Korean-style autonomous taxis based on taxi licenses.",
+    "Whether existing corporate taxi companies can keep their status as transport operators while running autonomous services emerged as a key issue."
+   ],
+   "expressions": [
+    [
+     "steps up",
+     "step up",
+     "본격화하다"
+    ],
+    [
+     "policy forum",
+     null,
+     "정책 토론회"
+    ],
+    [
+     "key issue",
+     null,
+     "주요 쟁점"
+    ]
+   ],
+   "source": "아주경제",
+   "url": "https://www.ajunews.com/view/20261202150342547",
+   "date_evidence": "URL 20261202150342 = 2026-12-02 15:03 KST (시작 경계 06:00 이후)"
+  },
+  {
+   "country": "US",
+   "category": "economy",
+   "title_ko": "미국 11월 고용 6000명 감소…실업률은 4%로 하락",
+   "title_en": "US payrolls fall by 6,000 in November; unemployment rate dips to 4%",
+   "summary_ko": [
+    "11월 미국 비농업 일자리는 6000명 줄어 약 8만6000명 증가를 예상한 시장 전망을 크게 밑돌았다.",
+    "실업률은 4%로 예상치 4.1%보다 낮았는데, 경제활동인구가 17만8000명 줄어든 영향이다.",
+    "시간당 평균 임금은 전월보다 0.2%, 1년 전보다 3% 올랐다."
+   ],
+   "summary_en": [
+    "November nonfarm payrolls fell by 6,000, far below the consensus forecast of a gain of about 86,000.",
+    "The unemployment rate was 4%, below the expected 4.1%, as the labor force shrank by 178,000.",
+    "Average hourly earnings rose 0.2% from the prior month and 3% from a year earlier."
+   ],
+   "expressions": [
+    [
+     "nonfarm payrolls",
+     null,
+     "비농업 일자리"
+    ],
+    [
+     "consensus forecast",
+     null,
+     "시장 전망치"
+    ],
+    [
+     "labor force",
+     null,
+     "경제활동인구"
+    ]
+   ],
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "date_evidence": "12/04(금) 08:30 ET 발표 = 12/04 22:30 KST, 종료 경계(12/05 06:00 KST) 이전"
+  },
+  {
+   "country": "US",
+   "category": "economy",
+   "title_ko": "오픈AI 매출 부진 보도에 엔비디아 등 미 AI주 급락",
+   "title_en": "Nvidia, AI stocks slide on report of weak OpenAI revenue",
+   "summary_ko": [
+    "오픈AI의 4분기 매출이 내부 목표에 못 미친다는 월스트리트저널 보도에 4일 뉴욕증시에서 AI 관련주가 급락했다.",
+    "뉴욕 시간 오후 2시 49분 기준 나스닥100지수는 2.2%, S&P500지수는 1.3% 떨어졌다.",
+    "10년물 국채 금리는 예상 밖 고용 감소 발표 뒤 5.02%로 내렸다."
+   ],
+   "summary_en": [
+    "AI-related stocks tumbled on Wall Street on the 4th after a Wall Street Journal report that OpenAI's fourth-quarter revenue is falling short of internal targets.",
+    "As of 2:49 p.m. New York time, the Nasdaq 100 had shed 2.2% and the S&P 500 had lost 1.3%.",
+    "The 10-year Treasury yield slipped to 5.02% after the unexpected drop in jobs."
+   ],
+   "expressions": [
+    [
+     "falling short of",
+     "fall short of",
+     "~에 못 미치다"
+    ],
+    [
+     "shed",
+     null,
+     "(가치를) 잃다"
+    ],
+    [
+     "Treasury yield",
+     null,
+     "국채 금리"
+    ]
+   ],
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
+   "date_evidence": "URL 2026-12-04, 본문 2:49 p.m. ET 기준 = 12/05 04:49 KST, 종료 경계 이전"
+  },
+  {
+   "country": "US",
+   "category": "politics",
+   "title_ko": "젠슨 황, 상원 청문회서 \"엔비디아 칩 中 밀반입\" 처음 공개 인정",
+   "title_en": "Jensen Huang admits for the first time at Senate hearing that Nvidia chips were smuggled into China",
+   "summary_ko": [
+    "젠슨 황 엔비디아 CEO는 3일 상원 은행위원회 청문회에서 자사 칩이 중국으로 밀반입됐다고 처음 공개적으로 인정했다.",
+    "청문회에서는 중국 정보기관 연계 의혹을 받는 앨리스 황과의 관계도 집중 추궁됐다.",
+    "위원회는 러트닉 상무장관이 17일 출석하지 않으면 소환장을 발부하는 안을 구두 표결로 승인했다."
+   ],
+   "summary_en": [
+    "Nvidia CEO Jensen Huang publicly acknowledged for the first time at a Senate Banking Committee hearing on the 3rd that the company's chips had been smuggled into China.",
+    "Senators also pressed him on his relationship with Alice Huang, who is suspected of ties to Chinese intelligence.",
+    "The committee approved by voice vote a subpoena for Commerce Secretary Howard Lutnick if he fails to appear on the 17th."
+   ],
+   "expressions": [
+    [
+     "smuggled into",
+     "smuggle into",
+     "~로 밀반입하다"
+    ],
+    [
+     "pressed him on",
+     "press someone on",
+     "~을 추궁하다"
+    ],
+    [
+     "voice vote",
+     null,
+     "구두 표결"
+    ]
+   ],
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+   "date_evidence": "URL 2026/12/03 + 청문회 12/03(목) ET = 12/03~04 KST"
+  },
+  {
+   "country": "US",
+   "category": "society",
+   "title_ko": "포트후드 총격범 하산, 5일 총살형 집행 예정…1961년 이후 첫 군 사형",
+   "title_en": "Fort Hood shooter Hasan set to be executed by firing squad on the 5th, first military execution since 1961",
+   "summary_ko": [
+    "미 육군은 포트후드 총격범 니달 하산의 총살형을 5일 오후 1시(미 중부시간) 포트후드에서 집행한다고 밝혔다.",
+    "연방 제10순회항소법원이 하급심의 집행 정지 결정을 뒤집자 하산 측은 연방대법원에 긴급 집행 정지를 신청했다.",
+    "집행되면 1961년 이후 미군의 첫 사형 집행이 된다."
+   ],
+   "summary_en": [
+    "The U.S. Army said it will execute Fort Hood shooter Nidal Hasan by firing squad at Fort Hood at 1 p.m. Central time on the 5th.",
+    "After the 10th Circuit Court of Appeals overturned a lower court's stay, Hasan's lawyers asked the Supreme Court for an emergency stay.",
+    "If carried out, it would be the U.S. military's first execution since 1961."
+   ],
+   "expressions": [
+    [
+     "firing squad",
+     null,
+     "총살형 집행대"
+    ],
+    [
+     "emergency stay",
+     null,
+     "긴급 집행 정지"
+    ],
+    [
+     "carried out",
+     "carry out",
+     "집행하다"
+    ]
+   ],
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/03/nx-s1-6062533/execution-of-fort-hood-shooter-set-to-take-place-saturday-authorities-say",
+   "date_evidence": "URL 2026/12/03 (ET) = 12/03~04 KST"
+  },
+  {
+   "country": "US",
+   "category": "realestate",
+   "title_ko": "미 30년 모기지 금리 7.21%로 보합…11주 연속 7% 웃돌아",
+   "title_en": "US 30-year mortgage rate holds at 7.21%, above 7% for 11th straight week",
+   "summary_ko": [
+    "프레디맥에 따르면 30년 고정 모기지 평균 금리는 7.21%로 2주 연속 같았다.",
+    "11주 연속 7%를 넘었으며, 1년 전에는 6.19%였다."
+   ],
+   "summary_en": [
+    "According to Freddie Mac, the average 30-year fixed mortgage rate held at 7.21% for a second straight week.",
+    "It has stayed above 7% for 11 consecutive weeks, compared with 6.19% a year earlier."
+   ],
+   "expressions": [
+    [
+     "fixed mortgage rate",
+     null,
+     "고정 모기지 금리"
+    ],
+    [
+     "held at",
+     "hold at",
+     "~에 머무르다"
+    ],
+    [
+     "consecutive weeks",
+     null,
+     "연속 주"
+    ]
+   ],
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/us-mortgage-rates-unchanged-staying-above-7-for-11th-week",
+   "date_evidence": "URL 2026-12-03 + 프레디맥 목요일 발표 (ET)"
+  },
+  {
+   "country": "US",
+   "category": "realestate",
+   "title_ko": "질로우 \"내년 기존 주택 판매 2011년 이후 최저\"",
+   "title_en": "Zillow sees 2027 existing-home sales at lowest since 2011",
+   "summary_ko": [
+    "질로우는 2027년 기존 주택 판매가 5.4% 줄어든 약 350만 건으로 2011년 이후 가장 적을 것으로 전망했다.",
+    "모기지 금리는 적어도 9월까지 7%를 웃돌고, 전국 집값은 약 1.3% 오를 것으로 내다봤다."
+   ],
+   "summary_en": [
+    "Zillow forecast that existing-home sales will fall 5.4% in 2027 to about 3.5 million, the fewest since 2011.",
+    "It expects mortgage rates to stay above 7% until at least September and national home values to rise about 1.3%."
+   ],
+   "expressions": [
+    [
+     "existing-home sales",
+     null,
+     "기존 주택 판매"
+    ],
+    [
+     "until at least",
+     null,
+     "적어도 ~까지"
+    ],
+    [
+     "home values",
+     null,
+     "주택 가치(집값)"
+    ]
+   ],
+   "source": "Inman",
+   "url": "https://inman.com/2026/12/03/zillow-2027-forecast-slowest-year-for-home-sales-since-2011",
+   "date_evidence": "URL 2026/12/03 (ET) = 12/03~04 KST"
+  },
+  {
+   "country": "US",
+   "category": "mobility",
+   "title_ko": "테슬라 이사회 의장 \"스페이스X와 합병 합의 아직…성사 보장 못 해\"",
+   "title_en": "Tesla chair: no SpaceX merger agreement yet, 'cannot guarantee that we will'",
+   "summary_ko": [
+    "로빈 덴홈 테슬라 이사회 의장은 3일 연례 주주총회에서 스페이스X와의 합병 논의에 진전이 있지만 아직 합의하지 못했고 성사를 보장할 수 없다고 말했다.",
+    "CNBC는 소식통을 인용해 두 회사가 크리스마스 전 합병 발표를 목표로 하고 있다고 보도했다."
+   ],
+   "summary_en": [
+    "Tesla Chair Robyn Denholm said at the annual shareholder meeting on the 3rd that merger talks with SpaceX are making progress but no agreement has been reached, and a deal cannot be guaranteed.",
+    "CNBC reported, citing sources, that the two companies are aiming to announce a merger before Christmas."
+   ],
+   "expressions": [
+    [
+     "shareholder meeting",
+     null,
+     "주주총회"
+    ],
+    [
+     "making progress",
+     "make progress",
+     "진전을 보이다"
+    ],
+    [
+     "citing sources",
+     "cite sources",
+     "소식통을 인용하다"
+    ]
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+   "date_evidence": "URL 2026/12/03 + 주총 12/03(목) CT"
+  },
+  {
+   "country": "US",
+   "category": "mobility",
+   "title_ko": "머스크 \"첫 사이버캡 이달 판매\"…MKBHD와의 내기 때문이기도",
+   "title_en": "Musk: first Cybercabs to be sold this month, partly to win MKBHD bet",
+   "summary_ko": [
+    "일론 머스크 테슬라 CEO는 주주총회에서 첫 사이버캡을 이달 판매한다고 밝혔다.",
+    "그는 이 시점이 유튜버 마르케스 브라운리(MKBHD)와의 내기 때문이기도 하다고 인정했다.",
+    "보험 관련 질문에는 명확히 답하지 않았다."
+   ],
+   "summary_en": [
+    "Tesla CEO Elon Musk told the shareholder meeting that the first Cybercabs will be sold this month.",
+    "He admitted the timing was partly due to his bet with YouTuber Marques Brownlee (MKBHD).",
+    "He did not give a clear answer to a question about insurance."
+   ],
+   "expressions": [
+    [
+     "admitted",
+     "admit",
+     "인정하다"
+    ],
+    [
+     "partly due to",
+     null,
+     "부분적으로 ~때문에"
+    ],
+    [
+     "clear answer",
+     null,
+     "명확한 답변"
+    ]
+   ],
+   "source": "Electrek",
+   "url": "https://electrek.co/2026/12/03/musk-tesla-cybercab-sales-mkbhd-bet-shareholder-meeting/",
+   "date_evidence": "URL 2026/12/03 + 주총 12/03(목) CT"
+  }
+ ],
+ "headlines_ko": [
+  "오픈AI 매출 둔화 우려에 코스피가 5.01% 급락한 5241.55로 마감했다",
+  "미국 11월 비농업 일자리가 6000명 줄어 예상치를 크게 밑돌았다",
+  "국토부가 GTX-D·E·F를 모두 담은 103조6000억원 규모 5차 국가철도망 신규사업안을 공개했다"
+ ],
+ "headlines_en": [
+  "The KOSPI plunged 5.01% to close at 5,241.55 on worries over slowing OpenAI revenue",
+  "U.S. nonfarm payrolls fell by 6,000 in November, far below expectations",
+  "The transport ministry unveiled 103.6 trillion won in new projects for the 5th national rail plan, including all of GTX-D, E and F"
+ ],
+ "channels": {
+  "news": {
+   "channel": "C0C6NRNGE81",
+   "parent": {
+    "text": "📰 **Daily News Brief** | 2026-12-05 (토)\n_수집 기간: 12/02 06:00 ~ 12/05 06:00 KST_\n\n**오늘의 핵심**\n• 오픈AI 매출 둔화 우려에 코스피가 5.01% 급락한 5241.55로 마감했다\n• 미국 11월 비농업 일자리가 6000명 줄어 예상치를 크게 밑돌았다\n• 국토부가 GTX-D·E·F를 모두 담은 103조6000억원 규모 5차 국가철도망 신규사업안을 공개했다\n\n🧵 상세 뉴스는 스레드에서 분야별로 확인: 🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+    "length": 300,
+    "verified": true,
+    "status": "posted",
+    "ts": "1796418633.890609"
+   },
+   "replies": [
+    {
+     "id": "news+KR+economy+1/1",
+     "country": "KR",
+     "category": "economy",
+     "part": "1/1",
+     "text": "🇰🇷 **한국 · 💰 경제**\n**1. 오픈AI 매출 둔화 우려에 코스피 5% 급락…7거래일 만에 하락**\n• 4일 코스피는 276.72p(5.01%) 내린 5241.55로 마감해 7거래일 만에 하락 전환했다.\n• 오픈AI의 11월 말 연환산 매출이 내부 목표보다 약 20% 낮았다는 미국 언론 보도가 AI 우려를 키웠다.\n• 외국인은 1조3378억원을 순매도하며 6거래일 만에 매도 우위로 돌아섰고, 코스닥은 5.92% 내린 711.39로 마감했다.\n🔗 [아주경제](https://www.ajunews.com/view/20261204155938040)\n\n**2. 원·달러 환율 1321원…26개월 만에 최저**\n• 3일 원·달러 환율은 전 거래일보다 4.9원 내린 1321.3원에 주간거래를 마쳐 약 2년 2개월 만에 가장 낮았다.\n• 반도체 수출 대금 유입과 외국인의 코스피 순매수, 한국은행의 기준금리 인상이 원화 강세 요인으로 꼽혔다.\n🔗 [경향신문](https://www.khan.co.kr/article/202612032015005)",
+     "length": 528,
+     "verified": true,
+     "status": "posted",
+     "ts": "1796418644.413929"
+    },
+    {
+     "id": "news+KR+politics+1/1",
+     "country": "KR",
+     "category": "politics",
+     "part": "1/1",
+     "text": "🇰🇷 **한국 · 🏛️ 정치**\n**1. 與, '2037년 65세 정년' 법안 발의…노사 합의 못해 처리는 불투명**\n• 민주당은 3일 법정 정년을 2029년 61세로 올린 뒤 2년마다 1세씩 높여 2037년 65세로 만드는 고령자고용법 개정안을 발의했다.\n• 2028년부터 정년퇴직자가 희망하면 기업이 원칙적으로 재고용하도록 했다.\n• 경영계와 노동계가 모두 반발해 연내 처리는 쉽지 않을 전망이다.\n🔗 [서울신문](https://www.seoul.co.kr/news/politics/congress/2026/12/04/20261204005001)\n\n**2. 이 대통령 지지율 40%…민주 37%·국민의힘 28% [한국갤럽]**\n• 한국갤럽 조사에서 이재명 대통령의 국정 지지율은 40%로 나타났다.\n• 정당 지지도는 민주당 37%, 국민의힘 28%, 조국혁신당 4% 순이었다.\n• 장래 정치 지도자 선호도는 한동훈 10%, 오세훈 8%, 조국 6% 순이었다.\n🔗 [경향신문](https://khan.co.kr/article/202612041042001)",
+     "length": 535,
+     "verified": true,
+     "status": "posted",
+     "ts": "1796418650.783649"
+    },
+    {
+     "id": "news+KR+society+1/1",
+     "country": "KR",
+     "category": "society",
+     "part": "1/1",
+     "text": "🇰🇷 **한국 · 👥 사회**\n**1. 세종 중학교 흉기 살인 피의자는 35세 김건학…신상 공개**\n• 세종경찰청은 4일 신상정보 공개 심의위원회를 열고 피의자 김건학(35)의 이름·나이·얼굴을 공개했다.\n• 김씨는 지난달 30일 세종시 한 중학교에 무단으로 들어가 행정실 직원을 숨지게 하고 보건교사에게 중상을 입힌 혐의를 받는다.\n• 유족은 보복 위험이 우려됐는데도 교육청·경찰·학교가 대비하지 않았다고 주장했다.\n🔗 [세계일보](https://www.segye.com/newsView/20261204513940)\n\n**2. 휴게소에 두고 온 지갑 찾으려다…고속도로 4㎞ 역주행 80대 부부 참변**\n• 1일 밤 강원 원주 영동고속도로 문막나들목 인근에서 80대 부부가 탄 승용차가 역주행하다 시외버스와 정면충돌해 부부가 숨졌다.\n• 부부는 휴게소에 두고 온 지갑을 찾으러 되돌아가려다 진출로로 잘못 진입해 약 4㎞를 역주행한 것으로 전해졌다.\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/04/20261204500007)",
+     "length": 547,
+     "verified": true,
+     "status": "posted",
+     "ts": "1796418654.869899"
+    },
+    {
+     "id": "news+KR+realestate+1/1",
+     "country": "KR",
+     "category": "realestate",
+     "part": "1/1",
+     "text": "🇰🇷 **한국 · 🏠 부동산**\n**1. 경기도 아파트 전세 매물 1년 새 33% 감소…전셋값 5.7%↑**\n• 경기도와 경기연구원은 4일 도내 아파트 전세 매물이 지난해보다 33% 줄었다고 밝혔다.\n• 최근 1년간 도내 주택 전셋값은 5.7% 올라 같은 기간 집값 상승률(5.4%)을 웃돌았고, 월셋값도 5.4% 올랐다.\n• 신규 주택 공급과 기존 임대 매물이 함께 줄고 계약 갱신이 늘어난 점이 원인으로 꼽혔다.\n🔗 [경향신문](https://www.khan.co.kr/article/202612041115011/)",
+     "length": 290,
+     "verified": true,
+     "status": "posted",
+     "ts": "1796418657.424939"
+    },
+    {
+     "id": "news+KR+mobility+1/1",
+     "country": "KR",
+     "category": "mobility",
+     "part": "1/1",
+     "text": "🇰🇷 **한국 · 🚗 모빌리티**\n**1. 5차 국가철도망 신규사업 103조6000억원…GTX-D·E·F 모두 반영**\n• 국토교통부는 4일 공청회에서 2026~2035년 제5차 국가철도망 구축계획 수립안을 공개했다.\n• 신규사업은 103조6000억원으로 4차 계획(43조원)의 2.4배이자 역대 최대이며, GTX-D·E·F 노선이 모두 포함됐다.\n• 국토부는 철도산업위원회 심의를 거쳐 이달 중 계획을 수립·고시할 예정이다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612041145578572)\n\n**2. 택시업계, '면허 기반 한국형 자율주행택시' 도입 논의 본격화**\n• 택시 노사 관계자 등은 2일 여의도에서 택시면허 기반 한국형 자율주행택시 도입을 위한 정책 토론회를 열었다.\n• 기존 법인택시회사가 운송사업자 지위를 유지하며 자율주행 서비스를 운영할 수 있을지가 주요 쟁점으로 제시됐다.\n🔗 [아주경제](https://www.ajunews.com/view/20261202150342547)",
+     "length": 523,
+     "verified": true,
+     "status": "posted",
+     "ts": "1796418660.950689"
+    },
+    {
+     "id": "news+US+economy+1/1",
+     "country": "US",
+     "category": "economy",
+     "part": "1/1",
+     "text": "🇺🇸 **미국 · 💰 경제**\n**1. 미국 11월 고용 6000명 감소…실업률은 4%로 하락**\n• 11월 미국 비농업 일자리는 6000명 줄어 약 8만6000명 증가를 예상한 시장 전망을 크게 밑돌았다.\n• 실업률은 4%로 예상치 4.1%보다 낮았는데, 경제활동인구가 17만8000명 줄어든 영향이다.\n• 시간당 평균 임금은 전월보다 0.2%, 1년 전보다 3% 올랐다.\n🔗 [CNBC](https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html)\n\n**2. 오픈AI 매출 부진 보도에 엔비디아 등 미 AI주 급락**\n• 오픈AI의 4분기 매출이 내부 목표에 못 미친다는 월스트리트저널 보도에 4일 뉴욕증시에서 AI 관련주가 급락했다.\n• 뉴욕 시간 오후 2시 49분 기준 나스닥100지수는 2.2%, S&P500지수는 1.3% 떨어졌다.\n• 10년물 국채 금리는 예상 밖 고용 감소 발표 뒤 5.02%로 내렸다.\n🔗 [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report)",
+     "length": 616,
+     "verified": true,
+     "status": "posted",
+     "ts": "1796418671.465519"
+    },
+    {
+     "id": "news+US+politics+1/1",
+     "country": "US",
+     "category": "politics",
+     "part": "1/1",
+     "text": "🇺🇸 **미국 · 🏛️ 정치**\n**1. 젠슨 황, 상원 청문회서 \"엔비디아 칩 中 밀반입\" 처음 공개 인정**\n• 젠슨 황 엔비디아 CEO는 3일 상원 은행위원회 청문회에서 자사 칩이 중국으로 밀반입됐다고 처음 공개적으로 인정했다.\n• 청문회에서는 중국 정보기관 연계 의혹을 받는 앨리스 황과의 관계도 집중 추궁됐다.\n• 위원회는 러트닉 상무장관이 17일 출석하지 않으면 소환장을 발부하는 안을 구두 표결로 승인했다.\n🔗 [NPR](https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony)",
+     "length": 335,
+     "verified": true,
+     "status": "posted",
+     "ts": "1796418674.258409"
+    },
+    {
+     "id": "news+US+society+1/1",
+     "country": "US",
+     "category": "society",
+     "part": "1/1",
+     "text": "🇺🇸 **미국 · 👥 사회**\n**1. 포트후드 총격범 하산, 5일 총살형 집행 예정…1961년 이후 첫 군 사형**\n• 미 육군은 포트후드 총격범 니달 하산의 총살형을 5일 오후 1시(미 중부시간) 포트후드에서 집행한다고 밝혔다.\n• 연방 제10순회항소법원이 하급심의 집행 정지 결정을 뒤집자 하산 측은 연방대법원에 긴급 집행 정지를 신청했다.\n• 집행되면 1961년 이후 미군의 첫 사형 집행이 된다.\n🔗 [NPR](https://www.npr.org/2026/12/03/nx-s1-6062533/execution-of-fort-hood-shooter-set-to-take-place-saturday-authorities-say)",
+     "length": 354,
+     "verified": true,
+     "status": "posted",
+     "ts": "1796418676.800549"
+    },
+    {
+     "id": "news+US+realestate+1/1",
+     "country": "US",
+     "category": "realestate",
+     "part": "1/1",
+     "text": "🇺🇸 **미국 · 🏠 부동산**\n**1. 미 30년 모기지 금리 7.21%로 보합…11주 연속 7% 웃돌아**\n• 프레디맥에 따르면 30년 고정 모기지 평균 금리는 7.21%로 2주 연속 같았다.\n• 11주 연속 7%를 넘었으며, 1년 전에는 6.19%였다.\n🔗 [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-03/us-mortgage-rates-unchanged-staying-above-7-for-11th-week)\n\n**2. 질로우 \"내년 기존 주택 판매 2011년 이후 최저\"**\n• 질로우는 2027년 기존 주택 판매가 5.4% 줄어든 약 350만 건으로 2011년 이후 가장 적을 것으로 전망했다.\n• 모기지 금리는 적어도 9월까지 7%를 웃돌고, 전국 집값은 약 1.3% 오를 것으로 내다봤다.\n🔗 [Inman](https://inman.com/2026/12/03/zillow-2027-forecast-slowest-year-for-home-sales-since-2011)",
+     "length": 529,
+     "verified": true,
+     "status": "posted",
+     "ts": "1796418680.150309"
+    },
+    {
+     "id": "news+US+mobility+1/1",
+     "country": "US",
+     "category": "mobility",
+     "part": "1/1",
+     "text": "🇺🇸 **미국 · 🚗 모빌리티**\n**1. 테슬라 이사회 의장 \"스페이스X와 합병 합의 아직…성사 보장 못 해\"**\n• 로빈 덴홈 테슬라 이사회 의장은 3일 연례 주주총회에서 스페이스X와의 합병 논의에 진전이 있지만 아직 합의하지 못했고 성사를 보장할 수 없다고 말했다.\n• CNBC는 소식통을 인용해 두 회사가 크리스마스 전 합병 발표를 목표로 하고 있다고 보도했다.\n🔗 [TechCrunch](https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/)\n\n**2. 머스크 \"첫 사이버캡 이달 판매\"…MKBHD와의 내기 때문이기도**\n• 일론 머스크 테슬라 CEO는 주주총회에서 첫 사이버캡을 이달 판매한다고 밝혔다.\n• 그는 이 시점이 유튜버 마르케스 브라운리(MKBHD)와의 내기 때문이기도 하다고 인정했다.\n• 보험 관련 질문에는 명확히 답하지 않았다.\n🔗 [Electrek](https://electrek.co/2026/12/03/musk-tesla-cybercab-sales-mkbhd-bet-shareholder-meeting/)",
+     "length": 597,
+     "verified": true,
+     "status": "posted",
+     "ts": "1796418684.041369"
+    }
+   ]
+  },
+  "english": {
+   "channel": "C0C6KR1MEEP",
+   "parent": {
+    "text": "📚 **Daily News English Brief** | 2026-12-05 (토)\n_수집 기간: 12/02 06:00 ~ 12/05 06:00 KST_\n\n**Today's Headlines / 오늘의 핵심**\n• The KOSPI plunged 5.01% to close at 5,241.55 on worries over slowing OpenAI revenue\n  _오픈AI 매출 둔화 우려에 코스피가 5.01% 급락한 5241.55로 마감했다_\n• U.S. nonfarm payrolls fell by 6,000 in November, far below expectations\n  _미국 11월 비농업 일자리가 6000명 줄어 예상치를 크게 밑돌았다_\n• The transport ministry unveiled 103.6 trillion won in new projects for the 5th national rail plan, including all of GTX-D, E and F\n  _국토부가 GTX-D·E·F를 모두 담은 103조6000억원 규모 5차 국가철도망 신규사업안을 공개했다_\n\n🧵 Category threads / 스레드에서 분야별 확인: 🇰🇷 Korea·🇺🇸 US (Economy · Politics · Society · Real Estate · Mobility)",
+    "length": 669,
+    "verified": true,
+    "status": "posted",
+    "ts": "1796418694.477529"
+   },
+   "replies": [
+    {
+     "id": "english+KR+economy+1/1",
+     "country": "KR",
+     "category": "economy",
+     "part": "1/1",
+     "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n**1. KOSPI plunges 5% on OpenAI revenue worries, snapping a six-day rally**\n_오픈AI 매출 둔화 우려에 코스피 5% 급락…7거래일 만에 하락_\n• The KOSPI fell 276.72 points, or 5.01%, to close at 5,241.55 on the 4th, its first decline in seven sessions.\n  _4일 코스피는 276.72p(5.01%) 내린 5241.55로 마감해 7거래일 만에 하락 전환했다._\n• A U.S. media report that OpenAI's annualized revenue at the end of November was about 20% below its internal target fueled AI worries.\n  _오픈AI의 11월 말 연환산 매출이 내부 목표보다 약 20% 낮았다는 미국 언론 보도가 AI 우려를 키웠다._\n• Foreigners net sold 1.3378 trillion won, turning net sellers for the first time in six sessions, and the KOSDAQ closed down 5.92% at 711.39.\n  _외국인은 1조3378억원을 순매도하며 6거래일 만에 매도 우위로 돌아섰고, 코스닥은 5.92% 내린 711.39로 마감했다._\n📝 `snapping` (snap) 끊다 · `annualized revenue` 연환산 매출 · `net sold` (net sell) 순매도하다\n🔗 [아주경제](https://www.ajunews.com/view/20261204155938040)\n\n**2. Won-dollar rate falls to 1,321, the lowest in 26 months**\n_원·달러 환율 1321원…26개월 만에 최저_\n• The won-dollar exchange rate ended daytime trading on the 3rd at 1,321.3, down 4.9 won from the previous session and the lowest in about two years and two months.\n  _3일 원·달러 환율은 전 거래일보다 4.9원 내린 1321.3원에 주간거래를 마쳐 약 2년 2개월 만에 가장 낮았다._\n• Inflows of chip export proceeds, foreign net buying of the KOSPI and the Bank of Korea's rate hike were cited as drivers of the won's strength.\n  _반도체 수출 대금 유입과 외국인의 코스피 순매수, 한국은행의 기준금리 인상이 원화 강세 요인으로 꼽혔다._\n📝 `daytime trading` 주간거래 · `export proceeds` 수출 대금 · `rate hike` 금리 인상\n🔗 [경향신문](https://www.khan.co.kr/article/202612032015005)",
+     "length": 1542,
+     "verified": true,
+     "status": "posted",
+     "ts": "1796418703.452489"
+    },
+    {
+     "id": "english+KR+politics+1/1",
+     "country": "KR",
+     "category": "politics",
+     "part": "1/1",
+     "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n**1. Ruling party submits bill to raise retirement age to 65 by 2037, but passage uncertain without labor-management deal**\n_與, '2037년 65세 정년' 법안 발의…노사 합의 못해 처리는 불투명_\n• The Democratic Party on the 3rd submitted a bill revising the Elderly Employment Act to raise the legal retirement age to 61 in 2029, then by one year every two years to 65 in 2037.\n  _민주당은 3일 법정 정년을 2029년 61세로 올린 뒤 2년마다 1세씩 높여 2037년 65세로 만드는 고령자고용법 개정안을 발의했다._\n• From 2028, companies would in principle be required to rehire retirees who wish to keep working.\n  _2028년부터 정년퇴직자가 희망하면 기업이 원칙적으로 재고용하도록 했다._\n• With both business and labor pushing back, passage within the year is seen as difficult.\n  _경영계와 노동계가 모두 반발해 연내 처리는 쉽지 않을 전망이다._\n📝 `retirement age` 정년 · `in principle` 원칙적으로 · `pushing back` (push back) 반발하다\n🔗 [서울신문](https://www.seoul.co.kr/news/politics/congress/2026/12/04/20261204005001)\n\n**2. President Lee's approval at 40%; Democrats 37%, People Power Party 28% [Gallup Korea]**\n_이 대통령 지지율 40%…민주 37%·국민의힘 28% [한국갤럽]_\n• In a Gallup Korea poll, President Lee Jae-myung's job approval rating came in at 40%.\n  _한국갤럽 조사에서 이재명 대통령의 국정 지지율은 40%로 나타났다._\n• Party support stood at 37% for the Democratic Party, 28% for the People Power Party and 4% for the Rebuilding Korea Party.\n  _정당 지지도는 민주당 37%, 국민의힘 28%, 조국혁신당 4% 순이었다._\n• In preferences for future political leaders, Han Dong-hoon led with 10%, followed by Oh Se-hoon at 8% and Cho Kuk at 6%.\n  _장래 정치 지도자 선호도는 한동훈 10%, 오세훈 8%, 조국 6% 순이었다._\n📝 `approval rating` 지지율 · `came in at` (come in at) ~로 나타나다 · `followed by` 뒤이어\n🔗 [경향신문](https://khan.co.kr/article/202612041042001)",
+     "length": 1642,
+     "verified": true,
+     "status": "posted",
+     "ts": "1796418710.205169"
+    },
+    {
+     "id": "english+KR+society+1/1",
+     "country": "KR",
+     "category": "society",
+     "part": "1/1",
+     "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n**1. Sejong middle school killing suspect identified as Kim Geon-hak, 35**\n_세종 중학교 흉기 살인 피의자는 35세 김건학…신상 공개_\n• The Sejong Police Agency held a disclosure review committee on the 4th and released the name, age and face of suspect Kim Geon-hak, 35.\n  _세종경찰청은 4일 신상정보 공개 심의위원회를 열고 피의자 김건학(35)의 이름·나이·얼굴을 공개했다._\n• Kim is accused of entering a Sejong middle school without permission on Nov. 30, killing an administrative staffer and seriously injuring a school nurse.\n  _김씨는 지난달 30일 세종시 한 중학교에 무단으로 들어가 행정실 직원을 숨지게 하고 보건교사에게 중상을 입힌 혐의를 받는다._\n• The bereaved family claimed the education office, police and school failed to prepare despite concerns over the risk of retaliation.\n  _유족은 보복 위험이 우려됐는데도 교육청·경찰·학교가 대비하지 않았다고 주장했다._\n📝 `without permission` 무단으로 · `bereaved family` 유족 · `risk of retaliation` 보복 위험\n🔗 [세계일보](https://www.segye.com/newsView/20261204513940)\n\n**2. Couple in their 80s killed after driving 4 km the wrong way on expressway to retrieve wallet left at rest stop**\n_휴게소에 두고 온 지갑 찾으려다…고속도로 4㎞ 역주행 80대 부부 참변_\n• On the night of the 1st, a car carrying a couple in their 80s drove the wrong way near the Munmak interchange of the Yeongdong Expressway in Wonju, Gangwon Province, and collided head-on with an intercity bus, killing both.\n  _1일 밤 강원 원주 영동고속도로 문막나들목 인근에서 80대 부부가 탄 승용차가 역주행하다 시외버스와 정면충돌해 부부가 숨졌다._\n• The couple reportedly tried to turn back for a wallet left at a rest stop, mistakenly entered via an exit ramp and drove about 4 km the wrong way.\n  _부부는 휴게소에 두고 온 지갑을 찾으러 되돌아가려다 진출로로 잘못 진입해 약 4㎞를 역주행한 것으로 전해졌다._\n📝 `collided head-on` (collide head-on) 정면충돌하다 · `intercity bus` 시외버스 · `exit ramp` 진출로\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/04/20261204500007)",
+     "length": 1730,
+     "verified": true,
+     "status": "posted",
+     "ts": "1796418716.900499"
+    },
+    {
+     "id": "english+KR+realestate+1/1",
+     "country": "KR",
+     "category": "realestate",
+     "part": "1/1",
+     "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n**1. Gyeonggi apartment jeonse listings down 33% in a year; jeonse prices up 5.7%**\n_경기도 아파트 전세 매물 1년 새 33% 감소…전셋값 5.7%↑_\n• Gyeonggi Province and the Gyeonggi Research Institute said on the 4th that apartment jeonse listings in the province fell 33% from a year earlier.\n  _경기도와 경기연구원은 4일 도내 아파트 전세 매물이 지난해보다 33% 줄었다고 밝혔다._\n• Over the past year, home jeonse prices in the province rose 5.7%, outpacing home price growth of 5.4% in the same period, while monthly rents also rose 5.4%.\n  _최근 1년간 도내 주택 전셋값은 5.7% 올라 같은 기간 집값 상승률(5.4%)을 웃돌았고, 월셋값도 5.4% 올랐다._\n• Shrinking new housing supply and existing rental listings, along with more contract renewals, were cited as causes.\n  _신규 주택 공급과 기존 임대 매물이 함께 줄고 계약 갱신이 늘어난 점이 원인으로 꼽혔다._\n📝 `outpacing` (outpace) 웃돌다 · `rental listings` 임대 매물 · `contract renewals` 계약 갱신\n🔗 [경향신문](https://www.khan.co.kr/article/202612041115011/)",
+     "length": 906,
+     "verified": true,
+     "status": "posted",
+     "ts": "1796418720.954129"
+    },
+    {
+     "id": "english+KR+mobility+1/1",
+     "country": "KR",
+     "category": "mobility",
+     "part": "1/1",
+     "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n**1. 5th national rail plan earmarks 103.6 trillion won for new projects, including GTX-D, E and F**\n_5차 국가철도망 신규사업 103조6000억원…GTX-D·E·F 모두 반영_\n• The Ministry of Land, Infrastructure and Transport unveiled its draft 5th National Railway Network Plan for 2026–2035 at a public hearing on the 4th.\n  _국토교통부는 4일 공청회에서 2026~2035년 제5차 국가철도망 구축계획 수립안을 공개했다._\n• New projects total 103.6 trillion won, 2.4 times the 4th plan's 43 trillion won and a record, with all of the GTX-D, E and F lines included.\n  _신규사업은 103조6000억원으로 4차 계획(43조원)의 2.4배이자 역대 최대이며, GTX-D·E·F 노선이 모두 포함됐다._\n• The ministry plans to finalize and announce the plan this month after review by the Railway Industry Committee.\n  _국토부는 철도산업위원회 심의를 거쳐 이달 중 계획을 수립·고시할 예정이다._\n📝 `earmarks` (earmark) (예산을) 배정하다 · `public hearing` 공청회 · `finalize and announce` 수립·고시하다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612041145578572)\n\n**2. Taxi industry steps up talks on 'license-based Korean robotaxis'**\n_택시업계, '면허 기반 한국형 자율주행택시' 도입 논의 본격화_\n• Taxi labor and management officials held a policy forum in Yeouido on the 2nd on introducing Korean-style autonomous taxis based on taxi licenses.\n  _택시 노사 관계자 등은 2일 여의도에서 택시면허 기반 한국형 자율주행택시 도입을 위한 정책 토론회를 열었다._\n• Whether existing corporate taxi companies can keep their status as transport operators while running autonomous services emerged as a key issue.\n  _기존 법인택시회사가 운송사업자 지위를 유지하며 자율주행 서비스를 운영할 수 있을지가 주요 쟁점으로 제시됐다._\n📝 `steps up` (step up) 본격화하다 · `policy forum` 정책 토론회 · `key issue` 주요 쟁점\n🔗 [아주경제](https://www.ajunews.com/view/20261202150342547)",
+     "length": 1584,
+     "verified": true,
+     "status": "posted",
+     "ts": "1796418727.233359"
+    },
+    {
+     "id": "english+US+economy+1/1",
+     "country": "US",
+     "category": "economy",
+     "part": "1/1",
+     "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n**1. US payrolls fall by 6,000 in November; unemployment rate dips to 4%**\n_미국 11월 고용 6000명 감소…실업률은 4%로 하락_\n• November nonfarm payrolls fell by 6,000, far below the consensus forecast of a gain of about 86,000.\n  _11월 미국 비농업 일자리는 6000명 줄어 약 8만6000명 증가를 예상한 시장 전망을 크게 밑돌았다._\n• The unemployment rate was 4%, below the expected 4.1%, as the labor force shrank by 178,000.\n  _실업률은 4%로 예상치 4.1%보다 낮았는데, 경제활동인구가 17만8000명 줄어든 영향이다._\n• Average hourly earnings rose 0.2% from the prior month and 3% from a year earlier.\n  _시간당 평균 임금은 전월보다 0.2%, 1년 전보다 3% 올랐다._\n📝 `nonfarm payrolls` 비농업 일자리 · `consensus forecast` 시장 전망치 · `labor force` 경제활동인구\n🔗 [CNBC](https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html)\n\n**2. Nvidia, AI stocks slide on report of weak OpenAI revenue**\n_오픈AI 매출 부진 보도에 엔비디아 등 미 AI주 급락_\n• AI-related stocks tumbled on Wall Street on the 4th after a Wall Street Journal report that OpenAI's fourth-quarter revenue is falling short of internal targets.\n  _오픈AI의 4분기 매출이 내부 목표에 못 미친다는 월스트리트저널 보도에 4일 뉴욕증시에서 AI 관련주가 급락했다._\n• As of 2:49 p.m. New York time, the Nasdaq 100 had shed 2.2% and the S&P 500 had lost 1.3%.\n  _뉴욕 시간 오후 2시 49분 기준 나스닥100지수는 2.2%, S&P500지수는 1.3% 떨어졌다._\n• The 10-year Treasury yield slipped to 5.02% after the unexpected drop in jobs.\n  _10년물 국채 금리는 예상 밖 고용 감소 발표 뒤 5.02%로 내렸다._\n📝 `falling short of` (fall short of) ~에 못 미치다 · `shed` (가치를) 잃다 · `Treasury yield` 국채 금리\n🔗 [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report)",
+     "length": 1564,
+     "verified": true,
+     "status": "posted",
+     "ts": "1796418736.531329"
+    },
+    {
+     "id": "english+US+politics+1/1",
+     "country": "US",
+     "category": "politics",
+     "part": "1/1",
+     "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n**1. Jensen Huang admits for the first time at Senate hearing that Nvidia chips were smuggled into China**\n_젠슨 황, 상원 청문회서 \"엔비디아 칩 中 밀반입\" 처음 공개 인정_\n• Nvidia CEO Jensen Huang publicly acknowledged for the first time at a Senate Banking Committee hearing on the 3rd that the company's chips had been smuggled into China.\n  _젠슨 황 엔비디아 CEO는 3일 상원 은행위원회 청문회에서 자사 칩이 중국으로 밀반입됐다고 처음 공개적으로 인정했다._\n• Senators also pressed him on his relationship with Alice Huang, who is suspected of ties to Chinese intelligence.\n  _청문회에서는 중국 정보기관 연계 의혹을 받는 앨리스 황과의 관계도 집중 추궁됐다._\n• The committee approved by voice vote a subpoena for Commerce Secretary Howard Lutnick if he fails to appear on the 17th.\n  _위원회는 러트닉 상무장관이 17일 출석하지 않으면 소환장을 발부하는 안을 구두 표결로 승인했다._\n📝 `smuggled into` (smuggle into) ~로 밀반입하다 · `pressed him on` (press someone on) ~을 추궁하다 · `voice vote` 구두 표결\n🔗 [NPR](https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony)",
+     "length": 978,
+     "verified": true,
+     "status": "posted",
+     "ts": "1796418740.857499"
+    },
+    {
+     "id": "english+US+society+1/1",
+     "country": "US",
+     "category": "society",
+     "part": "1/1",
+     "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n**1. Fort Hood shooter Hasan set to be executed by firing squad on the 5th, first military execution since 1961**\n_포트후드 총격범 하산, 5일 총살형 집행 예정…1961년 이후 첫 군 사형_\n• The U.S. Army said it will execute Fort Hood shooter Nidal Hasan by firing squad at Fort Hood at 1 p.m. Central time on the 5th.\n  _미 육군은 포트후드 총격범 니달 하산의 총살형을 5일 오후 1시(미 중부시간) 포트후드에서 집행한다고 밝혔다._\n• After the 10th Circuit Court of Appeals overturned a lower court's stay, Hasan's lawyers asked the Supreme Court for an emergency stay.\n  _연방 제10순회항소법원이 하급심의 집행 정지 결정을 뒤집자 하산 측은 연방대법원에 긴급 집행 정지를 신청했다._\n• If carried out, it would be the U.S. military's first execution since 1961.\n  _집행되면 1961년 이후 미군의 첫 사형 집행이 된다._\n📝 `firing squad` 총살형 집행대 · `emergency stay` 긴급 집행 정지 · `carried out` (carry out) 집행하다\n🔗 [NPR](https://www.npr.org/2026/12/03/nx-s1-6062533/execution-of-fort-hood-shooter-set-to-take-place-saturday-authorities-say)",
+     "length": 917,
+     "verified": true,
+     "status": "posted",
+     "ts": "1796418744.983959"
+    },
+    {
+     "id": "english+US+realestate+1/1",
+     "country": "US",
+     "category": "realestate",
+     "part": "1/1",
+     "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n**1. US 30-year mortgage rate holds at 7.21%, above 7% for 11th straight week**\n_미 30년 모기지 금리 7.21%로 보합…11주 연속 7% 웃돌아_\n• According to Freddie Mac, the average 30-year fixed mortgage rate held at 7.21% for a second straight week.\n  _프레디맥에 따르면 30년 고정 모기지 평균 금리는 7.21%로 2주 연속 같았다._\n• It has stayed above 7% for 11 consecutive weeks, compared with 6.19% a year earlier.\n  _11주 연속 7%를 넘었으며, 1년 전에는 6.19%였다._\n📝 `fixed mortgage rate` 고정 모기지 금리 · `held at` (hold at) ~에 머무르다 · `consecutive weeks` 연속 주\n🔗 [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-03/us-mortgage-rates-unchanged-staying-above-7-for-11th-week)\n\n**2. Zillow sees 2027 existing-home sales at lowest since 2011**\n_질로우 \"내년 기존 주택 판매 2011년 이후 최저\"_\n• Zillow forecast that existing-home sales will fall 5.4% in 2027 to about 3.5 million, the fewest since 2011.\n  _질로우는 2027년 기존 주택 판매가 5.4% 줄어든 약 350만 건으로 2011년 이후 가장 적을 것으로 전망했다._\n• It expects mortgage rates to stay above 7% until at least September and national home values to rise about 1.3%.\n  _모기지 금리는 적어도 9월까지 7%를 웃돌고, 전국 집값은 약 1.3% 오를 것으로 내다봤다._\n📝 `existing-home sales` 기존 주택 판매 · `until at least` 적어도 ~까지 · `home values` 주택 가치(집값)\n🔗 [Inman](https://inman.com/2026/12/03/zillow-2027-forecast-slowest-year-for-home-sales-since-2011)",
+     "length": 1291,
+     "verified": true,
+     "status": "posted",
+     "ts": "1796418750.613979"
+    },
+    {
+     "id": "english+US+mobility+1/1",
+     "country": "US",
+     "category": "mobility",
+     "part": "1/1",
+     "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n**1. Tesla chair: no SpaceX merger agreement yet, 'cannot guarantee that we will'**\n_테슬라 이사회 의장 \"스페이스X와 합병 합의 아직…성사 보장 못 해\"_\n• Tesla Chair Robyn Denholm said at the annual shareholder meeting on the 3rd that merger talks with SpaceX are making progress but no agreement has been reached, and a deal cannot be guaranteed.\n  _로빈 덴홈 테슬라 이사회 의장은 3일 연례 주주총회에서 스페이스X와의 합병 논의에 진전이 있지만 아직 합의하지 못했고 성사를 보장할 수 없다고 말했다._\n• CNBC reported, citing sources, that the two companies are aiming to announce a merger before Christmas.\n  _CNBC는 소식통을 인용해 두 회사가 크리스마스 전 합병 발표를 목표로 하고 있다고 보도했다._\n📝 `shareholder meeting` 주주총회 · `making progress` (make progress) 진전을 보이다 · `citing sources` (cite sources) 소식통을 인용하다\n🔗 [TechCrunch](https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/)\n\n**2. Musk: first Cybercabs to be sold this month, partly to win MKBHD bet**\n_머스크 \"첫 사이버캡 이달 판매\"…MKBHD와의 내기 때문이기도_\n• Tesla CEO Elon Musk told the shareholder meeting that the first Cybercabs will be sold this month.\n  _일론 머스크 테슬라 CEO는 주주총회에서 첫 사이버캡을 이달 판매한다고 밝혔다._\n• He admitted the timing was partly due to his bet with YouTuber Marques Brownlee (MKBHD).\n  _그는 이 시점이 유튜버 마르케스 브라운리(MKBHD)와의 내기 때문이기도 하다고 인정했다._\n• He did not give a clear answer to a question about insurance.\n  _보험 관련 질문에는 명확히 답하지 않았다._\n📝 `admitted` (admit) 인정하다 · `partly due to` 부분적으로 ~때문에 · `clear answer` 명확한 답변\n🔗 [Electrek](https://electrek.co/2026/12/03/musk-tesla-cybercab-sales-mkbhd-bet-shareholder-meeting/)",
+     "length": 1527,
+     "verified": true,
+     "status": "posted",
+     "ts": "1796418757.004029"
+    }
+   ]
+  }
+ }
+}
