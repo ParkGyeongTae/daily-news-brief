@@ -1,0 +1,602 @@
+{
+ "date": "2026-12-06",
+ "period": "12/03 06:00 ~ 12/06 06:00 KST",
+ "articles": [
+  {
+   "c": "KR",
+   "k": "경제",
+   "t": "OECD, 내년 韓 성장률 전망 2.6%→3.1% 상향…올해는 3.8%",
+   "et": "OECD lifts Korea's growth forecast for next year to 3.1% from 2.6%, sees 3.8% this year",
+   "s": [
+    [
+     "OECD는 경제전망에서 한국의 내년 성장률 전망치를 2.6%에서 3.1%로 올렸다.",
+     "In its Economic Outlook, the OECD raised its forecast for Korea's growth next year to 3.1% from 2.6%."
+    ],
+    [
+     "올해 한국 성장률은 3.8%로 제시했다.",
+     "It projected Korea's economy would grow 3.8% this year."
+    ]
+   ],
+   "x": [
+    [
+     "raised its forecast (raise a forecast)",
+     "전망치를 올리다"
+    ],
+    [
+     "projected (project)",
+     "전망하다"
+    ]
+   ],
+   "m": "뉴시스",
+   "u": "https://www.newsis.com/view/NISX20261204_0003896031",
+   "ev": "URL 날짜 20261204, 검색 결과 12/4 보도"
+  },
+  {
+   "c": "KR",
+   "k": "경제",
+   "t": "11월 외환보유액 4492억6000만달러…4년 7개월 만에 최대",
+   "et": "Foreign exchange reserves hit $449.26 billion in November, the highest in 4 years and 7 months",
+   "s": [
+    [
+     "한국은행에 따르면 11월 말 외환보유액은 4492억6000만달러로 전월보다 61억달러 늘었다.",
+     "Korea's foreign exchange reserves stood at $449.26 billion at the end of November, up $6.1 billion from a month earlier, according to the Bank of Korea."
+    ],
+    [
+     "2022년 4월 이후 가장 많은 규모로, 금융기관 외화예수금과 외화자산 운용수익 증가가 영향을 미쳤다.",
+     "It was the largest since April 2022, driven by higher foreign currency deposits at financial institutions and investment returns."
+    ]
+   ],
+   "x": [
+    [
+     "foreign exchange reserves",
+     "외환보유액"
+    ],
+    [
+     "foreign currency deposits",
+     "외화예수금"
+    ],
+    [
+     "investment returns",
+     "운용수익"
+    ]
+   ],
+   "m": "아주경제",
+   "u": "https://www.ajunews.com/view/20261203080252096",
+   "ev": "URL 시각 2026-12-03 08:02 KST"
+  },
+  {
+   "c": "KR",
+   "k": "정치",
+   "t": "전국 법원장들 \"부당한 탄핵 등 정치적 시도 단호히 반대\"",
+   "et": "Chief judges nationwide \"firmly oppose political attempts such as unjust impeachment\"",
+   "s": [
+    [
+     "전국법원장회의는 4일 부당한 탄핵 등 정치적 시도에 단호히 반대한다는 입장을 밝혔다.",
+     "The National Conference of Chief Judges said on the 4th that it firmly opposes political attempts such as unjust impeachment."
+    ],
+    [
+     "회의에는 참석 대상 최고위 법관 46명이 모두 참석했고, 민주당은 조희대 대법원장 탄핵을 추진하고 있다.",
+     "All 46 senior judges eligible to attend took part, as the Democratic Party pushes to impeach Chief Justice Jo Hee-de."
+    ]
+   ],
+   "x": [
+    [
+     "firmly opposes (firmly oppose)",
+     "단호히 반대하다"
+    ],
+    [
+     "took part (take part)",
+     "참석하다"
+    ],
+    [
+     "pushes to (push to)",
+     "~하려고 추진하다"
+    ]
+   ],
+   "m": "경향신문",
+   "u": "https://www.khan.co.kr/article/202612041839001/",
+   "ev": "URL 시각 2026-12-04 18:39 KST"
+  },
+  {
+   "c": "KR",
+   "k": "사회",
+   "t": "SNS 필로폰 유통 200명 입건·53명 구속…중고생까지 운반책 동원",
+   "et": "200 booked, 53 arrested over social media meth trade; even middle and high schoolers used as couriers",
+   "s": [
+    [
+     "서울경찰청은 SNS로 필로폰을 밀수입·유통·투약한 피의자 200명을 입건하고 53명을 구속했다.",
+     "The Seoul Metropolitan Police Agency booked 200 suspects for smuggling, distributing and using meth via social media and arrested 53."
+    ],
+    [
+     "176억원어치 필로폰 5.3㎏을 압수했고, 중고생 등 청소년도 운반책으로 동원된 것으로 드러났다.",
+     "Police seized 5.3 kg of meth worth 17.6 billion won and found teens, including middle and high schoolers, were used as couriers."
+    ]
+   ],
+   "x": [
+    [
+     "booked (book)",
+     "입건하다"
+    ],
+    [
+     "seized (seize)",
+     "압수하다"
+    ],
+    [
+     "couriers",
+     "운반책"
+    ]
+   ],
+   "m": "파이낸셜뉴스",
+   "u": "https://www.fnnews.com/news/202612031117488466",
+   "ev": "URL 시각 2026-12-03 11:17 KST"
+  },
+  {
+   "c": "KR",
+   "k": "사회",
+   "t": "KDI, 남성 환경미화원에게만 수당 더 줘…노동위 \"성차별\" 인정",
+   "et": "KDI paid extra allowances only to male janitors; labor commission rules it gender discrimination",
+   "s": [
+    [
+     "충남지방노동위원회는 3일 KDI 환경관리 공무직 노조가 낸 고용상 성차별 시정 신청 초심에서 노조 손을 들어줬다.",
+     "The South Chungcheong Regional Labor Relations Commission sided with KDI's cleaning staff union on the 3rd in its initial ruling on an employment gender discrimination complaint."
+    ],
+    [
+     "KDI는 수당 차이가 직무 차이를 반영한 것이라고 주장했다.",
+     "KDI argued the gap in allowances reflected differences in duties."
+    ]
+   ],
+   "x": [
+    [
+     "sided with (side with)",
+     "~의 편을 들다"
+    ],
+    [
+     "initial ruling",
+     "초심 판정"
+    ],
+    [
+     "reflected (reflect)",
+     "반영하다"
+    ]
+   ],
+   "m": "경향신문",
+   "u": "https://www.khan.co.kr/article/202612041643001/",
+   "ev": "URL 시각 2026-12-04 16:43 KST"
+  },
+  {
+   "c": "KR",
+   "k": "부동산",
+   "t": "월소득 274만원 이하 청년도 '월세 20만원' 지원받는다",
+   "et": "Young people earning up to 2.74 million won a month to get 200,000 won in rent support",
+   "s": [
+    [
+     "내년부터 청년 월세 지원 대상의 월소득 기준이 274만원 이하로 완화된다.",
+     "Starting next year, the monthly income cap for youth rent support will be eased to 2.74 million won or less."
+    ],
+    [
+     "대상 청년은 월 최대 20만원의 월세를 지원받는다.",
+     "Eligible young people will receive up to 200,000 won a month toward rent."
+    ]
+   ],
+   "x": [
+    [
+     "income cap",
+     "소득 상한"
+    ],
+    [
+     "be eased (ease)",
+     "완화되다"
+    ],
+    [
+     "Eligible",
+     "자격을 갖춘"
+    ]
+   ],
+   "m": "파이낸셜뉴스",
+   "u": "https://www.fnnews.com/news/202612040749424705",
+   "ev": "URL 시각 2026-12-04 07:49 KST"
+  },
+  {
+   "c": "KR",
+   "k": "모빌리티",
+   "t": "국토부 내년 예산 69조4000억 확정…자율주행 예산 13배 이상 증액",
+   "et": "Land ministry's budget for next year finalized at 69.4 trillion won; autonomous driving funding up more than 13-fold",
+   "s": [
+    [
+     "국토교통부의 내년 예산·기금이 국회 의결을 거쳐 역대 최대인 69조4000억원으로 확정됐다.",
+     "The Ministry of Land, Infrastructure and Transport's budget and funds for next year were finalized at a record 69.4 trillion won after National Assembly approval."
+    ],
+    [
+     "자율주행 예산은 올해 618억원에서 내년 8325억원으로 13배 이상 늘어난다.",
+     "Autonomous driving funding will jump more than 13-fold, from 61.8 billion won this year to 832.5 billion won next year."
+    ],
+    [
+     "내년 레벨4 무인 자율주행 기술 개발을 추진하고 실증도시에 차량을 추가 투입해 AI 학습 데이터를 확보한다.",
+     "The ministry will pursue Level 4 driverless technology next year and deploy more vehicles in pilot cities to gather AI training data."
+    ]
+   ],
+   "x": [
+    [
+     "finalized (finalize)",
+     "확정하다"
+    ],
+    [
+     "pilot cities",
+     "실증도시"
+    ],
+    [
+     "AI training data",
+     "AI 학습 데이터"
+    ]
+   ],
+   "m": "ZDNet Korea",
+   "u": "https://zdnet.co.kr/view/?no=20261203100707",
+   "ev": "URL 시각 2026-12-03 10:07 KST"
+  },
+  {
+   "c": "US",
+   "k": "경제",
+   "t": "미시간대 12월 소비자심리지수 예비치 55.7…10개월 만에 최고",
+   "et": "University of Michigan consumer sentiment rises to 55.7 in preliminary December reading, a 10-month high",
+   "s": [
+    [
+     "미시간대 12월 소비자심리지수 예비치는 55.7로 11월 51.5에서 올라 시장 예상치를 웃돌았다.",
+     "The University of Michigan's preliminary December consumer sentiment index rose to 55.7 from 51.5 in November, beating forecasts."
+    ],
+    [
+     "1년 기대 인플레이션은 3.7%에서 3.5%로, 5년 기대 인플레이션은 3.3%에서 3.2%로 낮아졌다.",
+     "Year-ahead inflation expectations fell to 3.5% from 3.7%, while five-year expectations slipped to 3.2% from 3.3%."
+    ]
+   ],
+   "x": [
+    [
+     "consumer sentiment",
+     "소비자심리"
+    ],
+    [
+     "beating forecasts (beat forecasts)",
+     "예상치를 웃돌다"
+    ],
+    [
+     "inflation expectations",
+     "기대 인플레이션"
+    ]
+   ],
+   "m": "Advisor Perspectives",
+   "u": "https://www.advisorperspectives.com/dshort/updates/2026/12/04/consumer-sentiment-university-michigan-december-2026-preliminary-report",
+   "ev": "URL 날짜 2026/12/04(미 동부), 발표 12/4 10:00 ET = 12/5 00:00 KST"
+  },
+  {
+   "c": "US",
+   "k": "정치",
+   "t": "볼턴 전 국가안보보좌관, 기밀 부당 취급으로 징역 6개월",
+   "et": "Former national security adviser John Bolton sentenced to 6 months for mishandling classified information",
+   "s": [
+    [
+     "존 볼턴 전 백악관 국가안보보좌관이 4일 기밀 정보 부당 취급 혐의로 징역 6개월을 선고받았다.",
+     "John Bolton, the former White House national security adviser, was sentenced on the 4th to 6 months in prison for mishandling classified information."
+    ],
+    [
+     "검찰은 징역 5년을 구형했으며, 볼턴은 법정에서 판사에게 \"죄송하다\"고 말했다.",
+     "Prosecutors had sought 5 years, and Bolton told the judge in court, \"I am sorry.\""
+    ]
+   ],
+   "x": [
+    [
+     "mishandling (mishandle)",
+     "부당하게 취급하다"
+    ],
+    [
+     "classified information",
+     "기밀 정보"
+    ],
+    [
+     "had sought (seek)",
+     "구형하다"
+    ]
+   ],
+   "m": "ABC News",
+   "u": "https://abcnews.com/US/former-trump-adviser-john-bolton-sentenced-handling-classified/story?id=138644253",
+   "ev": "검색 결과: 12/4(금, 미 현지) 선고 보도 = 12/5 KST"
+  },
+  {
+   "c": "US",
+   "k": "사회",
+   "t": "포트후드 총격범 하산 총살형 집행…미군 65년 만의 사형",
+   "et": "Fort Hood gunman Hasan executed by firing squad, the U.S. military's first execution in 65 years",
+   "s": [
+    [
+     "연방대법원이 4일 니달 하산의 집행 정지 신청을 기각한 뒤 5일 포트후드에서 총살형이 집행됐다.",
+     "After the Supreme Court denied Nidal Hasan's request for a stay on the 4th, he was executed by firing squad at Fort Hood on the 5th."
+    ],
+    [
+     "하산은 2009년 포트후드 총격으로 13명을 숨지게 해 2013년 군사법원에서 사형을 선고받았다.",
+     "Hasan was sentenced to death by court-martial in 2013 for the 2009 Fort Hood shooting that killed 13 people."
+    ]
+   ],
+   "x": [
+    [
+     "firing squad",
+     "총살형 집행대"
+    ],
+    [
+     "request for a stay",
+     "집행 정지 신청"
+    ],
+    [
+     "court-martial",
+     "군사법원"
+    ]
+   ],
+   "m": "CBS News",
+   "u": "https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/",
+   "ev": "검색 결과: 12/5(토) 오후 1시 17분 CT 집행 = 12/6 04:17 KST, 수집 종료 전"
+  },
+  {
+   "c": "US",
+   "k": "부동산",
+   "t": "레드핀 \"미국 주택 매매가 4주 연속 하락\"…호가도 4월 이후 첫 하락",
+   "et": "Redfin: U.S. home-sale prices fall for a 4th straight week; asking prices dip for the first time since April",
+   "s": [
+    [
+     "11월 29일까지 4주간 미국 주택 매매 중위가격은 38만4613달러로 1년 전보다 0.7% 내렸다.",
+     "The median U.S. home-sale price was $384,613 in the 4 weeks ending Nov. 29, down 0.7% from a year earlier."
+    ],
+    [
+     "호가도 1년 전보다 0.3% 낮아져 4월 이후 처음 전년 대비 하락했다.",
+     "Asking prices were 0.3% below year-ago levels, the first annual decline since April."
+    ]
+   ],
+   "x": [
+    [
+     "straight week",
+     "연속된 주"
+    ],
+    [
+     "asking prices",
+     "호가"
+    ],
+    [
+     "year-ago levels",
+     "1년 전 수준"
+    ]
+   ],
+   "m": "Redfin",
+   "u": "https://www.redfin.com/news/home-sale-prices-tick-down/",
+   "ev": "검색 결과: Redfin 12/3(미 현지) 주간 보고서 = 12/3 14:00 KST 이후"
+  },
+  {
+   "c": "US",
+   "k": "모빌리티",
+   "t": "캘리포니아, 공항 로보택시 승하차 허용…웨이모·죽스·테슬라에 길 열려",
+   "et": "California allows robotaxi pickups at airports, clearing a path for Waymo, Zoox and Tesla",
+   "s": [
+    [
+     "캘리포니아 공공유틸리티위원회(CPUC)는 3일 5대 0으로 공항 내 로보택시 승하차를 허용했다.",
+     "The California Public Utilities Commission (CPUC) voted 5-0 on the 3rd to allow robotaxi pickups and drop-offs at airports."
+    ],
+    [
+     "공항 당국의 동의가 각각 필요하며, 자율주행 허가가 없는 테슬라는 당장 새 규정의 적용을 받지 못한다.",
+     "Each airport authority must give consent, and Tesla, which lacks autonomous vehicle permits, remains outside the new rules for now."
+    ]
+   ],
+   "x": [
+    [
+     "pickups and drop-offs",
+     "승하차"
+    ],
+    [
+     "clearing a path (clear a path)",
+     "길을 열다"
+    ],
+    [
+     "give consent",
+     "동의하다"
+    ]
+   ],
+   "m": "Teslarati",
+   "u": "https://www.teslarati.com/tesla-zoox-waymo-get-clear-path-for-robotaxi-airport-pickups-in-california-after-cpuc-vote/",
+   "ev": "검색 결과: 12/3(미 현지) CPUC 표결 후 보도 = 12/4 KST 이후"
+  }
+ ],
+ "headlines": [
+  [
+   "OECD가 한국의 내년 성장률 전망을 2.6%에서 3.1%로 올렸다",
+   "The OECD raised its forecast for Korea's growth next year to 3.1% from 2.6%"
+  ],
+  [
+   "국토부 내년 자율주행 예산이 618억원에서 8325억원으로 13배 넘게 늘었다",
+   "The land ministry's autonomous driving budget for next year jumped more than 13-fold from 61.8 billion won to 832.5 billion won"
+  ],
+  [
+   "포트후드 총격범 하산이 총살형으로 처형돼 미군 65년 만의 사형이 집행됐다",
+   "Fort Hood gunman Hasan was executed by firing squad, the U.S. military's first execution in 65 years"
+  ]
+ ],
+ "channels": {
+  "news": {
+   "id": "C0C6NRNGE81",
+   "parent": {
+    "text": "📰 **Daily News Brief** | 2026-12-06 (일)\n_수집 기간: 12/03 06:00 ~ 12/06 06:00 KST_\n\n**오늘의 핵심**\n• OECD가 한국의 내년 성장률 전망을 2.6%에서 3.1%로 올렸다\n• 국토부 내년 자율주행 예산이 618억원에서 8325억원으로 13배 넘게 늘었다\n• 포트후드 총격범 하산이 총살형으로 처형돼 미군 65년 만의 사형이 집행됐다\n\n🧵 상세 뉴스는 스레드에서 분야별로 확인: 🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+    "verified": true,
+    "ts": "1796504951.737019"
+   },
+   "replies": [
+    {
+     "id": "news+KR+경제+1/1",
+     "country": "KR",
+     "cat": "경제",
+     "text": "🇰🇷 **한국 · 💰 경제**\n**1. OECD, 내년 韓 성장률 전망 2.6%→3.1% 상향…올해는 3.8%**\n• OECD는 경제전망에서 한국의 내년 성장률 전망치를 2.6%에서 3.1%로 올렸다.\n• 올해 한국 성장률은 3.8%로 제시했다.\n🔗 [뉴시스](https://www.newsis.com/view/NISX20261204_0003896031)\n\n**2. 11월 외환보유액 4492억6000만달러…4년 7개월 만에 최대**\n• 한국은행에 따르면 11월 말 외환보유액은 4492억6000만달러로 전월보다 61억달러 늘었다.\n• 2022년 4월 이후 가장 많은 규모로, 금융기관 외화예수금과 외화자산 운용수익 증가가 영향을 미쳤다.\n🔗 [아주경제](https://www.ajunews.com/view/20261203080252096)",
+     "verified": true,
+     "ts": "1796504960.753129"
+    },
+    {
+     "id": "news+KR+정치+1/1",
+     "country": "KR",
+     "cat": "정치",
+     "text": "🇰🇷 **한국 · 🏛️ 정치**\n**1. 전국 법원장들 \"부당한 탄핵 등 정치적 시도 단호히 반대\"**\n• 전국법원장회의는 4일 부당한 탄핵 등 정치적 시도에 단호히 반대한다는 입장을 밝혔다.\n• 회의에는 참석 대상 최고위 법관 46명이 모두 참석했고, 민주당은 조희대 대법원장 탄핵을 추진하고 있다.\n🔗 [경향신문](https://www.khan.co.kr/article/202612041839001/)",
+     "verified": true,
+     "ts": "1796504962.877509"
+    },
+    {
+     "id": "news+KR+사회+1/1",
+     "country": "KR",
+     "cat": "사회",
+     "text": "🇰🇷 **한국 · 👥 사회**\n**1. SNS 필로폰 유통 200명 입건·53명 구속…중고생까지 운반책 동원**\n• 서울경찰청은 SNS로 필로폰을 밀수입·유통·투약한 피의자 200명을 입건하고 53명을 구속했다.\n• 176억원어치 필로폰 5.3㎏을 압수했고, 중고생 등 청소년도 운반책으로 동원된 것으로 드러났다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612031117488466)\n\n**2. KDI, 남성 환경미화원에게만 수당 더 줘…노동위 \"성차별\" 인정**\n• 충남지방노동위원회는 3일 KDI 환경관리 공무직 노조가 낸 고용상 성차별 시정 신청 초심에서 노조 손을 들어줬다.\n• KDI는 수당 차이가 직무 차이를 반영한 것이라고 주장했다.\n🔗 [경향신문](https://www.khan.co.kr/article/202612041643001/)",
+     "verified": true,
+     "ts": "1796504966.050889"
+    },
+    {
+     "id": "news+KR+부동산+1/1",
+     "country": "KR",
+     "cat": "부동산",
+     "text": "🇰🇷 **한국 · 🏠 부동산**\n**1. 월소득 274만원 이하 청년도 '월세 20만원' 지원받는다**\n• 내년부터 청년 월세 지원 대상의 월소득 기준이 274만원 이하로 완화된다.\n• 대상 청년은 월 최대 20만원의 월세를 지원받는다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612040749424705)",
+     "verified": true,
+     "ts": "1796504967.909679"
+    },
+    {
+     "id": "news+KR+모빌리티+1/1",
+     "country": "KR",
+     "cat": "모빌리티",
+     "text": "🇰🇷 **한국 · 🚗 모빌리티**\n**1. 국토부 내년 예산 69조4000억 확정…자율주행 예산 13배 이상 증액**\n• 국토교통부의 내년 예산·기금이 국회 의결을 거쳐 역대 최대인 69조4000억원으로 확정됐다.\n• 자율주행 예산은 올해 618억원에서 내년 8325억원으로 13배 이상 늘어난다.\n• 내년 레벨4 무인 자율주행 기술 개발을 추진하고 실증도시에 차량을 추가 투입해 AI 학습 데이터를 확보한다.\n🔗 [ZDNet Korea](https://zdnet.co.kr/view/?no=20261203100707)",
+     "verified": true,
+     "ts": "1796504970.191019"
+    },
+    {
+     "id": "news+US+경제+1/1",
+     "country": "US",
+     "cat": "경제",
+     "text": "🇺🇸 **미국 · 💰 경제**\n**1. 미시간대 12월 소비자심리지수 예비치 55.7…10개월 만에 최고**\n• 미시간대 12월 소비자심리지수 예비치는 55.7로 11월 51.5에서 올라 시장 예상치를 웃돌았다.\n• 1년 기대 인플레이션은 3.7%에서 3.5%로, 5년 기대 인플레이션은 3.3%에서 3.2%로 낮아졌다.\n🔗 [Advisor Perspectives](https://www.advisorperspectives.com/dshort/updates/2026/12/04/consumer-sentiment-university-michigan-december-2026-preliminary-report)",
+     "verified": true,
+     "ts": "1796504976.056909"
+    },
+    {
+     "id": "news+US+정치+1/1",
+     "country": "US",
+     "cat": "정치",
+     "text": "🇺🇸 **미국 · 🏛️ 정치**\n**1. 볼턴 전 국가안보보좌관, 기밀 부당 취급으로 징역 6개월**\n• 존 볼턴 전 백악관 국가안보보좌관이 4일 기밀 정보 부당 취급 혐의로 징역 6개월을 선고받았다.\n• 검찰은 징역 5년을 구형했으며, 볼턴은 법정에서 판사에게 \"죄송하다\"고 말했다.\n🔗 [ABC News](https://abcnews.com/US/former-trump-adviser-john-bolton-sentenced-handling-classified/story?id=138644253)",
+     "verified": true,
+     "ts": "1796504978.267669"
+    },
+    {
+     "id": "news+US+사회+1/1",
+     "country": "US",
+     "cat": "사회",
+     "text": "🇺🇸 **미국 · 👥 사회**\n**1. 포트후드 총격범 하산 총살형 집행…미군 65년 만의 사형**\n• 연방대법원이 4일 니달 하산의 집행 정지 신청을 기각한 뒤 5일 포트후드에서 총살형이 집행됐다.\n• 하산은 2009년 포트후드 총격으로 13명을 숨지게 해 2013년 군사법원에서 사형을 선고받았다.\n🔗 [CBS News](https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/)",
+     "verified": true,
+     "ts": "1796504980.397999"
+    },
+    {
+     "id": "news+US+부동산+1/1",
+     "country": "US",
+     "cat": "부동산",
+     "text": "🇺🇸 **미국 · 🏠 부동산**\n**1. 레드핀 \"미국 주택 매매가 4주 연속 하락\"…호가도 4월 이후 첫 하락**\n• 11월 29일까지 4주간 미국 주택 매매 중위가격은 38만4613달러로 1년 전보다 0.7% 내렸다.\n• 호가도 1년 전보다 0.3% 낮아져 4월 이후 처음 전년 대비 하락했다.\n🔗 [Redfin](https://www.redfin.com/news/home-sale-prices-tick-down/)",
+     "verified": true,
+     "ts": "1796504982.508119"
+    },
+    {
+     "id": "news+US+모빌리티+1/1",
+     "country": "US",
+     "cat": "모빌리티",
+     "text": "🇺🇸 **미국 · 🚗 모빌리티**\n**1. 캘리포니아, 공항 로보택시 승하차 허용…웨이모·죽스·테슬라에 길 열려**\n• 캘리포니아 공공유틸리티위원회(CPUC)는 3일 5대 0으로 공항 내 로보택시 승하차를 허용했다.\n• 공항 당국의 동의가 각각 필요하며, 자율주행 허가가 없는 테슬라는 당장 새 규정의 적용을 받지 못한다.\n🔗 [Teslarati](https://www.teslarati.com/tesla-zoox-waymo-get-clear-path-for-robotaxi-airport-pickups-in-california-after-cpuc-vote/)",
+     "verified": true,
+     "ts": "1796504984.853089"
+    }
+   ]
+  },
+  "english": {
+   "id": "C0C6KR1MEEP",
+   "parent": {
+    "text": "📚 **Daily News English Brief** | 2026-12-06 (일)\n_수집 기간: 12/03 06:00 ~ 12/06 06:00 KST_\n\n**Today's Headlines / 오늘의 핵심**\n• The OECD raised its forecast for Korea's growth next year to 3.1% from 2.6%\n  _OECD가 한국의 내년 성장률 전망을 2.6%에서 3.1%로 올렸다_\n• The land ministry's autonomous driving budget for next year jumped more than 13-fold from 61.8 billion won to 832.5 billion won\n  _국토부 내년 자율주행 예산이 618억원에서 8325억원으로 13배 넘게 늘었다_\n• Fort Hood gunman Hasan was executed by firing squad, the U.S. military's first execution in 65 years\n  _포트후드 총격범 하산이 총살형으로 처형돼 미군 65년 만의 사형이 집행됐다_\n\n🧵 Category threads / 스레드에서 분야별 확인: 🇰🇷 Korea·🇺🇸 US (Economy · Politics · Society · Real Estate · Mobility)",
+    "verified": true,
+    "ts": "1796505005.779899"
+   },
+   "replies": [
+    {
+     "id": "english+KR+경제+1/1",
+     "country": "KR",
+     "cat": "경제",
+     "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n**1. OECD lifts Korea's growth forecast for next year to 3.1% from 2.6%, sees 3.8% this year**\n_OECD, 내년 韓 성장률 전망 2.6%→3.1% 상향…올해는 3.8%_\n• In its Economic Outlook, the OECD raised its forecast for Korea's growth next year to 3.1% from 2.6%.\n  _OECD는 경제전망에서 한국의 내년 성장률 전망치를 2.6%에서 3.1%로 올렸다._\n• It projected Korea's economy would grow 3.8% this year.\n  _올해 한국 성장률은 3.8%로 제시했다._\n📝 `raised its forecast` (raise a forecast) 전망치를 올리다 · `projected` (project) 전망하다\n🔗 [뉴시스](https://www.newsis.com/view/NISX20261204_0003896031)\n\n**2. Foreign exchange reserves hit $449.26 billion in November, the highest in 4 years and 7 months**\n_11월 외환보유액 4492억6000만달러…4년 7개월 만에 최대_\n• Korea's foreign exchange reserves stood at $449.26 billion at the end of November, up $6.1 billion from a month earlier, according to the Bank of Korea.\n  _한국은행에 따르면 11월 말 외환보유액은 4492억6000만달러로 전월보다 61억달러 늘었다._\n• It was the largest since April 2022, driven by higher foreign currency deposits at financial institutions and investment returns.\n  _2022년 4월 이후 가장 많은 규모로, 금융기관 외화예수금과 외화자산 운용수익 증가가 영향을 미쳤다._\n📝 `foreign exchange reserves` 외환보유액 · `foreign currency deposits` 외화예수금 · `investment returns` 운용수익\n🔗 [아주경제](https://www.ajunews.com/view/20261203080252096)",
+     "verified": true,
+     "ts": "1796505013.578349"
+    },
+    {
+     "id": "english+KR+정치+1/1",
+     "country": "KR",
+     "cat": "정치",
+     "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n**1. Chief judges nationwide \"firmly oppose political attempts such as unjust impeachment\"**\n_전국 법원장들 \"부당한 탄핵 등 정치적 시도 단호히 반대\"_\n• The National Conference of Chief Judges said on the 4th that it firmly opposes political attempts such as unjust impeachment.\n  _전국법원장회의는 4일 부당한 탄핵 등 정치적 시도에 단호히 반대한다는 입장을 밝혔다._\n• All 46 senior judges eligible to attend took part, as the Democratic Party pushes to impeach Chief Justice Jo Hee-de.\n  _회의에는 참석 대상 최고위 법관 46명이 모두 참석했고, 민주당은 조희대 대법원장 탄핵을 추진하고 있다._\n📝 `firmly opposes` (firmly oppose) 단호히 반대하다 · `took part` (take part) 참석하다 · `pushes to` (push to) ~하려고 추진하다\n🔗 [경향신문](https://www.khan.co.kr/article/202612041839001/)",
+     "verified": true,
+     "ts": "1796505016.910119"
+    },
+    {
+     "id": "english+KR+사회+1/1",
+     "country": "KR",
+     "cat": "사회",
+     "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n**1. 200 booked, 53 arrested over social media meth trade; even middle and high schoolers used as couriers**\n_SNS 필로폰 유통 200명 입건·53명 구속…중고생까지 운반책 동원_\n• The Seoul Metropolitan Police Agency booked 200 suspects for smuggling, distributing and using meth via social media and arrested 53.\n  _서울경찰청은 SNS로 필로폰을 밀수입·유통·투약한 피의자 200명을 입건하고 53명을 구속했다._\n• Police seized 5.3 kg of meth worth 17.6 billion won and found teens, including middle and high schoolers, were used as couriers.\n  _176억원어치 필로폰 5.3㎏을 압수했고, 중고생 등 청소년도 운반책으로 동원된 것으로 드러났다._\n📝 `booked` (book) 입건하다 · `seized` (seize) 압수하다 · `couriers` 운반책\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612031117488466)\n\n**2. KDI paid extra allowances only to male janitors; labor commission rules it gender discrimination**\n_KDI, 남성 환경미화원에게만 수당 더 줘…노동위 \"성차별\" 인정_\n• The South Chungcheong Regional Labor Relations Commission sided with KDI's cleaning staff union on the 3rd in its initial ruling on an employment gender discrimination complaint.\n  _충남지방노동위원회는 3일 KDI 환경관리 공무직 노조가 낸 고용상 성차별 시정 신청 초심에서 노조 손을 들어줬다._\n• KDI argued the gap in allowances reflected differences in duties.\n  _KDI는 수당 차이가 직무 차이를 반영한 것이라고 주장했다._\n📝 `sided with` (side with) ~의 편을 들다 · `initial ruling` 초심 판정 · `reflected` (reflect) 반영하다\n🔗 [경향신문](https://www.khan.co.kr/article/202612041643001/)",
+     "verified": true,
+     "ts": "1796505022.283699"
+    },
+    {
+     "id": "english+KR+부동산+1/1",
+     "country": "KR",
+     "cat": "부동산",
+     "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n**1. Young people earning up to 2.74 million won a month to get 200,000 won in rent support**\n_월소득 274만원 이하 청년도 '월세 20만원' 지원받는다_\n• Starting next year, the monthly income cap for youth rent support will be eased to 2.74 million won or less.\n  _내년부터 청년 월세 지원 대상의 월소득 기준이 274만원 이하로 완화된다._\n• Eligible young people will receive up to 200,000 won a month toward rent.\n  _대상 청년은 월 최대 20만원의 월세를 지원받는다._\n📝 `income cap` 소득 상한 · `be eased` (ease) 완화되다 · `Eligible` 자격을 갖춘\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612040749424705)",
+     "verified": true,
+     "ts": "1796505025.027229"
+    },
+    {
+     "id": "english+KR+모빌리티+1/1",
+     "country": "KR",
+     "cat": "모빌리티",
+     "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n**1. Land ministry's budget for next year finalized at 69.4 trillion won; autonomous driving funding up more than 13-fold**\n_국토부 내년 예산 69조4000억 확정…자율주행 예산 13배 이상 증액_\n• The Ministry of Land, Infrastructure and Transport's budget and funds for next year were finalized at a record 69.4 trillion won after National Assembly approval.\n  _국토교통부의 내년 예산·기금이 국회 의결을 거쳐 역대 최대인 69조4000억원으로 확정됐다._\n• Autonomous driving funding will jump more than 13-fold, from 61.8 billion won this year to 832.5 billion won next year.\n  _자율주행 예산은 올해 618억원에서 내년 8325억원으로 13배 이상 늘어난다._\n• The ministry will pursue Level 4 driverless technology next year and deploy more vehicles in pilot cities to gather AI training data.\n  _내년 레벨4 무인 자율주행 기술 개발을 추진하고 실증도시에 차량을 추가 투입해 AI 학습 데이터를 확보한다._\n📝 `finalized` (finalize) 확정하다 · `pilot cities` 실증도시 · `AI training data` AI 학습 데이터\n🔗 [ZDNet Korea](https://zdnet.co.kr/view/?no=20261203100707)",
+     "verified": true,
+     "ts": "1796505028.822489"
+    },
+    {
+     "id": "english+US+경제+1/1",
+     "country": "US",
+     "cat": "경제",
+     "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n**1. University of Michigan consumer sentiment rises to 55.7 in preliminary December reading, a 10-month high**\n_미시간대 12월 소비자심리지수 예비치 55.7…10개월 만에 최고_\n• The University of Michigan's preliminary December consumer sentiment index rose to 55.7 from 51.5 in November, beating forecasts.\n  _미시간대 12월 소비자심리지수 예비치는 55.7로 11월 51.5에서 올라 시장 예상치를 웃돌았다._\n• Year-ahead inflation expectations fell to 3.5% from 3.7%, while five-year expectations slipped to 3.2% from 3.3%.\n  _1년 기대 인플레이션은 3.7%에서 3.5%로, 5년 기대 인플레이션은 3.3%에서 3.2%로 낮아졌다._\n📝 `consumer sentiment` 소비자심리 · `beating forecasts` (beat forecasts) 예상치를 웃돌다 · `inflation expectations` 기대 인플레이션\n🔗 [Advisor Perspectives](https://www.advisorperspectives.com/dshort/updates/2026/12/04/consumer-sentiment-university-michigan-december-2026-preliminary-report)",
+     "verified": true,
+     "ts": "1796505034.604799"
+    },
+    {
+     "id": "english+US+정치+1/1",
+     "country": "US",
+     "cat": "정치",
+     "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n**1. Former national security adviser John Bolton sentenced to 6 months for mishandling classified information**\n_볼턴 전 국가안보보좌관, 기밀 부당 취급으로 징역 6개월_\n• John Bolton, the former White House national security adviser, was sentenced on the 4th to 6 months in prison for mishandling classified information.\n  _존 볼턴 전 백악관 국가안보보좌관이 4일 기밀 정보 부당 취급 혐의로 징역 6개월을 선고받았다._\n• Prosecutors had sought 5 years, and Bolton told the judge in court, \"I am sorry.\"\n  _검찰은 징역 5년을 구형했으며, 볼턴은 법정에서 판사에게 \"죄송하다\"고 말했다._\n📝 `mishandling` (mishandle) 부당하게 취급하다 · `classified information` 기밀 정보 · `had sought` (seek) 구형하다\n🔗 [ABC News](https://abcnews.com/US/former-trump-adviser-john-bolton-sentenced-handling-classified/story?id=138644253)",
+     "verified": true,
+     "ts": "1796505037.926039"
+    },
+    {
+     "id": "english+US+사회+1/1",
+     "country": "US",
+     "cat": "사회",
+     "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n**1. Fort Hood gunman Hasan executed by firing squad, the U.S. military's first execution in 65 years**\n_포트후드 총격범 하산 총살형 집행…미군 65년 만의 사형_\n• After the Supreme Court denied Nidal Hasan's request for a stay on the 4th, he was executed by firing squad at Fort Hood on the 5th.\n  _연방대법원이 4일 니달 하산의 집행 정지 신청을 기각한 뒤 5일 포트후드에서 총살형이 집행됐다._\n• Hasan was sentenced to death by court-martial in 2013 for the 2009 Fort Hood shooting that killed 13 people.\n  _하산은 2009년 포트후드 총격으로 13명을 숨지게 해 2013년 군사법원에서 사형을 선고받았다._\n📝 `firing squad` 총살형 집행대 · `request for a stay` 집행 정지 신청 · `court-martial` 군사법원\n🔗 [CBS News](https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/)",
+     "verified": true,
+     "ts": "1796505041.242789"
+    },
+    {
+     "id": "english+US+부동산+1/1",
+     "country": "US",
+     "cat": "부동산",
+     "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n**1. Redfin: U.S. home-sale prices fall for a 4th straight week; asking prices dip for the first time since April**\n_레드핀 \"미국 주택 매매가 4주 연속 하락\"…호가도 4월 이후 첫 하락_\n• The median U.S. home-sale price was $384,613 in the 4 weeks ending Nov. 29, down 0.7% from a year earlier.\n  _11월 29일까지 4주간 미국 주택 매매 중위가격은 38만4613달러로 1년 전보다 0.7% 내렸다._\n• Asking prices were 0.3% below year-ago levels, the first annual decline since April.\n  _호가도 1년 전보다 0.3% 낮아져 4월 이후 처음 전년 대비 하락했다._\n📝 `straight week` 연속된 주 · `asking prices` 호가 · `year-ago levels` 1년 전 수준\n🔗 [Redfin](https://www.redfin.com/news/home-sale-prices-tick-down/)",
+     "verified": true,
+     "ts": "1796505044.357039"
+    },
+    {
+     "id": "english+US+모빌리티+1/1",
+     "country": "US",
+     "cat": "모빌리티",
+     "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n**1. California allows robotaxi pickups at airports, clearing a path for Waymo, Zoox and Tesla**\n_캘리포니아, 공항 로보택시 승하차 허용…웨이모·죽스·테슬라에 길 열려_\n• The California Public Utilities Commission (CPUC) voted 5-0 on the 3rd to allow robotaxi pickups and drop-offs at airports.\n  _캘리포니아 공공유틸리티위원회(CPUC)는 3일 5대 0으로 공항 내 로보택시 승하차를 허용했다._\n• Each airport authority must give consent, and Tesla, which lacks autonomous vehicle permits, remains outside the new rules for now.\n  _공항 당국의 동의가 각각 필요하며, 자율주행 허가가 없는 테슬라는 당장 새 규정의 적용을 받지 못한다._\n📝 `pickups and drop-offs` 승하차 · `clearing a path` (clear a path) 길을 열다 · `give consent` 동의하다\n🔗 [Teslarati](https://www.teslarati.com/tesla-zoox-waymo-get-clear-path-for-robotaxi-airport-pickups-in-california-after-cpuc-vote/)",
+     "verified": true,
+     "ts": "1796505047.975609"
+    }
+   ]
+  }
+ },
+ "results": {
+  "news": "parent + 10 replies posted",
+  "english": "parent + 10 replies posted"
+ }
+}
