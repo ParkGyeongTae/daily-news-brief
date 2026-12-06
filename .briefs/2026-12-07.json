@@ -1,0 +1,871 @@
+{
+ "date": "2026-12-07",
+ "period": "12/04 06:00 ~ 12/07 06:00 KST",
+ "collected_window_utc": "2026-12-03T21:00Z~2026-12-06T21:00Z",
+ "articles": [
+  {
+   "country": "KR",
+   "category": "경제",
+   "title": "한은 4.1% vs 노무라 2.9%…내년 韓 성장률 전망 엇갈려",
+   "title_en": "BOK at 4.1% vs. Nomura at 2.9%: forecasts for Korea's growth next year diverge",
+   "summary": [
+    "한국은행은 내년 성장률 전망치를 2.9%에서 4.1%로 올렸지만, 노무라는 2.9%, 바클리는 3.4%를 유지했다.",
+    "모건스탠리는 3.0%에서 3.5%로 올렸고, JP모건과 모건스탠리는 내년 기준금리가 3.75%까지 오를 것으로 봤다."
+   ],
+   "summary_en": [
+    "The Bank of Korea raised its growth forecast for next year from 2.9% to 4.1%, but Nomura held at 2.9% and Barclays at 3.4%.",
+    "Morgan Stanley lifted its forecast from 3.0% to 3.5%, and JPMorgan and Morgan Stanley expect the base rate to climb to 3.75% next year."
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612060611491859",
+   "date_evidence": "URL 기사번호 2026-12-06 06:11 KST, 검색결과 '2026년 12월 6일자'",
+   "expressions": [
+    [
+     "growth forecast",
+     "성장률 전망치"
+    ],
+    [
+     "held at",
+     "~에서 유지했다 (hold at)"
+    ],
+    [
+     "base rate",
+     "기준금리"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "경제",
+   "title": "5대 은행 중 2곳 가계대출 연간 목표 초과…연말 대출 조이기 지속",
+   "title_en": "Two of Korea's five major banks exceed annual household lending targets, keeping year-end loan curbs in place",
+   "summary": [
+    "5대 은행 중 한 곳은 연간 가계대출 목표를 7000억원 넘게, 다른 한 곳은 약 2600억원 초과했다.",
+    "5대 은행 전체로는 약 1조4000억원의 여력이 남았지만, 목표 미달성 시 내년 한도 배정에서 불이익을 우려해 관리를 이어가고 있다."
+   ],
+   "summary_en": [
+    "One of the five major banks overshot its annual household loan target by more than 700 billion won, and another by about 260 billion won.",
+    "The five banks still have about 1.4 trillion won in combined headroom, but they keep tightening, fearing penalties in next year's quota allocation if they miss targets."
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612060550329734",
+   "date_evidence": "URL 기사번호 2026-12-06 05:50 KST, 검색결과 '2026년 12월 6일 보도'",
+   "expressions": [
+    [
+     "overshot",
+     "초과했다 (overshoot)"
+    ],
+    [
+     "headroom",
+     "여력, 여유분"
+    ],
+    [
+     "quota allocation",
+     "한도 배정"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "정치",
+   "title": "이 대통령 부부, 청와대 관저 입주…1672일 만에 복귀",
+   "title_en": "President Lee and the first lady move into the Cheong Wa Dae residence, returning after 1,672 days",
+   "summary": [
+    "이재명 대통령과 김혜경 여사가 6일 한남동 관저에서 청와대 관저로 입주했다.",
+    "문재인 전 대통령 퇴임 이후 1672일 만의 청와대 관저 복귀이며, 이 대통령은 7일부터 청와대로 출근할 예정이다."
+   ],
+   "summary_en": [
+    "President Lee Jae-myung and first lady Kim Hea-kyung moved from the Hannam-dong residence into the Cheong Wa Dae residence on the 6th.",
+    "It marks a return to the Cheong Wa Dae residence 1,672 days after former President Moon Jae-in left office, and Lee is set to start commuting to Cheong Wa Dae on the 7th."
+   ],
+   "source": "서울신문",
+   "url": "https://www.seoul.co.kr/news/politics/2026/12/06/20261206500114",
+   "date_evidence": "URL 날짜 2026-12-06(수집 기간 중간일), 검색결과 6일 입주 보도",
+   "expressions": [
+    [
+     "is set to",
+     "~할 예정이다 (be set to)"
+    ],
+    [
+     "left office",
+     "퇴임했다 (leave office)"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "정치",
+   "title": "예산 처리 마친 여야, 연말 '입법대전'…'조희대 탄핵'에 협상 난기류",
+   "title_en": "After passing the budget, rival parties head into a year-end legislative battle, with talks clouded by the Jo Hee-de impeachment push",
+   "summary": [
+    "여야가 2년 연속 법정시한 내 예산안을 처리한 뒤 연말 입법 정국에 들어섰다.",
+    "민주당은 임시국회에서 주택공급 3법 등 민생법안을 처리할 계획이지만, 조희대 대법원장 탄핵안 보고·표결 일정을 둘러싼 대치가 변수다."
+   ],
+   "summary_en": [
+    "Having passed the budget within the legal deadline for a second straight year, the rival parties have entered a year-end legislative phase.",
+    "The Democratic Party plans to pass livelihood bills, including three housing supply bills, in an extraordinary session, but a standoff over the schedule for reporting and voting on the impeachment of Chief Justice Jo Hee-de is a wild card."
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612061256298993",
+   "date_evidence": "URL 기사번호 2026-12-06 12:56 KST",
+   "expressions": [
+    [
+     "legal deadline",
+     "법정 시한"
+    ],
+    [
+     "extraordinary session",
+     "임시국회"
+    ],
+    [
+     "wild card",
+     "변수, 예측 불가 요인"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "정치",
+   "title": "李대통령 \"극좌·극우 '사익 연합' 심각한 문제\"",
+   "title_en": "President Lee: a 'self-interest alliance' of the far left and far right is a serious problem",
+   "summary": [
+    "이재명 대통령은 주말 SNS에서 \"극과 극은 통한다\"며 극좌 선동이 극우 선동과 만나 사익 연합을 시도하는 것이 가장 심각한 문제라고 지적했다."
+   ],
+   "summary_en": [
+    "In a weekend social media post, President Lee said \"extremes meet,\" calling far-left agitation joining hands with far-right agitation in a self-interest alliance the most serious problem."
+   ],
+   "source": "세계일보",
+   "url": "https://www.segye.com/newsView/20261206508685",
+   "date_evidence": "URL 기사번호 2026-12-06(수집 기간 중간일)",
+   "expressions": [
+    [
+     "extremes meet",
+     "극과 극은 통한다"
+    ],
+    [
+     "joining hands with",
+     "~와 손잡는 (join hands with)"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "title": "12월에 100㎜ 넘는 폭우…캠핑카 고립·507가구 정전",
+   "title_en": "Over 100 mm of rain in December strands campers and cuts power to 507 households",
+   "summary": [
+    "주말 비로 경주에 103.5㎜가 내렸고, 대구는 69년 만에 12월 일강수량 최고치를 기록했다.",
+    "6일 경북 청도 캠핑장에서 캠핑카 3대가 불어난 강물에 고립됐고, 경남에서는 낙뢰로 507가구가 한때 정전됐다."
+   ],
+   "summary_en": [
+    "Weekend rain dumped 103.5 mm on Gyeongju, and Daegu logged its highest December daily rainfall in 69 years.",
+    "On the 6th, three camper vans were stranded by a swollen river at a campsite in Cheongdo, North Gyeongsang, and lightning briefly knocked out power to 507 households in South Gyeongsang."
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612061216520706",
+   "date_evidence": "URL 기사번호 2026-12-06 12:16 KST",
+   "expressions": [
+    [
+     "swollen river",
+     "불어난 강물"
+    ],
+    [
+     "knocked out power",
+     "전력을 끊었다 (knock out power)"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "title": "연말연시 음주운전 전국 동시 단속…하룻밤 646건 적발",
+   "title_en": "Nationwide year-end drunk-driving crackdown catches 646 drivers in one night",
+   "summary": [
+    "경찰청은 4일 밤부터 5일 새벽까지 전국 동시 단속에서 음주운전 646건을 적발했고, 이 중 면허 취소 수준이 382건이었다.",
+    "특별단속은 내년 1월 31일까지 이어지며, 매주 금요일 전국 동시 단속을 한다."
+   ],
+   "summary_en": [
+    "Police caught 646 drunk drivers in a nationwide sweep from the night of the 4th to early on the 5th, with 382 over the license-revocation threshold.",
+    "The special crackdown runs through Jan. 31 next year, with simultaneous nationwide checks every Friday."
+   ],
+   "source": "경향신문",
+   "url": "https://www.khan.co.kr/article/202612051032011/",
+   "date_evidence": "URL 기사번호 2026-12-05 10:32 KST",
+   "expressions": [
+    [
+     "license-revocation threshold",
+     "면허 취소 기준"
+    ],
+    [
+     "crackdown",
+     "단속, 엄중 단속"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "title": "경찰, 7일부터 4주간 연말연시 특별 치안활동…학교 강력사건은 '코드 제로'",
+   "title_en": "Police launch four weeks of special year-end patrols from the 7th, with violent crimes at schools to get 'Code Zero' response",
+   "summary": [
+    "경찰은 7일부터 내년 1월 3일까지 학교·통학로와 타종·해맞이 행사장, 번화가, 터미널 등에 경찰력을 집중한다.",
+    "학교 내 강력사건 신고는 최우선 긴급 대응 단계인 '코드 제로'로 지정해 대응한다."
+   ],
+   "summary_en": [
+    "From the 7th through Jan. 3 next year, police will concentrate forces at schools, school routes, bell-ringing and sunrise events, busy streets and terminals.",
+    "Reports of violent crimes at schools will be designated 'Code Zero,' the top-priority emergency response level."
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612042103460620",
+   "date_evidence": "URL 기사번호 2026-12-04 21:03 KST(시작일 06:00 이후), 본문 '6일 경찰청에 따르면'",
+   "expressions": [
+    [
+     "concentrate forces",
+     "병력을 집중하다"
+    ],
+    [
+     "top-priority",
+     "최우선의"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "부동산",
+   "title": "\"서울 집값 주춤, 전셋값은 급등\"…내년 전세대란 경고",
+   "title_en": "Seoul home prices stall while jeonse rents surge, raising warnings of a rental crunch next year",
+   "summary": [
+    "올해 서울 아파트 전셋값은 9.68% 올라 매매가격 상승률(8.91%)을 웃돌았다.",
+    "전세 매물은 지난달 2만1929건으로 1년 전보다 17.2% 줄었고, 전월세 계약의 46.5%가 갱신계약이었다."
+   ],
+   "summary_en": [
+    "Seoul apartment jeonse prices rose 9.68% this year, outpacing the 8.91% rise in sale prices.",
+    "Jeonse listings fell 17.2% from a year earlier to 21,929 last month, and 46.5% of rental contracts were renewals."
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612060000564993",
+   "date_evidence": "URL 기사번호 2026-12-06 00:00 KST",
+   "expressions": [
+    [
+     "outpacing",
+     "~을 웃도는 (outpace)"
+    ],
+    [
+     "listings",
+     "매물"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "부동산",
+   "title": "내년 초 강남 재건축 이주 6000가구…전셋값 상승 압력",
+   "title_en": "Gangnam redevelopment relocations of 6,000 households early next year add pressure on jeonse prices",
+   "summary": [
+    "개포주공6·7단지(1960가구)는 내년 2월부터 이주를 시작하고, 은마아파트(4424가구)는 2027년 상반기 이주 개시를 목표로 한다.",
+    "두 단지 6384가구 이주로 강남권 임차 수요가 한꺼번에 늘 수 있다는 관측이 나온다."
+   ],
+   "summary_en": [
+    "Gaepo Jugong Complexes 6 and 7 (1,960 households) begin relocating in February next year, and Eunma Apartment (4,424 households) aims to start in the first half of 2027.",
+    "Observers say the relocation of 6,384 households from the two complexes could cause a sudden jump in rental demand in the Gangnam area."
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612061817335303",
+   "date_evidence": "URL 기사번호 2026-12-06 18:17 KST",
+   "expressions": [
+    [
+     "rental demand",
+     "임차 수요"
+    ],
+    [
+     "sudden jump",
+     "급증"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "모빌리티",
+   "title": "현대차는 쏘카, 기아는 카카오모빌리티…자율주행 '투트랙' 협업",
+   "title_en": "Hyundai teams with SOCAR and Kia with Kakao Mobility in a 'two-track' autonomous driving push",
+   "summary": [
+    "현대차는 쏘카에 차량 플랫폼과 검증 도구 '데브킷'을 제공하고, 쏘카는 운행 차량 약 2만5000대의 데이터를 공유하는 구상이다.",
+    "기아는 지난 7월 카카오모빌리티와 손잡고 목적기반차량(PBV)을 제공해 레벨4 자율주행 PBV 개발을 노린다.",
+    "정의선 회장은 테슬라와 중국 업체에 뒤처져 있다고 인정하면서도 2년 뒤에는 경쟁사 수준에 도달할 것으로 본다고 말했다."
+   ],
+   "summary_en": [
+    "Hyundai plans to supply SOCAR with a vehicle platform and its 'DevKit' validation tool, while SOCAR shares data from about 25,000 vehicles in its fleet.",
+    "Kia partnered with Kakao Mobility in July, supplying purpose-built vehicles (PBVs) with the aim of developing Level 4 autonomous PBVs.",
+    "Chairman Chung Eui-sun admitted Hyundai lags Tesla and Chinese rivals but said he expects it to catch up with competitors in two years."
+   ],
+   "source": "국민일보",
+   "url": "https://www.kmib.co.kr/article/20261206500971",
+   "date_evidence": "URL 기사번호 2026-12-06(수집 기간 중간일), 검색결과 '2026년 12월 6일자'",
+   "expressions": [
+    [
+     "purpose-built vehicles",
+     "목적기반차량"
+    ],
+    [
+     "lags",
+     "~에 뒤처지다 (lag)"
+    ],
+    [
+     "catch up with",
+     "~을 따라잡다"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "모빌리티",
+   "title": "KAMA \"로보택시, 해외 기술 도입보다 국내 산업 참여 구조가 중요\"",
+   "title_en": "KAMA: for robotaxis, domestic industry participation matters more than importing foreign technology",
+   "summary": [
+    "한국자동차모빌리티산업협회는 6일 보고서에서 완성차·자율주행 기술·플랫폼·운송사업자가 함께 성장하는 상용화 구조가 필요하다고 밝혔다.",
+    "지난달 30일 첫 차량을 투입한 광주 실증을 국내 산업모델 검증의 기회로 평가했다."
+   ],
+   "summary_en": [
+    "In a report on the 6th, the Korea Automobile & Mobility Association said commercialization needs a structure in which automakers, autonomous tech firms, platforms and transport operators grow together.",
+    "It called the Gwangju pilot, which put its first vehicle on the road on the 30th of last month, a chance to validate a domestic industry model."
+   ],
+   "source": "이투데이",
+   "url": "https://www.etoday.co.kr/news/view/2657287",
+   "date_evidence": "검색결과 'KAMA는 6일 보고서에서' (12-06, 수집 기간 중간일)",
+   "expressions": [
+    [
+     "transport operators",
+     "운송사업자"
+    ],
+    [
+     "on the road",
+     "도로에 (운행 중인)"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "모빌리티",
+   "title": "렌터카업계 \"자율주행 서비스, 택시업계 독점 안 돼\"",
+   "title_en": "Rental car industry: autonomous ride services must not be monopolized by taxi operators",
+   "summary": [
+    "렌터카업계가 자율주행 서비스를 택시업계가 독점해서는 안 된다고 주장했다.",
+    "국토교통부는 기존 택시면허 제도를 유지하면 신규 사업자의 진입이 어려울 수 있어 사회적 합의가 필요하다는 입장이다."
+   ],
+   "summary_en": [
+    "The rental car industry argued that autonomous driving services should not be monopolized by the taxi industry.",
+    "The Ministry of Land, Infrastructure and Transport says keeping the existing taxi license system could block new entrants, so a social consensus is needed."
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612040942126582",
+   "date_evidence": "URL 기사번호 2026-12-04 09:42 KST(시작일 06:00 이후)",
+   "expressions": [
+    [
+     "monopolized",
+     "독점된 (monopolize)"
+    ],
+    [
+     "new entrants",
+     "신규 진입자"
+    ],
+    [
+     "social consensus",
+     "사회적 합의"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "경제",
+   "title": "비트코인 4만1000달러 아래로…AI 암호 해독 우려에 한 달 새 반토막",
+   "title_en": "Bitcoin trades below $41,000, cut in half in a month on AI encryption fears",
+   "summary": [
+    "비트코인은 5일 한때 4만906.74달러까지 떨어져 2024년 1월 이후 최저 수준을 기록했다.",
+    "한 달 전인 11월 4일보다 약 50% 하락했으며, AI가 암호체계를 무력화할 수 있다는 우려가 매도를 불렀다."
+   ],
+   "summary_en": [
+    "Bitcoin fell as low as $40,906.74 on the 5th, a level not seen since January 2024.",
+    "It is down about 50% from a month earlier on Nov. 4, as fears that AI could break cryptography triggered a sell-off."
+   ],
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+   "date_evidence": "URL 날짜 2026-12-05 (미 동부, KST 12/05 14:00~12/06 14:00 전 구간 기간 내)",
+   "expressions": [
+    [
+     "a level not seen since",
+     "~이후 처음 보는 수준"
+    ],
+    [
+     "sell-off",
+     "매도세, 급락"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "경제",
+   "title": "엔비디아, 분기보고서 제출 연기…주가 장중 최대 9.3% 급락",
+   "title_en": "Nvidia delays its quarterly report, sending shares down as much as 9.3%",
+   "summary": [
+    "엔비디아는 4일 마감이던 분기보고서(10-Q)를 제때 내지 못해 SEC에 제출 연기를 알렸다.",
+    "주가는 4일 장중 최대 9.3% 내린 136.51달러까지 떨어졌다.",
+    "블룸버그는 고위 경영진의 이해충돌 공시 등 내부통제의 '중대한 취약점' 우려가 연기 배경이라고 보도했다."
+   ],
+   "summary_en": [
+    "Nvidia missed the Dec. 4 deadline for its quarterly 10-Q report and notified the SEC it needed more time to file.",
+    "Its shares fell as much as 9.3% to $136.51 on the 4th.",
+    "Bloomberg reported the delay stemmed from concerns about 'material weaknesses' in internal controls, including how senior management discloses conflicts of interest."
+   ],
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+   "date_evidence": "URL 날짜 2026-12-05 (미 동부, 기간 내)",
+   "expressions": [
+    [
+     "material weaknesses",
+     "중대한 취약점"
+    ],
+    [
+     "internal controls",
+     "내부통제"
+    ],
+    [
+     "conflicts of interest",
+     "이해충돌"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "정치",
+   "title": "척 슈머 상원 민주당 대표, 2028년 재선 불출마 선언",
+   "title_en": "Senate Democratic leader Chuck Schumer says he won't seek reelection in 2028",
+   "summary": [
+    "슈머는 6일 2028년 재선에 나서지 않겠다고 밝혀 임기를 마치면 상원을 떠난다.",
+    "지도부 도전을 물리친 지 며칠 만의 발표로, 뉴욕주에서 2000년 이후 처음 현직 없는 상원 선거가 치러진다."
+   ],
+   "summary_en": [
+    "Schumer announced on the 6th that he will not seek reelection in 2028, meaning he will leave the Senate at the end of his term.",
+    "The announcement came days after he fended off a leadership challenge, and New York will have an open Senate seat with no incumbent for the first time since 2000."
+   ],
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
+   "date_evidence": "URL 날짜 2026-12-06; 6일(일) 오전 NBC Meet the Press 방송 전 발표돼 Van Hollen 반응·12/6 방송 대본 보도 → 늦어도 12/6 오전(ET)=12/07 00시대 KST 이전, 기간 내",
+   "expressions": [
+    [
+     "seek reelection",
+     "재선에 도전하다"
+    ],
+    [
+     "fended off",
+     "물리쳤다 (fend off)"
+    ],
+    [
+     "open Senate seat",
+     "현직 없는 상원 의석"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "정치",
+   "title": "트럼프, 마이크 왈츠 유엔대사를 백악관 대변인에 지명",
+   "title_en": "Trump names U.N. Ambassador Mike Waltz as White House press secretary",
+   "summary": [
+    "트럼프 대통령은 왈츠가 내년 1월 1일부터 백악관 대변인을 맡는다고 밝혔다.",
+    "백악관 대변인직은 10월 중순 이후 공석이었고, 왈츠는 '시그널 게이트' 논란으로 국가안보보좌관에서 물러난 바 있다."
+   ],
+   "summary_en": [
+    "President Trump said Waltz will take over as White House press secretary on Jan. 1.",
+    "The post has been vacant since mid-October, and Waltz previously stepped down as national security adviser over the 'Signalgate' controversy."
+   ],
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
+   "date_evidence": "URL 날짜 2026-12-05 (미 동부, 기간 내)",
+   "expressions": [
+    [
+     "take over",
+     "맡다, 인계받다"
+    ],
+    [
+     "stepped down",
+     "물러났다 (step down)"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "정치",
+   "title": "트럼프, 재즈 가수 빌리 홀리데이 사후 사면…수십 명 사면·감형",
+   "title_en": "Trump posthumously pardons jazz singer Billie Holiday, along with dozens of others",
+   "summary": [
+    "트럼프 대통령은 1947년 연방 마약 유죄 판결을 받은 빌리 홀리데이를 사후 사면했다.",
+    "골퍼 스티븐 에임스 등 수십 명도 함께 사면·감형을 받았다."
+   ],
+   "summary_en": [
+    "President Trump granted a posthumous pardon to Billie Holiday for her 1947 federal drug conviction.",
+    "Dozens of others, including golfer Stephen Ames, also received pardons or commutations."
+   ],
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+   "date_evidence": "URL 날짜 2026-12-05 (미 동부, 기간 내)",
+   "expressions": [
+    [
+     "posthumous pardon",
+     "사후 사면"
+    ],
+    [
+     "commutations",
+     "감형 (commutation)"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "사회",
+   "title": "미니애폴리스서 비번 경찰서장 총격 사망…2명 체포",
+   "title_en": "Off-duty police chief shot dead in Minneapolis; two arrested",
+   "summary": [
+    "엘코뉴마켓 경찰서장 크레이그 벨이 4일 오전 미니애폴리스 남부에서 차량 털이 의심자와 맞서다 총에 맞아 숨졌다.",
+    "소식통에 따르면 2명이 체포됐으며, 팀 월즈 주지사는 조기 게양을 지시했다."
+   ],
+   "summary_en": [
+    "Elko New Market Police Chief Craig Bell was shot and killed on the morning of the 4th while confronting a suspected car prowler in south Minneapolis.",
+    "Two people were arrested, according to sources, and Gov. Tim Walz ordered flags flown at half-staff."
+   ],
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/minnesota/news/south-minneapolis-shelter-in-place-police-incident/",
+   "date_evidence": "사건 12/04 06:00 CT(=12/04 21:00 KST, 시작일 06:00 이후) 이후 보도, 검색결과 'Friday, December 4, 2026'",
+   "expressions": [
+    [
+     "shot and killed",
+     "총에 맞아 숨졌다"
+    ],
+    [
+     "at half-staff",
+     "조기로 (게양)"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "사회",
+   "title": "루이지 맨지오니 \"나는 영웅 아니다\"…선고 앞두고 사과 편지",
+   "title_en": "Luigi Mangione says 'I am certainly not a hero' in apology letter ahead of sentencing",
+   "summary": [
+    "유나이티드헬스케어 CEO 살해범 맨지오니는 판사에게 보낸 편지에서 \"나는 결코 영웅이 아니다\"라며 유족에게 사과했다.",
+    "변호인단은 징역 25년을 요청했고 검찰은 종신형을 구형할 방침이며, 선고는 18일이다."
+   ],
+   "summary_en": [
+    "In a letter to the judge, Mangione, who killed the UnitedHealthcare CEO, wrote that he is \"certainly not a hero\" and apologized to the family.",
+    "His lawyers asked for a 25-year sentence, prosecutors plan to seek life in prison, and sentencing is set for the 18th."
+   ],
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
+   "date_evidence": "URL 날짜 2026-12-05 (미 동부, 기간 내)",
+   "expressions": [
+    [
+     "seek life in prison",
+     "종신형을 구형하다"
+    ],
+    [
+     "sentencing is set for",
+     "선고 기일은 ~로 잡혀 있다"
+    ]
+   ]
+  }
+ ],
+ "headlines": [
+  {
+   "ko": "현대차는 쏘카, 기아는 카카오모빌리티와 손잡고 자율주행 데이터 협업에 나섰다",
+   "en": "Hyundai has teamed up with SOCAR and Kia with Kakao Mobility on autonomous driving data"
+  },
+  {
+   "ko": "비트코인이 AI 암호 해독 우려에 4만1000달러 아래로 떨어지며 한 달 새 반토막 났다",
+   "en": "Bitcoin fell below $41,000 on AI encryption fears, halving in a month"
+  },
+  {
+   "ko": "5대 은행 중 2곳이 가계대출 연간 목표를 넘겨 연말 대출 조이기가 이어진다",
+   "en": "Two of the five major banks have exceeded annual household loan targets, extending year-end lending curbs"
+  }
+ ],
+ "channels": {
+  "news": {
+   "channel_id": "C0C6NRNGE81",
+   "parent": {
+    "text": "📰 **Daily News Brief** | 2026-12-07 (월)\n_수집 기간: 12/04 06:00 ~ 12/07 06:00 KST_\n\n**오늘의 핵심**\n• 현대차는 쏘카, 기아는 카카오모빌리티와 손잡고 자율주행 데이터 협업에 나섰다\n• 비트코인이 AI 암호 해독 우려에 4만1000달러 아래로 떨어지며 한 달 새 반토막 났다\n• 5대 은행 중 2곳이 가계대출 연간 목표를 넘겨 연말 대출 조이기가 이어진다\n\n🧵 상세 뉴스는 스레드에서 분야별로 확인: 🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+    "length": 297,
+    "verified": true,
+    "ts": "1796591431.575739",
+    "status": "posted"
+   },
+   "replies": [
+    {
+     "id": "news+KR+경제+1/1",
+     "country": "KR",
+     "category": "경제",
+     "part": 1,
+     "total": 1,
+     "text": "🇰🇷 **한국 · 💰 경제**\n**1. 한은 4.1% vs 노무라 2.9%…내년 韓 성장률 전망 엇갈려**\n• 한국은행은 내년 성장률 전망치를 2.9%에서 4.1%로 올렸지만, 노무라는 2.9%, 바클리는 3.4%를 유지했다.\n• 모건스탠리는 3.0%에서 3.5%로 올렸고, JP모건과 모건스탠리는 내년 기준금리가 3.75%까지 오를 것으로 봤다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612060611491859)\n\n**2. 5대 은행 중 2곳 가계대출 연간 목표 초과…연말 대출 조이기 지속**\n• 5대 은행 중 한 곳은 연간 가계대출 목표를 7000억원 넘게, 다른 한 곳은 약 2600억원 초과했다.\n• 5대 은행 전체로는 약 1조4000억원의 여력이 남았지만, 목표 미달성 시 내년 한도 배정에서 불이익을 우려해 관리를 이어가고 있다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612060550329734)",
+     "length": 496,
+     "verified": true,
+     "ts": "1796591441.947219",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+정치+1/1",
+     "country": "KR",
+     "category": "정치",
+     "part": 1,
+     "total": 1,
+     "text": "🇰🇷 **한국 · 🏛️ 정치**\n**1. 이 대통령 부부, 청와대 관저 입주…1672일 만에 복귀**\n• 이재명 대통령과 김혜경 여사가 6일 한남동 관저에서 청와대 관저로 입주했다.\n• 문재인 전 대통령 퇴임 이후 1672일 만의 청와대 관저 복귀이며, 이 대통령은 7일부터 청와대로 출근할 예정이다.\n🔗 [서울신문](https://www.seoul.co.kr/news/politics/2026/12/06/20261206500114)\n\n**2. 예산 처리 마친 여야, 연말 '입법대전'…'조희대 탄핵'에 협상 난기류**\n• 여야가 2년 연속 법정시한 내 예산안을 처리한 뒤 연말 입법 정국에 들어섰다.\n• 민주당은 임시국회에서 주택공급 3법 등 민생법안을 처리할 계획이지만, 조희대 대법원장 탄핵안 보고·표결 일정을 둘러싼 대치가 변수다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612061256298993)\n\n**3. 李대통령 \"극좌·극우 '사익 연합' 심각한 문제\"**\n• 이재명 대통령은 주말 SNS에서 \"극과 극은 통한다\"며 극좌 선동이 극우 선동과 만나 사익 연합을 시도하는 것이 가장 심각한 문제라고 지적했다.\n🔗 [세계일보](https://www.segye.com/newsView/20261206508685)",
+     "length": 647,
+     "verified": true,
+     "ts": "1796591446.278589",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+사회+1/1",
+     "country": "KR",
+     "category": "사회",
+     "part": 1,
+     "total": 1,
+     "text": "🇰🇷 **한국 · 👥 사회**\n**1. 12월에 100㎜ 넘는 폭우…캠핑카 고립·507가구 정전**\n• 주말 비로 경주에 103.5㎜가 내렸고, 대구는 69년 만에 12월 일강수량 최고치를 기록했다.\n• 6일 경북 청도 캠핑장에서 캠핑카 3대가 불어난 강물에 고립됐고, 경남에서는 낙뢰로 507가구가 한때 정전됐다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612061216520706)\n\n**2. 연말연시 음주운전 전국 동시 단속…하룻밤 646건 적발**\n• 경찰청은 4일 밤부터 5일 새벽까지 전국 동시 단속에서 음주운전 646건을 적발했고, 이 중 면허 취소 수준이 382건이었다.\n• 특별단속은 내년 1월 31일까지 이어지며, 매주 금요일 전국 동시 단속을 한다.\n🔗 [경향신문](https://www.khan.co.kr/article/202612051032011/)\n\n**3. 경찰, 7일부터 4주간 연말연시 특별 치안활동…학교 강력사건은 '코드 제로'**\n• 경찰은 7일부터 내년 1월 3일까지 학교·통학로와 타종·해맞이 행사장, 번화가, 터미널 등에 경찰력을 집중한다.\n• 학교 내 강력사건 신고는 최우선 긴급 대응 단계인 '코드 제로'로 지정해 대응한다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612042103460620)",
+     "length": 676,
+     "verified": true,
+     "ts": "1796591451.094299",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+부동산+1/1",
+     "country": "KR",
+     "category": "부동산",
+     "part": 1,
+     "total": 1,
+     "text": "🇰🇷 **한국 · 🏠 부동산**\n**1. \"서울 집값 주춤, 전셋값은 급등\"…내년 전세대란 경고**\n• 올해 서울 아파트 전셋값은 9.68% 올라 매매가격 상승률(8.91%)을 웃돌았다.\n• 전세 매물은 지난달 2만1929건으로 1년 전보다 17.2% 줄었고, 전월세 계약의 46.5%가 갱신계약이었다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612060000564993)\n\n**2. 내년 초 강남 재건축 이주 6000가구…전셋값 상승 압력**\n• 개포주공6·7단지(1960가구)는 내년 2월부터 이주를 시작하고, 은마아파트(4424가구)는 2027년 상반기 이주 개시를 목표로 한다.\n• 두 단지 6384가구 이주로 강남권 임차 수요가 한꺼번에 늘 수 있다는 관측이 나온다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612061817335303)",
+     "length": 457,
+     "verified": true,
+     "ts": "1796591454.429059",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+모빌리티+1/1",
+     "country": "KR",
+     "category": "모빌리티",
+     "part": 1,
+     "total": 1,
+     "text": "🇰🇷 **한국 · 🚗 모빌리티**\n**1. 현대차는 쏘카, 기아는 카카오모빌리티…자율주행 '투트랙' 협업**\n• 현대차는 쏘카에 차량 플랫폼과 검증 도구 '데브킷'을 제공하고, 쏘카는 운행 차량 약 2만5000대의 데이터를 공유하는 구상이다.\n• 기아는 지난 7월 카카오모빌리티와 손잡고 목적기반차량(PBV)을 제공해 레벨4 자율주행 PBV 개발을 노린다.\n• 정의선 회장은 테슬라와 중국 업체에 뒤처져 있다고 인정하면서도 2년 뒤에는 경쟁사 수준에 도달할 것으로 본다고 말했다.\n🔗 [국민일보](https://www.kmib.co.kr/article/20261206500971)\n\n**2. KAMA \"로보택시, 해외 기술 도입보다 국내 산업 참여 구조가 중요\"**\n• 한국자동차모빌리티산업협회는 6일 보고서에서 완성차·자율주행 기술·플랫폼·운송사업자가 함께 성장하는 상용화 구조가 필요하다고 밝혔다.\n• 지난달 30일 첫 차량을 투입한 광주 실증을 국내 산업모델 검증의 기회로 평가했다.\n🔗 [이투데이](https://www.etoday.co.kr/news/view/2657287)\n\n**3. 렌터카업계 \"자율주행 서비스, 택시업계 독점 안 돼\"**\n• 렌터카업계가 자율주행 서비스를 택시업계가 독점해서는 안 된다고 주장했다.\n• 국토교통부는 기존 택시면허 제도를 유지하면 신규 사업자의 진입이 어려울 수 있어 사회적 합의가 필요하다는 입장이다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612040942126582)",
+     "length": 757,
+     "verified": true,
+     "ts": "1796591459.646129",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+경제+1/1",
+     "country": "US",
+     "category": "경제",
+     "part": 1,
+     "total": 1,
+     "text": "🇺🇸 **미국 · 💰 경제**\n**1. 비트코인 4만1000달러 아래로…AI 암호 해독 우려에 한 달 새 반토막**\n• 비트코인은 5일 한때 4만906.74달러까지 떨어져 2024년 1월 이후 최저 수준을 기록했다.\n• 한 달 전인 11월 4일보다 약 50% 하락했으며, AI가 암호체계를 무력화할 수 있다는 우려가 매도를 불렀다.\n🔗 [CNBC](https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html)\n\n**2. 엔비디아, 분기보고서 제출 연기…주가 장중 최대 9.3% 급락**\n• 엔비디아는 4일 마감이던 분기보고서(10-Q)를 제때 내지 못해 SEC에 제출 연기를 알렸다.\n• 주가는 4일 장중 최대 9.3% 내린 136.51달러까지 떨어졌다.\n• 블룸버그는 고위 경영진의 이해충돌 공시 등 내부통제의 '중대한 취약점' 우려가 연기 배경이라고 보도했다.\n🔗 [CNBC](https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html)",
+     "length": 541,
+     "verified": true,
+     "ts": "1796591466.081679",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+정치+1/1",
+     "country": "US",
+     "category": "정치",
+     "part": 1,
+     "total": 1,
+     "text": "🇺🇸 **미국 · 🏛️ 정치**\n**1. 척 슈머 상원 민주당 대표, 2028년 재선 불출마 선언**\n• 슈머는 6일 2028년 재선에 나서지 않겠다고 밝혀 임기를 마치면 상원을 떠난다.\n• 지도부 도전을 물리친 지 며칠 만의 발표로, 뉴욕주에서 2000년 이후 처음 현직 없는 상원 선거가 치러진다.\n🔗 [NPR](https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028)\n\n**2. 트럼프, 마이크 왈츠 유엔대사를 백악관 대변인에 지명**\n• 트럼프 대통령은 왈츠가 내년 1월 1일부터 백악관 대변인을 맡는다고 밝혔다.\n• 백악관 대변인직은 10월 중순 이후 공석이었고, 왈츠는 '시그널 게이트' 논란으로 국가안보보좌관에서 물러난 바 있다.\n🔗 [NPR](https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz)\n\n**3. 트럼프, 재즈 가수 빌리 홀리데이 사후 사면…수십 명 사면·감형**\n• 트럼프 대통령은 1947년 연방 마약 유죄 판결을 받은 빌리 홀리데이를 사후 사면했다.\n• 골퍼 스티븐 에임스 등 수십 명도 함께 사면·감형을 받았다.\n🔗 [NPR](https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday)",
+     "length": 758,
+     "verified": true,
+     "ts": "1796591470.929079",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+사회+1/1",
+     "country": "US",
+     "category": "사회",
+     "part": 1,
+     "total": 1,
+     "text": "🇺🇸 **미국 · 👥 사회**\n**1. 미니애폴리스서 비번 경찰서장 총격 사망…2명 체포**\n• 엘코뉴마켓 경찰서장 크레이그 벨이 4일 오전 미니애폴리스 남부에서 차량 털이 의심자와 맞서다 총에 맞아 숨졌다.\n• 소식통에 따르면 2명이 체포됐으며, 팀 월즈 주지사는 조기 게양을 지시했다.\n🔗 [CBS News](https://www.cbsnews.com/minnesota/news/south-minneapolis-shelter-in-place-police-incident/)\n\n**2. 루이지 맨지오니 \"나는 영웅 아니다\"…선고 앞두고 사과 편지**\n• 유나이티드헬스케어 CEO 살해범 맨지오니는 판사에게 보낸 편지에서 \"나는 결코 영웅이 아니다\"라며 유족에게 사과했다.\n• 변호인단은 징역 25년을 요청했고 검찰은 종신형을 구형할 방침이며, 선고는 18일이다.\n🔗 [NPR](https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter)",
+     "length": 511,
+     "verified": true,
+     "ts": "1796591474.540159",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+부동산+1/1",
+     "country": "US",
+     "category": "부동산",
+     "part": 1,
+     "total": 1,
+     "text": "🇺🇸 **미국 · 🏠 부동산**\n_해당 기간 새 기사 없음_",
+     "length": 33,
+     "verified": true,
+     "ts": "1796591475.427949",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+모빌리티+1/1",
+     "country": "US",
+     "category": "모빌리티",
+     "part": 1,
+     "total": 1,
+     "text": "🇺🇸 **미국 · 🚗 모빌리티**\n_해당 기간 새 기사 없음_",
+     "length": 34,
+     "verified": true,
+     "ts": "1796591476.381469",
+     "status": "posted"
+    }
+   ]
+  },
+  "english": {
+   "channel_id": "C0C6KR1MEEP",
+   "parent": {
+    "text": "📚 **Daily News English Brief** | 2026-12-07 (월)\n_수집 기간: 12/04 06:00 ~ 12/07 06:00 KST_\n\n**Today's Headlines / 오늘의 핵심**\n• Hyundai has teamed up with SOCAR and Kia with Kakao Mobility on autonomous driving data\n  _현대차는 쏘카, 기아는 카카오모빌리티와 손잡고 자율주행 데이터 협업에 나섰다_\n• Bitcoin fell below $41,000 on AI encryption fears, halving in a month\n  _비트코인이 AI 암호 해독 우려에 4만1000달러 아래로 떨어지며 한 달 새 반토막 났다_\n• Two of the five major banks have exceeded annual household loan targets, extending year-end lending curbs\n  _5대 은행 중 2곳이 가계대출 연간 목표를 넘겨 연말 대출 조이기가 이어진다_\n\n🧵 Category threads / 스레드에서 분야별 확인: 🇰🇷 Korea·🇺🇸 US (Economy · Politics · Society · Real Estate · Mobility)",
+    "length": 643,
+    "verified": true,
+    "ts": "1796591486.897419",
+    "status": "posted"
+   },
+   "replies": [
+    {
+     "id": "english+KR+경제+1/1",
+     "country": "KR",
+     "category": "경제",
+     "part": 1,
+     "total": 1,
+     "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n**1. BOK at 4.1% vs. Nomura at 2.9%: forecasts for Korea's growth next year diverge**\n_한은 4.1% vs 노무라 2.9%…내년 韓 성장률 전망 엇갈려_\n• The Bank of Korea raised its growth forecast for next year from 2.9% to 4.1%, but Nomura held at 2.9% and Barclays at 3.4%.\n  _한국은행은 내년 성장률 전망치를 2.9%에서 4.1%로 올렸지만, 노무라는 2.9%, 바클리는 3.4%를 유지했다._\n• Morgan Stanley lifted its forecast from 3.0% to 3.5%, and JPMorgan and Morgan Stanley expect the base rate to climb to 3.75% next year.\n  _모건스탠리는 3.0%에서 3.5%로 올렸고, JP모건과 모건스탠리는 내년 기준금리가 3.75%까지 오를 것으로 봤다._\n📝 `growth forecast` 성장률 전망치 · `held at` ~에서 유지했다 (hold at) · `base rate` 기준금리\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612060611491859)\n\n**2. Two of Korea's five major banks exceed annual household lending targets, keeping year-end loan curbs in place**\n_5대 은행 중 2곳 가계대출 연간 목표 초과…연말 대출 조이기 지속_\n• One of the five major banks overshot its annual household loan target by more than 700 billion won, and another by about 260 billion won.\n  _5대 은행 중 한 곳은 연간 가계대출 목표를 7000억원 넘게, 다른 한 곳은 약 2600억원 초과했다._\n• The five banks still have about 1.4 trillion won in combined headroom, but they keep tightening, fearing penalties in next year's quota allocation if they miss targets.\n  _5대 은행 전체로는 약 1조4000억원의 여력이 남았지만, 목표 미달성 시 내년 한도 배정에서 불이익을 우려해 관리를 이어가고 있다._\n📝 `overshot` 초과했다 (overshoot) · `headroom` 여력, 여유분 · `quota allocation` 한도 배정\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612060550329734)",
+     "length": 1446,
+     "verified": true,
+     "ts": "1796591496.698199",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+정치+1/1",
+     "country": "KR",
+     "category": "정치",
+     "part": 1,
+     "total": 1,
+     "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n**1. President Lee and the first lady move into the Cheong Wa Dae residence, returning after 1,672 days**\n_이 대통령 부부, 청와대 관저 입주…1672일 만에 복귀_\n• President Lee Jae-myung and first lady Kim Hea-kyung moved from the Hannam-dong residence into the Cheong Wa Dae residence on the 6th.\n  _이재명 대통령과 김혜경 여사가 6일 한남동 관저에서 청와대 관저로 입주했다._\n• It marks a return to the Cheong Wa Dae residence 1,672 days after former President Moon Jae-in left office, and Lee is set to start commuting to Cheong Wa Dae on the 7th.\n  _문재인 전 대통령 퇴임 이후 1672일 만의 청와대 관저 복귀이며, 이 대통령은 7일부터 청와대로 출근할 예정이다._\n📝 `is set to` ~할 예정이다 (be set to) · `left office` 퇴임했다 (leave office)\n🔗 [서울신문](https://www.seoul.co.kr/news/politics/2026/12/06/20261206500114)\n\n**2. After passing the budget, rival parties head into a year-end legislative battle, with talks clouded by the Jo Hee-de impeachment push**\n_예산 처리 마친 여야, 연말 '입법대전'…'조희대 탄핵'에 협상 난기류_\n• Having passed the budget within the legal deadline for a second straight year, the rival parties have entered a year-end legislative phase.\n  _여야가 2년 연속 법정시한 내 예산안을 처리한 뒤 연말 입법 정국에 들어섰다._\n• The Democratic Party plans to pass livelihood bills, including three housing supply bills, in an extraordinary session, but a standoff over the schedule for reporting and voting on the impeachment of Chief Justice Jo Hee-de is a wild card.\n  _민주당은 임시국회에서 주택공급 3법 등 민생법안을 처리할 계획이지만, 조희대 대법원장 탄핵안 보고·표결 일정을 둘러싼 대치가 변수다._\n📝 `legal deadline` 법정 시한 · `extraordinary session` 임시국회 · `wild card` 변수, 예측 불가 요인\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612061256298993)\n\n**3. President Lee: a 'self-interest alliance' of the far left and far right is a serious problem**\n_李대통령 \"극좌·극우 '사익 연합' 심각한 문제\"_\n• In a weekend social media post, President Lee said \"extremes meet,\" calling far-left agitation joining hands with far-right agitation in a self-interest alliance the most serious problem.\n  _이재명 대통령은 주말 SNS에서 \"극과 극은 통한다\"며 극좌 선동이 극우 선동과 만나 사익 연합을 시도하는 것이 가장 심각한 문제라고 지적했다._\n📝 `extremes meet` 극과 극은 통한다 · `joining hands with` ~와 손잡는 (join hands with)\n🔗 [세계일보](https://www.segye.com/newsView/20261206508685)",
+     "length": 2121,
+     "verified": true,
+     "ts": "1796591504.603879",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+사회+1/1",
+     "country": "KR",
+     "category": "사회",
+     "part": 1,
+     "total": 1,
+     "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n**1. Over 100 mm of rain in December strands campers and cuts power to 507 households**\n_12월에 100㎜ 넘는 폭우…캠핑카 고립·507가구 정전_\n• Weekend rain dumped 103.5 mm on Gyeongju, and Daegu logged its highest December daily rainfall in 69 years.\n  _주말 비로 경주에 103.5㎜가 내렸고, 대구는 69년 만에 12월 일강수량 최고치를 기록했다._\n• On the 6th, three camper vans were stranded by a swollen river at a campsite in Cheongdo, North Gyeongsang, and lightning briefly knocked out power to 507 households in South Gyeongsang.\n  _6일 경북 청도 캠핑장에서 캠핑카 3대가 불어난 강물에 고립됐고, 경남에서는 낙뢰로 507가구가 한때 정전됐다._\n📝 `swollen river` 불어난 강물 · `knocked out power` 전력을 끊었다 (knock out power)\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612061216520706)\n\n**2. Nationwide year-end drunk-driving crackdown catches 646 drivers in one night**\n_연말연시 음주운전 전국 동시 단속…하룻밤 646건 적발_\n• Police caught 646 drunk drivers in a nationwide sweep from the night of the 4th to early on the 5th, with 382 over the license-revocation threshold.\n  _경찰청은 4일 밤부터 5일 새벽까지 전국 동시 단속에서 음주운전 646건을 적발했고, 이 중 면허 취소 수준이 382건이었다._\n• The special crackdown runs through Jan. 31 next year, with simultaneous nationwide checks every Friday.\n  _특별단속은 내년 1월 31일까지 이어지며, 매주 금요일 전국 동시 단속을 한다._\n📝 `license-revocation threshold` 면허 취소 기준 · `crackdown` 단속, 엄중 단속\n🔗 [경향신문](https://www.khan.co.kr/article/202612051032011/)\n\n**3. Police launch four weeks of special year-end patrols from the 7th, with violent crimes at schools to get 'Code Zero' response**\n_경찰, 7일부터 4주간 연말연시 특별 치안활동…학교 강력사건은 '코드 제로'_\n• From the 7th through Jan. 3 next year, police will concentrate forces at schools, school routes, bell-ringing and sunrise events, busy streets and terminals.\n  _경찰은 7일부터 내년 1월 3일까지 학교·통학로와 타종·해맞이 행사장, 번화가, 터미널 등에 경찰력을 집중한다._\n• Reports of violent crimes at schools will be designated 'Code Zero,' the top-priority emergency response level.\n  _학교 내 강력사건 신고는 최우선 긴급 대응 단계인 '코드 제로'로 지정해 대응한다._\n📝 `concentrate forces` 병력을 집중하다 · `top-priority` 최우선의\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612042103460620)",
+     "length": 2019,
+     "verified": true,
+     "ts": "1796591512.739929",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+부동산+1/1",
+     "country": "KR",
+     "category": "부동산",
+     "part": 1,
+     "total": 1,
+     "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n**1. Seoul home prices stall while jeonse rents surge, raising warnings of a rental crunch next year**\n_\"서울 집값 주춤, 전셋값은 급등\"…내년 전세대란 경고_\n• Seoul apartment jeonse prices rose 9.68% this year, outpacing the 8.91% rise in sale prices.\n  _올해 서울 아파트 전셋값은 9.68% 올라 매매가격 상승률(8.91%)을 웃돌았다._\n• Jeonse listings fell 17.2% from a year earlier to 21,929 last month, and 46.5% of rental contracts were renewals.\n  _전세 매물은 지난달 2만1929건으로 1년 전보다 17.2% 줄었고, 전월세 계약의 46.5%가 갱신계약이었다._\n📝 `outpacing` ~을 웃도는 (outpace) · `listings` 매물\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612060000564993)\n\n**2. Gangnam redevelopment relocations of 6,000 households early next year add pressure on jeonse prices**\n_내년 초 강남 재건축 이주 6000가구…전셋값 상승 압력_\n• Gaepo Jugong Complexes 6 and 7 (1,960 households) begin relocating in February next year, and Eunma Apartment (4,424 households) aims to start in the first half of 2027.\n  _개포주공6·7단지(1960가구)는 내년 2월부터 이주를 시작하고, 은마아파트(4424가구)는 2027년 상반기 이주 개시를 목표로 한다._\n• Observers say the relocation of 6,384 households from the two complexes could cause a sudden jump in rental demand in the Gangnam area.\n  _두 단지 6384가구 이주로 강남권 임차 수요가 한꺼번에 늘 수 있다는 관측이 나온다._\n📝 `rental demand` 임차 수요 · `sudden jump` 급증\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612061817335303)",
+     "length": 1298,
+     "verified": true,
+     "ts": "1796591518.172969",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+모빌리티+1/1",
+     "country": "KR",
+     "category": "모빌리티",
+     "part": 1,
+     "total": 1,
+     "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n**1. Hyundai teams with SOCAR and Kia with Kakao Mobility in a 'two-track' autonomous driving push**\n_현대차는 쏘카, 기아는 카카오모빌리티…자율주행 '투트랙' 협업_\n• Hyundai plans to supply SOCAR with a vehicle platform and its 'DevKit' validation tool, while SOCAR shares data from about 25,000 vehicles in its fleet.\n  _현대차는 쏘카에 차량 플랫폼과 검증 도구 '데브킷'을 제공하고, 쏘카는 운행 차량 약 2만5000대의 데이터를 공유하는 구상이다._\n• Kia partnered with Kakao Mobility in July, supplying purpose-built vehicles (PBVs) with the aim of developing Level 4 autonomous PBVs.\n  _기아는 지난 7월 카카오모빌리티와 손잡고 목적기반차량(PBV)을 제공해 레벨4 자율주행 PBV 개발을 노린다._\n• Chairman Chung Eui-sun admitted Hyundai lags Tesla and Chinese rivals but said he expects it to catch up with competitors in two years.\n  _정의선 회장은 테슬라와 중국 업체에 뒤처져 있다고 인정하면서도 2년 뒤에는 경쟁사 수준에 도달할 것으로 본다고 말했다._\n📝 `purpose-built vehicles` 목적기반차량 · `lags` ~에 뒤처지다 (lag) · `catch up with` ~을 따라잡다\n🔗 [국민일보](https://www.kmib.co.kr/article/20261206500971)\n\n**2. KAMA: for robotaxis, domestic industry participation matters more than importing foreign technology**\n_KAMA \"로보택시, 해외 기술 도입보다 국내 산업 참여 구조가 중요\"_\n• In a report on the 6th, the Korea Automobile & Mobility Association said commercialization needs a structure in which automakers, autonomous tech firms, platforms and transport operators grow together.\n  _한국자동차모빌리티산업협회는 6일 보고서에서 완성차·자율주행 기술·플랫폼·운송사업자가 함께 성장하는 상용화 구조가 필요하다고 밝혔다._\n• It called the Gwangju pilot, which put its first vehicle on the road on the 30th of last month, a chance to validate a domestic industry model.\n  _지난달 30일 첫 차량을 투입한 광주 실증을 국내 산업모델 검증의 기회로 평가했다._\n📝 `transport operators` 운송사업자 · `on the road` 도로에 (운행 중인)\n🔗 [이투데이](https://www.etoday.co.kr/news/view/2657287)\n\n**3. Rental car industry: autonomous ride services must not be monopolized by taxi operators**\n_렌터카업계 \"자율주행 서비스, 택시업계 독점 안 돼\"_\n• The rental car industry argued that autonomous driving services should not be monopolized by the taxi industry.\n  _렌터카업계가 자율주행 서비스를 택시업계가 독점해서는 안 된다고 주장했다._\n• The Ministry of Land, Infrastructure and Transport says keeping the existing taxi license system could block new entrants, so a social consensus is needed.\n  _국토교통부는 기존 택시면허 제도를 유지하면 신규 사업자의 진입이 어려울 수 있어 사회적 합의가 필요하다는 입장이다._\n📝 `monopolized` 독점된 (monopolize) · `new entrants` 신규 진입자 · `social consensus` 사회적 합의\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612040942126582)",
+     "length": 2356,
+     "verified": true,
+     "ts": "1796591527.300699",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+경제+1/1",
+     "country": "US",
+     "category": "경제",
+     "part": 1,
+     "total": 1,
+     "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n**1. Bitcoin trades below $41,000, cut in half in a month on AI encryption fears**\n_비트코인 4만1000달러 아래로…AI 암호 해독 우려에 한 달 새 반토막_\n• Bitcoin fell as low as $40,906.74 on the 5th, a level not seen since January 2024.\n  _비트코인은 5일 한때 4만906.74달러까지 떨어져 2024년 1월 이후 최저 수준을 기록했다._\n• It is down about 50% from a month earlier on Nov. 4, as fears that AI could break cryptography triggered a sell-off.\n  _한 달 전인 11월 4일보다 약 50% 하락했으며, AI가 암호체계를 무력화할 수 있다는 우려가 매도를 불렀다._\n📝 `a level not seen since` ~이후 처음 보는 수준 · `sell-off` 매도세, 급락\n🔗 [CNBC](https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html)\n\n**2. Nvidia delays its quarterly report, sending shares down as much as 9.3%**\n_엔비디아, 분기보고서 제출 연기…주가 장중 최대 9.3% 급락_\n• Nvidia missed the Dec. 4 deadline for its quarterly 10-Q report and notified the SEC it needed more time to file.\n  _엔비디아는 4일 마감이던 분기보고서(10-Q)를 제때 내지 못해 SEC에 제출 연기를 알렸다._\n• Its shares fell as much as 9.3% to $136.51 on the 4th.\n  _주가는 4일 장중 최대 9.3% 내린 136.51달러까지 떨어졌다._\n• Bloomberg reported the delay stemmed from concerns about 'material weaknesses' in internal controls, including how senior management discloses conflicts of interest.\n  _블룸버그는 고위 경영진의 이해충돌 공시 등 내부통제의 '중대한 취약점' 우려가 연기 배경이라고 보도했다._\n📝 `material weaknesses` 중대한 취약점 · `internal controls` 내부통제 · `conflicts of interest` 이해충돌\n🔗 [CNBC](https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html)",
+     "length": 1414,
+     "verified": true,
+     "ts": "1796591536.158139",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+정치+1/1",
+     "country": "US",
+     "category": "정치",
+     "part": 1,
+     "total": 1,
+     "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n**1. Senate Democratic leader Chuck Schumer says he won't seek reelection in 2028**\n_척 슈머 상원 민주당 대표, 2028년 재선 불출마 선언_\n• Schumer announced on the 6th that he will not seek reelection in 2028, meaning he will leave the Senate at the end of his term.\n  _슈머는 6일 2028년 재선에 나서지 않겠다고 밝혀 임기를 마치면 상원을 떠난다._\n• The announcement came days after he fended off a leadership challenge, and New York will have an open Senate seat with no incumbent for the first time since 2000.\n  _지도부 도전을 물리친 지 며칠 만의 발표로, 뉴욕주에서 2000년 이후 처음 현직 없는 상원 선거가 치러진다._\n📝 `seek reelection` 재선에 도전하다 · `fended off` 물리쳤다 (fend off) · `open Senate seat` 현직 없는 상원 의석\n🔗 [NPR](https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028)\n\n**2. Trump names U.N. Ambassador Mike Waltz as White House press secretary**\n_트럼프, 마이크 왈츠 유엔대사를 백악관 대변인에 지명_\n• President Trump said Waltz will take over as White House press secretary on Jan. 1.\n  _트럼프 대통령은 왈츠가 내년 1월 1일부터 백악관 대변인을 맡는다고 밝혔다._\n• The post has been vacant since mid-October, and Waltz previously stepped down as national security adviser over the 'Signalgate' controversy.\n  _백악관 대변인직은 10월 중순 이후 공석이었고, 왈츠는 '시그널 게이트' 논란으로 국가안보보좌관에서 물러난 바 있다._\n📝 `take over` 맡다, 인계받다 · `stepped down` 물러났다 (step down)\n🔗 [NPR](https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz)\n\n**3. Trump posthumously pardons jazz singer Billie Holiday, along with dozens of others**\n_트럼프, 재즈 가수 빌리 홀리데이 사후 사면…수십 명 사면·감형_\n• President Trump granted a posthumous pardon to Billie Holiday for her 1947 federal drug conviction.\n  _트럼프 대통령은 1947년 연방 마약 유죄 판결을 받은 빌리 홀리데이를 사후 사면했다._\n• Dozens of others, including golfer Stephen Ames, also received pardons or commutations.\n  _골퍼 스티븐 에임스 등 수십 명도 함께 사면·감형을 받았다._\n📝 `posthumous pardon` 사후 사면 · `commutations` 감형 (commutation)\n🔗 [NPR](https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday)",
+     "length": 1951,
+     "verified": true,
+     "ts": "1796591544.025329",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+사회+1/1",
+     "country": "US",
+     "category": "사회",
+     "part": 1,
+     "total": 1,
+     "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n**1. Off-duty police chief shot dead in Minneapolis; two arrested**\n_미니애폴리스서 비번 경찰서장 총격 사망…2명 체포_\n• Elko New Market Police Chief Craig Bell was shot and killed on the morning of the 4th while confronting a suspected car prowler in south Minneapolis.\n  _엘코뉴마켓 경찰서장 크레이그 벨이 4일 오전 미니애폴리스 남부에서 차량 털이 의심자와 맞서다 총에 맞아 숨졌다._\n• Two people were arrested, according to sources, and Gov. Tim Walz ordered flags flown at half-staff.\n  _소식통에 따르면 2명이 체포됐으며, 팀 월즈 주지사는 조기 게양을 지시했다._\n📝 `shot and killed` 총에 맞아 숨졌다 · `at half-staff` 조기로 (게양)\n🔗 [CBS News](https://www.cbsnews.com/minnesota/news/south-minneapolis-shelter-in-place-police-incident/)\n\n**2. Luigi Mangione says 'I am certainly not a hero' in apology letter ahead of sentencing**\n_루이지 맨지오니 \"나는 영웅 아니다\"…선고 앞두고 사과 편지_\n• In a letter to the judge, Mangione, who killed the UnitedHealthcare CEO, wrote that he is \"certainly not a hero\" and apologized to the family.\n  _유나이티드헬스케어 CEO 살해범 맨지오니는 판사에게 보낸 편지에서 \"나는 결코 영웅이 아니다\"라며 유족에게 사과했다._\n• His lawyers asked for a 25-year sentence, prosecutors plan to seek life in prison, and sentencing is set for the 18th.\n  _변호인단은 징역 25년을 요청했고 검찰은 종신형을 구형할 방침이며, 선고는 18일이다._\n📝 `seek life in prison` 종신형을 구형하다 · `sentencing is set for` 선고 기일은 ~로 잡혀 있다\n🔗 [NPR](https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter)",
+     "length": 1339,
+     "verified": true,
+     "ts": "1796591549.794209",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+부동산+1/1",
+     "country": "US",
+     "category": "부동산",
+     "part": 1,
+     "total": 1,
+     "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n_No new articles in this period / 해당 기간 새 기사 없음_",
+     "length": 85,
+     "verified": true,
+     "ts": "1796591550.898739",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+모빌리티+1/1",
+     "country": "US",
+     "category": "모빌리티",
+     "part": 1,
+     "total": 1,
+     "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n_No new articles in this period / 해당 기간 새 기사 없음_",
+     "length": 83,
+     "verified": true,
+     "ts": "1796591551.856429",
+     "status": "posted"
+    }
+   ]
+  }
+ },
+ "excluded_notes": [
+  "TechCrunch 2026/12/06 Motional CEO 뉴스레터: 12/07 KST 경계 시각 미확인으로 제외",
+  "Bloomberg 2026/12/03 Waymo 텐더오퍼: 12/04 KST 경계 시각 미확인으로 제외",
+  "미국 부동산: 기간 내 발행 확인된 기사 없음"
+ ],
+ "validation": {
+  "source_period": true,
+  "dedup_vs_2026-12-05_and_2026-12-06": true,
+  "summary_rules": true,
+  "length": true,
+  "en_ko_alignment": true,
+  "expressions": true
+ },
+ "result": "완료"
+}
