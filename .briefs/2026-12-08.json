@@ -1,0 +1,602 @@
+{
+ "date": "2026-12-08",
+ "period": "12/05 06:00 ~ 12/08 06:00 KST",
+ "articles": [
+  {
+   "country": "KR",
+   "category": "economy",
+   "title": "코스피, 급등락 끝 0.34% 하락한 5223.94 마감…반도체 약세",
+   "en_title": "KOSPI ends 0.34% lower at 5,223.94 after wild swings as chipmakers slide",
+   "summary": [
+    "7일 코스피는 전 거래일보다 17.61p(0.34%) 내린 5223.94에 마감했다.",
+    "외국인과 기관이 각각 7757억원, 2676억원을 순매도했고, 엔비디아 분기보고서 제출 지연 등으로 반도체주가 약세였다."
+   ],
+   "en_summary": [
+    "The KOSPI closed at 5,223.94 on the 7th, down 17.61 points, or 0.34%, from the previous session.",
+    "Foreigners and institutions were net sellers of 775.7 billion won and 267.6 billion won, while chip stocks fell on Nvidia's delayed quarterly filing."
+   ],
+   "outlet": "파이낸셜뉴스",
+   "url": "https://fnnews.com/news/202612071559243831",
+   "date_evidence": "fnnews URL 202612071559, 검색결과 '2026년 12월 7일 코스피 마감' (KST 12/07, 기간 내)",
+   "expressions": [
+    [
+     "closed at",
+     "~로 마감했다"
+    ],
+    [
+     "net sellers",
+     "순매도자"
+    ],
+    [
+     "quarterly filing",
+     "분기보고서 제출"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "economy",
+   "title": "美 증시 23시간 거래 시대 개막…서학개미 \"환영\" vs \"쉴 틈 없나\"",
+   "en_title": "U.S. stocks enter the 23-hour trading era, drawing mixed reactions from Korean retail investors",
+   "summary": [
+    "나스닥과 뉴욕증권거래소 아르카 등 5개 거래소가 기존 거래 시간에 야간 거래 7시간을 더해 하루 23시간 체제를 가동했다.",
+    "미국 야간장은 한국 시각 오전 11시부터 오후 6시까지 열려 국내 투자자의 활동 시간대와 맞물린다."
+   ],
+   "en_summary": [
+    "Five exchanges, including Nasdaq and NYSE Arca, added seven hours of overnight trading to run a 23-hour trading day.",
+    "The U.S. overnight session runs from 11 a.m. to 6 p.m. Korea time, overlapping with local investors' active hours."
+   ],
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261207_0003899185",
+   "date_evidence": "newsis URL NISX20261207 (KST 12/07, 기간 내)",
+   "expressions": [
+    [
+     "overnight trading",
+     "야간 거래"
+    ],
+    [
+     "trading day",
+     "거래일"
+    ],
+    [
+     "overlapping with",
+     "~와 겹치는"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "politics",
+   "title": "9일 끝나는 정기국회, 10일부터 임시국회…민생법안 어디까지 처리하나",
+   "en_title": "Regular session ends on the 9th, extra session from the 10th: how many livelihood bills will pass?",
+   "summary": [
+    "민주당은 9일 정기국회가 끝난 뒤 10일부터 12월 임시국회를 여는 방안을 추진하고 있다.",
+    "15일·22일·29일 등 매주 화요일 본회의를 열어 정기국회에서 처리하지 못한 법안을 통과시키는 방안을 검토 중이다."
+   ],
+   "en_summary": [
+    "The Democratic Party is pushing to open a December extraordinary session from the 10th, after the regular session ends on the 9th.",
+    "It is considering holding plenary sessions every Tuesday, including the 15th, 22nd and 29th, to pass bills left over from the regular session."
+   ],
+   "outlet": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612071234350925",
+   "date_evidence": "fnnews URL 202612071234, 검색결과 12월 7일 국회 기사 (KST 12/07)",
+   "expressions": [
+    [
+     "extraordinary session",
+     "임시국회"
+    ],
+    [
+     "plenary sessions",
+     "본회의"
+    ],
+    [
+     "left over from",
+     "~에서 남은"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "politics",
+   "title": "김민석 \"분열적 언어나 태도 금물\"",
+   "en_title": "Kim Min-seok: \"Divisive language or attitudes are off-limits\"",
+   "summary": [
+    "김민석 더불어민주당 대표는 7일 당내에서 분열적 언어나 태도는 금물이라고 말했다."
+   ],
+   "en_summary": [
+    "Democratic Party leader Kim Min-seok said on the 7th that divisive language or attitudes within the party are off-limits."
+   ],
+   "outlet": "서울신문",
+   "url": "https://www.seoul.co.kr/news/politics/2026/12/07/20261207500064",
+   "date_evidence": "seoul URL 2026/12/07 (KST 12/07)",
+   "expressions": [
+    [
+     "divisive language",
+     "분열적 언어"
+    ],
+    [
+     "off-limits",
+     "금지된, 금물인"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "society",
+   "title": "여수 오천산단 공장 화재…다량의 연기 퍼져",
+   "en_title": "Fire breaks out at factory in Yeosu's Ocheon industrial complex, spreading thick smoke",
+   "summary": [
+    "7일 오전 8시 30분쯤 전남 여수시 오천산단의 한 공장에서 불이 나 많은 양의 연기가 퍼졌다.",
+    "여수시는 재난문자로 주민들에게 창문을 닫고 외출을 자제하라고 안내했다."
+   ],
+   "en_summary": [
+    "A fire broke out at a factory in the Ocheon industrial complex in Yeosu, South Jeolla Province, around 8:30 a.m. on the 7th, sending out heavy smoke.",
+    "Yeosu City sent emergency text alerts urging residents to close their windows and stay indoors."
+   ],
+   "outlet": "서울신문",
+   "url": "https://www.seoul.co.kr/news/society/2026/12/07/20261207500030",
+   "date_evidence": "seoul URL 2026/12/07, 본문 '7일 오전 8시 30분' (KST)",
+   "expressions": [
+    [
+     "broke out",
+     "(화재 등이) 발생했다 (break out)"
+    ],
+    [
+     "emergency text alerts",
+     "재난 문자"
+    ],
+    [
+     "stay indoors",
+     "실내에 머물다"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "society",
+   "title": "평택 공원 '각목 난투극' 외국인 16명…\"조직폭력·마약 아니다\"",
+   "en_title": "16 foreigners in Pyeongtaek park brawl with wooden bats: police say no gang or drug links",
+   "summary": [
+    "경찰은 평택 어린이공원에서 외국인 16명이 각목 등을 휘두르며 난투극을 벌인 사건과 관련해 10명을 공동상해 등 혐의로 송치했다.",
+    "16명은 카자흐스탄 국적 14명, 키르기스스탄 국적 2명이며, 경찰은 조직폭력·마약과의 관련성은 없다고 밝혔다."
+   ],
+   "en_summary": [
+    "Police referred 10 people to prosecutors on charges including joint assault over a brawl in which 16 foreigners swung wooden bats at a Pyeongtaek children's park.",
+    "The 16 are 14 Kazakh nationals and 2 Kyrgyz nationals, and police said the case had no links to organized crime or drugs."
+   ],
+   "outlet": "서울신문",
+   "url": "https://www.seoul.co.kr/news/society/accident/2026/12/07/20261207500248",
+   "date_evidence": "seoul URL 2026/12/07 (KST)",
+   "expressions": [
+    [
+     "referred 10 people to prosecutors",
+     "10명을 검찰에 송치했다 (refer to prosecutors)"
+    ],
+    [
+     "joint assault",
+     "공동상해"
+    ],
+    [
+     "organized crime",
+     "조직범죄"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "society",
+   "title": "'보석 석방' 김세의 재구속 기로…공소청, '쯔양 사건' 재판부에 구속 요청",
+   "en_title": "Released on bail, Kim Se-eui faces re-arrest as prosecutors ask the 'Tzuyang case' court to detain him",
+   "summary": [
+    "공소청이 보석으로 풀려난 김세의 가로세로연구소 대표의 재구속을 서울중앙지법 '쯔양 사건' 재판부에 요청했다."
+   ],
+   "en_summary": [
+    "Prosecutors asked the Seoul Central District Court panel hearing the 'Tzuyang case' to re-arrest Garosero Institute head Kim Se-eui, who was released on bail."
+   ],
+   "outlet": "서울신문",
+   "url": "https://www.seoul.co.kr/news/society/law/2026/12/07/20261207500247",
+   "date_evidence": "seoul URL 2026/12/07 (KST)",
+   "expressions": [
+    [
+     "released on bail",
+     "보석으로 풀려난"
+    ],
+    [
+     "re-arrest",
+     "재구속하다"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "realestate",
+   "title": "올해 서울 주택 생애최초 매수자 비중 역대 최대…노원구는 65%",
+   "en_title": "First-time buyers' share of Seoul home purchases hits a record this year, reaching 65% in Nowon",
+   "summary": [
+    "올해 1~11월 서울 집합건물 매매 16만2511건 중 생애최초 매수자 비중은 48.2%로 2010년 통계 공개 이후 가장 높았다.",
+    "중저가 아파트가 밀집한 노원구는 생애최초 매수자 비중이 65.5%에 달했다."
+   ],
+   "en_summary": [
+    "First-time buyers made up 48.2% of 162,511 Seoul multi-unit property purchases from January to November, the highest since data began in 2010.",
+    "In Nowon District, packed with mid- to low-priced apartments, first-time buyers accounted for 65.5%."
+   ],
+   "outlet": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612070732163720",
+   "date_evidence": "fnnews URL 202612070732 (KST 12/07)",
+   "expressions": [
+    [
+     "first-time buyers",
+     "생애최초 매수자"
+    ],
+    [
+     "since data began",
+     "통계 집계 이후"
+    ],
+    [
+     "accounted for",
+     "~를 차지했다 (account for)"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "economy",
+   "title": "연준, 9일 올해 마지막 회의서 금리 인상 유력…10일 CPI 발표",
+   "en_title": "Fed expected to hike at its final meeting of the year on Dec. 9, with CPI due Dec. 10",
+   "summary": [
+    "연준은 9일 올해 마지막 회의에서 기준금리를 0.25%포인트 올릴 것으로 널리 예상된다.",
+    "10일에는 11월 소비자물가지수(CPI)가 발표되며, 브로드컴·어도비(9일)와 코스트코(10일) 실적도 나온다."
+   ],
+   "en_summary": [
+    "The Federal Reserve is widely expected to raise interest rates by a quarter percentage point at its final meeting of the year on the 9th.",
+    "The November consumer price index comes out on the 10th, along with earnings from Broadcom and Adobe on the 9th and Costco on the 10th."
+   ],
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+   "date_evidence": "CNBC URL 2026/12/06 (ET 12/06 = KST 12/06 14:00~12/07 14:00, 기간 내)",
+   "expressions": [
+    [
+     "widely expected",
+     "널리 예상되는"
+    ],
+    [
+     "quarter percentage point",
+     "0.25%포인트"
+    ],
+    [
+     "consumer price index",
+     "소비자물가지수"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "politics",
+   "title": "트럼프 행정부, 실명 그대로 USAID 내부 문서 수백 건 공개",
+   "en_title": "Trump administration releases hundreds of unredacted USAID documents",
+   "summary": [
+    "트럼프 행정부는 11월 24일부터 USAID 웹사이트에 이름을 가리지 않은 내부 문서 수백 건을 공개하고 있다.",
+    "러셀 보트 백악관 예산국장은 추가 공개를 예고했고, FBI는 문서에 이름이 나온 전직 USAID 관리 최소 4명의 집을 찾아갔다."
+   ],
+   "en_summary": [
+    "Since Nov. 24, the Trump administration has posted hundreds of unredacted internal documents on the USAID website.",
+    "White House budget director Russell Vought promised more batches, and FBI agents showed up at the homes of at least four former USAID officials named in the files."
+   ],
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/06/nx-s1-6064910/trump-administration-releases-hundreds-of-unredacted-usaid-documents",
+   "date_evidence": "NPR URL 2026/12/06 (ET, 기간 내)",
+   "expressions": [
+    [
+     "unredacted",
+     "가리지 않은, 검열되지 않은"
+    ],
+    [
+     "more batches",
+     "추가 배치(묶음)"
+    ],
+    [
+     "showed up at",
+     "~에 나타났다 (show up at)"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "society",
+   "title": "아칸소에 토네이도…최소 25명 부상·건물 200여 채 피해",
+   "en_title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes south",
+   "summary": [
+    "6일 새벽 아칸소주 사일로암스프링스를 강타한 토네이도로 건물 200여 채가 파손되거나 무너지고 25~30명이 병원으로 옮겨졌다.",
+    "토네이도는 텍사스·루이지애나·미시시피·앨라배마 등에서도 보고됐다."
+   ],
+   "en_summary": [
+    "A tornado that struck Siloam Springs, Arkansas, early on the 6th damaged or destroyed more than 200 buildings and sent 25 to 30 people to hospitals.",
+    "Tornadoes were also reported in Texas, Louisiana, Mississippi and Alabama."
+   ],
+   "outlet": "NBC News",
+   "url": "https://www.nbcnews.com/weather/tornadoes/tornado-injures-least-25-arkansas-dangerous-storm-system-pushes-south-rcna613237",
+   "date_evidence": "검색결과: 일요일(12/06 ET) 새벽 토네이도 보도, 12/07 오전 테슬라 기사(rcna613248)보다 앞선 ID (ET 12/06, 기간 내)",
+   "expressions": [
+    [
+     "damaged or destroyed",
+     "파손되거나 파괴된"
+    ],
+    [
+     "storm system",
+     "폭풍 시스템, 기상 전선"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "society",
+   "title": "뉴욕 지하철 폭행으로 숨진 중국계 요리사…수천 명 브루클린 브리지 행진",
+   "en_title": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed after subway attack",
+   "summary": [
+    "지난달 25일 뉴욕 브루클린 지하철에서 10대들에게 폭행당한 중국계 이민자 요리사 량제차이(42)가 4일 숨졌다.",
+    "주말 동안 수천 명이 브루클린 브리지를 행진하며 당국에 증오범죄 수사를 촉구했다."
+   ],
+   "en_summary": [
+    "Liang Jie Cai, 42, a Chinese immigrant chef beaten by teenagers on a Brooklyn subway on Nov. 25, died on the 4th.",
+    "Over the weekend, thousands marched across the Brooklyn Bridge, urging authorities to investigate his death as a hate crime."
+   ],
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/US/wireStory/new-yorkers-march-brooklyn-bridge-honor-chinese-chef-138695286",
+   "date_evidence": "검색결과: 주말(12/05~06 ET) 행진 보도, 4일 사망 기사(138685919)와 6일 토네이도 기사(138701635) 사이 ID (ET 12/05~06, 기간 내)",
+   "expressions": [
+    [
+     "marched across",
+     "~를 가로질러 행진했다 (march across)"
+    ],
+    [
+     "hate crime",
+     "증오범죄"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "mobility",
+   "title": "테슬라·스페이스X 합병 협상 결렬…3.5조 달러 빅딜 무산",
+   "en_title": "Tesla and SpaceX call off merger talks, scrapping a $3.5 trillion megadeal",
+   "summary": [
+    "테슬라는 SEC 공시에서 양사 특별위원회가 가치평가 등 조건에 합의하지 못해 합병 협상을 끝냈다고 밝혔다.",
+    "테슬라 특별위원회는 해산됐고, 스페이스X는 독자 전략에 집중하겠다고 밝혔다."
+   ],
+   "en_summary": [
+    "Tesla said in an SEC filing that the two companies' special committees ended merger talks after failing to agree on terms, including valuation.",
+    "Tesla's special committee has been dissolved, and SpaceX said it will focus on its stand-alone strategy."
+   ],
+   "outlet": "ZDNet Korea",
+   "url": "https://zdnet.co.kr/view/?no=20261207223542",
+   "date_evidence": "ZDNet Korea URL no=20261207 (KST 12/07, 기간 내), CNBC·NBC·CBS 12/07 동시 보도",
+   "expressions": [
+    [
+     "SEC filing",
+     "SEC 공시"
+    ],
+    [
+     "special committees",
+     "특별위원회"
+    ],
+    [
+     "stand-alone strategy",
+     "독자 전략"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "mobility",
+   "title": "모셔널 CEO \"차량은 제약 아냐\"…현대차와 차세대 플랫폼으로 로보택시 확장",
+   "en_title": "Motional CEO says vehicles aren't the constraint as Hyundai helps scale robotaxis",
+   "summary": [
+    "로라 메이저 모셔널 CEO는 차량 공급이 확장의 제약이 아니라며 현대차와 차세대 플랫폼을 개발해 비용을 낮추겠다고 말했다.",
+    "라스베이거스는 우버 앱으로 모셔널과 죽스 두 완전 무인 로보택시를 부를 수 있는 미국 첫 도시가 됐다."
+   ],
+   "en_summary": [
+    "Motional CEO Laura Major said vehicle supply isn't holding back growth and that a next-generation platform with Hyundai will cut costs.",
+    "Las Vegas has become the first U.S. city where riders can hail two fully driverless operators, Motional and Zoox, through Uber."
+   ],
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+   "date_evidence": "TechCrunch URL 2026/12/06 (ET, 기간 내)",
+   "expressions": [
+    [
+     "holding back",
+     "억제하다, 발목을 잡다 (hold back)"
+    ],
+    [
+     "next-generation platform",
+     "차세대 플랫폼"
+    ],
+    [
+     "fully driverless",
+     "완전 무인의"
+    ]
+   ]
+  }
+ ],
+ "headlines": [
+  {
+   "ko": "테슬라와 스페이스X가 가치평가 이견으로 합병 협상을 끝내 3.5조 달러 빅딜이 무산됐다",
+   "en": "Tesla and SpaceX ended merger talks over valuation differences, scrapping a $3.5 trillion megadeal"
+  },
+  {
+   "ko": "올해 서울 집합건물 매수자 중 생애최초 비중이 48.2%로 역대 최대를 기록했다",
+   "en": "First-time buyers made up a record 48.2% of Seoul multi-unit property purchases this year"
+  },
+  {
+   "ko": "연준이 9일 올해 마지막 회의에서 기준금리를 0.25%포인트 올릴 것으로 예상된다",
+   "en": "The Fed is expected to raise rates by a quarter point at its final meeting of the year on the 9th"
+  }
+ ],
+ "channels": {
+  "news": {
+   "channel": "C0C6NRNGE81",
+   "parent": {
+    "text": "📰 **Daily News Brief** | 2026-12-08 (화)\n_수집 기간: 12/05 06:00 ~ 12/08 06:00 KST_\n\n**오늘의 핵심**\n• 테슬라와 스페이스X가 가치평가 이견으로 합병 협상을 끝내 3.5조 달러 빅딜이 무산됐다\n• 올해 서울 집합건물 매수자 중 생애최초 비중이 48.2%로 역대 최대를 기록했다\n• 연준이 9일 올해 마지막 회의에서 기준금리를 0.25%포인트 올릴 것으로 예상된다\n\n🧵 상세 뉴스는 스레드에서 분야별로 확인: 🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+    "verified": true,
+    "ts": "1796677726.590549",
+    "status": "posted"
+   },
+   "replies": [
+    {
+     "id": "news+KR+economy+1/1",
+     "text": "🇰🇷 **한국 · 💰 경제**\n**1. 코스피, 급등락 끝 0.34% 하락한 5223.94 마감…반도체 약세**\n• 7일 코스피는 전 거래일보다 17.61p(0.34%) 내린 5223.94에 마감했다.\n• 외국인과 기관이 각각 7757억원, 2676억원을 순매도했고, 엔비디아 분기보고서 제출 지연 등으로 반도체주가 약세였다.\n🔗 [파이낸셜뉴스](https://fnnews.com/news/202612071559243831)\n\n**2. 美 증시 23시간 거래 시대 개막…서학개미 \"환영\" vs \"쉴 틈 없나\"**\n• 나스닥과 뉴욕증권거래소 아르카 등 5개 거래소가 기존 거래 시간에 야간 거래 7시간을 더해 하루 23시간 체제를 가동했다.\n• 미국 야간장은 한국 시각 오전 11시부터 오후 6시까지 열려 국내 투자자의 활동 시간대와 맞물린다.\n🔗 [뉴시스](https://www.newsis.com/view/NISX20261207_0003899185)",
+     "verified": true,
+     "ts": "1796677732.322749",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+politics+1/1",
+     "text": "🇰🇷 **한국 · 🏛️ 정치**\n**1. 9일 끝나는 정기국회, 10일부터 임시국회…민생법안 어디까지 처리하나**\n• 민주당은 9일 정기국회가 끝난 뒤 10일부터 12월 임시국회를 여는 방안을 추진하고 있다.\n• 15일·22일·29일 등 매주 화요일 본회의를 열어 정기국회에서 처리하지 못한 법안을 통과시키는 방안을 검토 중이다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612071234350925)\n\n**2. 김민석 \"분열적 언어나 태도 금물\"**\n• 김민석 더불어민주당 대표는 7일 당내에서 분열적 언어나 태도는 금물이라고 말했다.\n🔗 [서울신문](https://www.seoul.co.kr/news/politics/2026/12/07/20261207500064)",
+     "verified": true,
+     "ts": "1796677735.129289",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+society+1/1",
+     "text": "🇰🇷 **한국 · 👥 사회**\n**1. 여수 오천산단 공장 화재…다량의 연기 퍼져**\n• 7일 오전 8시 30분쯤 전남 여수시 오천산단의 한 공장에서 불이 나 많은 양의 연기가 퍼졌다.\n• 여수시는 재난문자로 주민들에게 창문을 닫고 외출을 자제하라고 안내했다.\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/07/20261207500030)\n\n**2. 평택 공원 '각목 난투극' 외국인 16명…\"조직폭력·마약 아니다\"**\n• 경찰은 평택 어린이공원에서 외국인 16명이 각목 등을 휘두르며 난투극을 벌인 사건과 관련해 10명을 공동상해 등 혐의로 송치했다.\n• 16명은 카자흐스탄 국적 14명, 키르기스스탄 국적 2명이며, 경찰은 조직폭력·마약과의 관련성은 없다고 밝혔다.\n🔗 [서울신문](https://www.seoul.co.kr/news/society/accident/2026/12/07/20261207500248)\n\n**3. '보석 석방' 김세의 재구속 기로…공소청, '쯔양 사건' 재판부에 구속 요청**\n• 공소청이 보석으로 풀려난 김세의 가로세로연구소 대표의 재구속을 서울중앙지법 '쯔양 사건' 재판부에 요청했다.\n🔗 [서울신문](https://www.seoul.co.kr/news/society/law/2026/12/07/20261207500247)",
+     "verified": true,
+     "ts": "1796677742.916999",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+realestate+1/1",
+     "text": "🇰🇷 **한국 · 🏠 부동산**\n**1. 올해 서울 주택 생애최초 매수자 비중 역대 최대…노원구는 65%**\n• 올해 1~11월 서울 집합건물 매매 16만2511건 중 생애최초 매수자 비중은 48.2%로 2010년 통계 공개 이후 가장 높았다.\n• 중저가 아파트가 밀집한 노원구는 생애최초 매수자 비중이 65.5%에 달했다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612070732163720)",
+     "verified": true,
+     "ts": "1796677747.288029",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+mobility+1/1",
+     "text": "🇰🇷 **한국 · 🚗 모빌리티**\n_해당 기간 새 기사 없음_",
+     "verified": true,
+     "ts": "1796677750.711659",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+economy+1/1",
+     "text": "🇺🇸 **미국 · 💰 경제**\n**1. 연준, 9일 올해 마지막 회의서 금리 인상 유력…10일 CPI 발표**\n• 연준은 9일 올해 마지막 회의에서 기준금리를 0.25%포인트 올릴 것으로 널리 예상된다.\n• 10일에는 11월 소비자물가지수(CPI)가 발표되며, 브로드컴·어도비(9일)와 코스트코(10일) 실적도 나온다.\n🔗 [CNBC](https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html)",
+     "verified": true,
+     "ts": "1796677756.654069",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+politics+1/1",
+     "text": "🇺🇸 **미국 · 🏛️ 정치**\n**1. 트럼프 행정부, 실명 그대로 USAID 내부 문서 수백 건 공개**\n• 트럼프 행정부는 11월 24일부터 USAID 웹사이트에 이름을 가리지 않은 내부 문서 수백 건을 공개하고 있다.\n• 러셀 보트 백악관 예산국장은 추가 공개를 예고했고, FBI는 문서에 이름이 나온 전직 USAID 관리 최소 4명의 집을 찾아갔다.\n🔗 [NPR](https://www.npr.org/2026/12/06/nx-s1-6064910/trump-administration-releases-hundreds-of-unredacted-usaid-documents)",
+     "verified": true,
+     "ts": "1796677762.014709",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+society+1/1",
+     "text": "🇺🇸 **미국 · 👥 사회**\n**1. 아칸소에 토네이도…최소 25명 부상·건물 200여 채 피해**\n• 6일 새벽 아칸소주 사일로암스프링스를 강타한 토네이도로 건물 200여 채가 파손되거나 무너지고 25~30명이 병원으로 옮겨졌다.\n• 토네이도는 텍사스·루이지애나·미시시피·앨라배마 등에서도 보고됐다.\n🔗 [NBC News](https://www.nbcnews.com/weather/tornadoes/tornado-injures-least-25-arkansas-dangerous-storm-system-pushes-south-rcna613237)\n\n**2. 뉴욕 지하철 폭행으로 숨진 중국계 요리사…수천 명 브루클린 브리지 행진**\n• 지난달 25일 뉴욕 브루클린 지하철에서 10대들에게 폭행당한 중국계 이민자 요리사 량제차이(42)가 4일 숨졌다.\n• 주말 동안 수천 명이 브루클린 브리지를 행진하며 당국에 증오범죄 수사를 촉구했다.\n🔗 [ABC News](https://abcnews.com/US/wireStory/new-yorkers-march-brooklyn-bridge-honor-chinese-chef-138695286)",
+     "verified": true,
+     "ts": "1796677767.966369",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+realestate+1/1",
+     "text": "🇺🇸 **미국 · 🏠 부동산**\n_해당 기간 새 기사 없음_",
+     "verified": true,
+     "ts": "1796677771.541699",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+mobility+1/1",
+     "text": "🇺🇸 **미국 · 🚗 모빌리티**\n**1. 테슬라·스페이스X 합병 협상 결렬…3.5조 달러 빅딜 무산**\n• 테슬라는 SEC 공시에서 양사 특별위원회가 가치평가 등 조건에 합의하지 못해 합병 협상을 끝냈다고 밝혔다.\n• 테슬라 특별위원회는 해산됐고, 스페이스X는 독자 전략에 집중하겠다고 밝혔다.\n🔗 [ZDNet Korea](https://zdnet.co.kr/view/?no=20261207223542)\n\n**2. 모셔널 CEO \"차량은 제약 아냐\"…현대차와 차세대 플랫폼으로 로보택시 확장**\n• 로라 메이저 모셔널 CEO는 차량 공급이 확장의 제약이 아니라며 현대차와 차세대 플랫폼을 개발해 비용을 낮추겠다고 말했다.\n• 라스베이거스는 우버 앱으로 모셔널과 죽스 두 완전 무인 로보택시를 부를 수 있는 미국 첫 도시가 됐다.\n🔗 [TechCrunch](https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/)",
+     "verified": true,
+     "ts": "1796677779.322229",
+     "status": "posted"
+    }
+   ]
+  },
+  "english": {
+   "channel": "C0C6KR1MEEP",
+   "parent": {
+    "text": "📚 **Daily News English Brief** | 2026-12-08 (화)\n_수집 기간: 12/05 06:00 ~ 12/08 06:00 KST_\n\n**Today's Headlines / 오늘의 핵심**\n• Tesla and SpaceX ended merger talks over valuation differences, scrapping a $3.5 trillion megadeal\n  _테슬라와 스페이스X가 가치평가 이견으로 합병 협상을 끝내 3.5조 달러 빅딜이 무산됐다_\n• First-time buyers made up a record 48.2% of Seoul multi-unit property purchases this year\n  _올해 서울 집합건물 매수자 중 생애최초 비중이 48.2%로 역대 최대를 기록했다_\n• The Fed is expected to raise rates by a quarter point at its final meeting of the year on the 9th\n  _연준이 9일 올해 마지막 회의에서 기준금리를 0.25%포인트 올릴 것으로 예상된다_\n\n🧵 Category threads / 스레드에서 분야별 확인: 🇰🇷 Korea·🇺🇸 US (Economy · Politics · Society · Real Estate · Mobility)",
+    "verified": true,
+    "ts": "1796677789.994709",
+    "status": "posted"
+   },
+   "replies": [
+    {
+     "id": "english+KR+economy+1/1",
+     "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n**1. KOSPI ends 0.34% lower at 5,223.94 after wild swings as chipmakers slide**\n_코스피, 급등락 끝 0.34% 하락한 5223.94 마감…반도체 약세_\n• The KOSPI closed at 5,223.94 on the 7th, down 17.61 points, or 0.34%, from the previous session.\n  _7일 코스피는 전 거래일보다 17.61p(0.34%) 내린 5223.94에 마감했다._\n• Foreigners and institutions were net sellers of 775.7 billion won and 267.6 billion won, while chip stocks fell on Nvidia's delayed quarterly filing.\n  _외국인과 기관이 각각 7757억원, 2676억원을 순매도했고, 엔비디아 분기보고서 제출 지연 등으로 반도체주가 약세였다._\n📝 `closed at` ~로 마감했다 · `net sellers` 순매도자 · `quarterly filing` 분기보고서 제출\n🔗 [파이낸셜뉴스](https://fnnews.com/news/202612071559243831)\n\n**2. U.S. stocks enter the 23-hour trading era, drawing mixed reactions from Korean retail investors**\n_美 증시 23시간 거래 시대 개막…서학개미 \"환영\" vs \"쉴 틈 없나\"_\n• Five exchanges, including Nasdaq and NYSE Arca, added seven hours of overnight trading to run a 23-hour trading day.\n  _나스닥과 뉴욕증권거래소 아르카 등 5개 거래소가 기존 거래 시간에 야간 거래 7시간을 더해 하루 23시간 체제를 가동했다._\n• The U.S. overnight session runs from 11 a.m. to 6 p.m. Korea time, overlapping with local investors' active hours.\n  _미국 야간장은 한국 시각 오전 11시부터 오후 6시까지 열려 국내 투자자의 활동 시간대와 맞물린다._\n📝 `overnight trading` 야간 거래 · `trading day` 거래일 · `overlapping with` ~와 겹치는\n🔗 [뉴시스](https://www.newsis.com/view/NISX20261207_0003899185)",
+     "verified": true,
+     "ts": "1796677797.978589",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+politics+1/1",
+     "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n**1. Regular session ends on the 9th, extra session from the 10th: how many livelihood bills will pass?**\n_9일 끝나는 정기국회, 10일부터 임시국회…민생법안 어디까지 처리하나_\n• The Democratic Party is pushing to open a December extraordinary session from the 10th, after the regular session ends on the 9th.\n  _민주당은 9일 정기국회가 끝난 뒤 10일부터 12월 임시국회를 여는 방안을 추진하고 있다._\n• It is considering holding plenary sessions every Tuesday, including the 15th, 22nd and 29th, to pass bills left over from the regular session.\n  _15일·22일·29일 등 매주 화요일 본회의를 열어 정기국회에서 처리하지 못한 법안을 통과시키는 방안을 검토 중이다._\n📝 `extraordinary session` 임시국회 · `plenary sessions` 본회의 · `left over from` ~에서 남은\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612071234350925)\n\n**2. Kim Min-seok: \"Divisive language or attitudes are off-limits\"**\n_김민석 \"분열적 언어나 태도 금물\"_\n• Democratic Party leader Kim Min-seok said on the 7th that divisive language or attitudes within the party are off-limits.\n  _김민석 더불어민주당 대표는 7일 당내에서 분열적 언어나 태도는 금물이라고 말했다._\n📝 `divisive language` 분열적 언어 · `off-limits` 금지된, 금물인\n🔗 [서울신문](https://www.seoul.co.kr/news/politics/2026/12/07/20261207500064)",
+     "verified": true,
+     "ts": "1796677804.770219",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+society+1/1",
+     "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n**1. Fire breaks out at factory in Yeosu's Ocheon industrial complex, spreading thick smoke**\n_여수 오천산단 공장 화재…다량의 연기 퍼져_\n• A fire broke out at a factory in the Ocheon industrial complex in Yeosu, South Jeolla Province, around 8:30 a.m. on the 7th, sending out heavy smoke.\n  _7일 오전 8시 30분쯤 전남 여수시 오천산단의 한 공장에서 불이 나 많은 양의 연기가 퍼졌다._\n• Yeosu City sent emergency text alerts urging residents to close their windows and stay indoors.\n  _여수시는 재난문자로 주민들에게 창문을 닫고 외출을 자제하라고 안내했다._\n📝 `broke out` (화재 등이) 발생했다 (break out) · `emergency text alerts` 재난 문자 · `stay indoors` 실내에 머물다\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/07/20261207500030)\n\n**2. 16 foreigners in Pyeongtaek park brawl with wooden bats: police say no gang or drug links**\n_평택 공원 '각목 난투극' 외국인 16명…\"조직폭력·마약 아니다\"_\n• Police referred 10 people to prosecutors on charges including joint assault over a brawl in which 16 foreigners swung wooden bats at a Pyeongtaek children's park.\n  _경찰은 평택 어린이공원에서 외국인 16명이 각목 등을 휘두르며 난투극을 벌인 사건과 관련해 10명을 공동상해 등 혐의로 송치했다._\n• The 16 are 14 Kazakh nationals and 2 Kyrgyz nationals, and police said the case had no links to organized crime or drugs.\n  _16명은 카자흐스탄 국적 14명, 키르기스스탄 국적 2명이며, 경찰은 조직폭력·마약과의 관련성은 없다고 밝혔다._\n📝 `referred 10 people to prosecutors` 10명을 검찰에 송치했다 (refer to prosecutors) · `joint assault` 공동상해 · `organized crime` 조직범죄\n🔗 [서울신문](https://www.seoul.co.kr/news/society/accident/2026/12/07/20261207500248)\n\n**3. Released on bail, Kim Se-eui faces re-arrest as prosecutors ask the 'Tzuyang case' court to detain him**\n_'보석 석방' 김세의 재구속 기로…공소청, '쯔양 사건' 재판부에 구속 요청_\n• Prosecutors asked the Seoul Central District Court panel hearing the 'Tzuyang case' to re-arrest Garosero Institute head Kim Se-eui, who was released on bail.\n  _공소청이 보석으로 풀려난 김세의 가로세로연구소 대표의 재구속을 서울중앙지법 '쯔양 사건' 재판부에 요청했다._\n📝 `released on bail` 보석으로 풀려난 · `re-arrest` 재구속하다\n🔗 [서울신문](https://www.seoul.co.kr/news/society/law/2026/12/07/20261207500247)",
+     "verified": true,
+     "ts": "1796677816.215899",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+realestate+1/1",
+     "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n**1. First-time buyers' share of Seoul home purchases hits a record this year, reaching 65% in Nowon**\n_올해 서울 주택 생애최초 매수자 비중 역대 최대…노원구는 65%_\n• First-time buyers made up 48.2% of 162,511 Seoul multi-unit property purchases from January to November, the highest since data began in 2010.\n  _올해 1~11월 서울 집합건물 매매 16만2511건 중 생애최초 매수자 비중은 48.2%로 2010년 통계 공개 이후 가장 높았다._\n• In Nowon District, packed with mid- to low-priced apartments, first-time buyers accounted for 65.5%.\n  _중저가 아파트가 밀집한 노원구는 생애최초 매수자 비중이 65.5%에 달했다._\n📝 `first-time buyers` 생애최초 매수자 · `since data began` 통계 집계 이후 · `accounted for` ~를 차지했다 (account for)\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612070732163720)",
+     "verified": true,
+     "ts": "1796677822.377219",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+mobility+1/1",
+     "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n_No new articles in this period / 해당 기간 새 기사 없음_",
+     "verified": true,
+     "ts": "1796677827.232949",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+economy+1/1",
+     "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n**1. Fed expected to hike at its final meeting of the year on Dec. 9, with CPI due Dec. 10**\n_연준, 9일 올해 마지막 회의서 금리 인상 유력…10일 CPI 발표_\n• The Federal Reserve is widely expected to raise interest rates by a quarter percentage point at its final meeting of the year on the 9th.\n  _연준은 9일 올해 마지막 회의에서 기준금리를 0.25%포인트 올릴 것으로 널리 예상된다._\n• The November consumer price index comes out on the 10th, along with earnings from Broadcom and Adobe on the 9th and Costco on the 10th.\n  _10일에는 11월 소비자물가지수(CPI)가 발표되며, 브로드컴·어도비(9일)와 코스트코(10일) 실적도 나온다._\n📝 `widely expected` 널리 예상되는 · `quarter percentage point` 0.25%포인트 · `consumer price index` 소비자물가지수\n🔗 [CNBC](https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html)",
+     "verified": true,
+     "ts": "1796677836.097769",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+politics+1/1",
+     "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n**1. Trump administration releases hundreds of unredacted USAID documents**\n_트럼프 행정부, 실명 그대로 USAID 내부 문서 수백 건 공개_\n• Since Nov. 24, the Trump administration has posted hundreds of unredacted internal documents on the USAID website.\n  _트럼프 행정부는 11월 24일부터 USAID 웹사이트에 이름을 가리지 않은 내부 문서 수백 건을 공개하고 있다._\n• White House budget director Russell Vought promised more batches, and FBI agents showed up at the homes of at least four former USAID officials named in the files.\n  _러셀 보트 백악관 예산국장은 추가 공개를 예고했고, FBI는 문서에 이름이 나온 전직 USAID 관리 최소 4명의 집을 찾아갔다._\n📝 `unredacted` 가리지 않은, 검열되지 않은 · `more batches` 추가 배치(묶음) · `showed up at` ~에 나타났다 (show up at)\n🔗 [NPR](https://www.npr.org/2026/12/06/nx-s1-6064910/trump-administration-releases-hundreds-of-unredacted-usaid-documents)",
+     "verified": true,
+     "ts": "1796677841.959019",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+society+1/1",
+     "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n**1. Tornado injures at least 25 in Arkansas as dangerous storm system pushes south**\n_아칸소에 토네이도…최소 25명 부상·건물 200여 채 피해_\n• A tornado that struck Siloam Springs, Arkansas, early on the 6th damaged or destroyed more than 200 buildings and sent 25 to 30 people to hospitals.\n  _6일 새벽 아칸소주 사일로암스프링스를 강타한 토네이도로 건물 200여 채가 파손되거나 무너지고 25~30명이 병원으로 옮겨졌다._\n• Tornadoes were also reported in Texas, Louisiana, Mississippi and Alabama.\n  _토네이도는 텍사스·루이지애나·미시시피·앨라배마 등에서도 보고됐다._\n📝 `damaged or destroyed` 파손되거나 파괴된 · `storm system` 폭풍 시스템, 기상 전선\n🔗 [NBC News](https://www.nbcnews.com/weather/tornadoes/tornado-injures-least-25-arkansas-dangerous-storm-system-pushes-south-rcna613237)\n\n**2. New Yorkers march across Brooklyn Bridge to honor Chinese chef killed after subway attack**\n_뉴욕 지하철 폭행으로 숨진 중국계 요리사…수천 명 브루클린 브리지 행진_\n• Liang Jie Cai, 42, a Chinese immigrant chef beaten by teenagers on a Brooklyn subway on Nov. 25, died on the 4th.\n  _지난달 25일 뉴욕 브루클린 지하철에서 10대들에게 폭행당한 중국계 이민자 요리사 량제차이(42)가 4일 숨졌다._\n• Over the weekend, thousands marched across the Brooklyn Bridge, urging authorities to investigate his death as a hate crime.\n  _주말 동안 수천 명이 브루클린 브리지를 행진하며 당국에 증오범죄 수사를 촉구했다._\n📝 `marched across` ~를 가로질러 행진했다 (march across) · `hate crime` 증오범죄\n🔗 [ABC News](https://abcnews.com/US/wireStory/new-yorkers-march-brooklyn-bridge-honor-chinese-chef-138695286)",
+     "verified": true,
+     "ts": "1796677852.447019",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+realestate+1/1",
+     "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n_No new articles in this period / 해당 기간 새 기사 없음_",
+     "verified": true,
+     "ts": "1796677855.790909",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+mobility+1/1",
+     "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n**1. Tesla and SpaceX call off merger talks, scrapping a $3.5 trillion megadeal**\n_테슬라·스페이스X 합병 협상 결렬…3.5조 달러 빅딜 무산_\n• Tesla said in an SEC filing that the two companies' special committees ended merger talks after failing to agree on terms, including valuation.\n  _테슬라는 SEC 공시에서 양사 특별위원회가 가치평가 등 조건에 합의하지 못해 합병 협상을 끝냈다고 밝혔다._\n• Tesla's special committee has been dissolved, and SpaceX said it will focus on its stand-alone strategy.\n  _테슬라 특별위원회는 해산됐고, 스페이스X는 독자 전략에 집중하겠다고 밝혔다._\n📝 `SEC filing` SEC 공시 · `special committees` 특별위원회 · `stand-alone strategy` 독자 전략\n🔗 [ZDNet Korea](https://zdnet.co.kr/view/?no=20261207223542)\n\n**2. Motional CEO says vehicles aren't the constraint as Hyundai helps scale robotaxis**\n_모셔널 CEO \"차량은 제약 아냐\"…현대차와 차세대 플랫폼으로 로보택시 확장_\n• Motional CEO Laura Major said vehicle supply isn't holding back growth and that a next-generation platform with Hyundai will cut costs.\n  _로라 메이저 모셔널 CEO는 차량 공급이 확장의 제약이 아니라며 현대차와 차세대 플랫폼을 개발해 비용을 낮추겠다고 말했다._\n• Las Vegas has become the first U.S. city where riders can hail two fully driverless operators, Motional and Zoox, through Uber.\n  _라스베이거스는 우버 앱으로 모셔널과 죽스 두 완전 무인 로보택시를 부를 수 있는 미국 첫 도시가 됐다._\n📝 `holding back` 억제하다, 발목을 잡다 (hold back) · `next-generation platform` 차세대 플랫폼 · `fully driverless` 완전 무인의\n🔗 [TechCrunch](https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/)",
+     "verified": true,
+     "ts": "1796677866.186529",
+     "status": "posted"
+    }
+   ]
+  }
+ },
+ "validation": {
+  "passed": true,
+  "errors": []
+ }
+}
