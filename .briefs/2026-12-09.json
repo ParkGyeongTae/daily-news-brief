@@ -1,0 +1,748 @@
+{
+ "date": "2026-12-09",
+ "period": "2026-12-06 06:00 ~ 2026-12-09 06:00 KST",
+ "articles": [
+  {
+   "country": "KR",
+   "category": "economy",
+   "title": "코스피, 장중 5105선까지 밀렸다 2% 반등…5328.41 마감",
+   "title_en": "KOSPI rebounds 2% to close at 5,328.41 after an intraday slide to the 5,105 level",
+   "summary": [
+    "8일 코스피는 전 거래일보다 104.47p(2.00%) 오른 5328.41에 마감했다.",
+    "장중 5105.98까지 밀렸지만 기관이 3083억원을 순매수하며 상승 전환했고, 외국인은 1조50억원을 순매도했다."
+   ],
+   "summary_en": [
+    "The KOSPI closed up 104.47 points, or 2.00%, at 5,328.41 on the 8th.",
+    "It fell as low as 5,105.98 intraday before turning higher as institutions bought a net 308.3 billion won, while foreigners sold a net 1.005 trillion won."
+   ],
+   "expressions": [
+    [
+     "fell as low as",
+     "~까지 떨어지다"
+    ],
+    [
+     "turning higher",
+     "상승 전환하다",
+     "turn higher"
+    ],
+    [
+     "bought a net",
+     "순매수하다",
+     "buy a net"
+    ]
+   ],
+   "source": "서울신문",
+   "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/08/20261208500239",
+   "date_evidence": "URL 날짜 2026/12/08(KST, 중간일), 검색 결과: 8일 오후 3시30분 마감"
+  },
+  {
+   "country": "KR",
+   "category": "economy",
+   "title": "현대카드, 가맹점주 개인정보 80만건 유출",
+   "title_en": "Hyundai Card leaks 800,000 records of merchant owners' personal data",
+   "summary": [
+    "현대카드는 로그인 없이 접근 가능한 '가맹점별 적립률 조회' 페이지에서 대량 조회를 발견해 6일 유출 정황을 포착했다고 8일 밝혔다.",
+    "성명·휴대전화번호·자택 주소·이메일 등이 노출된 것으로 의심되며, 주민등록번호와 카드 결제정보는 유출되지 않은 것으로 확인됐다."
+   ],
+   "summary_en": [
+    "Hyundai Card said on the 8th it detected signs of a leak on the 6th after spotting mass queries on its 'reward rate lookup by merchant' page, accessible without logging in.",
+    "Names, mobile numbers, home addresses and emails are suspected to have been exposed, while resident registration numbers and card payment data were confirmed not to have leaked."
+   ],
+   "expressions": [
+    [
+     "signs of a leak",
+     "유출 정황"
+    ],
+    [
+     "mass queries",
+     "대량 조회"
+    ],
+    [
+     "suspected to have been exposed",
+     "노출된 것으로 의심되다"
+    ]
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612081838087898",
+   "date_evidence": "URL 202612081838 = 12/08 18:38 KST"
+  },
+  {
+   "country": "KR",
+   "category": "politics",
+   "title": "민주당 \"9일 오전 조희대 대법원장 탄핵소추안 발의\"",
+   "title_en": "Democratic Party to file impeachment motion against Chief Justice Jo Hee-de on the morning of the 9th",
+   "summary": [
+    "민주당은 9일 오전 조희대 대법원장 탄핵소추안을 발의하고, 같은 날 오후 의원총회에서 처리 방식을 최종 결정하기로 했다.",
+    "법제사법위원회를 거치지 않고 본회의에 보고되면 보고 후 24시간 이후 72시간 이내에 표결해야 한다."
+   ],
+   "summary_en": [
+    "The Democratic Party will file an impeachment motion against Chief Justice Jo Hee-de on the morning of the 9th and make a final decision on how to handle it at a caucus meeting that afternoon.",
+    "If it is reported to the plenary session without going through the Legislation and Judiciary Committee, it must be put to a vote between 24 and 72 hours after being reported."
+   ],
+   "expressions": [
+    [
+     "file an impeachment motion",
+     "탄핵소추안을 발의하다"
+    ],
+    [
+     "plenary session",
+     "본회의"
+    ],
+    [
+     "put to a vote",
+     "표결에 부치다"
+    ]
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612081531544904",
+   "date_evidence": "URL 202612081531 = 12/08 15:31 KST. 과거 탄핵 추진 보도 대비 새 전개(발의 일정 확정)"
+  },
+  {
+   "country": "KR",
+   "category": "politics",
+   "title": "李대통령 \"갚을 수 없는 빚은 면책해야\"…채무조정 접근성 강화 주문",
+   "title_en": "President Lee says debts that cannot be repaid should be discharged, calls for easier access to debt adjustment",
+   "summary": [
+    "이재명 대통령은 8일 국무회의에서 제주 일가족 사망 사건을 언급하며 개인회생·파산 등 채무조정 제도의 접근성을 높여야 한다고 말했다.",
+    "주민자치센터에 금융상담사를 고정 배치하거나 부채 상담·면책 신청을 지원하는 전국 조직을 만드는 방안도 제안했다."
+   ],
+   "summary_en": [
+    "At a Cabinet meeting on the 8th, President Lee Jae-myung cited the deaths of a family in Jeju and said access to debt adjustment programs such as personal rehabilitation and bankruptcy should be improved.",
+    "He also proposed permanently stationing financial counselors at community centers or creating a nationwide body to support debt counseling and discharge applications."
+   ],
+   "expressions": [
+    [
+     "debt adjustment",
+     "채무조정"
+    ],
+    [
+     "stationing",
+     "배치하다",
+     "station"
+    ],
+    [
+     "discharge applications",
+     "면책 신청"
+    ]
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://fnnews.com/news/202612081130457617",
+   "date_evidence": "URL 202612081130 = 12/08 11:30 KST"
+  },
+  {
+   "country": "KR",
+   "category": "society",
+   "title": "촉법소년 기준 '만 14세 미만→만 13세 미만'으로 낮춘다",
+   "title_en": "Age limit for criminally exempt minors to be lowered from under 14 to under 13",
+   "summary": [
+    "법무부는 8일 국무회의에서 촉법소년 기준 연령을 만 14세 미만에서 만 13세 미만으로 낮추고 형법·소년법 개정을 추진한다고 밝혔다.",
+    "범죄 유형과 관계없이 일괄 적용하며, 촉법소년 범죄에서 13세가 차지하는 비중이 60% 이상이라는 점을 근거로 들었다."
+   ],
+   "summary_en": [
+    "The Justice Ministry said at a Cabinet meeting on the 8th that it will lower the age limit for criminally exempt minors from under 14 to under 13 and push to revise the Criminal Act and the Juvenile Act.",
+    "The change will apply to all crimes regardless of type, and the ministry cited the fact that 13-year-olds account for more than 60% of crimes by exempt minors."
+   ],
+   "expressions": [
+    [
+     "criminally exempt minors",
+     "촉법소년"
+    ],
+    [
+     "push to revise",
+     "개정을 추진하다"
+    ],
+    [
+     "account for",
+     "~을 차지하다"
+    ]
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612081112202842",
+   "date_evidence": "URL 202612081112 = 12/08 11:12 KST"
+  },
+  {
+   "country": "KR",
+   "category": "society",
+   "title": "청주 남중생들, 여학생 얼굴·나체 사진 합성해 희롱…피해자 7명",
+   "title_en": "Cheongju middle school boys harass girls with doctored nude photos of their faces; 7 victims",
+   "summary": [
+    "청주상당경찰서는 성폭력처벌법 위반 혐의로 10대 남학생 4명을 불구속 입건했으며, 피해 여학생은 7명으로 확인됐다.",
+    "피해 학부모들은 신고 이후에도 가해 학생과 같은 교실에서 이동수업을 받는 등 분리 조치가 미흡했다고 주장했다."
+   ],
+   "summary_en": [
+    "Cheongju Sangdang Police Station booked four teenage boys without detention on charges of violating the Sexual Violence Punishment Act, with seven female victims identified.",
+    "Victims' parents claimed separation measures were inadequate, saying the girls had to share a classroom with the accused during subject classes even after reporting."
+   ],
+   "expressions": [
+    [
+     "without detention",
+     "불구속으로"
+    ],
+    [
+     "on charges of",
+     "~혐의로"
+    ],
+    [
+     "separation measures",
+     "분리 조치"
+    ]
+   ],
+   "source": "서울신문",
+   "url": "https://www.seoul.co.kr/news/society/accident/2026/12/08/20261208500280",
+   "date_evidence": "URL 날짜 2026/12/08(KST, 중간일)"
+  },
+  {
+   "country": "KR",
+   "category": "society",
+   "title": "대전 도심 흉기 살해 지성오, 범행 전 '납치·강도 살해' 검색",
+   "title_en": "Daejeon stabbing suspect Ji Seong-o searched 'kidnapping, robbery-murder' before the crime",
+   "summary": [
+    "대전 서구 도안동에서 30대 여성을 살해한 지성오가 범행 사흘 전부터 납치·강도 살해 방법을 인터넷에서 검색한 것으로 확인됐다.",
+    "대전경찰청은 신상정보를 공개했으며, 경찰은 계획범죄 가능성을 수사하고 있다."
+   ],
+   "summary_en": [
+    "Ji Seong-o, who killed a woman in her 30s in Doan-dong, Seo District, Daejeon, was found to have searched online for ways to kidnap and commit robbery-murder starting three days before the crime.",
+    "The Daejeon Metropolitan Police Agency disclosed his personal details, and police are investigating the possibility of a premeditated crime."
+   ],
+   "expressions": [
+    [
+     "was found to have searched",
+     "~한 것으로 확인되다"
+    ],
+    [
+     "disclosed his personal details",
+     "신상정보를 공개하다"
+    ],
+    [
+     "premeditated crime",
+     "계획범죄"
+    ]
+   ],
+   "source": "서울신문",
+   "url": "https://www.seoul.co.kr/news/society/2026/12/08/20261208500233",
+   "date_evidence": "URL 날짜 2026/12/08(KST, 중간일)"
+  },
+  {
+   "country": "KR",
+   "category": "realestate",
+   "title": "'디에이치 반포124' 국평 분양가 33억4000만원 확정…분양가상한제 단지 역대 최고",
+   "title_en": "THE H Banpo 124 sets 3.34 billion won price for 84㎡ units, a record for price-capped complexes",
+   "summary": [
+    "서초구 분양가심사위원회는 4일 디에이치 반포124의 일반분양가를 3.3㎡당 9768만원으로 확정했다.",
+    "전용 84㎡ 기준 약 33억4000만원으로, 분양가상한제 적용 단지 가운데 역대 최고가다."
+   ],
+   "summary_en": [
+    "The Seocho District pre-sale price review committee set the general sale price of THE H Banpo 124 at 97.68 million won per 3.3㎡ on the 4th.",
+    "That comes to about 3.34 billion won for an 84㎡ unit, the highest ever for a complex subject to the pre-sale price cap."
+   ],
+   "expressions": [
+    [
+     "pre-sale price cap",
+     "분양가상한제"
+    ],
+    [
+     "comes to",
+     "총 ~가 되다",
+     "come to"
+    ],
+    [
+     "highest ever",
+     "역대 최고"
+    ]
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://fnnews.com/news/202612071812240116",
+   "date_evidence": "URL 202612071812 = 12/07 18:12 KST"
+  },
+  {
+   "country": "KR",
+   "category": "mobility",
+   "title": "국토부, 내년 초 자율주행 실증도시 추가 공모…로보택시 제도화 논의",
+   "title_en": "Transport ministry to open more autonomous driving pilot city bids early next year, discusses robotaxi rules",
+   "summary": [
+    "국토교통부는 8일 타운홀 미팅에서 이달 실증도시 추진 로드맵을 발표하고 내년 초 추가 공모에 나선다는 계획을 밝혔다.",
+    "원격관제·사이버보안·긴급출동 등을 맡는 별도의 무인 자율주행 서비스 사업자를 두는 방안이 논의됐다.",
+    "2028년 광주부터 로보택시 상용화를 추진하지만, 기존 택시면허 활용과 별도 면허체계 신설 여부는 정해지지 않았다."
+   ],
+   "summary_en": [
+    "The Ministry of Land, Infrastructure and Transport said at a town hall meeting on the 8th that it will unveil a pilot city roadmap this month and open additional bids early next year.",
+    "Participants discussed creating separate driverless autonomous driving service operators to handle remote monitoring, cybersecurity and emergency dispatch.",
+    "The ministry aims to commercialize robotaxis starting in Gwangju in 2028, but has not decided whether to use existing taxi licenses or create a separate licensing system."
+   ],
+   "expressions": [
+    [
+     "pilot city roadmap",
+     "실증도시 로드맵"
+    ],
+    [
+     "remote monitoring",
+     "원격관제"
+    ],
+    [
+     "licensing system",
+     "면허체계"
+    ]
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612081825472835",
+   "date_evidence": "URL 202612081825 = 12/08 18:25 KST. 과거 예산 기사 대비 새 전개(추가 공모·사업자 제도화)"
+  },
+  {
+   "country": "US",
+   "category": "economy",
+   "title": "뉴욕증시, AI 성장 우려에 하락…S&P500 1.02%↓",
+   "title_en": "Wall Street drops as AI growth worries mount; S&P 500 falls 1.02%",
+   "summary": [
+    "7일 다우지수는 0.67% 내린 50,420.61, S&P500은 1.02% 내린 7,222.54, 나스닥은 1.49% 내린 23,826.04에 마감했다.",
+    "AI 성장 우려 속에 반도체·AI 관련주가 하락을 주도했다."
+   ],
+   "summary_en": [
+    "On the 7th, the Dow fell 0.67% to 50,420.61, the S&P 500 lost 1.02% to 7,222.54 and the Nasdaq dropped 1.49% to 23,826.04.",
+    "Chip and AI stocks led the decline amid concerns about AI growth."
+   ],
+   "expressions": [
+    [
+     "worries mount",
+     "우려가 커지다",
+     "mount"
+    ],
+    [
+     "led the decline",
+     "하락을 주도하다",
+     "lead the decline"
+    ]
+   ],
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html",
+   "date_evidence": "검색 결과: 12/7(월, ET) 종가 기사 = 12/8 KST, 기간 내"
+  },
+  {
+   "country": "US",
+   "category": "politics",
+   "title": "셧다운 시한 11일…이란 전쟁 예산 놓고 의회 대치",
+   "title_en": "Shutdown deadline looms on the 11th as Congress clashes over Iran war funding",
+   "summary": [
+    "의회는 11일(금)까지 정부 예산안을 처리해야 하며, 이란 전쟁 관련 자금이 최대 쟁점이다.",
+    "일부 민주당 의원은 이란 전쟁에 쓰이는 예산에 반대하겠다고 밝혔고, 1월까지 다수당인 공화당도 민주당 표가 필요하다."
+   ],
+   "summary_en": [
+    "Congress must pass government funding by Friday the 11th, with funding for the Iran war as the main sticking point.",
+    "Some Democrats have said they would oppose any funding for the Iran war, and Republicans, who hold the majority until January, still need Democratic votes."
+   ],
+   "expressions": [
+    [
+     "sticking point",
+     "쟁점"
+    ],
+    [
+     "hold the majority",
+     "다수당이다"
+    ]
+   ],
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/07/nx-s1-6065580/lawmakers-face-deadline-to-make-a-deal-before-government-funding-runs-out",
+   "date_evidence": "URL 2026/12/07(ET) = 12/7 14:00~12/8 14:00 KST, 기간 내"
+  },
+  {
+   "country": "US",
+   "category": "politics",
+   "title": "슈머, 상원 민주당 다수당 입법 의제 발표…\"첫 100일은 생활비 법안\"",
+   "title_en": "Schumer lays out Senate Democrats' majority agenda, with affordability bills in the first 100 days",
+   "summary": [
+    "척 슈머 상원 민주당 대표는 7일 내년 1월 상원 다수당이 되는 민주당의 입법 의제를 발표했다.",
+    "첫 100일에는 최저임금 인상, ACA·메디케이드·SNAP 복원, 이란 전쟁 종식, 의원·대통령 개별 주식 거래 금지 등 생활비 법안을 우선 추진한다.",
+    "민주당은 1월부터 56대 44 다수당이 되지만 60표에 못 미쳐, 슈머는 \"과도한 약속을 하지 않겠다\"고 말했다."
+   ],
+   "summary_en": [
+    "Senate Democratic Leader Chuck Schumer on the 7th laid out the legislative agenda for Democrats, who take control of the Senate in January.",
+    "In the first 100 days, they will prioritize affordability bills such as raising the minimum wage, restoring ACA, Medicaid and SNAP coverage, ending the Iran war and banning stock trading by lawmakers and the president.",
+    "Democrats will have a 56-44 majority from January, short of 60 votes, and Schumer said he did not want to \"overpromise.\""
+   ],
+   "expressions": [
+    [
+     "laid out",
+     "제시하다",
+     "lay out"
+    ],
+    [
+     "affordability bills",
+     "생활비 부담 완화 법안"
+    ],
+    [
+     "short of",
+     "~에 못 미치는"
+    ]
+   ],
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/politics/congress/chuck-schumer-lays-legislative-agenda-ahead-democratic-control-senate-rcna613427",
+   "date_evidence": "검색 결과: 12/7(월, ET) 상원 연설 = 12/8 KST, 기간 내. 12/07 불출마 기사와 별개 이슈"
+  },
+  {
+   "country": "US",
+   "category": "society",
+   "title": "뉴욕 쇼핑몰서 1살 여아 얼굴 때린 남성 체포",
+   "title_en": "Man arrested in NYC shopping mall punch of 1-year-old girl",
+   "summary": [
+    "5일 뉴욕 브루클린 킹스플라자 쇼핑센터에서 한 남성이 1살 여아의 얼굴을 때리는 영상이 퍼진 뒤, 경찰이 7일 미커언스트 루이생트를 체포했다.",
+    "그는 폭행, 아동 위해 행위 등 혐의로 기소됐으며, 지난달에도 폭행 혐의로 두 차례 체포된 전력이 있다."
+   ],
+   "summary_en": [
+    "Police arrested Mickernst Louissaint on the 7th after video spread of a man punching a 1-year-old girl in the face at Kings Plaza Shopping Center in Brooklyn on the 5th.",
+    "He was charged with counts including assault and acting in a manner injurious to a child, and had two prior arrests for alleged assault last month."
+   ],
+   "expressions": [
+    [
+     "charged with",
+     "~혐의로 기소되다",
+     "charge with"
+    ],
+    [
+     "injurious to a child",
+     "아동에게 해로운"
+    ],
+    [
+     "prior arrests",
+     "체포 전력"
+    ]
+   ],
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/news/us-news/man-arrested-nyc-shopping-mall-punch-1-year-old-girl-video-goes-viral-rcna613348",
+   "date_evidence": "검색 결과: 12/7(월, ET) 체포 보도 = 12/8 KST, 기간 내"
+  },
+  {
+   "country": "US",
+   "category": "society",
+   "title": "유타 법원, 수십 년 사형수였던 70대 살인 사건 기각…재심 안 열려",
+   "title_en": "Utah judge throws out murder case against man who spent decades on death row",
+   "summary": [
+    "유타주 판사가 8일 1985년 살인 사건으로 수십 년간 사형수였던 더글러스 카터(71)에 대한 살인 사건을 기각했다.",
+    "이에 따라 카터는 다시 재판을 받지 않는다."
+   ],
+   "summary_en": [
+    "A Utah judge on the 8th threw out the murder case against Douglas Carter, 71, who spent decades on death row for a 1985 killing.",
+    "As a result, Carter will not be retried."
+   ],
+   "expressions": [
+    [
+     "threw out",
+     "기각하다",
+     "throw out"
+    ],
+    [
+     "death row",
+     "사형수 수감동"
+    ],
+    [
+     "retried",
+     "재심을 받다",
+     "retry"
+    ]
+   ],
+   "source": "ABC News",
+   "url": "https://abcnews.com/US/wireStory/utah-judge-throws-murder-case-man-spent-decades-138756033",
+   "date_evidence": "검색 결과: 판결 화요일(12/8 ET) = 12/8 23:00 KST 이후~12/9 KST 새벽, 기사 게시 시점이 ET 12/8 낮이므로 기간 내 | ET 12/8 게시분: 12/9 06:00 KST(=12/8 16:00 ET) 직후 검색에서 이미 색인돼 있어 기간 내로 판단"
+  },
+  {
+   "country": "US",
+   "category": "realestate",
+   "title": "미국 집값, 3년여 만에 첫 연간 하락…11월 0.9%↓",
+   "title_en": "U.S. home prices post first annual decline in over three years, down 0.9% in November",
+   "summary": [
+    "레드핀에 따르면 11월 미국 주택 중위 매매가격은 1년 전보다 0.9% 내린 38만3647달러로, 3년여 만에 처음 연간 하락했다.",
+    "판매자의 20.3%가 가격을 낮춰 역대 최고를 기록했고, 성사된 거래는 2012년 이후 최저 수준으로 줄었다."
+   ],
+   "summary_en": [
+    "According to Redfin, the U.S. median home-sale price fell 0.9% from a year earlier to $383,647 in November, the first annual decline in over three years.",
+    "A record 20.3% of sellers cut prices, and closed sales fell to their lowest level since 2012."
+   ],
+   "expressions": [
+    [
+     "median home-sale price",
+     "주택 중위 매매가격"
+    ],
+    [
+     "cut prices",
+     "가격을 인하하다",
+     "cut"
+    ],
+    [
+     "closed sales",
+     "거래 완료 건수"
+    ]
+   ],
+   "source": "Forbes",
+   "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/08/us-home-prices-fall-1-as-buyers-face-high-mortgages/",
+   "date_evidence": "URL 2026/12/08(ET) = 12/8 14:00~12/9 14:00 KST; 레드핀 12/8 발표, 검색 시점(12/9 06:0x KST) 이전 게시 | ET 12/8 게시분: 12/9 06:00 KST(=12/8 16:00 ET) 직후 검색에서 이미 색인돼 있어 기간 내로 판단"
+  },
+  {
+   "country": "US",
+   "category": "mobility",
+   "title": "테슬라, 스페이스X 합병 무산에 하루 시총 1680억달러 증발…사상 최대",
+   "title_en": "Tesla suffers record $168 billion wipeout as SpaceX merger talks collapse",
+   "summary": [
+    "테슬라 주가는 스페이스X와 합병 협상이 결렬된 뒤 7일 약 10% 떨어져 시가총액 약 1680억달러가 사라졌다.",
+    "테슬라의 하루 시가총액 손실로는 사상 최대이며, 이전 기록은 11월 5일 약 1640억달러였다."
+   ],
+   "summary_en": [
+    "Tesla shares fell about 10% on the 7th after merger talks with SpaceX collapsed, erasing about $168 billion in market value.",
+    "It was Tesla's largest one-day loss in market value on record, topping the previous record of about $164 billion on Nov. 5."
+   ],
+   "expressions": [
+    [
+     "wipeout",
+     "급락·증발"
+    ],
+    [
+     "erasing",
+     "지우다·증발시키다",
+     "erase"
+    ],
+    [
+     "market value",
+     "시가총액"
+    ]
+   ],
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/article/tesla-stock-sees-record-176b-wipeout-as-spacex-merger-talks-collapse-213853748.html",
+   "date_evidence": "검색 결과: 12/7(월, ET) 장 마감 기준 = 12/8 KST. 12/08 합병 결렬 기사 대비 새 전개(사상 최대 시총 손실)"
+  }
+ ],
+ "headlines": [
+  {
+   "ko": "국토부가 내년 초 자율주행 실증도시 추가 공모에 나서고 로보택시 서비스 사업자 제도화를 논의했다",
+   "en": "The transport ministry will open more autonomous driving pilot city bids early next year and discussed rules for robotaxi service operators"
+  },
+  {
+   "ko": "테슬라가 스페이스X 합병 무산에 하루 만에 시가총액 약 1680억달러가 증발해 사상 최대 손실을 냈다",
+   "en": "Tesla lost about $168 billion in market value in a single day after its SpaceX merger collapsed, a record loss"
+  },
+  {
+   "ko": "현대카드에서 가맹점주 개인정보 80만건이 유출된 정황이 확인됐다",
+   "en": "Hyundai Card confirmed signs of a leak of 800,000 records of merchant owners' personal data"
+  }
+ ],
+ "channels": {
+  "news": {
+   "channel": "C0C6NRNGE81",
+   "parent": {
+    "text": "📰 **Daily News Brief** | 2026-12-09 (수)\n_수집 기간: 12/06 06:00 ~ 12/09 06:00 KST_\n\n**오늘의 핵심**\n• 국토부가 내년 초 자율주행 실증도시 추가 공모에 나서고 로보택시 서비스 사업자 제도화를 논의했다\n• 테슬라가 스페이스X 합병 무산에 하루 만에 시가총액 약 1680억달러가 증발해 사상 최대 손실을 냈다\n• 현대카드에서 가맹점주 개인정보 80만건이 유출된 정황이 확인됐다\n\n🧵 상세 뉴스는 스레드에서 분야별로 확인: 🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+    "verified": true,
+    "ts": "1796764143.131629",
+    "status": "posted"
+   },
+   "replies": [
+    {
+     "id": "news+KR+economy+1/1",
+     "country": "KR",
+     "category": "economy",
+     "text": "🇰🇷 **한국 · 💰 경제**\n**1. 코스피, 장중 5105선까지 밀렸다 2% 반등…5328.41 마감**\n• 8일 코스피는 전 거래일보다 104.47p(2.00%) 오른 5328.41에 마감했다.\n• 장중 5105.98까지 밀렸지만 기관이 3083억원을 순매수하며 상승 전환했고, 외국인은 1조50억원을 순매도했다.\n🔗 [서울신문](https://www.seoul.co.kr/news/economy/securities/2026/12/08/20261208500239)\n\n**2. 현대카드, 가맹점주 개인정보 80만건 유출**\n• 현대카드는 로그인 없이 접근 가능한 '가맹점별 적립률 조회' 페이지에서 대량 조회를 발견해 6일 유출 정황을 포착했다고 8일 밝혔다.\n• 성명·휴대전화번호·자택 주소·이메일 등이 노출된 것으로 의심되며, 주민등록번호와 카드 결제정보는 유출되지 않은 것으로 확인됐다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612081838087898)",
+     "len": 504,
+     "verified": true,
+     "ts": "1796764152.920809",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+politics+1/1",
+     "country": "KR",
+     "category": "politics",
+     "text": "🇰🇷 **한국 · 🏛️ 정치**\n**1. 민주당 \"9일 오전 조희대 대법원장 탄핵소추안 발의\"**\n• 민주당은 9일 오전 조희대 대법원장 탄핵소추안을 발의하고, 같은 날 오후 의원총회에서 처리 방식을 최종 결정하기로 했다.\n• 법제사법위원회를 거치지 않고 본회의에 보고되면 보고 후 24시간 이후 72시간 이내에 표결해야 한다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612081531544904)\n\n**2. 李대통령 \"갚을 수 없는 빚은 면책해야\"…채무조정 접근성 강화 주문**\n• 이재명 대통령은 8일 국무회의에서 제주 일가족 사망 사건을 언급하며 개인회생·파산 등 채무조정 제도의 접근성을 높여야 한다고 말했다.\n• 주민자치센터에 금융상담사를 고정 배치하거나 부채 상담·면책 신청을 지원하는 전국 조직을 만드는 방안도 제안했다.\n🔗 [파이낸셜뉴스](https://fnnews.com/news/202612081130457617)",
+     "len": 485,
+     "verified": true,
+     "ts": "1796764156.351219",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+society+1/1",
+     "country": "KR",
+     "category": "society",
+     "text": "🇰🇷 **한국 · 👥 사회**\n**1. 촉법소년 기준 '만 14세 미만→만 13세 미만'으로 낮춘다**\n• 법무부는 8일 국무회의에서 촉법소년 기준 연령을 만 14세 미만에서 만 13세 미만으로 낮추고 형법·소년법 개정을 추진한다고 밝혔다.\n• 범죄 유형과 관계없이 일괄 적용하며, 촉법소년 범죄에서 13세가 차지하는 비중이 60% 이상이라는 점을 근거로 들었다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612081112202842)\n\n**2. 청주 남중생들, 여학생 얼굴·나체 사진 합성해 희롱…피해자 7명**\n• 청주상당경찰서는 성폭력처벌법 위반 혐의로 10대 남학생 4명을 불구속 입건했으며, 피해 여학생은 7명으로 확인됐다.\n• 피해 학부모들은 신고 이후에도 가해 학생과 같은 교실에서 이동수업을 받는 등 분리 조치가 미흡했다고 주장했다.\n🔗 [서울신문](https://www.seoul.co.kr/news/society/accident/2026/12/08/20261208500280)\n\n**3. 대전 도심 흉기 살해 지성오, 범행 전 '납치·강도 살해' 검색**\n• 대전 서구 도안동에서 30대 여성을 살해한 지성오가 범행 사흘 전부터 납치·강도 살해 방법을 인터넷에서 검색한 것으로 확인됐다.\n• 대전경찰청은 신상정보를 공개했으며, 경찰은 계획범죄 가능성을 수사하고 있다.\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/08/20261208500233)",
+     "len": 755,
+     "verified": true,
+     "ts": "1796764164.379519",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+realestate+1/1",
+     "country": "KR",
+     "category": "realestate",
+     "text": "🇰🇷 **한국 · 🏠 부동산**\n**1. '디에이치 반포124' 국평 분양가 33억4000만원 확정…분양가상한제 단지 역대 최고**\n• 서초구 분양가심사위원회는 4일 디에이치 반포124의 일반분양가를 3.3㎡당 9768만원으로 확정했다.\n• 전용 84㎡ 기준 약 33억4000만원으로, 분양가상한제 적용 단지 가운데 역대 최고가다.\n🔗 [파이낸셜뉴스](https://fnnews.com/news/202612071812240116)",
+     "len": 240,
+     "verified": true,
+     "ts": "1796764166.467379",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+mobility+1/1",
+     "country": "KR",
+     "category": "mobility",
+     "text": "🇰🇷 **한국 · 🚗 모빌리티**\n**1. 국토부, 내년 초 자율주행 실증도시 추가 공모…로보택시 제도화 논의**\n• 국토교통부는 8일 타운홀 미팅에서 이달 실증도시 추진 로드맵을 발표하고 내년 초 추가 공모에 나선다는 계획을 밝혔다.\n• 원격관제·사이버보안·긴급출동 등을 맡는 별도의 무인 자율주행 서비스 사업자를 두는 방안이 논의됐다.\n• 2028년 광주부터 로보택시 상용화를 추진하지만, 기존 택시면허 활용과 별도 면허체계 신설 여부는 정해지지 않았다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612081825472835)",
+     "len": 315,
+     "verified": true,
+     "ts": "1796764171.731029",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+economy+1/1",
+     "country": "US",
+     "category": "economy",
+     "text": "🇺🇸 **미국 · 💰 경제**\n**1. 뉴욕증시, AI 성장 우려에 하락…S&P500 1.02%↓**\n• 7일 다우지수는 0.67% 내린 50,420.61, S&P500은 1.02% 내린 7,222.54, 나스닥은 1.49% 내린 23,826.04에 마감했다.\n• AI 성장 우려 속에 반도체·AI 관련주가 하락을 주도했다.\n🔗 [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html)",
+     "len": 295,
+     "verified": true,
+     "ts": "1796764173.691899",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+politics+1/1",
+     "country": "US",
+     "category": "politics",
+     "text": "🇺🇸 **미국 · 🏛️ 정치**\n**1. 셧다운 시한 11일…이란 전쟁 예산 놓고 의회 대치**\n• 의회는 11일(금)까지 정부 예산안을 처리해야 하며, 이란 전쟁 관련 자금이 최대 쟁점이다.\n• 일부 민주당 의원은 이란 전쟁에 쓰이는 예산에 반대하겠다고 밝혔고, 1월까지 다수당인 공화당도 민주당 표가 필요하다.\n🔗 [NPR](https://www.npr.org/2026/12/07/nx-s1-6065580/lawmakers-face-deadline-to-make-a-deal-before-government-funding-runs-out)\n\n**2. 슈머, 상원 민주당 다수당 입법 의제 발표…\"첫 100일은 생활비 법안\"**\n• 척 슈머 상원 민주당 대표는 7일 내년 1월 상원 다수당이 되는 민주당의 입법 의제를 발표했다.\n• 첫 100일에는 최저임금 인상, ACA·메디케이드·SNAP 복원, 이란 전쟁 종식, 의원·대통령 개별 주식 거래 금지 등 생활비 법안을 우선 추진한다.\n• 민주당은 1월부터 56대 44 다수당이 되지만 60표에 못 미쳐, 슈머는 \"과도한 약속을 하지 않겠다\"고 말했다.\n🔗 [NBC News](https://www.nbcnews.com/politics/congress/chuck-schumer-lays-legislative-agenda-ahead-democratic-control-senate-rcna613427)",
+     "len": 698,
+     "verified": true,
+     "ts": "1796764180.557189",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+society+1/1",
+     "country": "US",
+     "category": "society",
+     "text": "🇺🇸 **미국 · 👥 사회**\n**1. 뉴욕 쇼핑몰서 1살 여아 얼굴 때린 남성 체포**\n• 5일 뉴욕 브루클린 킹스플라자 쇼핑센터에서 한 남성이 1살 여아의 얼굴을 때리는 영상이 퍼진 뒤, 경찰이 7일 미커언스트 루이생트를 체포했다.\n• 그는 폭행, 아동 위해 행위 등 혐의로 기소됐으며, 지난달에도 폭행 혐의로 두 차례 체포된 전력이 있다.\n🔗 [NBC News](https://www.nbcnews.com/news/us-news/man-arrested-nyc-shopping-mall-punch-1-year-old-girl-video-goes-viral-rcna613348)\n\n**2. 유타 법원, 수십 년 사형수였던 70대 살인 사건 기각…재심 안 열려**\n• 유타주 판사가 8일 1985년 살인 사건으로 수십 년간 사형수였던 더글러스 카터(71)에 대한 살인 사건을 기각했다.\n• 이에 따라 카터는 다시 재판을 받지 않는다.\n🔗 [ABC News](https://abcnews.com/US/wireStory/utah-judge-throws-murder-case-man-spent-decades-138756033)",
+     "len": 571,
+     "verified": true,
+     "ts": "1796764184.204959",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+realestate+1/1",
+     "country": "US",
+     "category": "realestate",
+     "text": "🇺🇸 **미국 · 🏠 부동산**\n**1. 미국 집값, 3년여 만에 첫 연간 하락…11월 0.9%↓**\n• 레드핀에 따르면 11월 미국 주택 중위 매매가격은 1년 전보다 0.9% 내린 38만3647달러로, 3년여 만에 처음 연간 하락했다.\n• 판매자의 20.3%가 가격을 낮춰 역대 최고를 기록했고, 성사된 거래는 2012년 이후 최저 수준으로 줄었다.\n🔗 [Forbes](https://www.forbes.com/sites/antoniopequenoiv/2026/12/08/us-home-prices-fall-1-as-buyers-face-high-mortgages/)",
+     "len": 318,
+     "verified": true,
+     "ts": "1796764189.708139",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+mobility+1/1",
+     "country": "US",
+     "category": "mobility",
+     "text": "🇺🇸 **미국 · 🚗 모빌리티**\n**1. 테슬라, 스페이스X 합병 무산에 하루 시총 1680억달러 증발…사상 최대**\n• 테슬라 주가는 스페이스X와 합병 협상이 결렬된 뒤 7일 약 10% 떨어져 시가총액 약 1680억달러가 사라졌다.\n• 테슬라의 하루 시가총액 손실로는 사상 최대이며, 이전 기록은 11월 5일 약 1640억달러였다.\n🔗 [Yahoo Finance](https://finance.yahoo.com/markets/article/tesla-stock-sees-record-176b-wipeout-as-spacex-merger-talks-collapse-213853748.html)",
+     "len": 332,
+     "verified": true,
+     "ts": "1796764192.046179",
+     "status": "posted"
+    }
+   ]
+  },
+  "english": {
+   "channel": "C0C6KR1MEEP",
+   "parent": {
+    "text": "📚 **Daily News English Brief** | 2026-12-09 (수)\n_수집 기간: 12/06 06:00 ~ 12/09 06:00 KST_\n\n**Today's Headlines / 오늘의 핵심**\n• The transport ministry will open more autonomous driving pilot city bids early next year and discussed rules for robotaxi service operators\n  _국토부가 내년 초 자율주행 실증도시 추가 공모에 나서고 로보택시 서비스 사업자 제도화를 논의했다_\n• Tesla lost about $168 billion in market value in a single day after its SpaceX merger collapsed, a record loss\n  _테슬라가 스페이스X 합병 무산에 하루 만에 시가총액 약 1680억달러가 증발해 사상 최대 손실을 냈다_\n• Hyundai Card confirmed signs of a leak of 800,000 records of merchant owners' personal data\n  _현대카드에서 가맹점주 개인정보 80만건이 유출된 정황이 확인됐다_\n\n🧵 Category threads / 스레드에서 분야별 확인: 🇰🇷 Korea·🇺🇸 US (Economy · Politics · Society · Real Estate · Mobility)",
+    "verified": true,
+    "ts": "1796764202.074059",
+    "status": "posted"
+   },
+   "replies": [
+    {
+     "id": "english+KR+economy+1/1",
+     "country": "KR",
+     "category": "economy",
+     "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n**1. KOSPI rebounds 2% to close at 5,328.41 after an intraday slide to the 5,105 level**\n_코스피, 장중 5105선까지 밀렸다 2% 반등…5328.41 마감_\n• The KOSPI closed up 104.47 points, or 2.00%, at 5,328.41 on the 8th.\n  _8일 코스피는 전 거래일보다 104.47p(2.00%) 오른 5328.41에 마감했다._\n• It fell as low as 5,105.98 intraday before turning higher as institutions bought a net 308.3 billion won, while foreigners sold a net 1.005 trillion won.\n  _장중 5105.98까지 밀렸지만 기관이 3083억원을 순매수하며 상승 전환했고, 외국인은 1조50억원을 순매도했다._\n📝 `fell as low as` ~까지 떨어지다 · `turning higher` (turn higher) 상승 전환하다 · `bought a net` (buy a net) 순매수하다\n🔗 [서울신문](https://www.seoul.co.kr/news/economy/securities/2026/12/08/20261208500239)\n\n**2. Hyundai Card leaks 800,000 records of merchant owners' personal data**\n_현대카드, 가맹점주 개인정보 80만건 유출_\n• Hyundai Card said on the 8th it detected signs of a leak on the 6th after spotting mass queries on its 'reward rate lookup by merchant' page, accessible without logging in.\n  _현대카드는 로그인 없이 접근 가능한 '가맹점별 적립률 조회' 페이지에서 대량 조회를 발견해 6일 유출 정황을 포착했다고 8일 밝혔다._\n• Names, mobile numbers, home addresses and emails are suspected to have been exposed, while resident registration numbers and card payment data were confirmed not to have leaked.\n  _성명·휴대전화번호·자택 주소·이메일 등이 노출된 것으로 의심되며, 주민등록번호와 카드 결제정보는 유출되지 않은 것으로 확인됐다._\n📝 `signs of a leak` 유출 정황 · `mass queries` 대량 조회 · `suspected to have been exposed` 노출된 것으로 의심되다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612081838087898)",
+     "len": 1468,
+     "verified": true,
+     "ts": "1796764210.451319",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+politics+1/1",
+     "country": "KR",
+     "category": "politics",
+     "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n**1. Democratic Party to file impeachment motion against Chief Justice Jo Hee-de on the morning of the 9th**\n_민주당 \"9일 오전 조희대 대법원장 탄핵소추안 발의\"_\n• The Democratic Party will file an impeachment motion against Chief Justice Jo Hee-de on the morning of the 9th and make a final decision on how to handle it at a caucus meeting that afternoon.\n  _민주당은 9일 오전 조희대 대법원장 탄핵소추안을 발의하고, 같은 날 오후 의원총회에서 처리 방식을 최종 결정하기로 했다._\n• If it is reported to the plenary session without going through the Legislation and Judiciary Committee, it must be put to a vote between 24 and 72 hours after being reported.\n  _법제사법위원회를 거치지 않고 본회의에 보고되면 보고 후 24시간 이후 72시간 이내에 표결해야 한다._\n📝 `file an impeachment motion` 탄핵소추안을 발의하다 · `plenary session` 본회의 · `put to a vote` 표결에 부치다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612081531544904)\n\n**2. President Lee says debts that cannot be repaid should be discharged, calls for easier access to debt adjustment**\n_李대통령 \"갚을 수 없는 빚은 면책해야\"…채무조정 접근성 강화 주문_\n• At a Cabinet meeting on the 8th, President Lee Jae-myung cited the deaths of a family in Jeju and said access to debt adjustment programs such as personal rehabilitation and bankruptcy should be improved.\n  _이재명 대통령은 8일 국무회의에서 제주 일가족 사망 사건을 언급하며 개인회생·파산 등 채무조정 제도의 접근성을 높여야 한다고 말했다._\n• He also proposed permanently stationing financial counselors at community centers or creating a nationwide body to support debt counseling and discharge applications.\n  _주민자치센터에 금융상담사를 고정 배치하거나 부채 상담·면책 신청을 지원하는 전국 조직을 만드는 방안도 제안했다._\n📝 `debt adjustment` 채무조정 · `stationing` (station) 배치하다 · `discharge applications` 면책 신청\n🔗 [파이낸셜뉴스](https://fnnews.com/news/202612081130457617)",
+     "len": 1659,
+     "verified": true,
+     "ts": "1796764216.566899",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+society+1/1",
+     "country": "KR",
+     "category": "society",
+     "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n**1. Age limit for criminally exempt minors to be lowered from under 14 to under 13**\n_촉법소년 기준 '만 14세 미만→만 13세 미만'으로 낮춘다_\n• The Justice Ministry said at a Cabinet meeting on the 8th that it will lower the age limit for criminally exempt minors from under 14 to under 13 and push to revise the Criminal Act and the Juvenile Act.\n  _법무부는 8일 국무회의에서 촉법소년 기준 연령을 만 14세 미만에서 만 13세 미만으로 낮추고 형법·소년법 개정을 추진한다고 밝혔다._\n• The change will apply to all crimes regardless of type, and the ministry cited the fact that 13-year-olds account for more than 60% of crimes by exempt minors.\n  _범죄 유형과 관계없이 일괄 적용하며, 촉법소년 범죄에서 13세가 차지하는 비중이 60% 이상이라는 점을 근거로 들었다._\n📝 `criminally exempt minors` 촉법소년 · `push to revise` 개정을 추진하다 · `account for` ~을 차지하다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612081112202842)\n\n**2. Cheongju middle school boys harass girls with doctored nude photos of their faces; 7 victims**\n_청주 남중생들, 여학생 얼굴·나체 사진 합성해 희롱…피해자 7명_\n• Cheongju Sangdang Police Station booked four teenage boys without detention on charges of violating the Sexual Violence Punishment Act, with seven female victims identified.\n  _청주상당경찰서는 성폭력처벌법 위반 혐의로 10대 남학생 4명을 불구속 입건했으며, 피해 여학생은 7명으로 확인됐다._\n• Victims' parents claimed separation measures were inadequate, saying the girls had to share a classroom with the accused during subject classes even after reporting.\n  _피해 학부모들은 신고 이후에도 가해 학생과 같은 교실에서 이동수업을 받는 등 분리 조치가 미흡했다고 주장했다._\n📝 `without detention` 불구속으로 · `on charges of` ~혐의로 · `separation measures` 분리 조치\n🔗 [서울신문](https://www.seoul.co.kr/news/society/accident/2026/12/08/20261208500280)\n\n**3. Daejeon stabbing suspect Ji Seong-o searched 'kidnapping, robbery-murder' before the crime**\n_대전 도심 흉기 살해 지성오, 범행 전 '납치·강도 살해' 검색_\n• Ji Seong-o, who killed a woman in her 30s in Doan-dong, Seo District, Daejeon, was found to have searched online for ways to kidnap and commit robbery-murder starting three days before the crime.\n  _대전 서구 도안동에서 30대 여성을 살해한 지성오가 범행 사흘 전부터 납치·강도 살해 방법을 인터넷에서 검색한 것으로 확인됐다._\n• The Daejeon Metropolitan Police Agency disclosed his personal details, and police are investigating the possibility of a premeditated crime.\n  _대전경찰청은 신상정보를 공개했으며, 경찰은 계획범죄 가능성을 수사하고 있다._\n📝 `was found to have searched` ~한 것으로 확인되다 · `disclosed his personal details` 신상정보를 공개하다 · `premeditated crime` 계획범죄\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/08/20261208500233)",
+     "len": 2391,
+     "verified": true,
+     "ts": "1796764228.012019",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+realestate+1/1",
+     "country": "KR",
+     "category": "realestate",
+     "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n**1. THE H Banpo 124 sets 3.34 billion won price for 84㎡ units, a record for price-capped complexes**\n_'디에이치 반포124' 국평 분양가 33억4000만원 확정…분양가상한제 단지 역대 최고_\n• The Seocho District pre-sale price review committee set the general sale price of THE H Banpo 124 at 97.68 million won per 3.3㎡ on the 4th.\n  _서초구 분양가심사위원회는 4일 디에이치 반포124의 일반분양가를 3.3㎡당 9768만원으로 확정했다._\n• That comes to about 3.34 billion won for an 84㎡ unit, the highest ever for a complex subject to the pre-sale price cap.\n  _전용 84㎡ 기준 약 33억4000만원으로, 분양가상한제 적용 단지 가운데 역대 최고가다._\n📝 `pre-sale price cap` 분양가상한제 · `comes to` (come to) 총 ~가 되다 · `highest ever` 역대 최고\n🔗 [파이낸셜뉴스](https://fnnews.com/news/202612071812240116)",
+     "len": 711,
+     "verified": true,
+     "ts": "1796764231.315769",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+mobility+1/1",
+     "country": "KR",
+     "category": "mobility",
+     "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n**1. Transport ministry to open more autonomous driving pilot city bids early next year, discusses robotaxi rules**\n_국토부, 내년 초 자율주행 실증도시 추가 공모…로보택시 제도화 논의_\n• The Ministry of Land, Infrastructure and Transport said at a town hall meeting on the 8th that it will unveil a pilot city roadmap this month and open additional bids early next year.\n  _국토교통부는 8일 타운홀 미팅에서 이달 실증도시 추진 로드맵을 발표하고 내년 초 추가 공모에 나선다는 계획을 밝혔다._\n• Participants discussed creating separate driverless autonomous driving service operators to handle remote monitoring, cybersecurity and emergency dispatch.\n  _원격관제·사이버보안·긴급출동 등을 맡는 별도의 무인 자율주행 서비스 사업자를 두는 방안이 논의됐다._\n• The ministry aims to commercialize robotaxis starting in Gwangju in 2028, but has not decided whether to use existing taxi licenses or create a separate licensing system.\n  _2028년 광주부터 로보택시 상용화를 추진하지만, 기존 택시면허 활용과 별도 면허체계 신설 여부는 정해지지 않았다._\n📝 `pilot city roadmap` 실증도시 로드맵 · `remote monitoring` 원격관제 · `licensing system` 면허체계\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612081825472835)",
+     "len": 1053,
+     "verified": true,
+     "ts": "1796764238.911189",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+economy+1/1",
+     "country": "US",
+     "category": "economy",
+     "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n**1. Wall Street drops as AI growth worries mount; S&P 500 falls 1.02%**\n_뉴욕증시, AI 성장 우려에 하락…S&P500 1.02%↓_\n• On the 7th, the Dow fell 0.67% to 50,420.61, the S&P 500 lost 1.02% to 7,222.54 and the Nasdaq dropped 1.49% to 23,826.04.\n  _7일 다우지수는 0.67% 내린 50,420.61, S&P500은 1.02% 내린 7,222.54, 나스닥은 1.49% 내린 23,826.04에 마감했다._\n• Chip and AI stocks led the decline amid concerns about AI growth.\n  _AI 성장 우려 속에 반도체·AI 관련주가 하락을 주도했다._\n📝 `worries mount` (mount) 우려가 커지다 · `led the decline` (lead the decline) 하락을 주도하다\n🔗 [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html)",
+     "len": 657,
+     "verified": true,
+     "ts": "1796764242.078049",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+politics+1/1",
+     "country": "US",
+     "category": "politics",
+     "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n**1. Shutdown deadline looms on the 11th as Congress clashes over Iran war funding**\n_셧다운 시한 11일…이란 전쟁 예산 놓고 의회 대치_\n• Congress must pass government funding by Friday the 11th, with funding for the Iran war as the main sticking point.\n  _의회는 11일(금)까지 정부 예산안을 처리해야 하며, 이란 전쟁 관련 자금이 최대 쟁점이다._\n• Some Democrats have said they would oppose any funding for the Iran war, and Republicans, who hold the majority until January, still need Democratic votes.\n  _일부 민주당 의원은 이란 전쟁에 쓰이는 예산에 반대하겠다고 밝혔고, 1월까지 다수당인 공화당도 민주당 표가 필요하다._\n📝 `sticking point` 쟁점 · `hold the majority` 다수당이다\n🔗 [NPR](https://www.npr.org/2026/12/07/nx-s1-6065580/lawmakers-face-deadline-to-make-a-deal-before-government-funding-runs-out)\n\n**2. Schumer lays out Senate Democrats' majority agenda, with affordability bills in the first 100 days**\n_슈머, 상원 민주당 다수당 입법 의제 발표…\"첫 100일은 생활비 법안\"_\n• Senate Democratic Leader Chuck Schumer on the 7th laid out the legislative agenda for Democrats, who take control of the Senate in January.\n  _척 슈머 상원 민주당 대표는 7일 내년 1월 상원 다수당이 되는 민주당의 입법 의제를 발표했다._\n• In the first 100 days, they will prioritize affordability bills such as raising the minimum wage, restoring ACA, Medicaid and SNAP coverage, ending the Iran war and banning stock trading by lawmakers and the president.\n  _첫 100일에는 최저임금 인상, ACA·메디케이드·SNAP 복원, 이란 전쟁 종식, 의원·대통령 개별 주식 거래 금지 등 생활비 법안을 우선 추진한다._\n• Democrats will have a 56-44 majority from January, short of 60 votes, and Schumer said he did not want to \"overpromise.\"\n  _민주당은 1월부터 56대 44 다수당이 되지만 60표에 못 미쳐, 슈머는 \"과도한 약속을 하지 않겠다\"고 말했다._\n📝 `laid out` (lay out) 제시하다 · `affordability bills` 생활비 부담 완화 법안 · `short of` ~에 못 미치는\n🔗 [NBC News](https://www.nbcnews.com/politics/congress/chuck-schumer-lays-legislative-agenda-ahead-democratic-control-senate-rcna613427)",
+     "len": 1804,
+     "verified": true,
+     "ts": "1796764251.594429",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+society+1/1",
+     "country": "US",
+     "category": "society",
+     "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n**1. Man arrested in NYC shopping mall punch of 1-year-old girl**\n_뉴욕 쇼핑몰서 1살 여아 얼굴 때린 남성 체포_\n• Police arrested Mickernst Louissaint on the 7th after video spread of a man punching a 1-year-old girl in the face at Kings Plaza Shopping Center in Brooklyn on the 5th.\n  _5일 뉴욕 브루클린 킹스플라자 쇼핑센터에서 한 남성이 1살 여아의 얼굴을 때리는 영상이 퍼진 뒤, 경찰이 7일 미커언스트 루이생트를 체포했다._\n• He was charged with counts including assault and acting in a manner injurious to a child, and had two prior arrests for alleged assault last month.\n  _그는 폭행, 아동 위해 행위 등 혐의로 기소됐으며, 지난달에도 폭행 혐의로 두 차례 체포된 전력이 있다._\n📝 `charged with` (charge with) ~혐의로 기소되다 · `injurious to a child` 아동에게 해로운 · `prior arrests` 체포 전력\n🔗 [NBC News](https://www.nbcnews.com/news/us-news/man-arrested-nyc-shopping-mall-punch-1-year-old-girl-video-goes-viral-rcna613348)\n\n**2. Utah judge throws out murder case against man who spent decades on death row**\n_유타 법원, 수십 년 사형수였던 70대 살인 사건 기각…재심 안 열려_\n• A Utah judge on the 8th threw out the murder case against Douglas Carter, 71, who spent decades on death row for a 1985 killing.\n  _유타주 판사가 8일 1985년 살인 사건으로 수십 년간 사형수였던 더글러스 카터(71)에 대한 살인 사건을 기각했다._\n• As a result, Carter will not be retried.\n  _이에 따라 카터는 다시 재판을 받지 않는다._\n📝 `threw out` (throw out) 기각하다 · `death row` 사형수 수감동 · `retried` (retry) 재심을 받다\n🔗 [ABC News](https://abcnews.com/US/wireStory/utah-judge-throws-murder-case-man-spent-decades-138756033)",
+     "len": 1409,
+     "verified": true,
+     "ts": "1796764257.464069",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+realestate+1/1",
+     "country": "US",
+     "category": "realestate",
+     "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n**1. U.S. home prices post first annual decline in over three years, down 0.9% in November**\n_미국 집값, 3년여 만에 첫 연간 하락…11월 0.9%↓_\n• According to Redfin, the U.S. median home-sale price fell 0.9% from a year earlier to $383,647 in November, the first annual decline in over three years.\n  _레드핀에 따르면 11월 미국 주택 중위 매매가격은 1년 전보다 0.9% 내린 38만3647달러로, 3년여 만에 처음 연간 하락했다._\n• A record 20.3% of sellers cut prices, and closed sales fell to their lowest level since 2012.\n  _판매자의 20.3%가 가격을 낮춰 역대 최고를 기록했고, 성사된 거래는 2012년 이후 최저 수준으로 줄었다._\n📝 `median home-sale price` 주택 중위 매매가격 · `cut prices` (cut) 가격을 인하하다 · `closed sales` 거래 완료 건수\n🔗 [Forbes](https://www.forbes.com/sites/antoniopequenoiv/2026/12/08/us-home-prices-fall-1-as-buyers-face-high-mortgages/)",
+     "len": 775,
+     "verified": true,
+     "ts": "1796764264.788599",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+mobility+1/1",
+     "country": "US",
+     "category": "mobility",
+     "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n**1. Tesla suffers record $168 billion wipeout as SpaceX merger talks collapse**\n_테슬라, 스페이스X 합병 무산에 하루 시총 1680억달러 증발…사상 최대_\n• Tesla shares fell about 10% on the 7th after merger talks with SpaceX collapsed, erasing about $168 billion in market value.\n  _테슬라 주가는 스페이스X와 합병 협상이 결렬된 뒤 7일 약 10% 떨어져 시가총액 약 1680억달러가 사라졌다._\n• It was Tesla's largest one-day loss in market value on record, topping the previous record of about $164 billion on Nov. 5.\n  _테슬라의 하루 시가총액 손실로는 사상 최대이며, 이전 기록은 11월 5일 약 1640억달러였다._\n📝 `wipeout` 급락·증발 · `erasing` (erase) 지우다·증발시키다 · `market value` 시가총액\n🔗 [Yahoo Finance](https://finance.yahoo.com/markets/article/tesla-stock-sees-record-176b-wipeout-as-spacex-merger-talks-collapse-213853748.html)",
+     "len": 751,
+     "verified": true,
+     "ts": "1796764268.178939",
+     "status": "posted"
+    }
+   ]
+  }
+ }
+}
