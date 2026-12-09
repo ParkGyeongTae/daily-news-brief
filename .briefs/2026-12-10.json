@@ -1,0 +1,517 @@
+{
+ "date": "2026-12-10",
+ "period": "12/07 06:00 ~ 12/10 06:00 KST",
+ "articles": [
+  {
+   "country": "KR",
+   "category": "경제",
+   "source": "머니투데이",
+   "url": "https://mt.co.kr/stock/2026/12/09/2026120915511056128",
+   "date_evidence": "URL 2026/12/09, 기사ID 15:51 KST, 9일 장 마감 기사",
+   "title_ko": "코스피, 외인·기관 팔자에 1%대 하락 마감…삼전닉스 2~3%대 떨어져",
+   "title_en": "KOSPI closes down over 1% on foreign and institutional selling; Samsung Electronics and SK Hynix fall 2–3%",
+   "lines": [
+    [
+     "9일 코스피는 전 거래일보다 67.53p(1.27%) 내린 5260.88에 마감했다.",
+     "The KOSPI closed at 5,260.88 on the 9th, down 67.53 points (1.27%) from the previous session."
+    ],
+    [
+     "외국인이 9234억원, 기관이 3722억원을 순매도했고 개인은 3439억원을 순매수했다.",
+     "Foreigners net sold 923.4 billion won and institutions 372.2 billion won, while individuals net bought 343.9 billion won."
+    ],
+    [
+     "엔비디아 수출규제 불확실성과 AI 투자 확대에 따른 재무 부담 우려가 하락 배경으로 꼽혔다.",
+     "Uncertainty over Nvidia export controls and worries about the financial burden of expanding AI investment were cited as reasons for the drop."
+    ]
+   ],
+   "expressions": [
+    "`net sold` (net sell) 순매도하다",
+    "`export controls` 수출 규제",
+    "`financial burden` 재무 부담"
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "정치",
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612091631153602",
+   "date_evidence": "기사ID 2026-12-09 16:31 KST, 9일 오후 3시6분 본회의 보고",
+   "title_ko": "조희대 대법원장 탄핵소추안 국회 본회의 보고…野 \"헌법 살인\" 항의",
+   "title_en": "Impeachment motion against Chief Justice Jo Hee-de reported to plenary session; opposition protests \"murder of the Constitution\"",
+   "lines": [
+    [
+     "범여권 5개 정당 의원 180명이 발의한 조희대 대법원장 탄핵소추안이 9일 오후 3시6분 국회 본회의에 보고됐다.",
+     "An impeachment motion against Chief Justice Jo Hee-de, filed by 180 lawmakers from five ruling-bloc parties, was reported to the National Assembly plenary session at 3:06 p.m. on the 9th."
+    ],
+    [
+     "소추 사유는 12·3 비상계엄 당시 사법권 수호 조치 부작위 등 6가지이며, 이르면 10일 표결이 예상된다.",
+     "It cites six grounds, including failure to protect judicial authority during the Dec. 3 martial law, and a vote is expected as early as the 10th."
+    ],
+    [
+     "국민의힘은 이날 본회의에 상정된 모든 법안에 필리버스터에 나섰다.",
+     "The People Power Party launched filibusters on every bill put to the plenary session that day."
+    ]
+   ],
+   "expressions": [
+    "`impeachment motion` 탄핵소추안",
+    "`as early as` 이르면",
+    "`launched filibusters` (launch a filibuster) 필리버스터에 나서다"
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "정치",
+   "source": "파이낸셜뉴스",
+   "url": "https://fnnews.com/news/202612081750413020",
+   "date_evidence": "기사ID 2026-12-08 17:50 KST [속보]",
+   "title_ko": "李대통령, '조작기소 의혹' 특검보 7명 임명안 재가",
+   "title_en": "President Lee approves appointment of seven assistant special counsels for 'fabricated indictment' probe",
+   "lines": [
+    [
+     "이재명 대통령이 8일 '조작기소 의혹' 특검보 7명의 임명안을 재가했다.",
+     "President Lee Jae-myung on the 8th approved the appointment of seven assistant special counsels for the probe into 'fabricated indictment' allegations."
+    ]
+   ],
+   "expressions": [
+    "`assistant special counsels` (assistant special counsel) 특검보",
+    "`fabricated indictment` 조작 기소"
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612080943153993",
+   "date_evidence": "기사ID 2026-12-08 09:43 KST, 경찰 8일 발표",
+   "title_ko": "'AI 입시 부정행위' 20대 구속 송치…세무사 시험 수법 모방",
+   "title_en": "Man in his 20s sent to prosecutors in custody over 'AI college entrance cheating,' copying tax accountant exam method",
+   "lines": [
+    [
+     "서울 성동경찰서는 8일 한양대 논술고사에서 생성형 AI로 부정행위를 한 혐의(위계에 의한 업무방해)로 20대 남성을 구속 송치했다고 밝혔다.",
+     "Seoul Seongdong Police said on the 8th it sent a man in his 20s to prosecutors in custody for cheating with generative AI on Hanyang University's essay exam (obstruction of business by deception)."
+    ],
+    [
+     "이 남성은 성균관대·가천대 논술고사에서도 생성형 AI로 부정행위를 했다고 진술했으며, 두 대학은 당시 적발하지 못했다.",
+     "He told police he also used generative AI to cheat on essay exams at Sungkyunkwan and Gachon universities, which failed to catch it at the time."
+    ]
+   ],
+   "expressions": [
+    "`in custody` 구속 상태로",
+    "`obstruction of business` 업무방해",
+    "`failed to catch` (fail to catch) 적발하지 못하다"
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "부동산",
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612091813043453",
+   "date_evidence": "기사ID 2026-12-09 18:13 KST",
+   "title_ko": "실거주 의무·稅 부담에 '비싼 매물' 외면",
+   "title_en": "Residency requirements and tax burdens drive buyers away from 'pricey listings'",
+   "lines": [
+    [
+     "서울 중심부 고가 아파트는 대출규제·실거주 의무·세 부담 등으로 수요가 끊기며 매물 소진이 더딘 것으로 나타났다.",
+     "High-priced apartments in central Seoul are selling slowly as lending curbs, residency requirements and tax burdens cut off demand."
+    ],
+    [
+     "반면 외곽은 전세 매물이 줄자 세입자들이 대출 한도 안에서 살 수 있는 아파트 매수로 돌아섰다.",
+     "In outer districts, by contrast, tenants have turned to buying apartments within their loan limits as jeonse listings dwindle."
+    ]
+   ],
+   "expressions": [
+    "`lending curbs` 대출 규제",
+    "`residency requirements` (residency requirement) 실거주 의무",
+    "`loan limits` 대출 한도"
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "모빌리티",
+   "source": "ZDNet Korea",
+   "url": "https://zdnet.co.kr/view/?no=20261209174918",
+   "date_evidence": "기사ID 2026-12-09 17:49 KST",
+   "title_ko": "마스오토·롯데글로벌로지스, 자율주행 트레일러 화물운송 시작…하루 800km",
+   "title_en": "Marsauto and Lotte Global Logistics launch autonomous trailer freight service covering 800 km a day",
+   "lines": [
+    [
+     "마스오토와 롯데글로벌로지스가 인천~울산 구간에서 자율주행 트레일러 화물운송을 시작했다.",
+     "Marsauto and Lotte Global Logistics have launched autonomous trailer freight transport between Incheon and Ulsan."
+    ],
+    [
+     "주 5일, 하루 약 800km를 운행하며 운전자가 탑승해 감독한다.",
+     "The trucks run five days a week, covering about 800 km a day, with a driver on board to supervise."
+    ]
+   ],
+   "expressions": [
+    "`freight transport` 화물 운송",
+    "`on board` 탑승한"
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "모빌리티",
+   "source": "ZDNet Korea",
+   "url": "https://zdnet.co.kr/view/?no=20261209140824",
+   "date_evidence": "기사ID 2026-12-09 14:08 KST",
+   "title_ko": "오토노머스에이투지, 일본서 전략적 투자 유치…자율주행 상용화 속도",
+   "title_en": "Autonomous A2Z attracts strategic investment in Japan, speeding up self-driving commercialization",
+   "lines": [
+    [
+     "오토노머스에이투지가 일본 종합상사 가네마쓰로부터 전략적 투자를 유치했다.",
+     "Autonomous A2Z has secured a strategic investment from Japanese trading house Kanematsu."
+    ],
+    [
+     "이를 바탕으로 일본에서 로보택시·버스 실증을 확대할 계획이다.",
+     "It plans to use the funding to expand robotaxi and bus pilots in Japan."
+    ]
+   ],
+   "expressions": [
+    "`strategic investment` 전략적 투자",
+    "`trading house` 종합상사"
+   ]
+  },
+  {
+   "country": "US",
+   "category": "경제",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+   "date_evidence": "URL 2026/12/09, FOMC 발표 12/9 14:00 ET(=12/10 04:00 KST), AP 12/9 14:30 ET 업데이트로 인상 확인",
+   "title_ko": "연준, 기준금리 0.25%p 인상…2027년 두 차례 추가 인상 시사",
+   "title_en": "Fed raises rates by a quarter point, signals two more hikes in 2027",
+   "lines": [
+    [
+     "연준은 9일 기준금리를 0.25%포인트 올려 4.00~4.25%로 정했으며, 올해 두 번째 인상이자 만장일치 결정이었다.",
+     "The Fed raised its benchmark rate by a quarter percentage point to 4.00%–4.25% on the 9th, its second hike this year, in a unanimous decision."
+    ],
+    [
+     "케빈 워시 의장은 인플레이션이 높다며 위원 중간값이 2027년 0.25%포인트씩 두 차례 추가 인상을 예상한다고 밝혔다.",
+     "Chair Kevin Warsh called inflation elevated and said the median official expects two more quarter-point hikes in 2027."
+    ],
+    [
+     "트럼프 대통령의 금리 인하 압박 속에 나온 결정이다.",
+     "The decision came amid pressure from President Trump for rate cuts."
+    ]
+   ],
+   "expressions": [
+    "`benchmark rate` 기준금리",
+    "`unanimous decision` 만장일치 결정",
+    "`quarter-point hikes` (quarter-point hike) 0.25%포인트 인상"
+   ]
+  },
+  {
+   "country": "US",
+   "category": "정치",
+   "source": "U.S. News",
+   "url": "https://www.usnews.com/news/national-news/articles/2026-12-08/trump-threatens-to-pull-overseas-troops-foreign-aid-if-government-shuts-down",
+   "date_evidence": "URL 2026-12-08 (ET 12/8 = KST 12/8 14:00~12/9 14:00, 기간 내)",
+   "title_ko": "트럼프, 셧다운 시 해외 주둔 미군·대외 원조 철수 위협",
+   "title_en": "Trump threatens to pull overseas troops and foreign aid if government shuts down",
+   "lines": [
+    [
+     "트럼프 대통령은 예산 시한인 11일 이후 정부가 셧다운되면 해외 주둔 미군을 철수하고 대외 원조를 끊겠다고 위협했다.",
+     "President Trump threatened to pull U.S. troops from overseas and cut off foreign aid if the government shuts down after the funding deadline on the 11th."
+    ],
+    [
+     "셧다운이 일어나면 대규모 병력과 장비를 옮길 자금이 부족할 가능성이 높다는 지적이 나온다.",
+     "Observers note that in a shutdown, he would likely lack the money to move large numbers of troops and equipment."
+    ]
+   ],
+   "expressions": [
+    "`cut off` 끊다",
+    "`funding deadline` 예산 시한",
+    "`shuts down` (shut down) 셧다운되다"
+   ]
+  },
+  {
+   "country": "US",
+   "category": "사회",
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/news/us-news/woman-fatally-shoots-girls-fighting-school-ohio-rcna613605",
+   "date_evidence": "사건 12/8 15시 직전 ET, AP 전재본 Yahoo 게시 12/9 01:03 UTC(=12/9 10:03 KST)",
+   "title_ko": "오하이오 초등학교 인근서 싸우던 여학생 2명 총격 사망…37세 여성 체포",
+   "title_en": "Two girls fighting near Ohio elementary school fatally shot; 37-year-old woman arrested",
+   "lines": [
+    [
+     "8일 오후 3시 직전 오하이오주 콜럼버스 웨인랜드파크 초등학교 인근에서 싸우던 12세·14세 여학생 2명이 총에 맞아 숨졌다.",
+     "Two girls, ages 12 and 14, who were fighting near Weinland Park Elementary School in Columbus, Ohio, were fatally shot just before 3 p.m. on the 8th."
+    ],
+    [
+     "경찰은 37세 여성 앨리샤 영을 살인 혐의 2건으로 체포했으며, 여학생 중 1명과 가족 관계가 있다고 밝혔다.",
+     "Police arrested 37-year-old Allesha Young on two counts of murder and said she has a family connection to one of the girls."
+    ]
+   ],
+   "expressions": [
+    "`fatally shot` 총에 맞아 숨진",
+    "`two counts of murder` 살인 혐의 2건",
+    "`family connection` 가족 관계"
+   ]
+  },
+  {
+   "country": "US",
+   "category": "부동산",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html",
+   "date_evidence": "URL 2026/12/09, NAR 발표 12/9 10:00 ET(=12/10 00:00 KST, 보도자료 Yahoo ID 15:00:00 UTC)",
+   "title_ko": "미국 11월 기존주택 판매 2010년 이후 최저…가격도 하락",
+   "title_en": "U.S. existing-home sales in November hit lowest since 2010 as prices also fall",
+   "lines": [
+    [
+     "11월 기존주택 판매는 전월보다 6.2% 줄어든 연율 349만건으로, 1년 전보다 14.7% 감소해 2010년 이후 가장 느린 속도를 기록했다.",
+     "November existing-home sales fell 6.2% from October to an annual pace of 3.49 million, down 14.7% from a year earlier and the slowest since 2010."
+    ],
+    [
+     "중위 매매가격은 40만9400달러로 1년 전보다 0.1% 내렸다.",
+     "The median sale price was $409,400, down 0.1% from a year earlier."
+    ]
+   ],
+   "expressions": [
+    "`existing-home sales` 기존 주택 판매",
+    "`annual pace` 연율",
+    "`median sale price` 중위 매매가격"
+   ]
+  },
+  {
+   "country": "US",
+   "category": "모빌리티",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
+   "date_evidence": "URL 2026/12/09, 리비안 AI·자율주행 데이 키노트 12/9 13:00 ET(=12/10 03:00 KST)",
+   "title_ko": "리비안, 우버용 로보택시 'D2' 공개…우버 2억5000만달러 추가 투자",
+   "title_en": "Rivian unveils 'D2' robotaxi for Uber, unlocking an additional $250 million from Uber",
+   "lines": [
+    [
+     "리비안은 9일 R2 SUV 기반 로보택시 D2를 공개했으며, 2028년 우버 네트워크에 투입할 예정이다.",
+     "Rivian unveiled the D2, a robotaxi based on its R2 SUV, on the 9th and plans to put it on Uber's network in 2028."
+    ],
+    [
+     "자율주행 목표 달성에 따라 우버로부터 2억5000만달러 추가 투자를 받게 됐다.",
+     "Hitting an autonomy milestone unlocked an additional $250 million investment from Uber."
+    ]
+   ],
+   "expressions": [
+    "`unveiled` (unveil) 공개하다",
+    "`autonomy milestone` 자율주행 목표(이정표)",
+    "`unlocked` (unlock) (자금을) 풀다·확보하다"
+   ]
+  }
+ ],
+ "headlines": [
+  {
+   "ko": "연준이 기준금리를 0.25%포인트 올려 4.00~4.25%로 정하고 2027년 두 차례 추가 인상을 시사했다",
+   "en": "The Fed raised its key rate by a quarter point to 4.00%–4.25% and signaled two more hikes in 2027"
+  },
+  {
+   "ko": "리비안이 우버용 로보택시 D2를 공개하고 우버로부터 2억5000만달러 추가 투자를 받게 됐다",
+   "en": "Rivian unveiled its D2 robotaxi for Uber and secured an additional $250 million investment from Uber"
+  },
+  {
+   "ko": "조희대 대법원장 탄핵소추안이 국회 본회의에 보고돼 이르면 10일 표결이 예상된다",
+   "en": "The impeachment motion against Chief Justice Jo Hee-de was reported to the plenary session, with a vote expected as early as the 10th"
+  }
+ ],
+ "channels": {
+  "news": {
+   "channel": "C0C6NRNGE81",
+   "parent": {
+    "text": "📰 **Daily News Brief** | 2026-12-10 (목)\n_수집 기간: 12/07 06:00 ~ 12/10 06:00 KST_\n\n**오늘의 핵심**\n• 연준이 기준금리를 0.25%포인트 올려 4.00~4.25%로 정하고 2027년 두 차례 추가 인상을 시사했다\n• 리비안이 우버용 로보택시 D2를 공개하고 우버로부터 2억5000만달러 추가 투자를 받게 됐다\n• 조희대 대법원장 탄핵소추안이 국회 본회의에 보고돼 이르면 10일 표결이 예상된다\n\n🧵 상세 뉴스는 스레드에서 분야별로 확인: 🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+    "verified": true,
+    "ts": "1796850448.448019",
+    "status": "posted"
+   },
+   "replies": [
+    {
+     "id": "news+KR+경제+1/1",
+     "country": "KR",
+     "category": "경제",
+     "text": "🇰🇷 **한국 · 💰 경제**\n**1. 코스피, 외인·기관 팔자에 1%대 하락 마감…삼전닉스 2~3%대 떨어져**\n• 9일 코스피는 전 거래일보다 67.53p(1.27%) 내린 5260.88에 마감했다.\n• 외국인이 9234억원, 기관이 3722억원을 순매도했고 개인은 3439억원을 순매수했다.\n• 엔비디아 수출규제 불확실성과 AI 투자 확대에 따른 재무 부담 우려가 하락 배경으로 꼽혔다.\n🔗 [머니투데이](https://mt.co.kr/stock/2026/12/09/2026120915511056128)",
+     "verified": true,
+     "ts": "1796850454.295879",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+정치+1/1",
+     "country": "KR",
+     "category": "정치",
+     "text": "🇰🇷 **한국 · 🏛️ 정치**\n**1. 조희대 대법원장 탄핵소추안 국회 본회의 보고…野 \"헌법 살인\" 항의**\n• 범여권 5개 정당 의원 180명이 발의한 조희대 대법원장 탄핵소추안이 9일 오후 3시6분 국회 본회의에 보고됐다.\n• 소추 사유는 12·3 비상계엄 당시 사법권 수호 조치 부작위 등 6가지이며, 이르면 10일 표결이 예상된다.\n• 국민의힘은 이날 본회의에 상정된 모든 법안에 필리버스터에 나섰다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612091631153602)\n\n**2. 李대통령, '조작기소 의혹' 특검보 7명 임명안 재가**\n• 이재명 대통령이 8일 '조작기소 의혹' 특검보 7명의 임명안을 재가했다.\n🔗 [파이낸셜뉴스](https://fnnews.com/news/202612081750413020)",
+     "verified": true,
+     "ts": "1796850457.617699",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+사회+1/1",
+     "country": "KR",
+     "category": "사회",
+     "text": "🇰🇷 **한국 · 👥 사회**\n**1. 'AI 입시 부정행위' 20대 구속 송치…세무사 시험 수법 모방**\n• 서울 성동경찰서는 8일 한양대 논술고사에서 생성형 AI로 부정행위를 한 혐의(위계에 의한 업무방해)로 20대 남성을 구속 송치했다고 밝혔다.\n• 이 남성은 성균관대·가천대 논술고사에서도 생성형 AI로 부정행위를 했다고 진술했으며, 두 대학은 당시 적발하지 못했다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612080943153993)",
+     "verified": true,
+     "ts": "1796850460.006979",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+부동산+1/1",
+     "country": "KR",
+     "category": "부동산",
+     "text": "🇰🇷 **한국 · 🏠 부동산**\n**1. 실거주 의무·稅 부담에 '비싼 매물' 외면**\n• 서울 중심부 고가 아파트는 대출규제·실거주 의무·세 부담 등으로 수요가 끊기며 매물 소진이 더딘 것으로 나타났다.\n• 반면 외곽은 전세 매물이 줄자 세입자들이 대출 한도 안에서 살 수 있는 아파트 매수로 돌아섰다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612091813043453)",
+     "verified": true,
+     "ts": "1796850462.184509",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+모빌리티+1/1",
+     "country": "KR",
+     "category": "모빌리티",
+     "text": "🇰🇷 **한국 · 🚗 모빌리티**\n**1. 마스오토·롯데글로벌로지스, 자율주행 트레일러 화물운송 시작…하루 800km**\n• 마스오토와 롯데글로벌로지스가 인천~울산 구간에서 자율주행 트레일러 화물운송을 시작했다.\n• 주 5일, 하루 약 800km를 운행하며 운전자가 탑승해 감독한다.\n🔗 [ZDNet Korea](https://zdnet.co.kr/view/?no=20261209174918)\n\n**2. 오토노머스에이투지, 일본서 전략적 투자 유치…자율주행 상용화 속도**\n• 오토노머스에이투지가 일본 종합상사 가네마쓰로부터 전략적 투자를 유치했다.\n• 이를 바탕으로 일본에서 로보택시·버스 실증을 확대할 계획이다.\n🔗 [ZDNet Korea](https://zdnet.co.kr/view/?no=20261209140824)",
+     "verified": true,
+     "ts": "1796850465.185229",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+경제+1/1",
+     "country": "US",
+     "category": "경제",
+     "text": "🇺🇸 **미국 · 💰 경제**\n**1. 연준, 기준금리 0.25%p 인상…2027년 두 차례 추가 인상 시사**\n• 연준은 9일 기준금리를 0.25%포인트 올려 4.00~4.25%로 정했으며, 올해 두 번째 인상이자 만장일치 결정이었다.\n• 케빈 워시 의장은 인플레이션이 높다며 위원 중간값이 2027년 0.25%포인트씩 두 차례 추가 인상을 예상한다고 밝혔다.\n• 트럼프 대통령의 금리 인하 압박 속에 나온 결정이다.\n🔗 [CNBC](https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html)",
+     "verified": true,
+     "ts": "1796850470.146989",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+정치+1/1",
+     "country": "US",
+     "category": "정치",
+     "text": "🇺🇸 **미국 · 🏛️ 정치**\n**1. 트럼프, 셧다운 시 해외 주둔 미군·대외 원조 철수 위협**\n• 트럼프 대통령은 예산 시한인 11일 이후 정부가 셧다운되면 해외 주둔 미군을 철수하고 대외 원조를 끊겠다고 위협했다.\n• 셧다운이 일어나면 대규모 병력과 장비를 옮길 자금이 부족할 가능성이 높다는 지적이 나온다.\n🔗 [U.S. News](https://www.usnews.com/news/national-news/articles/2026-12-08/trump-threatens-to-pull-overseas-troops-foreign-aid-if-government-shuts-down)",
+     "verified": true,
+     "ts": "1796850472.638769",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+사회+1/1",
+     "country": "US",
+     "category": "사회",
+     "text": "🇺🇸 **미국 · 👥 사회**\n**1. 오하이오 초등학교 인근서 싸우던 여학생 2명 총격 사망…37세 여성 체포**\n• 8일 오후 3시 직전 오하이오주 콜럼버스 웨인랜드파크 초등학교 인근에서 싸우던 12세·14세 여학생 2명이 총에 맞아 숨졌다.\n• 경찰은 37세 여성 앨리샤 영을 살인 혐의 2건으로 체포했으며, 여학생 중 1명과 가족 관계가 있다고 밝혔다.\n🔗 [NBC News](https://www.nbcnews.com/news/us-news/woman-fatally-shoots-girls-fighting-school-ohio-rcna613605)",
+     "verified": true,
+     "ts": "1796850475.091779",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+부동산+1/1",
+     "country": "US",
+     "category": "부동산",
+     "text": "🇺🇸 **미국 · 🏠 부동산**\n**1. 미국 11월 기존주택 판매 2010년 이후 최저…가격도 하락**\n• 11월 기존주택 판매는 전월보다 6.2% 줄어든 연율 349만건으로, 1년 전보다 14.7% 감소해 2010년 이후 가장 느린 속도를 기록했다.\n• 중위 매매가격은 40만9400달러로 1년 전보다 0.1% 내렸다.\n🔗 [CNBC](https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html)",
+     "verified": true,
+     "ts": "1796850477.355979",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+모빌리티+1/1",
+     "country": "US",
+     "category": "모빌리티",
+     "text": "🇺🇸 **미국 · 🚗 모빌리티**\n**1. 리비안, 우버용 로보택시 'D2' 공개…우버 2억5000만달러 추가 투자**\n• 리비안은 9일 R2 SUV 기반 로보택시 D2를 공개했으며, 2028년 우버 네트워크에 투입할 예정이다.\n• 자율주행 목표 달성에 따라 우버로부터 2억5000만달러 추가 투자를 받게 됐다.\n🔗 [TechCrunch](https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/)",
+     "verified": true,
+     "ts": "1796850479.611789",
+     "status": "posted"
+    }
+   ]
+  },
+  "english": {
+   "channel": "C0C6KR1MEEP",
+   "parent": {
+    "text": "📚 **Daily News English Brief** | 2026-12-10 (목)\n_수집 기간: 12/07 06:00 ~ 12/10 06:00 KST_\n\n**Today's Headlines / 오늘의 핵심**\n• The Fed raised its key rate by a quarter point to 4.00%–4.25% and signaled two more hikes in 2027\n  _연준이 기준금리를 0.25%포인트 올려 4.00~4.25%로 정하고 2027년 두 차례 추가 인상을 시사했다_\n• Rivian unveiled its D2 robotaxi for Uber and secured an additional $250 million investment from Uber\n  _리비안이 우버용 로보택시 D2를 공개하고 우버로부터 2억5000만달러 추가 투자를 받게 됐다_\n• The impeachment motion against Chief Justice Jo Hee-de was reported to the plenary session, with a vote expected as early as the 10th\n  _조희대 대법원장 탄핵소추안이 국회 본회의에 보고돼 이르면 10일 표결이 예상된다_\n\n🧵 Category threads / 스레드에서 분야별 확인: 🇰🇷 Korea·🇺🇸 US (Economy · Politics · Society · Real Estate · Mobility)",
+    "verified": true,
+    "ts": "1796850490.105389",
+    "status": "posted"
+   },
+   "replies": [
+    {
+     "id": "english+KR+경제+1/1",
+     "country": "KR",
+     "category": "경제",
+     "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n**1. KOSPI closes down over 1% on foreign and institutional selling; Samsung Electronics and SK Hynix fall 2–3%**\n_코스피, 외인·기관 팔자에 1%대 하락 마감…삼전닉스 2~3%대 떨어져_\n• The KOSPI closed at 5,260.88 on the 9th, down 67.53 points (1.27%) from the previous session.\n  _9일 코스피는 전 거래일보다 67.53p(1.27%) 내린 5260.88에 마감했다._\n• Foreigners net sold 923.4 billion won and institutions 372.2 billion won, while individuals net bought 343.9 billion won.\n  _외국인이 9234억원, 기관이 3722억원을 순매도했고 개인은 3439억원을 순매수했다._\n• Uncertainty over Nvidia export controls and worries about the financial burden of expanding AI investment were cited as reasons for the drop.\n  _엔비디아 수출규제 불확실성과 AI 투자 확대에 따른 재무 부담 우려가 하락 배경으로 꼽혔다._\n📝 `net sold` (net sell) 순매도하다 · `export controls` 수출 규제 · `financial burden` 재무 부담\n🔗 [머니투데이](https://mt.co.kr/stock/2026/12/09/2026120915511056128)",
+     "verified": true,
+     "ts": "1796850496.267399",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+정치+1/1",
+     "country": "KR",
+     "category": "정치",
+     "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n**1. Impeachment motion against Chief Justice Jo Hee-de reported to plenary session; opposition protests \"murder of the Constitution\"**\n_조희대 대법원장 탄핵소추안 국회 본회의 보고…野 \"헌법 살인\" 항의_\n• An impeachment motion against Chief Justice Jo Hee-de, filed by 180 lawmakers from five ruling-bloc parties, was reported to the National Assembly plenary session at 3:06 p.m. on the 9th.\n  _범여권 5개 정당 의원 180명이 발의한 조희대 대법원장 탄핵소추안이 9일 오후 3시6분 국회 본회의에 보고됐다._\n• It cites six grounds, including failure to protect judicial authority during the Dec. 3 martial law, and a vote is expected as early as the 10th.\n  _소추 사유는 12·3 비상계엄 당시 사법권 수호 조치 부작위 등 6가지이며, 이르면 10일 표결이 예상된다._\n• The People Power Party launched filibusters on every bill put to the plenary session that day.\n  _국민의힘은 이날 본회의에 상정된 모든 법안에 필리버스터에 나섰다._\n📝 `impeachment motion` 탄핵소추안 · `as early as` 이르면 · `launched filibusters` (launch a filibuster) 필리버스터에 나서다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612091631153602)\n\n**2. President Lee approves appointment of seven assistant special counsels for 'fabricated indictment' probe**\n_李대통령, '조작기소 의혹' 특검보 7명 임명안 재가_\n• President Lee Jae-myung on the 8th approved the appointment of seven assistant special counsels for the probe into 'fabricated indictment' allegations.\n  _이재명 대통령이 8일 '조작기소 의혹' 특검보 7명의 임명안을 재가했다._\n📝 `assistant special counsels` (assistant special counsel) 특검보 · `fabricated indictment` 조작 기소\n🔗 [파이낸셜뉴스](https://fnnews.com/news/202612081750413020)",
+     "verified": true,
+     "ts": "1796850502.004899",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+사회+1/1",
+     "country": "KR",
+     "category": "사회",
+     "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n**1. Man in his 20s sent to prosecutors in custody over 'AI college entrance cheating,' copying tax accountant exam method**\n_'AI 입시 부정행위' 20대 구속 송치…세무사 시험 수법 모방_\n• Seoul Seongdong Police said on the 8th it sent a man in his 20s to prosecutors in custody for cheating with generative AI on Hanyang University's essay exam (obstruction of business by deception).\n  _서울 성동경찰서는 8일 한양대 논술고사에서 생성형 AI로 부정행위를 한 혐의(위계에 의한 업무방해)로 20대 남성을 구속 송치했다고 밝혔다._\n• He told police he also used generative AI to cheat on essay exams at Sungkyunkwan and Gachon universities, which failed to catch it at the time.\n  _이 남성은 성균관대·가천대 논술고사에서도 생성형 AI로 부정행위를 했다고 진술했으며, 두 대학은 당시 적발하지 못했다._\n📝 `in custody` 구속 상태로 · `obstruction of business` 업무방해 · `failed to catch` (fail to catch) 적발하지 못하다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612080943153993)",
+     "verified": true,
+     "ts": "1796850505.753399",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+부동산+1/1",
+     "country": "KR",
+     "category": "부동산",
+     "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n**1. Residency requirements and tax burdens drive buyers away from 'pricey listings'**\n_실거주 의무·稅 부담에 '비싼 매물' 외면_\n• High-priced apartments in central Seoul are selling slowly as lending curbs, residency requirements and tax burdens cut off demand.\n  _서울 중심부 고가 아파트는 대출규제·실거주 의무·세 부담 등으로 수요가 끊기며 매물 소진이 더딘 것으로 나타났다._\n• In outer districts, by contrast, tenants have turned to buying apartments within their loan limits as jeonse listings dwindle.\n  _반면 외곽은 전세 매물이 줄자 세입자들이 대출 한도 안에서 살 수 있는 아파트 매수로 돌아섰다._\n📝 `lending curbs` 대출 규제 · `residency requirements` (residency requirement) 실거주 의무 · `loan limits` 대출 한도\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612091813043453)",
+     "verified": true,
+     "ts": "1796850508.991289",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+모빌리티+1/1",
+     "country": "KR",
+     "category": "모빌리티",
+     "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n**1. Marsauto and Lotte Global Logistics launch autonomous trailer freight service covering 800 km a day**\n_마스오토·롯데글로벌로지스, 자율주행 트레일러 화물운송 시작…하루 800km_\n• Marsauto and Lotte Global Logistics have launched autonomous trailer freight transport between Incheon and Ulsan.\n  _마스오토와 롯데글로벌로지스가 인천~울산 구간에서 자율주행 트레일러 화물운송을 시작했다._\n• The trucks run five days a week, covering about 800 km a day, with a driver on board to supervise.\n  _주 5일, 하루 약 800km를 운행하며 운전자가 탑승해 감독한다._\n📝 `freight transport` 화물 운송 · `on board` 탑승한\n🔗 [ZDNet Korea](https://zdnet.co.kr/view/?no=20261209174918)\n\n**2. Autonomous A2Z attracts strategic investment in Japan, speeding up self-driving commercialization**\n_오토노머스에이투지, 일본서 전략적 투자 유치…자율주행 상용화 속도_\n• Autonomous A2Z has secured a strategic investment from Japanese trading house Kanematsu.\n  _오토노머스에이투지가 일본 종합상사 가네마쓰로부터 전략적 투자를 유치했다._\n• It plans to use the funding to expand robotaxi and bus pilots in Japan.\n  _이를 바탕으로 일본에서 로보택시·버스 실증을 확대할 계획이다._\n📝 `strategic investment` 전략적 투자 · `trading house` 종합상사\n🔗 [ZDNet Korea](https://zdnet.co.kr/view/?no=20261209140824)",
+     "verified": true,
+     "ts": "1796850513.631849",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+경제+1/1",
+     "country": "US",
+     "category": "경제",
+     "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n**1. Fed raises rates by a quarter point, signals two more hikes in 2027**\n_연준, 기준금리 0.25%p 인상…2027년 두 차례 추가 인상 시사_\n• The Fed raised its benchmark rate by a quarter percentage point to 4.00%–4.25% on the 9th, its second hike this year, in a unanimous decision.\n  _연준은 9일 기준금리를 0.25%포인트 올려 4.00~4.25%로 정했으며, 올해 두 번째 인상이자 만장일치 결정이었다._\n• Chair Kevin Warsh called inflation elevated and said the median official expects two more quarter-point hikes in 2027.\n  _케빈 워시 의장은 인플레이션이 높다며 위원 중간값이 2027년 0.25%포인트씩 두 차례 추가 인상을 예상한다고 밝혔다._\n• The decision came amid pressure from President Trump for rate cuts.\n  _트럼프 대통령의 금리 인하 압박 속에 나온 결정이다._\n📝 `benchmark rate` 기준금리 · `unanimous decision` 만장일치 결정 · `quarter-point hikes` (quarter-point hike) 0.25%포인트 인상\n🔗 [CNBC](https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html)",
+     "verified": true,
+     "ts": "1796850521.079269",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+정치+1/1",
+     "country": "US",
+     "category": "정치",
+     "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n**1. Trump threatens to pull overseas troops and foreign aid if government shuts down**\n_트럼프, 셧다운 시 해외 주둔 미군·대외 원조 철수 위협_\n• President Trump threatened to pull U.S. troops from overseas and cut off foreign aid if the government shuts down after the funding deadline on the 11th.\n  _트럼프 대통령은 예산 시한인 11일 이후 정부가 셧다운되면 해외 주둔 미군을 철수하고 대외 원조를 끊겠다고 위협했다._\n• Observers note that in a shutdown, he would likely lack the money to move large numbers of troops and equipment.\n  _셧다운이 일어나면 대규모 병력과 장비를 옮길 자금이 부족할 가능성이 높다는 지적이 나온다._\n📝 `cut off` 끊다 · `funding deadline` 예산 시한 · `shuts down` (shut down) 셧다운되다\n🔗 [U.S. News](https://www.usnews.com/news/national-news/articles/2026-12-08/trump-threatens-to-pull-overseas-troops-foreign-aid-if-government-shuts-down)",
+     "verified": true,
+     "ts": "1796850524.523139",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+사회+1/1",
+     "country": "US",
+     "category": "사회",
+     "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n**1. Two girls fighting near Ohio elementary school fatally shot; 37-year-old woman arrested**\n_오하이오 초등학교 인근서 싸우던 여학생 2명 총격 사망…37세 여성 체포_\n• Two girls, ages 12 and 14, who were fighting near Weinland Park Elementary School in Columbus, Ohio, were fatally shot just before 3 p.m. on the 8th.\n  _8일 오후 3시 직전 오하이오주 콜럼버스 웨인랜드파크 초등학교 인근에서 싸우던 12세·14세 여학생 2명이 총에 맞아 숨졌다._\n• Police arrested 37-year-old Allesha Young on two counts of murder and said she has a family connection to one of the girls.\n  _경찰은 37세 여성 앨리샤 영을 살인 혐의 2건으로 체포했으며, 여학생 중 1명과 가족 관계가 있다고 밝혔다._\n📝 `fatally shot` 총에 맞아 숨진 · `two counts of murder` 살인 혐의 2건 · `family connection` 가족 관계\n🔗 [NBC News](https://www.nbcnews.com/news/us-news/woman-fatally-shoots-girls-fighting-school-ohio-rcna613605)",
+     "verified": true,
+     "ts": "1796850528.246029",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+부동산+1/1",
+     "country": "US",
+     "category": "부동산",
+     "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n**1. U.S. existing-home sales in November hit lowest since 2010 as prices also fall**\n_미국 11월 기존주택 판매 2010년 이후 최저…가격도 하락_\n• November existing-home sales fell 6.2% from October to an annual pace of 3.49 million, down 14.7% from a year earlier and the slowest since 2010.\n  _11월 기존주택 판매는 전월보다 6.2% 줄어든 연율 349만건으로, 1년 전보다 14.7% 감소해 2010년 이후 가장 느린 속도를 기록했다._\n• The median sale price was $409,400, down 0.1% from a year earlier.\n  _중위 매매가격은 40만9400달러로 1년 전보다 0.1% 내렸다._\n📝 `existing-home sales` 기존 주택 판매 · `annual pace` 연율 · `median sale price` 중위 매매가격\n🔗 [CNBC](https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html)",
+     "verified": true,
+     "ts": "1796850531.442459",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+모빌리티+1/1",
+     "country": "US",
+     "category": "모빌리티",
+     "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n**1. Rivian unveils 'D2' robotaxi for Uber, unlocking an additional $250 million from Uber**\n_리비안, 우버용 로보택시 'D2' 공개…우버 2억5000만달러 추가 투자_\n• Rivian unveiled the D2, a robotaxi based on its R2 SUV, on the 9th and plans to put it on Uber's network in 2028.\n  _리비안은 9일 R2 SUV 기반 로보택시 D2를 공개했으며, 2028년 우버 네트워크에 투입할 예정이다._\n• Hitting an autonomy milestone unlocked an additional $250 million investment from Uber.\n  _자율주행 목표 달성에 따라 우버로부터 2억5000만달러 추가 투자를 받게 됐다._\n📝 `unveiled` (unveil) 공개하다 · `autonomy milestone` 자율주행 목표(이정표) · `unlocked` (unlock) (자금을) 풀다·확보하다\n🔗 [TechCrunch](https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/)",
+     "verified": true,
+     "ts": "1796850534.772419",
+     "status": "posted"
+    }
+   ]
+  }
+ }
+}
