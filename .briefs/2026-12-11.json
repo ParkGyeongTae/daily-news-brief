@@ -1,0 +1,740 @@
+{
+ "date": "2026-12-11",
+ "period": "12/08 06:00 ~ 12/11 06:00 KST",
+ "articles": [
+  {
+   "country": "KR",
+   "category": "경제",
+   "title": "코스피, 반도체주 강세에 1.71% 오른 5351.09 마감",
+   "summary": [
+    "10일 코스피는 전 거래일보다 90.21p(1.71%) 오른 5351.09에 마감했다.",
+    "3.10% 오른 5424.23에 출발해 장중 5445.97까지 올랐으나 상승폭을 줄였다.",
+    "삼성전자는 2.47% 오른 18만6900원에 마감했고, 코스닥은 1.26% 오른 733.78로 끝났다."
+   ],
+   "url": "https://www.fnnews.com/news/202612101544321273",
+   "media": "파이낸셜뉴스",
+   "date_evidence": "URL 타임스탬프 2026-12-10 15:44 KST",
+   "en_title": "KOSPI rises 1.71% to close at 5,351.09 on strength in chip stocks",
+   "en_summary": [
+    "On the 10th, the KOSPI closed at 5,351.09, up 90.21 points (1.71%) from the previous session.",
+    "It opened 3.10% higher at 5,424.23 and rose as high as 5,445.97 intraday before paring gains.",
+    "Samsung Electronics closed up 2.47% at 186,900 won, and the KOSDAQ ended 1.26% higher at 733.78."
+   ],
+   "expressions": [
+    [
+     "previous session",
+     "",
+     "전 거래일"
+    ],
+    [
+     "intraday",
+     "",
+     "장중"
+    ],
+    [
+     "paring gains",
+     "pare gains",
+     "상승폭을 줄이다"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "정치",
+   "title": "조희대 대법원장 탄핵소추안 가결…헌정사상 처음",
+   "summary": [
+    "국회는 10일 본회의에서 조희대 대법원장 탄핵소추안을 찬성 169표, 반대 4표, 기권 3표, 무효 4표로 가결했다.",
+    "국민의힘은 표결에 참여하지 않았으며, 대법원장 탄핵소추안이 국회를 통과한 것은 헌정사상 처음이다.",
+    "사건은 헌법재판소로 넘어가 '2026헌나1'이 부여됐고, 직무가 정지되면 천대엽 대법관이 권한대행을 맡는다."
+   ],
+   "url": "https://www.fnnews.com/news/202612101835456225",
+   "media": "파이낸셜뉴스",
+   "date_evidence": "URL 타임스탬프 2026-12-10 18:35 KST",
+   "en_title": "Impeachment motion against Chief Justice Jo Hee-de passes, a first in constitutional history",
+   "en_summary": [
+    "The National Assembly passed the impeachment motion against Chief Justice Jo Hee-de at a plenary session on the 10th, with 169 for, 4 against, 3 abstentions and 4 invalid.",
+    "The People Power Party did not take part in the vote, and it is the first time in constitutional history that such a motion against a chief justice has passed.",
+    "The case went to the Constitutional Court as case '2026Heon-Na1', and Justice Cheon Dae-yeop will serve as acting chief once Jo is suspended from duty."
+   ],
+   "expressions": [
+    [
+     "plenary session",
+     "",
+     "본회의"
+    ],
+    [
+     "take part in",
+     "",
+     "참여하다"
+    ],
+    [
+     "suspended from duty",
+     "",
+     "직무가 정지된"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "정치",
+   "title": "대법, 이상민 前행안장관 내란 상고심 14일 선고",
+   "summary": [
+    "대법원은 이상민 전 행정안전부 장관의 내란 사건 상고심 선고를 14일 오전 11시로 지정했다.",
+    "이 전 장관은 1심에서 징역 7년, 2심에서 징역 9년을 선고받았으며 구속기간은 18일 만료된다."
+   ],
+   "url": "https://www.fnnews.com/news/202612101146539338",
+   "media": "파이낸셜뉴스",
+   "date_evidence": "URL 타임스탬프 2026-12-10 11:46 KST",
+   "en_title": "Supreme Court to rule on ex-Interior Minister Lee Sang-min's insurrection appeal on the 14th",
+   "en_summary": [
+    "The Supreme Court scheduled its ruling on the final appeal in former Interior and Safety Minister Lee Sang-min's insurrection case for 11 a.m. on the 14th.",
+    "Lee was sentenced to 7 years in prison at his first trial and 9 years on appeal, and his detention period expires on the 18th."
+   ],
+   "expressions": [
+    [
+     "insurrection case",
+     "",
+     "내란 사건"
+    ],
+    [
+     "on appeal",
+     "",
+     "항소심에서"
+    ],
+    [
+     "detention period",
+     "",
+     "구속기간"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "title": "술 취해 10대 여성 다리 아래로 떨어뜨린 20대 긴급체포…피해자 중환자실",
+   "summary": [
+    "서울 구로경찰서는 10대 여성을 다리 아래로 떨어뜨린 20대 남성을 살인미수 혐의로 긴급체포했고, 피해자는 중환자실에서 치료 중이다.",
+    "남성은 범행 당시 술에 취한 상태였으며, 경찰은 구속영장을 신청할 계획이다."
+   ],
+   "url": "https://www.fnnews.com/news/202612101110446970",
+   "media": "파이낸셜뉴스",
+   "date_evidence": "URL 타임스탬프 2026-12-10 11:10 KST",
+   "en_title": "Drunk man in his 20s arrested for dropping teenage girl off bridge; victim in ICU",
+   "en_summary": [
+    "Seoul's Guro Police Station made an emergency arrest of a man in his 20s on attempted murder charges for dropping a teenage girl off a bridge; she is in intensive care.",
+    "The man was drunk at the time of the crime, and police plan to seek an arrest warrant."
+   ],
+   "expressions": [
+    [
+     "emergency arrest",
+     "",
+     "긴급체포"
+    ],
+    [
+     "attempted murder",
+     "",
+     "살인미수"
+    ],
+    [
+     "arrest warrant",
+     "",
+     "구속영장"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "title": "주사액에 락스 섞은 방사선사 구속…\"도주 우려\"",
+   "summary": [
+    "법원은 주사액에 락스를 섞은 혐의를 받는 서울 강서구의 30대 방사선사에 대해 도주 우려가 있다며 구속영장을 발부했다.",
+    "피해 환자는 현재까지 7명으로 파악됐다."
+   ],
+   "url": "https://www.seoul.co.kr/news/society/2026/12/10/20261210500300",
+   "media": "서울신문",
+   "date_evidence": "URL 날짜 2026-12-10(종일 수집 기간 내)",
+   "en_title": "Radiographer accused of mixing bleach into injections detained over flight risk",
+   "en_summary": [
+    "A court approved the detention of a radiographer in their 30s in Seoul's Gangseo district accused of mixing bleach into injection fluid, citing flight risk.",
+    "Seven patients have been identified as victims so far."
+   ],
+   "expressions": [
+    [
+     "injection fluid",
+     "",
+     "주사액"
+    ],
+    [
+     "flight risk",
+     "",
+     "도주 우려"
+    ],
+    [
+     "identified as",
+     "",
+     "~로 확인되다"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "title": "필리핀 거점 '노쇼 사기' 일당 무더기 구속…\"4억원 가로채\"",
+   "summary": [
+    "대구경찰청은 대리구매 사기로 4억원 상당을 가로챈 혐의로 총책 등 11명을 구속했다고 10일 밝혔다."
+   ],
+   "url": "https://www.seoul.co.kr/news/society/accident/2026/12/10/20261210500069",
+   "media": "서울신문",
+   "date_evidence": "URL 날짜 2026-12-10(종일 수집 기간 내)",
+   "en_title": "Philippines-based 'no-show' scam ring members arrested for swindling 400 million won",
+   "en_summary": [
+    "Daegu Metropolitan Police Agency said on the 10th it had arrested 11 people, including the ringleader, for swindling about 400 million won through proxy purchase scams."
+   ],
+   "expressions": [
+    [
+     "ringleader",
+     "",
+     "총책"
+    ],
+    [
+     "proxy purchase",
+     "",
+     "대리구매"
+    ],
+    [
+     "swindling",
+     "swindle",
+     "가로채다"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "부동산",
+   "title": "고가주택·고액 주담대 은행 위험가중치 최대 4배로 높인다",
+   "summary": [
+    "금융위원회는 10일 고위험 주택담보대출의 은행 위험가중치를 현행 2배에서 최대 4배로 높이는 방안을 발표했다.",
+    "주택가격 25억원 초과·LTV 40% 초과 대출은 4배, 15억원 초과·LTV 40% 초과나 대출액 4억원 초과·DSR 35% 초과는 3배를 적용한다.",
+    "내년 1분기 은행 업무보고서부터 적용하며, 기존 LTV·DSR 규제는 그대로 유지된다."
+   ],
+   "url": "https://www.fnnews.com/news/202612101620479230",
+   "media": "파이낸셜뉴스",
+   "date_evidence": "URL 타임스탬프 2026-12-10 16:20 KST",
+   "en_title": "Bank risk weights on high-end homes and large mortgages to rise up to fourfold",
+   "en_summary": [
+    "The Financial Services Commission announced on the 10th a plan to raise banks' risk weights on high-risk mortgages from the current 2x to as much as 4x.",
+    "Loans on homes over 2.5 billion won with LTV above 40% get 4x, while 3x applies to homes over 1.5 billion won with LTV above 40% or loans over 400 million won with DSR above 35%.",
+    "The rules take effect with banks' first-quarter reports next year, and existing LTV and DSR rules stay in place."
+   ],
+   "expressions": [
+    [
+     "risk weights",
+     "risk weight",
+     "위험가중치"
+    ],
+    [
+     "take effect",
+     "",
+     "시행되다"
+    ],
+    [
+     "stay in place",
+     "",
+     "유지되다"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "모빌리티",
+   "title": "전국 광역철도망 3000㎞로 확대…권역별 60분 교통생활권 만든다",
+   "summary": [
+    "국토교통부 대도시권광역교통위원회는 8일 공청회에서 '제5차 대도시권 광역교통시행계획(2026~2030)'안을 공개했고, 180개 사업에 약 149조6000억원이 투입된다.",
+    "광역철도 연장은 980.5㎞에서 2932.6㎞로, 광역 환승센터는 20개에서 70개로 늘어난다.",
+    "대도시권을 5개에서 6개 권역으로 늘리고, 권역별 60분 교통생활권 구현을 목표로 내세웠다."
+   ],
+   "url": "https://www.fnnews.com/news/202612082132362337",
+   "media": "파이낸셜뉴스",
+   "date_evidence": "URL 타임스탬프 2026-12-08 21:32 KST",
+   "en_title": "Metropolitan rail network to expand to 3,000 km, creating 60-minute commuting zones by region",
+   "en_summary": [
+    "The Metropolitan Transport Commission of the Ministry of Land, Infrastructure and Transport unveiled the draft 5th Metropolitan Area Transport Implementation Plan (2026–2030) at a public hearing on the 8th, with about 149.6 trillion won for 180 projects.",
+    "Metropolitan rail lines will grow from 980.5 km to 2,932.6 km, and metropolitan transfer centers from 20 to 70.",
+    "The plan expands metropolitan areas from five to six regions and aims for 60-minute commuting zones in each region."
+   ],
+   "expressions": [
+    [
+     "public hearing",
+     "",
+     "공청회"
+    ],
+    [
+     "transfer centers",
+     "transfer center",
+     "환승센터"
+    ],
+    [
+     "commuting zones",
+     "commuting zone",
+     "교통생활권"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "경제",
+   "title": "미국 11월 소비자물가 전월 대비 0.1% 하락…연간 상승률 3.7%",
+   "summary": [
+    "10일 발표된 11월 소비자물가지수는 휘발유 가격 하락으로 전월보다 0.1% 내렸고, 1년 전보다 3.7% 올랐다.",
+    "식품·에너지를 뺀 근원 물가는 전월 대비 0.2%, 전년 대비 2.9% 올랐다."
+   ],
+   "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "media": "CNBC",
+   "date_evidence": "URL 날짜 2026-12-10(ET), 12/10 발표 보도",
+   "en_title": "U.S. consumer prices fall 0.1% in November; annual inflation at 3.7%",
+   "en_summary": [
+    "The November consumer price index, released on the 10th, fell 0.1% from October on lower gasoline prices and was up 3.7% from a year earlier.",
+    "Core inflation, which excludes food and energy, rose 0.2% on the month and 2.9% from a year earlier."
+   ],
+   "expressions": [
+    [
+     "consumer price index",
+     "",
+     "소비자물가지수"
+    ],
+    [
+     "Core inflation",
+     "",
+     "근원 물가 상승률"
+    ],
+    [
+     "on the month",
+     "",
+     "전월 대비"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "정치",
+   "title": "미 하원, 3월 19일까지 임시 예산안 통과…상원은 합의 난항",
+   "summary": [
+    "하원은 9일 정부 예산을 3월 19일까지 연장하는 임시 예산안을 찬성 344표, 반대 74표로 통과시켰다.",
+    "상원에서는 더 큰 예산 패키지가 45대 50으로 절차 표결 문턱인 60표에 못 미쳤다.",
+    "존 튠 상원 원내대표가 하원안 표결 절차에 착수했으며, 최종 표결이 토요일로 밀리면 일시 셧다운이 발생할 수 있다."
+   ],
+   "url": "https://www.nbcnews.com/politics/congress/house-passes-short-term-bill-avert-shutdown-senate-struggles-deal-rcna613682",
+   "media": "NBC News",
+   "date_evidence": "하원 표결 12/9(수) 보도, 검색 결과 내용으로 확인",
+   "en_title": "House passes stopgap funding through March 19 as the Senate struggles for a deal",
+   "en_summary": [
+    "The House on the 9th passed a short-term funding bill keeping the government open through March 19 by a vote of 344-74.",
+    "In the Senate, a broader spending package fell short of the 60 votes needed to advance in a 45-50 procedural vote.",
+    "Senate Majority Leader John Thune teed up the House bill, and a brief shutdown could occur if the final vote slips to Saturday."
+   ],
+   "expressions": [
+    [
+     "short-term funding bill",
+     "",
+     "단기(임시) 예산안"
+    ],
+    [
+     "fell short of",
+     "fall short of",
+     "~에 못 미치다"
+    ],
+    [
+     "teed up",
+     "tee up",
+     "(표결 등을) 준비하다"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "사회",
+   "title": "美 역학자 단체, 홍역 사망 정의 확정…주 집계 17명·CDC 12명",
+   "summary": [
+    "주·준주 역학자협의회(CSTE)가 7일 홍역 관련 사망에 대한 전국 기준 정의를 확정했다.",
+    "주 보건당국은 올해 홍역 관련 사망을 17명으로 집계했지만, CDC는 12명만 인정해 왔다.",
+    "CSTE는 주 당국이 최종 판단해야 한다며 CDC에 연말 전 수치 갱신을 권고했고, CDC는 검토하겠다고 밝혔다."
+   ],
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6068167/public-health-group-releases-new-definition-for-measles-related-death",
+   "media": "NPR",
+   "date_evidence": "URL 날짜 2026-12-08(ET) = 12/08 14:00 KST 이후",
+   "en_title": "Epidemiologists finalize measles death definition; states count 17, CDC 12",
+   "en_summary": [
+    "The Council of State and Territorial Epidemiologists (CSTE) finalized a national definition of measles-associated death on the 7th.",
+    "State health departments have counted 17 measles-associated deaths this year, while the CDC has recognized only 12.",
+    "CSTE said states should be the final arbiters and urged the CDC to update its count before year-end, and the CDC said it will review it."
+   ],
+   "expressions": [
+    [
+     "measles-associated death",
+     "",
+     "홍역 관련 사망"
+    ],
+    [
+     "final arbiters",
+     "final arbiter",
+     "최종 결정권자"
+    ],
+    [
+     "before year-end",
+     "",
+     "연말 전에"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "부동산",
+   "title": "美 30년 고정 모기지 금리 7.23%…12주 연속 7% 웃돌아",
+   "summary": [
+    "프레디맥에 따르면 30년 고정 모기지 평균 금리는 7.23%로 전주 7.21%에서 올라 3주 만에 상승했다.",
+    "12주 연속 7%를 넘었으며, 1년 전에는 6.22%였다."
+   ],
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/us-mortgage-rates-increase-exceeding-7-for-12th-straight-week",
+   "media": "Bloomberg",
+   "date_evidence": "URL 날짜 2026-12-10(ET)",
+   "en_title": "U.S. 30-year fixed mortgage rate rises to 7.23%, above 7% for a 12th straight week",
+   "en_summary": [
+    "According to Freddie Mac, the average 30-year fixed mortgage rate rose to 7.23% from 7.21% the week before, its first increase in three weeks.",
+    "It has topped 7% for 12 straight weeks, compared with 6.22% a year ago."
+   ],
+   "expressions": [
+    [
+     "30-year fixed",
+     "",
+     "30년 고정금리"
+    ],
+    [
+     "12th straight week",
+     "",
+     "12주 연속"
+    ],
+    [
+     "topped",
+     "top",
+     "~을 넘어서다"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "부동산",
+   "title": "美 주택 구입용 모기지 신청 1주 새 4% 감소…변동금리 비중 11.8%",
+   "summary": [
+    "연준 금리 결정을 앞둔 지난주 주택 구입용 모기지 신청은 전주보다 4%, 1년 전보다 18% 줄었다.",
+    "변동금리 대출 비중은 전체 신청의 11.8%로 높아졌다."
+   ],
+   "url": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
+   "media": "CNBC",
+   "date_evidence": "URL 날짜 2026-12-09(ET)",
+   "en_title": "U.S. home purchase mortgage applications fall 4% in a week; adjustable-rate share at 11.8%",
+   "en_summary": [
+    "Ahead of the Fed's rate decision, applications for a mortgage to purchase a home fell 4% from the prior week and were 18% lower than a year ago.",
+    "The share of adjustable-rate loans rose to 11.8% of total applications."
+   ],
+   "expressions": [
+    [
+     "rate decision",
+     "",
+     "금리 결정"
+    ],
+    [
+     "adjustable-rate",
+     "",
+     "변동금리의"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "모빌리티",
+   "title": "테슬라, 마이애미서 무인 '사이버캡' 운행 시작…텍사스 밖 첫 도시",
+   "summary": [
+    "테슬라는 10일 마이애미에서 무인 2인승 사이버캡 운행을 시작했으며, 오스틴·댈러스에 이은 세 번째 도시다.",
+    "일부 이용자는 우버보다 요금이 싸다고 했지만, 잘못된 승차 지점 안내와 차량의 진입로 막힘 등 불만도 나왔다.",
+    "마이애미데이드 당국은 자율주행 기업으로부터 운행 경로나 이용 데이터를 받지 못하고 있다고 밝혔다."
+   ],
+   "url": "https://www.cbsnews.com/miami/news/tesla-cybercab-launch-miami-third-city-robotaxi-riders-county-officials-waymo/",
+   "media": "CBS News",
+   "date_evidence": "12/10(목) 11시 ET 출시 당일 보도(검색 결과 내용)",
+   "en_title": "Tesla launches driverless Cybercab rides in Miami, its first city outside Texas",
+   "en_summary": [
+    "Tesla began driverless rides in its two-seat Cybercab in Miami on the 10th, its third city after Austin and Dallas.",
+    "Some riders said fares were cheaper than Uber, but others complained of wrong pickup spots and a car blocking a driveway.",
+    "Miami-Dade officials said they receive no routing or ridership data from autonomous vehicle companies."
+   ],
+   "expressions": [
+    [
+     "pickup spots",
+     "pickup spot",
+     "승차 지점"
+    ],
+    [
+     "ridership data",
+     "",
+     "이용(승객) 데이터"
+    ],
+    [
+     "autonomous vehicle",
+     "",
+     "자율주행차"
+    ]
+   ]
+  }
+ ],
+ "headlines": [
+  [
+   "조희대 대법원장 탄핵소추안이 찬성 169표로 가결돼 헌정사상 첫 대법원장 탄핵소추가 이뤄졌다",
+   "The impeachment motion against Chief Justice Jo Hee-de passed with 169 votes, the first such impeachment of a chief justice in constitutional history"
+  ],
+  [
+   "금융당국이 고가주택·고액 주담대의 은행 위험가중치를 내년부터 최대 4배로 높인다",
+   "Financial regulators will raise bank risk weights on high-end homes and large mortgages to as much as 4x starting next year"
+  ],
+  [
+   "테슬라가 텍사스 밖 첫 도시인 마이애미에서 무인 사이버캡 운행을 시작했다",
+   "Tesla began driverless Cybercab rides in Miami, its first city outside Texas"
+  ]
+ ],
+ "parents": {
+  "news": {
+   "text": "📰 **Daily News Brief** | 2026-12-11 (금)\n_수집 기간: 12/08 06:00 ~ 12/11 06:00 KST_\n\n**오늘의 핵심**\n• 조희대 대법원장 탄핵소추안이 찬성 169표로 가결돼 헌정사상 첫 대법원장 탄핵소추가 이뤄졌다\n• 금융당국이 고가주택·고액 주담대의 은행 위험가중치를 내년부터 최대 4배로 높인다\n• 테슬라가 텍사스 밖 첫 도시인 마이애미에서 무인 사이버캡 운행을 시작했다\n\n🧵 상세 뉴스는 스레드에서 분야별로 확인: 🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+   "verified": true,
+   "ts": "1796936893.581319",
+   "posted": true
+  },
+  "english": {
+   "text": "📚 **Daily News English Brief** | 2026-12-11 (금)\n_수집 기간: 12/08 06:00 ~ 12/11 06:00 KST_\n\n**Today's Headlines / 오늘의 핵심**\n• The impeachment motion against Chief Justice Jo Hee-de passed with 169 votes, the first such impeachment of a chief justice in constitutional history\n  _조희대 대법원장 탄핵소추안이 찬성 169표로 가결돼 헌정사상 첫 대법원장 탄핵소추가 이뤄졌다_\n• Financial regulators will raise bank risk weights on high-end homes and large mortgages to as much as 4x starting next year\n  _금융당국이 고가주택·고액 주담대의 은행 위험가중치를 내년부터 최대 4배로 높인다_\n• Tesla began driverless Cybercab rides in Miami, its first city outside Texas\n  _테슬라가 텍사스 밖 첫 도시인 마이애미에서 무인 사이버캡 운행을 시작했다_\n\n🧵 Category threads / 스레드에서 분야별 확인: 🇰🇷 Korea·🇺🇸 US (Economy · Politics · Society · Real Estate · Mobility)",
+   "verified": true,
+   "ts": "1796936937.044069",
+   "posted": true
+  }
+ },
+ "replies": [
+  {
+   "id": "news+KR+경제+1/1",
+   "channel": "news",
+   "country": "KR",
+   "category": "경제",
+   "text": "🇰🇷 **한국 · 💰 경제**\n**1. 코스피, 반도체주 강세에 1.71% 오른 5351.09 마감**\n• 10일 코스피는 전 거래일보다 90.21p(1.71%) 오른 5351.09에 마감했다.\n• 3.10% 오른 5424.23에 출발해 장중 5445.97까지 올랐으나 상승폭을 줄였다.\n• 삼성전자는 2.47% 오른 18만6900원에 마감했고, 코스닥은 1.26% 오른 733.78로 끝났다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612101544321273)",
+   "len": 279,
+   "verified": true,
+   "posted": true,
+   "ts": "1796936899.209839"
+  },
+  {
+   "id": "english+KR+경제+1/1",
+   "channel": "english",
+   "country": "KR",
+   "category": "경제",
+   "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n**1. KOSPI rises 1.71% to close at 5,351.09 on strength in chip stocks**\n_코스피, 반도체주 강세에 1.71% 오른 5351.09 마감_\n• On the 10th, the KOSPI closed at 5,351.09, up 90.21 points (1.71%) from the previous session.\n  _10일 코스피는 전 거래일보다 90.21p(1.71%) 오른 5351.09에 마감했다._\n• It opened 3.10% higher at 5,424.23 and rose as high as 5,445.97 intraday before paring gains.\n  _3.10% 오른 5424.23에 출발해 장중 5445.97까지 올랐으나 상승폭을 줄였다._\n• Samsung Electronics closed up 2.47% at 186,900 won, and the KOSDAQ ended 1.26% higher at 733.78.\n  _삼성전자는 2.47% 오른 18만6900원에 마감했고, 코스닥은 1.26% 오른 733.78로 끝났다._\n📝 `previous session` 전 거래일 · `intraday` 장중 · `paring gains` (pare gains) 상승폭을 줄이다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612101544321273)",
+   "len": 744,
+   "verified": true,
+   "posted": true,
+   "ts": "1796936941.510989"
+  },
+  {
+   "id": "news+KR+정치+1/1",
+   "channel": "news",
+   "country": "KR",
+   "category": "정치",
+   "text": "🇰🇷 **한국 · 🏛️ 정치**\n**1. 조희대 대법원장 탄핵소추안 가결…헌정사상 처음**\n• 국회는 10일 본회의에서 조희대 대법원장 탄핵소추안을 찬성 169표, 반대 4표, 기권 3표, 무효 4표로 가결했다.\n• 국민의힘은 표결에 참여하지 않았으며, 대법원장 탄핵소추안이 국회를 통과한 것은 헌정사상 처음이다.\n• 사건은 헌법재판소로 넘어가 '2026헌나1'이 부여됐고, 직무가 정지되면 천대엽 대법관이 권한대행을 맡는다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612101835456225)\n\n**2. 대법, 이상민 前행안장관 내란 상고심 14일 선고**\n• 대법원은 이상민 전 행정안전부 장관의 내란 사건 상고심 선고를 14일 오전 11시로 지정했다.\n• 이 전 장관은 1심에서 징역 7년, 2심에서 징역 9년을 선고받았으며 구속기간은 18일 만료된다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612101146539338)",
+   "len": 504,
+   "verified": true,
+   "posted": true,
+   "ts": "1796936902.704279"
+  },
+  {
+   "id": "english+KR+정치+1/1",
+   "channel": "english",
+   "country": "KR",
+   "category": "정치",
+   "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n**1. Impeachment motion against Chief Justice Jo Hee-de passes, a first in constitutional history**\n_조희대 대법원장 탄핵소추안 가결…헌정사상 처음_\n• The National Assembly passed the impeachment motion against Chief Justice Jo Hee-de at a plenary session on the 10th, with 169 for, 4 against, 3 abstentions and 4 invalid.\n  _국회는 10일 본회의에서 조희대 대법원장 탄핵소추안을 찬성 169표, 반대 4표, 기권 3표, 무효 4표로 가결했다._\n• The People Power Party did not take part in the vote, and it is the first time in constitutional history that such a motion against a chief justice has passed.\n  _국민의힘은 표결에 참여하지 않았으며, 대법원장 탄핵소추안이 국회를 통과한 것은 헌정사상 처음이다._\n• The case went to the Constitutional Court as case '2026Heon-Na1', and Justice Cheon Dae-yeop will serve as acting chief once Jo is suspended from duty.\n  _사건은 헌법재판소로 넘어가 '2026헌나1'이 부여됐고, 직무가 정지되면 천대엽 대법관이 권한대행을 맡는다._\n📝 `plenary session` 본회의 · `take part in` 참여하다 · `suspended from duty` 직무가 정지된\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612101835456225)\n\n**2. Supreme Court to rule on ex-Interior Minister Lee Sang-min's insurrection appeal on the 14th**\n_대법, 이상민 前행안장관 내란 상고심 14일 선고_\n• The Supreme Court scheduled its ruling on the final appeal in former Interior and Safety Minister Lee Sang-min's insurrection case for 11 a.m. on the 14th.\n  _대법원은 이상민 전 행정안전부 장관의 내란 사건 상고심 선고를 14일 오전 11시로 지정했다._\n• Lee was sentenced to 7 years in prison at his first trial and 9 years on appeal, and his detention period expires on the 18th.\n  _이 전 장관은 1심에서 징역 7년, 2심에서 징역 9년을 선고받았으며 구속기간은 18일 만료된다._\n📝 `insurrection case` 내란 사건 · `on appeal` 항소심에서 · `detention period` 구속기간\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612101146539338)",
+   "len": 1652,
+   "verified": true,
+   "posted": true,
+   "ts": "1796936947.978049"
+  },
+  {
+   "id": "news+KR+사회+1/1",
+   "channel": "news",
+   "country": "KR",
+   "category": "사회",
+   "text": "🇰🇷 **한국 · 👥 사회**\n**1. 술 취해 10대 여성 다리 아래로 떨어뜨린 20대 긴급체포…피해자 중환자실**\n• 서울 구로경찰서는 10대 여성을 다리 아래로 떨어뜨린 20대 남성을 살인미수 혐의로 긴급체포했고, 피해자는 중환자실에서 치료 중이다.\n• 남성은 범행 당시 술에 취한 상태였으며, 경찰은 구속영장을 신청할 계획이다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612101110446970)\n\n**2. 주사액에 락스 섞은 방사선사 구속…\"도주 우려\"**\n• 법원은 주사액에 락스를 섞은 혐의를 받는 서울 강서구의 30대 방사선사에 대해 도주 우려가 있다며 구속영장을 발부했다.\n• 피해 환자는 현재까지 7명으로 파악됐다.\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/10/20261210500300)\n\n**3. 필리핀 거점 '노쇼 사기' 일당 무더기 구속…\"4억원 가로채\"**\n• 대구경찰청은 대리구매 사기로 4억원 상당을 가로챈 혐의로 총책 등 11명을 구속했다고 10일 밝혔다.\n🔗 [서울신문](https://www.seoul.co.kr/news/society/accident/2026/12/10/20261210500069)",
+   "len": 632,
+   "verified": true,
+   "posted": true,
+   "ts": "1796936907.873389"
+  },
+  {
+   "id": "english+KR+사회+1/1",
+   "channel": "english",
+   "country": "KR",
+   "category": "사회",
+   "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n**1. Drunk man in his 20s arrested for dropping teenage girl off bridge; victim in ICU**\n_술 취해 10대 여성 다리 아래로 떨어뜨린 20대 긴급체포…피해자 중환자실_\n• Seoul's Guro Police Station made an emergency arrest of a man in his 20s on attempted murder charges for dropping a teenage girl off a bridge; she is in intensive care.\n  _서울 구로경찰서는 10대 여성을 다리 아래로 떨어뜨린 20대 남성을 살인미수 혐의로 긴급체포했고, 피해자는 중환자실에서 치료 중이다._\n• The man was drunk at the time of the crime, and police plan to seek an arrest warrant.\n  _남성은 범행 당시 술에 취한 상태였으며, 경찰은 구속영장을 신청할 계획이다._\n📝 `emergency arrest` 긴급체포 · `attempted murder` 살인미수 · `arrest warrant` 구속영장\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612101110446970)\n\n**2. Radiographer accused of mixing bleach into injections detained over flight risk**\n_주사액에 락스 섞은 방사선사 구속…\"도주 우려\"_\n• A court approved the detention of a radiographer in their 30s in Seoul's Gangseo district accused of mixing bleach into injection fluid, citing flight risk.\n  _법원은 주사액에 락스를 섞은 혐의를 받는 서울 강서구의 30대 방사선사에 대해 도주 우려가 있다며 구속영장을 발부했다._\n• Seven patients have been identified as victims so far.\n  _피해 환자는 현재까지 7명으로 파악됐다._\n📝 `injection fluid` 주사액 · `flight risk` 도주 우려 · `identified as` ~로 확인되다\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/10/20261210500300)\n\n**3. Philippines-based 'no-show' scam ring members arrested for swindling 400 million won**\n_필리핀 거점 '노쇼 사기' 일당 무더기 구속…\"4억원 가로채\"_\n• Daegu Metropolitan Police Agency said on the 10th it had arrested 11 people, including the ringleader, for swindling about 400 million won through proxy purchase scams.\n  _대구경찰청은 대리구매 사기로 4억원 상당을 가로챈 혐의로 총책 등 11명을 구속했다고 10일 밝혔다._\n📝 `ringleader` 총책 · `proxy purchase` 대리구매 · `swindling` (swindle) 가로채다\n🔗 [서울신문](https://www.seoul.co.kr/news/society/accident/2026/12/10/20261210500069)",
+   "len": 1779,
+   "verified": true,
+   "posted": true,
+   "ts": "1796936956.087769"
+  },
+  {
+   "id": "news+KR+부동산+1/1",
+   "channel": "news",
+   "country": "KR",
+   "category": "부동산",
+   "text": "🇰🇷 **한국 · 🏠 부동산**\n**1. 고가주택·고액 주담대 은행 위험가중치 최대 4배로 높인다**\n• 금융위원회는 10일 고위험 주택담보대출의 은행 위험가중치를 현행 2배에서 최대 4배로 높이는 방안을 발표했다.\n• 주택가격 25억원 초과·LTV 40% 초과 대출은 4배, 15억원 초과·LTV 40% 초과나 대출액 4억원 초과·DSR 35% 초과는 3배를 적용한다.\n• 내년 1분기 은행 업무보고서부터 적용하며, 기존 LTV·DSR 규제는 그대로 유지된다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612101620479230)",
+   "len": 317,
+   "verified": true,
+   "posted": true,
+   "ts": "1796936910.289999"
+  },
+  {
+   "id": "english+KR+부동산+1/1",
+   "channel": "english",
+   "country": "KR",
+   "category": "부동산",
+   "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n**1. Bank risk weights on high-end homes and large mortgages to rise up to fourfold**\n_고가주택·고액 주담대 은행 위험가중치 최대 4배로 높인다_\n• The Financial Services Commission announced on the 10th a plan to raise banks' risk weights on high-risk mortgages from the current 2x to as much as 4x.\n  _금융위원회는 10일 고위험 주택담보대출의 은행 위험가중치를 현행 2배에서 최대 4배로 높이는 방안을 발표했다._\n• Loans on homes over 2.5 billion won with LTV above 40% get 4x, while 3x applies to homes over 1.5 billion won with LTV above 40% or loans over 400 million won with DSR above 35%.\n  _주택가격 25억원 초과·LTV 40% 초과 대출은 4배, 15억원 초과·LTV 40% 초과나 대출액 4억원 초과·DSR 35% 초과는 3배를 적용한다._\n• The rules take effect with banks' first-quarter reports next year, and existing LTV and DSR rules stay in place.\n  _내년 1분기 은행 업무보고서부터 적용하며, 기존 LTV·DSR 규제는 그대로 유지된다._\n📝 `risk weights` (risk weight) 위험가중치 · `take effect` 시행되다 · `stay in place` 유지되다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612101620479230)",
+   "len": 958,
+   "verified": true,
+   "posted": true,
+   "ts": "1796936960.087859"
+  },
+  {
+   "id": "news+KR+모빌리티+1/1",
+   "channel": "news",
+   "country": "KR",
+   "category": "모빌리티",
+   "text": "🇰🇷 **한국 · 🚗 모빌리티**\n**1. 전국 광역철도망 3000㎞로 확대…권역별 60분 교통생활권 만든다**\n• 국토교통부 대도시권광역교통위원회는 8일 공청회에서 '제5차 대도시권 광역교통시행계획(2026~2030)'안을 공개했고, 180개 사업에 약 149조6000억원이 투입된다.\n• 광역철도 연장은 980.5㎞에서 2932.6㎞로, 광역 환승센터는 20개에서 70개로 늘어난다.\n• 대도시권을 5개에서 6개 권역으로 늘리고, 권역별 60분 교통생활권 구현을 목표로 내세웠다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612082132362337)",
+   "len": 329,
+   "verified": true,
+   "posted": true,
+   "ts": "1796936914.310269"
+  },
+  {
+   "id": "english+KR+모빌리티+1/1",
+   "channel": "english",
+   "country": "KR",
+   "category": "모빌리티",
+   "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n**1. Metropolitan rail network to expand to 3,000 km, creating 60-minute commuting zones by region**\n_전국 광역철도망 3000㎞로 확대…권역별 60분 교통생활권 만든다_\n• The Metropolitan Transport Commission of the Ministry of Land, Infrastructure and Transport unveiled the draft 5th Metropolitan Area Transport Implementation Plan (2026–2030) at a public hearing on the 8th, with about 149.6 trillion won for 180 projects.\n  _국토교통부 대도시권광역교통위원회는 8일 공청회에서 '제5차 대도시권 광역교통시행계획(2026~2030)'안을 공개했고, 180개 사업에 약 149조6000억원이 투입된다._\n• Metropolitan rail lines will grow from 980.5 km to 2,932.6 km, and metropolitan transfer centers from 20 to 70.\n  _광역철도 연장은 980.5㎞에서 2932.6㎞로, 광역 환승센터는 20개에서 70개로 늘어난다._\n• The plan expands metropolitan areas from five to six regions and aims for 60-minute commuting zones in each region.\n  _대도시권을 5개에서 6개 권역으로 늘리고, 권역별 60분 교통생활권 구현을 목표로 내세웠다._\n📝 `public hearing` 공청회 · `transfer centers` (transfer center) 환승센터 · `commuting zones` (commuting zone) 교통생활권\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612082132362337)",
+   "len": 1049,
+   "verified": true,
+   "posted": true,
+   "ts": "1796936965.458579"
+  },
+  {
+   "id": "news+US+경제+1/1",
+   "channel": "news",
+   "country": "US",
+   "category": "경제",
+   "text": "🇺🇸 **미국 · 💰 경제**\n**1. 미국 11월 소비자물가 전월 대비 0.1% 하락…연간 상승률 3.7%**\n• 10일 발표된 11월 소비자물가지수는 휘발유 가격 하락으로 전월보다 0.1% 내렸고, 1년 전보다 3.7% 올랐다.\n• 식품·에너지를 뺀 근원 물가는 전월 대비 0.2%, 전년 대비 2.9% 올랐다.\n🔗 [CNBC](https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html)",
+   "len": 258,
+   "verified": true,
+   "posted": true,
+   "ts": "1796936916.085739"
+  },
+  {
+   "id": "english+US+경제+1/1",
+   "channel": "english",
+   "country": "US",
+   "category": "경제",
+   "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n**1. U.S. consumer prices fall 0.1% in November; annual inflation at 3.7%**\n_미국 11월 소비자물가 전월 대비 0.1% 하락…연간 상승률 3.7%_\n• The November consumer price index, released on the 10th, fell 0.1% from October on lower gasoline prices and was up 3.7% from a year earlier.\n  _10일 발표된 11월 소비자물가지수는 휘발유 가격 하락으로 전월보다 0.1% 내렸고, 1년 전보다 3.7% 올랐다._\n• Core inflation, which excludes food and energy, rose 0.2% on the month and 2.9% from a year earlier.\n  _식품·에너지를 뺀 근원 물가는 전월 대비 0.2%, 전년 대비 2.9% 올랐다._\n📝 `consumer price index` 소비자물가지수 · `Core inflation` 근원 물가 상승률 · `on the month` 전월 대비\n🔗 [CNBC](https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html)",
+   "len": 680,
+   "verified": true,
+   "posted": true,
+   "ts": "1796936968.613509"
+  },
+  {
+   "id": "news+US+정치+1/1",
+   "channel": "news",
+   "country": "US",
+   "category": "정치",
+   "text": "🇺🇸 **미국 · 🏛️ 정치**\n**1. 미 하원, 3월 19일까지 임시 예산안 통과…상원은 합의 난항**\n• 하원은 9일 정부 예산을 3월 19일까지 연장하는 임시 예산안을 찬성 344표, 반대 74표로 통과시켰다.\n• 상원에서는 더 큰 예산 패키지가 45대 50으로 절차 표결 문턱인 60표에 못 미쳤다.\n• 존 튠 상원 원내대표가 하원안 표결 절차에 착수했으며, 최종 표결이 토요일로 밀리면 일시 셧다운이 발생할 수 있다.\n🔗 [NBC News](https://www.nbcnews.com/politics/congress/house-passes-short-term-bill-avert-shutdown-senate-struggles-deal-rcna613682)",
+   "len": 372,
+   "verified": true,
+   "posted": true,
+   "ts": "1796936920.257469"
+  },
+  {
+   "id": "english+US+정치+1/1",
+   "channel": "english",
+   "country": "US",
+   "category": "정치",
+   "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n**1. House passes stopgap funding through March 19 as the Senate struggles for a deal**\n_미 하원, 3월 19일까지 임시 예산안 통과…상원은 합의 난항_\n• The House on the 9th passed a short-term funding bill keeping the government open through March 19 by a vote of 344-74.\n  _하원은 9일 정부 예산을 3월 19일까지 연장하는 임시 예산안을 찬성 344표, 반대 74표로 통과시켰다._\n• In the Senate, a broader spending package fell short of the 60 votes needed to advance in a 45-50 procedural vote.\n  _상원에서는 더 큰 예산 패키지가 45대 50으로 절차 표결 문턱인 60표에 못 미쳤다._\n• Senate Majority Leader John Thune teed up the House bill, and a brief shutdown could occur if the final vote slips to Saturday.\n  _존 튠 상원 원내대표가 하원안 표결 절차에 착수했으며, 최종 표결이 토요일로 밀리면 일시 셧다운이 발생할 수 있다._\n📝 `short-term funding bill` 단기(임시) 예산안 · `fell short of` (fall short of) ~에 못 미치다 · `teed up` (tee up) (표결 등을) 준비하다\n🔗 [NBC News](https://www.nbcnews.com/politics/congress/house-passes-short-term-bill-avert-shutdown-senate-struggles-deal-rcna613682)",
+   "len": 962,
+   "verified": true,
+   "posted": true,
+   "ts": "1796936973.944039"
+  },
+  {
+   "id": "news+US+사회+1/1",
+   "channel": "news",
+   "country": "US",
+   "category": "사회",
+   "text": "🇺🇸 **미국 · 👥 사회**\n**1. 美 역학자 단체, 홍역 사망 정의 확정…주 집계 17명·CDC 12명**\n• 주·준주 역학자협의회(CSTE)가 7일 홍역 관련 사망에 대한 전국 기준 정의를 확정했다.\n• 주 보건당국은 올해 홍역 관련 사망을 17명으로 집계했지만, CDC는 12명만 인정해 왔다.\n• CSTE는 주 당국이 최종 판단해야 한다며 CDC에 연말 전 수치 갱신을 권고했고, CDC는 검토하겠다고 밝혔다.\n🔗 [NPR](https://www.npr.org/2026/12/08/nx-s1-6068167/public-health-group-releases-new-definition-for-measles-related-death)",
+   "len": 359,
+   "verified": true,
+   "posted": true,
+   "ts": "1796936922.670959"
+  },
+  {
+   "id": "english+US+사회+1/1",
+   "channel": "english",
+   "country": "US",
+   "category": "사회",
+   "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n**1. Epidemiologists finalize measles death definition; states count 17, CDC 12**\n_美 역학자 단체, 홍역 사망 정의 확정…주 집계 17명·CDC 12명_\n• The Council of State and Territorial Epidemiologists (CSTE) finalized a national definition of measles-associated death on the 7th.\n  _주·준주 역학자협의회(CSTE)가 7일 홍역 관련 사망에 대한 전국 기준 정의를 확정했다._\n• State health departments have counted 17 measles-associated deaths this year, while the CDC has recognized only 12.\n  _주 보건당국은 올해 홍역 관련 사망을 17명으로 집계했지만, CDC는 12명만 인정해 왔다._\n• CSTE said states should be the final arbiters and urged the CDC to update its count before year-end, and the CDC said it will review it.\n  _CSTE는 주 당국이 최종 판단해야 한다며 CDC에 연말 전 수치 갱신을 권고했고, CDC는 검토하겠다고 밝혔다._\n📝 `measles-associated death` 홍역 관련 사망 · `final arbiters` (final arbiter) 최종 결정권자 · `before year-end` 연말 전에\n🔗 [NPR](https://www.npr.org/2026/12/08/nx-s1-6068167/public-health-group-releases-new-definition-for-measles-related-death)",
+   "len": 955,
+   "verified": true,
+   "posted": true,
+   "ts": "1796936977.721169"
+  },
+  {
+   "id": "news+US+부동산+1/1",
+   "channel": "news",
+   "country": "US",
+   "category": "부동산",
+   "text": "🇺🇸 **미국 · 🏠 부동산**\n**1. 美 30년 고정 모기지 금리 7.23%…12주 연속 7% 웃돌아**\n• 프레디맥에 따르면 30년 고정 모기지 평균 금리는 7.23%로 전주 7.21%에서 올라 3주 만에 상승했다.\n• 12주 연속 7%를 넘었으며, 1년 전에는 6.22%였다.\n🔗 [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-10/us-mortgage-rates-increase-exceeding-7-for-12th-straight-week)\n\n**2. 美 주택 구입용 모기지 신청 1주 새 4% 감소…변동금리 비중 11.8%**\n• 연준 금리 결정을 앞둔 지난주 주택 구입용 모기지 신청은 전주보다 4%, 1년 전보다 18% 줄었다.\n• 변동금리 대출 비중은 전체 신청의 11.8%로 높아졌다.\n🔗 [CNBC](https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html)",
+   "len": 541,
+   "verified": true,
+   "posted": true,
+   "ts": "1796936927.059599"
+  },
+  {
+   "id": "english+US+부동산+1/1",
+   "channel": "english",
+   "country": "US",
+   "category": "부동산",
+   "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n**1. U.S. 30-year fixed mortgage rate rises to 7.23%, above 7% for a 12th straight week**\n_美 30년 고정 모기지 금리 7.23%…12주 연속 7% 웃돌아_\n• According to Freddie Mac, the average 30-year fixed mortgage rate rose to 7.23% from 7.21% the week before, its first increase in three weeks.\n  _프레디맥에 따르면 30년 고정 모기지 평균 금리는 7.23%로 전주 7.21%에서 올라 3주 만에 상승했다._\n• It has topped 7% for 12 straight weeks, compared with 6.22% a year ago.\n  _12주 연속 7%를 넘었으며, 1년 전에는 6.22%였다._\n📝 `30-year fixed` 30년 고정금리 · `12th straight week` 12주 연속 · `topped` (top) ~을 넘어서다\n🔗 [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-10/us-mortgage-rates-increase-exceeding-7-for-12th-straight-week)\n\n**2. U.S. home purchase mortgage applications fall 4% in a week; adjustable-rate share at 11.8%**\n_美 주택 구입용 모기지 신청 1주 새 4% 감소…변동금리 비중 11.8%_\n• Ahead of the Fed's rate decision, applications for a mortgage to purchase a home fell 4% from the prior week and were 18% lower than a year ago.\n  _연준 금리 결정을 앞둔 지난주 주택 구입용 모기지 신청은 전주보다 4%, 1년 전보다 18% 줄었다._\n• The share of adjustable-rate loans rose to 11.8% of total applications.\n  _변동금리 대출 비중은 전체 신청의 11.8%로 높아졌다._\n📝 `rate decision` 금리 결정 · `adjustable-rate` 변동금리의\n🔗 [CNBC](https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html)",
+   "len": 1318,
+   "verified": true,
+   "posted": true,
+   "ts": "1796936985.066979"
+  },
+  {
+   "id": "news+US+모빌리티+1/1",
+   "channel": "news",
+   "country": "US",
+   "category": "모빌리티",
+   "text": "🇺🇸 **미국 · 🚗 모빌리티**\n**1. 테슬라, 마이애미서 무인 '사이버캡' 운행 시작…텍사스 밖 첫 도시**\n• 테슬라는 10일 마이애미에서 무인 2인승 사이버캡 운행을 시작했으며, 오스틴·댈러스에 이은 세 번째 도시다.\n• 일부 이용자는 우버보다 요금이 싸다고 했지만, 잘못된 승차 지점 안내와 차량의 진입로 막힘 등 불만도 나왔다.\n• 마이애미데이드 당국은 자율주행 기업으로부터 운행 경로나 이용 데이터를 받지 못하고 있다고 밝혔다.\n🔗 [CBS News](https://www.cbsnews.com/miami/news/tesla-cybercab-launch-miami-third-city-robotaxi-riders-county-officials-waymo/)",
+   "len": 375,
+   "verified": true,
+   "posted": true,
+   "ts": "1796936929.669989"
+  },
+  {
+   "id": "english+US+모빌리티+1/1",
+   "channel": "english",
+   "country": "US",
+   "category": "모빌리티",
+   "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n**1. Tesla launches driverless Cybercab rides in Miami, its first city outside Texas**\n_테슬라, 마이애미서 무인 '사이버캡' 운행 시작…텍사스 밖 첫 도시_\n• Tesla began driverless rides in its two-seat Cybercab in Miami on the 10th, its third city after Austin and Dallas.\n  _테슬라는 10일 마이애미에서 무인 2인승 사이버캡 운행을 시작했으며, 오스틴·댈러스에 이은 세 번째 도시다._\n• Some riders said fares were cheaper than Uber, but others complained of wrong pickup spots and a car blocking a driveway.\n  _일부 이용자는 우버보다 요금이 싸다고 했지만, 잘못된 승차 지점 안내와 차량의 진입로 막힘 등 불만도 나왔다._\n• Miami-Dade officials said they receive no routing or ridership data from autonomous vehicle companies.\n  _마이애미데이드 당국은 자율주행 기업으로부터 운행 경로나 이용 데이터를 받지 못하고 있다고 밝혔다._\n📝 `pickup spots` (pickup spot) 승차 지점 · `ridership data` 이용(승객) 데이터 · `autonomous vehicle` 자율주행차\n🔗 [CBS News](https://www.cbsnews.com/miami/news/tesla-cybercab-launch-miami-third-city-robotaxi-riders-county-officials-waymo/)",
+   "len": 922,
+   "verified": true,
+   "posted": true,
+   "ts": "1796936989.100429"
+  }
+ ],
+ "result": "완료"
+}
