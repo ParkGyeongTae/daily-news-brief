@@ -1,0 +1,722 @@
+{
+ "date": "2026-12-12",
+ "period": "12/09 06:00 ~ 12/12 06:00 KST",
+ "articles": [
+  {
+   "country": "KR",
+   "category": "경제",
+   "title_ko": "코스피, 외국인·기관 매도에 5.36% 급락…5064.32 마감",
+   "title_en": "KOSPI plunges 5.36% to 5,064.32 on selling by foreigners and institutions",
+   "lines": [
+    [
+     "11일 코스피는 전 거래일보다 286.77p(5.36%) 내린 5064.32에 마감했다.",
+     "The KOSPI closed at 5,064.32 on the 11th, down 286.77 points, or 5.36%, from the previous session."
+    ],
+    [
+     "전날 뉴욕증시 급락 여파 속에 외국인과 기관이 동반 매도에 나섰다.",
+     "Foreign and institutional investors sold in tandem in the aftermath of the previous day's Wall Street sell-off."
+    ]
+   ],
+   "expressions": [
+    [
+     "sold in tandem",
+     "sell in tandem",
+     "동반 매도하다"
+    ],
+    [
+     "in the aftermath of",
+     null,
+     "~의 여파로"
+    ],
+    [
+     "sell-off",
+     null,
+     "매도세·급락"
+    ]
+   ],
+   "source": "서울신문",
+   "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500209",
+   "date_evidence": "URL 날짜 2026-12-11(KST, 기간 내부일)"
+  },
+  {
+   "country": "KR",
+   "category": "경제",
+   "title_ko": "12월 1~10일 수출 377억달러 '역대 최대'…반도체 243.8%↑",
+   "title_en": "Exports for Dec. 1–10 hit a record $37.7 billion; chips up 243.8%",
+   "lines": [
+    [
+     "관세청에 따르면 12월 1~10일 수출은 377억달러로 1년 전보다 83.4% 늘어 같은 기간 기준 역대 최대를 기록했다.",
+     "According to the Korea Customs Service, exports for Dec. 1–10 rose 83.4% from a year earlier to $37.7 billion, a record for the period."
+    ],
+    [
+     "반도체 수출은 181억달러로 243.8% 급증했다.",
+     "Semiconductor exports surged 243.8% to $18.1 billion."
+    ]
+   ],
+   "expressions": [
+    [
+     "from a year earlier",
+     null,
+     "1년 전보다"
+    ],
+    [
+     "a record for the period",
+     null,
+     "같은 기간 기준 최대"
+    ],
+    [
+     "surged",
+     "surge",
+     "급증하다"
+    ]
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612110951545380",
+   "date_evidence": "URL 날짜 2026-12-11 09:51(KST)"
+  },
+  {
+   "country": "KR",
+   "category": "정치",
+   "title_ko": "국힘, 조희대 탄핵 반대 여론전…국회 보이콧·국회의장 고발 검토",
+   "title_en": "People Power Party campaigns against Jo Hee-de impeachment, boycotts Assembly and weighs complaint against Speaker",
+   "lines": [
+    [
+     "국민의힘은 탄핵소추안 가결 다음 날인 11일 국회 일정을 사실상 보이콧하고, 헌법재판소 앞 비상 의원총회에서 탄핵안 각하·기각을 촉구했다.",
+     "The day after the motion passed, the People Power Party effectively boycotted the Assembly on the 11th and, at an emergency caucus outside the Constitutional Court, urged dismissal or rejection of the motion."
+    ],
+    [
+     "조정식 국회의장의 본회의장 진입 과정에서 폭행이 있었다며 의장 고발을 검토하고 있으며, 15일·22일 본회의 불참도 논의 중이다.",
+     "Alleging an assault when Speaker Cho Jeong-sik entered the plenary chamber, the party is weighing a complaint against him and discussing skipping plenary sessions on the 15th and 22nd."
+    ]
+   ],
+   "expressions": [
+    [
+     "effectively boycotted",
+     "effectively boycott",
+     "사실상 보이콧하다"
+    ],
+    [
+     "emergency caucus",
+     null,
+     "비상 의원총회"
+    ],
+    [
+     "weighing a complaint",
+     "weigh a complaint",
+     "고발을 검토하다"
+    ]
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612111154001415",
+   "date_evidence": "URL 날짜 2026-12-11 11:54(KST)"
+  },
+  {
+   "country": "KR",
+   "category": "정치",
+   "title_ko": "선관위 특검, '개표상황표 위조' 선관위 직원 구속 기소…첫 기소",
+   "title_en": "Election commission special counsel indicts official over forged ballot-count sheets in first indictment",
+   "lines": [
+    [
+     "선관위 특검은 10일 경기 광주시 선관위 직원 A씨를 공문서위조·위계공무집행방해 등 혐의로 구속 기소했으며, 특검 출범 95일 만의 첫 기소다.",
+     "On the 10th, the special counsel indicted A, an election official in Gwangju, Gyeonggi Province, under detention on charges including forging official documents and obstruction by deception, its first indictment 95 days after launch."
+    ],
+    [
+     "A씨는 6월 지방선거 경기도교육감 선거 개표 과정에서 개표상황표를 위조·은닉한 혐의를 받는다.",
+     "A is accused of forging and hiding ballot-count sheets while counting votes for the Gyeonggi education superintendent race in the June local elections."
+    ]
+   ],
+   "expressions": [
+    [
+     "under detention",
+     null,
+     "구속 상태로"
+    ],
+    [
+     "ballot-count sheets",
+     null,
+     "개표상황표"
+    ],
+    [
+     "is accused of",
+     "be accused of",
+     "~혐의를 받다"
+    ]
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612101622257345",
+   "date_evidence": "URL 날짜 2026-12-10 16:22(KST)"
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "title_ko": "딥페이크 성범죄 '여공방 사건' 수사중지…참여자 신원 특정 난항",
+   "title_en": "Police suspend probe into \"Yeogongbang\" deepfake sex crime case, unable to identify participants",
+   "lines": [
+    [
+     "서울경찰청 사이버수사대는 지난 1일 텔레그램 딥페이크 성범죄 '여공방' 사건에 대해 수사중지 결정을 내렸다.",
+     "The Seoul Metropolitan Police Agency's cyber investigation unit decided on the 1st to suspend its probe into the \"Yeogongbang\" Telegram deepfake sex crime case."
+    ],
+    [
+     "사건 접수 전 대화방이 삭제돼 다른 참여자를 특정하지 못했으며, 경찰은 새 단서가 나오면 수사를 재개하겠다고 밝혔다.",
+     "The chat room was deleted before the case was filed, leaving other participants unidentified, and police said they will resume the probe if new leads emerge."
+    ]
+   ],
+   "expressions": [
+    [
+     "suspend its probe",
+     "suspend a probe",
+     "수사를 중지하다"
+    ],
+    [
+     "the case was filed",
+     "file a case",
+     "사건이 접수되다"
+    ],
+    [
+     "new leads emerge",
+     null,
+     "새 단서가 나오다"
+    ]
+   ],
+   "source": "서울신문",
+   "url": "https://www.seoul.co.kr/news/society/accident/2026/12/11/20261211500295",
+   "date_evidence": "URL 날짜 2026-12-11(KST, 기간 내부일), 단독 보도"
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "title_ko": "서울 금천구서 80대 여성 마을버스에 깔려 중상…\"개문발차 사고\"",
+   "title_en": "Woman in her 80s seriously injured after being run over by village bus in Geumcheon; police cite moving with doors open",
+   "lines": [
+    [
+     "서울 금천구에서 80대 여성이 마을버스에 깔려 중상을 입었고, 경찰은 문을 연 채 출발한 '개문발차'로 사고가 난 것으로 보고 있다.",
+     "A woman in her 80s was seriously injured after being run over by a village bus in Seoul's Geumcheon district, and police believe the bus pulled away with its doors open."
+    ],
+    [
+     "경찰은 60대 운전기사를 교통사고처리 특례법 위반(치상) 혐의로 입건했다.",
+     "Police booked the driver in his 60s on charges of violating the Act on Special Cases Concerning the Settlement of Traffic Accidents (causing injury)."
+    ]
+   ],
+   "expressions": [
+    [
+     "run over by",
+     null,
+     "~에 깔리다·치이다"
+    ],
+    [
+     "pulled away",
+     "pull away",
+     "출발하다"
+    ],
+    [
+     "booked",
+     "book",
+     "입건하다"
+    ]
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612111623385196",
+   "date_evidence": "URL 날짜 2026-12-11 16:23(KST)"
+  },
+  {
+   "country": "KR",
+   "category": "부동산",
+   "title_ko": "서울 아파트 매매가격 0.05%↓…2주째 하락, 전셋값은 96주 연속 상승",
+   "title_en": "Seoul apartment prices fall 0.05% for second straight week; jeonse prices up for 96th week",
+   "lines": [
+    [
+     "한국부동산원에 따르면 12월 첫째 주 서울 아파트 매매가격은 전주보다 0.05% 내려 2주 연속 하락했고, 강남3구 약세가 두드러졌다.",
+     "According to the Korea Real Estate Board, Seoul apartment prices fell 0.05% week on week in the first week of December, a second straight weekly decline, led by weakness in Gangnam's three districts."
+    ],
+    [
+     "서울 아파트 전셋값은 0.10% 올라 96주 연속 상승했다.",
+     "Seoul apartment jeonse prices rose 0.10%, extending gains to a 96th consecutive week."
+    ]
+   ],
+   "expressions": [
+    [
+     "week on week",
+     null,
+     "전주 대비"
+    ],
+    [
+     "second straight weekly decline",
+     null,
+     "2주 연속 하락"
+    ],
+    [
+     "extending gains",
+     "extend gains",
+     "상승세를 이어가다"
+    ]
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612101400564282",
+   "date_evidence": "URL 날짜 2026-12-10 14:00(KST)"
+  },
+  {
+   "country": "KR",
+   "category": "부동산",
+   "title_ko": "매매가 내리는데 전셋값은 두세 달 새 1억원 이상 뛴 단지도",
+   "title_en": "Jeonse prices jump over 100 million won in two to three months at some complexes even as sale prices fall",
+   "lines": [
+    [
+     "노원구 중계동 건영3차 84㎡ 전세는 두세 달 새 1억원 이상 올라 9억2000만~9억3000만원에 계약됐다.",
+     "Jeonse deals for an 84㎡ unit at Geonyoung 3rd in Junggye-dong, Nowon district, rose more than 100 million won in two to three months to 920 million–930 million won."
+    ],
+    [
+     "대출 규제로 매수를 미룬 수요가 임대차 시장으로 몰리고 입주 물량 부족이 겹친 영향이라는 분석이다.",
+     "Analysts attribute this to buyers who put off purchases due to lending curbs flocking to the rental market, along with a shortage of new move-in supply."
+    ]
+   ],
+   "expressions": [
+    [
+     "put off purchases",
+     "put off",
+     "미루다"
+    ],
+    [
+     "lending curbs",
+     null,
+     "대출 규제"
+    ],
+    [
+     "flocking to",
+     "flock to",
+     "~로 몰리다"
+    ]
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612111521305807",
+   "date_evidence": "URL 날짜 2026-12-11 15:21(KST)"
+  },
+  {
+   "country": "KR",
+   "category": "모빌리티",
+   "title_ko": "철도노사 막판 잠정합의…10일 총파업 유보, 열차 정상 운행",
+   "title_en": "Korail labor and management reach last-minute tentative deal; strike on the 10th put on hold, trains run normally",
+   "lines": [
+    [
+     "코레일 노사는 9일 오후 11시50분 임금·단체협약 잠정합의안을 도출해 10일 예고된 총파업을 유보했다.",
+     "Korail labor and management reached a tentative wage and collective bargaining deal at 11:50 p.m. on the 9th, putting on hold the general strike planned for the 10th."
+    ],
+    [
+     "안전인력 충원, 승진제도 개선, 숙소 2인1실 지침 철회 등에 합의했으며, 조합원 찬반투표를 거쳐 최종 확정된다.",
+     "They agreed to add safety staff, improve the promotion system and withdraw a two-per-room lodging guideline, and the deal will be finalized after a union vote."
+    ]
+   ],
+   "expressions": [
+    [
+     "putting on hold",
+     "put on hold",
+     "보류하다"
+    ],
+    [
+     "collective bargaining",
+     null,
+     "단체교섭"
+    ],
+    [
+     "finalized",
+     "finalize",
+     "최종 확정하다"
+    ]
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612100017483650",
+   "date_evidence": "URL 날짜 2026-12-10 00:17(KST), 시작 경계 12/09 06:00 이후"
+  },
+  {
+   "country": "US",
+   "category": "경제",
+   "title_ko": "뉴욕증시 급락…다우 3.13% 떨어져 11월 초 이후 최악의 하루",
+   "title_en": "Wall Street sell-off: Dow sinks 3.13% in worst day since early November",
+   "lines": [
+    [
+     "10일 다우지수는 1,586.58포인트(3.13%) 내린 49,148.59로 마감했고, S&P500은 약 2.9%, 나스닥은 약 3% 떨어졌다.",
+     "On the 10th, the Dow fell 1,586.58 points, or 3.13%, to close at 49,148.59, while the S&P 500 lost about 2.9% and the Nasdaq about 3%."
+    ],
+    [
+     "끈질긴 인플레이션에 연준의 추가 인상 우려가 커지고 AI 투자 자금 조달 불안이 겹쳤다.",
+     "Sticky inflation stoked fears of further Fed rate hikes, on top of anxiety over financing for AI investment."
+    ]
+   ],
+   "expressions": [
+    [
+     "stoked fears",
+     "stoke fears",
+     "우려를 키우다"
+    ],
+    [
+     "Sticky inflation",
+     null,
+     "좀처럼 꺾이지 않는 인플레이션"
+    ],
+    [
+     "rate hikes",
+     null,
+     "금리 인상"
+    ]
+   ],
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+   "date_evidence": "페이지 제목 'Stock market news for Dec. 10, 2026'(ET 12/10 장 마감 = KST 12/11 06:00, 기간 내)"
+  },
+  {
+   "country": "US",
+   "category": "경제",
+   "title_ko": "엔비디아 투자 엔스케일, 자금난에 앤트로픽용 데이터센터 공사 중단",
+   "title_en": "Nvidia-backed Nscale halts Anthropic data center construction amid cash crunch",
+   "lines": [
+    [
+     "엔스케일은 자금 조달 지연으로 웨스트버지니아에 짓던 앤트로픽용 데이터센터 공사를 일시 중단했다.",
+     "Nscale temporarily paused construction of a data center for Anthropic in West Virginia due to delays in securing financing."
+    ],
+    [
+     "앤트로픽은 최대 446억달러 규모로 이 시설의 용량을 임차하기로 했으며, 엔스케일은 자금 조달 후 내년 초 공사 재개를 희망한다.",
+     "Anthropic agreed to lease capacity at the site in a deal worth up to $44.6 billion, and Nscale hopes to restart construction early next year once financing is secured."
+    ]
+   ],
+   "expressions": [
+    [
+     "securing financing",
+     "secure financing",
+     "자금을 조달하다"
+    ],
+    [
+     "lease capacity",
+     null,
+     "용량을 임차하다"
+    ],
+    [
+     "worth up to",
+     null,
+     "최대 ~규모의"
+    ]
+   ],
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+   "date_evidence": "URL 날짜 2026-12-09(ET) = KST 12/09 14:00 이후, 기간 내"
+  },
+  {
+   "country": "US",
+   "category": "정치",
+   "title_ko": "美 상원, 임시 예산안 85대 14로 절차 표결 통과…최종 표결 앞둬",
+   "title_en": "Senate advances stopgap funding bill 85-14, setting up final vote",
+   "lines": [
+    [
+     "상원은 하원을 통과한 임시 예산안을 85대 14로 절차 표결에서 통과시켜 최종 표결을 앞두게 됐다.",
+     "The Senate advanced the House-passed stopgap bill in an 85-14 procedural vote, setting up a final vote."
+    ],
+    [
+     "법안은 정부 예산 대부분을 2027년 3월 19일까지 연장하며, 트럼프 대통령은 서명할 뜻을 내비쳤다.",
+     "The bill would fund most of the government through March 19, 2027, and President Trump has signaled he will sign it."
+    ]
+   ],
+   "expressions": [
+    [
+     "stopgap bill",
+     null,
+     "임시 예산안"
+    ],
+    [
+     "procedural vote",
+     null,
+     "절차 표결"
+    ],
+    [
+     "setting up a final vote",
+     "set up",
+     "최종 표결을 앞두게 하다"
+    ]
+   ],
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838",
+   "date_evidence": "하원 통과(12/09 ET) 이후 보도, 직전 ID rcna613837 기사가 12/10(ET) 발행, NPR 12/11 기사가 후속 보도 → 12/10 ET 발행"
+  },
+  {
+   "country": "US",
+   "category": "사회",
+   "title_ko": "트럼프 행정부, 미국변호사협회(ABA) 로스쿨 인증 권한 박탈",
+   "title_en": "Trump administration strips ABA of its authority to accredit law schools",
+   "lines": [
+    [
+     "교육부는 74년간 유지해 온 미국변호사협회(ABA)의 로스쿨 인증기관 지위를 \"즉시\" 종료한다고 밝혔다.",
+     "The Education Department said the American Bar Association's status as law school accreditor, held for 74 years, was \"terminated, effective immediately.\""
+    ],
+    [
+     "교육부는 독립성 부족과 연방 규정 미준수 26건을 이유로 들었고, ABA는 법적 근거가 없다며 불복하겠다고 밝혔다.",
+     "It cited a lack of independence and 26 instances of noncompliance with federal rules, and the ABA said the move had no legal basis and it would appeal."
+    ],
+    [
+     "대학에 소속되지 않은 독립 로스쿨에는 다른 인증기관 승인을 받을 수 있도록 18개월 유예기간이 주어진다.",
+     "Independent law schools without a university affiliation get an 18-month grace period to win approval from another accreditor."
+    ]
+   ],
+   "expressions": [
+    [
+     "effective immediately",
+     null,
+     "즉시 효력"
+    ],
+    [
+     "legal basis",
+     null,
+     "법적 근거"
+    ],
+    [
+     "grace period",
+     null,
+     "유예기간"
+    ]
+   ],
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/10/nx-s1-6071683/trump-administration-strips-abas-authority-to-accredit-law-schools",
+   "date_evidence": "URL 날짜 2026-12-10(ET) = KST 12/10 14:00~12/11 14:00, 기간 내"
+  }
+ ],
+ "headlines": [
+  {
+   "ko": "코스피가 외국인·기관 동반 매도에 5.36% 급락한 5064.32로 마감했다",
+   "en": "The KOSPI plunged 5.36% to close at 5,064.32 as foreign and institutional investors sold off together"
+  },
+  {
+   "ko": "코레일 노사가 막판 잠정합의해 10일 예고된 철도 총파업이 유보됐다",
+   "en": "Korail labor and management reached a last-minute tentative deal, suspending the rail strike planned for the 10th"
+  },
+  {
+   "ko": "서울 아파트 매매가격이 0.05% 내려 2주째 하락했지만 전셋값은 96주 연속 올랐다",
+   "en": "Seoul apartment prices fell 0.05% for a second straight week, while jeonse prices rose for a 96th consecutive week"
+  }
+ ],
+ "channels": {
+  "news": {
+   "channel": "C0C6NRNGE81",
+   "parent": {
+    "text": "📰 **Daily News Brief** | 2026-12-12 (토)\n_수집 기간: 12/09 06:00 ~ 12/12 06:00 KST_\n\n**오늘의 핵심**\n• 코스피가 외국인·기관 동반 매도에 5.36% 급락한 5064.32로 마감했다\n• 코레일 노사가 막판 잠정합의해 10일 예고된 철도 총파업이 유보됐다\n• 서울 아파트 매매가격이 0.05% 내려 2주째 하락했지만 전셋값은 96주 연속 올랐다\n\n🧵 상세 뉴스는 스레드에서 분야별로 확인: 🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+    "length": 290,
+    "verified": true,
+    "ts": "1797023363.496629",
+    "status": "posted"
+   },
+   "replies": [
+    {
+     "id": "news+KR+경제+1/1",
+     "country": "KR",
+     "category": "경제",
+     "text": "🇰🇷 **한국 · 💰 경제**\n**1. 코스피, 외국인·기관 매도에 5.36% 급락…5064.32 마감**\n• 11일 코스피는 전 거래일보다 286.77p(5.36%) 내린 5064.32에 마감했다.\n• 전날 뉴욕증시 급락 여파 속에 외국인과 기관이 동반 매도에 나섰다.\n🔗 [서울신문](https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500209)\n\n**2. 12월 1~10일 수출 377억달러 '역대 최대'…반도체 243.8%↑**\n• 관세청에 따르면 12월 1~10일 수출은 377억달러로 1년 전보다 83.4% 늘어 같은 기간 기준 역대 최대를 기록했다.\n• 반도체 수출은 181억달러로 243.8% 급증했다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612110951545380)",
+     "length": 444,
+     "verified": true,
+     "ts": "1797023372.973649",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+정치+1/1",
+     "country": "KR",
+     "category": "정치",
+     "text": "🇰🇷 **한국 · 🏛️ 정치**\n**1. 국힘, 조희대 탄핵 반대 여론전…국회 보이콧·국회의장 고발 검토**\n• 국민의힘은 탄핵소추안 가결 다음 날인 11일 국회 일정을 사실상 보이콧하고, 헌법재판소 앞 비상 의원총회에서 탄핵안 각하·기각을 촉구했다.\n• 조정식 국회의장의 본회의장 진입 과정에서 폭행이 있었다며 의장 고발을 검토하고 있으며, 15일·22일 본회의 불참도 논의 중이다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612111154001415)\n\n**2. 선관위 특검, '개표상황표 위조' 선관위 직원 구속 기소…첫 기소**\n• 선관위 특검은 10일 경기 광주시 선관위 직원 A씨를 공문서위조·위계공무집행방해 등 혐의로 구속 기소했으며, 특검 출범 95일 만의 첫 기소다.\n• A씨는 6월 지방선거 경기도교육감 선거 개표 과정에서 개표상황표를 위조·은닉한 혐의를 받는다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612101622257345)",
+     "length": 516,
+     "verified": true,
+     "ts": "1797023376.853719",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+사회+1/1",
+     "country": "KR",
+     "category": "사회",
+     "text": "🇰🇷 **한국 · 👥 사회**\n**1. 딥페이크 성범죄 '여공방 사건' 수사중지…참여자 신원 특정 난항**\n• 서울경찰청 사이버수사대는 지난 1일 텔레그램 딥페이크 성범죄 '여공방' 사건에 대해 수사중지 결정을 내렸다.\n• 사건 접수 전 대화방이 삭제돼 다른 참여자를 특정하지 못했으며, 경찰은 새 단서가 나오면 수사를 재개하겠다고 밝혔다.\n🔗 [서울신문](https://www.seoul.co.kr/news/society/accident/2026/12/11/20261211500295)\n\n**2. 서울 금천구서 80대 여성 마을버스에 깔려 중상…\"개문발차 사고\"**\n• 서울 금천구에서 80대 여성이 마을버스에 깔려 중상을 입었고, 경찰은 문을 연 채 출발한 '개문발차'로 사고가 난 것으로 보고 있다.\n• 경찰은 60대 운전기사를 교통사고처리 특례법 위반(치상) 혐의로 입건했다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612111623385196)",
+     "length": 497,
+     "verified": true,
+     "ts": "1797023380.521089",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+부동산+1/1",
+     "country": "KR",
+     "category": "부동산",
+     "text": "🇰🇷 **한국 · 🏠 부동산**\n**1. 서울 아파트 매매가격 0.05%↓…2주째 하락, 전셋값은 96주 연속 상승**\n• 한국부동산원에 따르면 12월 첫째 주 서울 아파트 매매가격은 전주보다 0.05% 내려 2주 연속 하락했고, 강남3구 약세가 두드러졌다.\n• 서울 아파트 전셋값은 0.10% 올라 96주 연속 상승했다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612101400564282)\n\n**2. 매매가 내리는데 전셋값은 두세 달 새 1억원 이상 뛴 단지도**\n• 노원구 중계동 건영3차 84㎡ 전세는 두세 달 새 1억원 이상 올라 9억2000만~9억3000만원에 계약됐다.\n• 대출 규제로 매수를 미룬 수요가 임대차 시장으로 몰리고 입주 물량 부족이 겹친 영향이라는 분석이다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612111521305807)",
+     "length": 462,
+     "verified": true,
+     "ts": "1797023384.003409",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+모빌리티+1/1",
+     "country": "KR",
+     "category": "모빌리티",
+     "text": "🇰🇷 **한국 · 🚗 모빌리티**\n**1. 철도노사 막판 잠정합의…10일 총파업 유보, 열차 정상 운행**\n• 코레일 노사는 9일 오후 11시50분 임금·단체협약 잠정합의안을 도출해 10일 예고된 총파업을 유보했다.\n• 안전인력 충원, 승진제도 개선, 숙소 2인1실 지침 철회 등에 합의했으며, 조합원 찬반투표를 거쳐 최종 확정된다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612100017483650)",
+     "length": 245,
+     "verified": true,
+     "ts": "1797023386.103709",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+경제+1/1",
+     "country": "US",
+     "category": "경제",
+     "text": "🇺🇸 **미국 · 💰 경제**\n**1. 뉴욕증시 급락…다우 3.13% 떨어져 11월 초 이후 최악의 하루**\n• 10일 다우지수는 1,586.58포인트(3.13%) 내린 49,148.59로 마감했고, S&P500은 약 2.9%, 나스닥은 약 3% 떨어졌다.\n• 끈질긴 인플레이션에 연준의 추가 인상 우려가 커지고 AI 투자 자금 조달 불안이 겹쳤다.\n🔗 [CNBC](https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html)\n\n**2. 엔비디아 투자 엔스케일, 자금난에 앤트로픽용 데이터센터 공사 중단**\n• 엔스케일은 자금 조달 지연으로 웨스트버지니아에 짓던 앤트로픽용 데이터센터 공사를 일시 중단했다.\n• 앤트로픽은 최대 446억달러 규모로 이 시설의 용량을 임차하기로 했으며, 엔스케일은 자금 조달 후 내년 초 공사 재개를 희망한다.\n🔗 [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic)",
+     "length": 580,
+     "verified": true,
+     "ts": "1797023392.729429",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+정치+1/1",
+     "country": "US",
+     "category": "정치",
+     "text": "🇺🇸 **미국 · 🏛️ 정치**\n**1. 美 상원, 임시 예산안 85대 14로 절차 표결 통과…최종 표결 앞둬**\n• 상원은 하원을 통과한 임시 예산안을 85대 14로 절차 표결에서 통과시켜 최종 표결을 앞두게 됐다.\n• 법안은 정부 예산 대부분을 2027년 3월 19일까지 연장하며, 트럼프 대통령은 서명할 뜻을 내비쳤다.\n🔗 [NBC News](https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838)",
+     "length": 308,
+     "verified": true,
+     "ts": "1797023395.065599",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+사회+1/1",
+     "country": "US",
+     "category": "사회",
+     "text": "🇺🇸 **미국 · 👥 사회**\n**1. 트럼프 행정부, 미국변호사협회(ABA) 로스쿨 인증 권한 박탈**\n• 교육부는 74년간 유지해 온 미국변호사협회(ABA)의 로스쿨 인증기관 지위를 \"즉시\" 종료한다고 밝혔다.\n• 교육부는 독립성 부족과 연방 규정 미준수 26건을 이유로 들었고, ABA는 법적 근거가 없다며 불복하겠다고 밝혔다.\n• 대학에 소속되지 않은 독립 로스쿨에는 다른 인증기관 승인을 받을 수 있도록 18개월 유예기간이 주어진다.\n🔗 [NPR](https://www.npr.org/2026/12/10/nx-s1-6071683/trump-administration-strips-abas-authority-to-accredit-law-schools)",
+     "length": 368,
+     "verified": true,
+     "ts": "1797023397.892709",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+부동산+1/1",
+     "country": "US",
+     "category": "부동산",
+     "text": "🇺🇸 **미국 · 🏠 부동산**\n_해당 기간 새 기사 없음_",
+     "length": 33,
+     "verified": true,
+     "ts": "1797023398.959199",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+모빌리티+1/1",
+     "country": "US",
+     "category": "모빌리티",
+     "text": "🇺🇸 **미국 · 🚗 모빌리티**\n_해당 기간 새 기사 없음_",
+     "length": 34,
+     "verified": true,
+     "ts": "1797023399.884569",
+     "status": "posted"
+    }
+   ]
+  },
+  "english": {
+   "channel": "C0C6KR1MEEP",
+   "parent": {
+    "text": "📚 **Daily News English Brief** | 2026-12-12 (토)\n_수집 기간: 12/09 06:00 ~ 12/12 06:00 KST_\n\n**Today's Headlines / 오늘의 핵심**\n• The KOSPI plunged 5.36% to close at 5,064.32 as foreign and institutional investors sold off together\n  _코스피가 외국인·기관 동반 매도에 5.36% 급락한 5064.32로 마감했다_\n• Korail labor and management reached a last-minute tentative deal, suspending the rail strike planned for the 10th\n  _코레일 노사가 막판 잠정합의해 10일 예고된 철도 총파업이 유보됐다_\n• Seoul apartment prices fell 0.05% for a second straight week, while jeonse prices rose for a 96th consecutive week\n  _서울 아파트 매매가격이 0.05% 내려 2주째 하락했지만 전셋값은 96주 연속 올랐다_\n\n🧵 Category threads / 스레드에서 분야별 확인: 🇰🇷 Korea·🇺🇸 US (Economy · Politics · Society · Real Estate · Mobility)",
+    "length": 703,
+    "verified": true,
+    "ts": "1797023412.788729",
+    "status": "posted"
+   },
+   "replies": [
+    {
+     "id": "english+KR+경제+1/1",
+     "country": "KR",
+     "category": "경제",
+     "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n**1. KOSPI plunges 5.36% to 5,064.32 on selling by foreigners and institutions**\n_코스피, 외국인·기관 매도에 5.36% 급락…5064.32 마감_\n• The KOSPI closed at 5,064.32 on the 11th, down 286.77 points, or 5.36%, from the previous session.\n  _11일 코스피는 전 거래일보다 286.77p(5.36%) 내린 5064.32에 마감했다._\n• Foreign and institutional investors sold in tandem in the aftermath of the previous day's Wall Street sell-off.\n  _전날 뉴욕증시 급락 여파 속에 외국인과 기관이 동반 매도에 나섰다._\n📝 `sold in tandem` (sell in tandem) 동반 매도하다 · `in the aftermath of` ~의 여파로 · `sell-off` 매도세·급락\n🔗 [서울신문](https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500209)\n\n**2. Exports for Dec. 1–10 hit a record $37.7 billion; chips up 243.8%**\n_12월 1~10일 수출 377억달러 '역대 최대'…반도체 243.8%↑_\n• According to the Korea Customs Service, exports for Dec. 1–10 rose 83.4% from a year earlier to $37.7 billion, a record for the period.\n  _관세청에 따르면 12월 1~10일 수출은 377억달러로 1년 전보다 83.4% 늘어 같은 기간 기준 역대 최대를 기록했다._\n• Semiconductor exports surged 243.8% to $18.1 billion.\n  _반도체 수출은 181억달러로 243.8% 급증했다._\n📝 `from a year earlier` 1년 전보다 · `a record for the period` 같은 기간 기준 최대 · `surged` (surge) 급증하다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612110951545380)",
+     "length": 1213,
+     "verified": true,
+     "ts": "1797023420.473889",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+정치+1/1",
+     "country": "KR",
+     "category": "정치",
+     "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n**1. People Power Party campaigns against Jo Hee-de impeachment, boycotts Assembly and weighs complaint against Speaker**\n_국힘, 조희대 탄핵 반대 여론전…국회 보이콧·국회의장 고발 검토_\n• The day after the motion passed, the People Power Party effectively boycotted the Assembly on the 11th and, at an emergency caucus outside the Constitutional Court, urged dismissal or rejection of the motion.\n  _국민의힘은 탄핵소추안 가결 다음 날인 11일 국회 일정을 사실상 보이콧하고, 헌법재판소 앞 비상 의원총회에서 탄핵안 각하·기각을 촉구했다._\n• Alleging an assault when Speaker Cho Jeong-sik entered the plenary chamber, the party is weighing a complaint against him and discussing skipping plenary sessions on the 15th and 22nd.\n  _조정식 국회의장의 본회의장 진입 과정에서 폭행이 있었다며 의장 고발을 검토하고 있으며, 15일·22일 본회의 불참도 논의 중이다._\n📝 `effectively boycotted` (effectively boycott) 사실상 보이콧하다 · `emergency caucus` 비상 의원총회 · `weighing a complaint` (weigh a complaint) 고발을 검토하다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612111154001415)\n\n**2. Election commission special counsel indicts official over forged ballot-count sheets in first indictment**\n_선관위 특검, '개표상황표 위조' 선관위 직원 구속 기소…첫 기소_\n• On the 10th, the special counsel indicted A, an election official in Gwangju, Gyeonggi Province, under detention on charges including forging official documents and obstruction by deception, its first indictment 95 days after launch.\n  _선관위 특검은 10일 경기 광주시 선관위 직원 A씨를 공문서위조·위계공무집행방해 등 혐의로 구속 기소했으며, 특검 출범 95일 만의 첫 기소다._\n• A is accused of forging and hiding ballot-count sheets while counting votes for the Gyeonggi education superintendent race in the June local elections.\n  _A씨는 6월 지방선거 경기도교육감 선거 개표 과정에서 개표상황표를 위조·은닉한 혐의를 받는다._\n📝 `under detention` 구속 상태로 · `ballot-count sheets` 개표상황표 · `is accused of` (be accused of) ~혐의를 받다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612101622257345)",
+     "length": 1795,
+     "verified": true,
+     "ts": "1797023427.452819",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+사회+1/1",
+     "country": "KR",
+     "category": "사회",
+     "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n**1. Police suspend probe into \"Yeogongbang\" deepfake sex crime case, unable to identify participants**\n_딥페이크 성범죄 '여공방 사건' 수사중지…참여자 신원 특정 난항_\n• The Seoul Metropolitan Police Agency's cyber investigation unit decided on the 1st to suspend its probe into the \"Yeogongbang\" Telegram deepfake sex crime case.\n  _서울경찰청 사이버수사대는 지난 1일 텔레그램 딥페이크 성범죄 '여공방' 사건에 대해 수사중지 결정을 내렸다._\n• The chat room was deleted before the case was filed, leaving other participants unidentified, and police said they will resume the probe if new leads emerge.\n  _사건 접수 전 대화방이 삭제돼 다른 참여자를 특정하지 못했으며, 경찰은 새 단서가 나오면 수사를 재개하겠다고 밝혔다._\n📝 `suspend its probe` (suspend a probe) 수사를 중지하다 · `the case was filed` (file a case) 사건이 접수되다 · `new leads emerge` 새 단서가 나오다\n🔗 [서울신문](https://www.seoul.co.kr/news/society/accident/2026/12/11/20261211500295)\n\n**2. Woman in her 80s seriously injured after being run over by village bus in Geumcheon; police cite moving with doors open**\n_서울 금천구서 80대 여성 마을버스에 깔려 중상…\"개문발차 사고\"_\n• A woman in her 80s was seriously injured after being run over by a village bus in Seoul's Geumcheon district, and police believe the bus pulled away with its doors open.\n  _서울 금천구에서 80대 여성이 마을버스에 깔려 중상을 입었고, 경찰은 문을 연 채 출발한 '개문발차'로 사고가 난 것으로 보고 있다._\n• Police booked the driver in his 60s on charges of violating the Act on Special Cases Concerning the Settlement of Traffic Accidents (causing injury).\n  _경찰은 60대 운전기사를 교통사고처리 특례법 위반(치상) 혐의로 입건했다._\n📝 `run over by` ~에 깔리다·치이다 · `pulled away` (pull away) 출발하다 · `booked` (book) 입건하다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612111623385196)",
+     "length": 1600,
+     "verified": true,
+     "ts": "1797023433.587749",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+부동산+1/1",
+     "country": "KR",
+     "category": "부동산",
+     "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n**1. Seoul apartment prices fall 0.05% for second straight week; jeonse prices up for 96th week**\n_서울 아파트 매매가격 0.05%↓…2주째 하락, 전셋값은 96주 연속 상승_\n• According to the Korea Real Estate Board, Seoul apartment prices fell 0.05% week on week in the first week of December, a second straight weekly decline, led by weakness in Gangnam's three districts.\n  _한국부동산원에 따르면 12월 첫째 주 서울 아파트 매매가격은 전주보다 0.05% 내려 2주 연속 하락했고, 강남3구 약세가 두드러졌다._\n• Seoul apartment jeonse prices rose 0.10%, extending gains to a 96th consecutive week.\n  _서울 아파트 전셋값은 0.10% 올라 96주 연속 상승했다._\n📝 `week on week` 전주 대비 · `second straight weekly decline` 2주 연속 하락 · `extending gains` (extend gains) 상승세를 이어가다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612101400564282)\n\n**2. Jeonse prices jump over 100 million won in two to three months at some complexes even as sale prices fall**\n_매매가 내리는데 전셋값은 두세 달 새 1억원 이상 뛴 단지도_\n• Jeonse deals for an 84㎡ unit at Geonyoung 3rd in Junggye-dong, Nowon district, rose more than 100 million won in two to three months to 920 million–930 million won.\n  _노원구 중계동 건영3차 84㎡ 전세는 두세 달 새 1억원 이상 올라 9억2000만~9억3000만원에 계약됐다._\n• Analysts attribute this to buyers who put off purchases due to lending curbs flocking to the rental market, along with a shortage of new move-in supply.\n  _대출 규제로 매수를 미룬 수요가 임대차 시장으로 몰리고 입주 물량 부족이 겹친 영향이라는 분석이다._\n📝 `put off purchases` (put off) 미루다 · `lending curbs` 대출 규제 · `flocking to` (flock to) ~로 몰리다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612111521305807)",
+     "length": 1511,
+     "verified": true,
+     "ts": "1797023439.691399",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+모빌리티+1/1",
+     "country": "KR",
+     "category": "모빌리티",
+     "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n**1. Korail labor and management reach last-minute tentative deal; strike on the 10th put on hold, trains run normally**\n_철도노사 막판 잠정합의…10일 총파업 유보, 열차 정상 운행_\n• Korail labor and management reached a tentative wage and collective bargaining deal at 11:50 p.m. on the 9th, putting on hold the general strike planned for the 10th.\n  _코레일 노사는 9일 오후 11시50분 임금·단체협약 잠정합의안을 도출해 10일 예고된 총파업을 유보했다._\n• They agreed to add safety staff, improve the promotion system and withdraw a two-per-room lodging guideline, and the deal will be finalized after a union vote.\n  _안전인력 충원, 승진제도 개선, 숙소 2인1실 지침 철회 등에 합의했으며, 조합원 찬반투표를 거쳐 최종 확정된다._\n📝 `putting on hold` (put on hold) 보류하다 · `collective bargaining` 단체교섭 · `finalized` (finalize) 최종 확정하다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612100017483650)",
+     "length": 818,
+     "verified": true,
+     "ts": "1797023443.122289",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+경제+1/1",
+     "country": "US",
+     "category": "경제",
+     "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n**1. Wall Street sell-off: Dow sinks 3.13% in worst day since early November**\n_뉴욕증시 급락…다우 3.13% 떨어져 11월 초 이후 최악의 하루_\n• On the 10th, the Dow fell 1,586.58 points, or 3.13%, to close at 49,148.59, while the S&P 500 lost about 2.9% and the Nasdaq about 3%.\n  _10일 다우지수는 1,586.58포인트(3.13%) 내린 49,148.59로 마감했고, S&P500은 약 2.9%, 나스닥은 약 3% 떨어졌다._\n• Sticky inflation stoked fears of further Fed rate hikes, on top of anxiety over financing for AI investment.\n  _끈질긴 인플레이션에 연준의 추가 인상 우려가 커지고 AI 투자 자금 조달 불안이 겹쳤다._\n📝 `stoked fears` (stoke fears) 우려를 키우다 · `Sticky inflation` 좀처럼 꺾이지 않는 인플레이션 · `rate hikes` 금리 인상\n🔗 [CNBC](https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html)\n\n**2. Nvidia-backed Nscale halts Anthropic data center construction amid cash crunch**\n_엔비디아 투자 엔스케일, 자금난에 앤트로픽용 데이터센터 공사 중단_\n• Nscale temporarily paused construction of a data center for Anthropic in West Virginia due to delays in securing financing.\n  _엔스케일은 자금 조달 지연으로 웨스트버지니아에 짓던 앤트로픽용 데이터센터 공사를 일시 중단했다._\n• Anthropic agreed to lease capacity at the site in a deal worth up to $44.6 billion, and Nscale hopes to restart construction early next year once financing is secured.\n  _앤트로픽은 최대 446억달러 규모로 이 시설의 용량을 임차하기로 했으며, 엔스케일은 자금 조달 후 내년 초 공사 재개를 희망한다._\n📝 `securing financing` (secure financing) 자금을 조달하다 · `lease capacity` 용량을 임차하다 · `worth up to` 최대 ~규모의\n🔗 [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic)",
+     "length": 1503,
+     "verified": true,
+     "ts": "1797023455.990219",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+정치+1/1",
+     "country": "US",
+     "category": "정치",
+     "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n**1. Senate advances stopgap funding bill 85-14, setting up final vote**\n_美 상원, 임시 예산안 85대 14로 절차 표결 통과…최종 표결 앞둬_\n• The Senate advanced the House-passed stopgap bill in an 85-14 procedural vote, setting up a final vote.\n  _상원은 하원을 통과한 임시 예산안을 85대 14로 절차 표결에서 통과시켜 최종 표결을 앞두게 됐다._\n• The bill would fund most of the government through March 19, 2027, and President Trump has signaled he will sign it.\n  _법안은 정부 예산 대부분을 2027년 3월 19일까지 연장하며, 트럼프 대통령은 서명할 뜻을 내비쳤다._\n📝 `stopgap bill` 임시 예산안 · `procedural vote` 절차 표결 · `setting up a final vote` (set up) 최종 표결을 앞두게 하다\n🔗 [NBC News](https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838)",
+     "length": 722,
+     "verified": true,
+     "ts": "1797023459.425639",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+사회+1/1",
+     "country": "US",
+     "category": "사회",
+     "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n**1. Trump administration strips ABA of its authority to accredit law schools**\n_트럼프 행정부, 미국변호사협회(ABA) 로스쿨 인증 권한 박탈_\n• The Education Department said the American Bar Association's status as law school accreditor, held for 74 years, was \"terminated, effective immediately.\"\n  _교육부는 74년간 유지해 온 미국변호사협회(ABA)의 로스쿨 인증기관 지위를 \"즉시\" 종료한다고 밝혔다._\n• It cited a lack of independence and 26 instances of noncompliance with federal rules, and the ABA said the move had no legal basis and it would appeal.\n  _교육부는 독립성 부족과 연방 규정 미준수 26건을 이유로 들었고, ABA는 법적 근거가 없다며 불복하겠다고 밝혔다._\n• Independent law schools without a university affiliation get an 18-month grace period to win approval from another accreditor.\n  _대학에 소속되지 않은 독립 로스쿨에는 다른 인증기관 승인을 받을 수 있도록 18개월 유예기간이 주어진다._\n📝 `effective immediately` 즉시 효력 · `legal basis` 법적 근거 · `grace period` 유예기간\n🔗 [NPR](https://www.npr.org/2026/12/10/nx-s1-6071683/trump-administration-strips-abas-authority-to-accredit-law-schools)",
+     "length": 979,
+     "verified": true,
+     "ts": "1797023463.439729",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+부동산+1/1",
+     "country": "US",
+     "category": "부동산",
+     "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n_No new articles in this period / 해당 기간 새 기사 없음_",
+     "length": 85,
+     "verified": true,
+     "ts": "1797023464.508329",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+모빌리티+1/1",
+     "country": "US",
+     "category": "모빌리티",
+     "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n_No new articles in this period / 해당 기간 새 기사 없음_",
+     "length": 83,
+     "verified": true,
+     "ts": "1797023465.465509",
+     "status": "posted"
+    }
+   ]
+  }
+ },
+ "history_checked": [
+  "news 2026-12-11 (ts 1796936893.581319)",
+  "news 2026-12-10 (ts 1796850448.448019)"
+ ]
+}
