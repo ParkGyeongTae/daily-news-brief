@@ -1,0 +1,508 @@
+{
+ "date": "2026-12-14",
+ "period": "12/11 06:00 ~ 12/14 06:00 KST",
+ "articles": [
+  {
+   "country": "KR",
+   "category": "economy",
+   "t": "가계대출 금리 5% 돌파에도 빚은 매달 5조씩↑…30대·자영업자 부담 커져",
+   "te": "Household loan rates top 5%, yet debt still grows by 5 trillion won a month, weighing on people in their 30s and the self-employed",
+   "s": [
+    "10월 예금은행 신규취급 가계대출 금리는 연 5.02%로 2023년 11월 이후 처음 5%를 넘었다.",
+    "지난달 말 은행권 가계대출 잔액은 1208조6000억원으로 한 달 새 4조7000억원 늘었다.",
+    "한은은 기준금리가 0.25%p 오르면 가계 이자 부담이 연간 3조3000억원 늘어난다고 추산했다."
+   ],
+   "se": [
+    "The average rate on new household loans at deposit banks hit 5.02% in October, topping 5% for the first time since November 2023.",
+    "Outstanding household loans at banks stood at 1,208.6 trillion won at the end of last month, up 4.7 trillion won in a month.",
+    "The Bank of Korea estimates a 0.25 percentage point rate hike would add 3.3 trillion won a year to household interest burdens."
+   ],
+   "ex": [
+    "`new household loans` 신규 가계대출",
+    "`Outstanding household loans` 가계대출 잔액",
+    "`interest burdens` 이자 부담"
+   ],
+   "src": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612130650423042",
+   "ev": "URL 타임스탬프 2026-12-13 06:50 KST"
+  },
+  {
+   "country": "KR",
+   "category": "politics",
+   "t": "헌재, 14일 재판관회의 열고 조희대 대법원장 탄핵심판 절차 본격화",
+   "te": "Constitutional Court to hold justices' meeting on the 14th, formally launching Chief Justice Jo Hee-de's impeachment trial",
+   "s": [
+    "헌법재판소는 14일 재판관회의를 열어 탄핵심판 전담연구팀 구성과 향후 심리 절차를 논의한다."
+   ],
+   "se": [
+    "The Constitutional Court will meet on the 14th to set up a dedicated research team for the case and discuss how to proceed with hearings."
+   ],
+   "ex": [
+    "`set up` (set up) 구성하다·꾸리다",
+    "`proceed with` ~을 진행하다"
+   ],
+   "src": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612131818319670",
+   "ev": "URL 타임스탬프 2026-12-13 18:18 KST"
+  },
+  {
+   "country": "KR",
+   "category": "politics",
+   "t": "국힘, '조희대 탄핵 반대' 범국민 서명운동 돌입…여론전 총력",
+   "te": "People Power Party launches nationwide petition drive against Jo Hee-de's impeachment",
+   "s": [
+    "국민의힘은 13일 온라인·오프라인 범국민 서명운동에 돌입하며 헌재의 탄핵안 기각을 촉구하는 여론전에 나섰다."
+   ],
+   "se": [
+    "The People Power Party launched an online and offline petition drive on the 13th, ramping up a public campaign urging the court to dismiss the impeachment."
+   ],
+   "ex": [
+    "`petition drive` 서명운동",
+    "`ramping up` (ramp up) 강화하다·끌어올리다"
+   ],
+   "src": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612131113504002",
+   "ev": "URL 타임스탬프 2026-12-13 11:13 KST"
+  },
+  {
+   "country": "KR",
+   "category": "society",
+   "t": "정년퇴직 앞둔 60대 동료 차도로 밀어 숨지게 한 50대 긴급체포",
+   "te": "Man in his 50s arrested for pushing a coworker in his 60s, nearing retirement, into traffic to his death",
+   "s": [
+    "광주 서부경찰서는 직장 동료를 차도로 밀어 숨지게 한 혐의(살인)로 50대 A씨를 긴급체포해 조사하고 있다.",
+    "경찰은 처음 교통사고로 봤지만 인근 CCTV에서 A씨가 동료를 차도로 밀치는 장면을 확인했다."
+   ],
+   "se": [
+    "Gwangju Seobu Police Station made an emergency arrest of a man in his 50s on murder charges for pushing a coworker into the road.",
+    "Police first treated it as a traffic accident, but nearby CCTV footage showed him shoving the coworker into the roadway."
+   ],
+   "ex": [
+    "`emergency arrest` 긴급체포",
+    "`murder charges` 살인 혐의",
+    "`CCTV footage` CCTV 영상"
+   ],
+   "src": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612130109294903",
+   "ev": "URL 타임스탬프 2026-12-13 01:09 KST"
+  },
+  {
+   "country": "KR",
+   "category": "society",
+   "t": "약수역 사거리 교통사고로 2명 사망…60대 운전자 구속영장 신청",
+   "te": "Two killed in Yaksu Station intersection crash; police seek arrest warrant for driver in his 60s",
+   "s": [
+    "11일 오후 서울 중구 약수역 사거리에서 60대 운전자의 승용차가 보행자와 차량을 잇달아 들이받아 2명이 숨졌다.",
+    "서울 중부경찰서는 교통사고처리특례법상 치사 혐의로 운전자의 구속영장을 신청했으며, 운전자는 급발진을 주장하고 있다."
+   ],
+   "se": [
+    "On the afternoon of the 11th, a car driven by a man in his 60s plowed into pedestrians and vehicles at Yaksu Station intersection in Jung-gu, Seoul, killing two.",
+    "Seoul Jungbu Police Station sought an arrest warrant on charges of causing death under the traffic accident special act, while the driver claims sudden unintended acceleration."
+   ],
+   "ex": [
+    "`plowed into` (plow into) ~을 들이받다",
+    "`arrest warrant` 구속영장",
+    "`sudden unintended acceleration` 급발진"
+   ],
+   "src": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612121724304178",
+   "ev": "URL 타임스탬프 2026-12-12 17:24 KST"
+  },
+  {
+   "country": "KR",
+   "category": "realestate",
+   "t": "국토장관 \"서울 주택시장 아직 안정 아냐…공급속도 획기적으로\"",
+   "te": "Land minister says Seoul housing market not yet stable, vows to sharply speed up supply",
+   "s": [
+    "홍지선 국토교통부 장관은 서울 주택시장에 안정 조짐이 나타나지만 안정세가 정착됐다고 판단하기엔 이르다고 말했다.",
+    "신축매입임대 등 단기 공급 확대에 주력하고, 내년 매입임대주택을 수도권 5만가구를 포함해 총 6만3000가구 공급할 계획이다."
+   ],
+   "se": [
+    "Hong Ji-sun, Minister of Land, Infrastructure and Transport, said Seoul's housing market shows signs of stabilizing but it is too early to call it settled.",
+    "The ministry will focus on boosting short-term supply such as newly built purchase-rental homes, planning 63,000 purchase-rental units next year, including 50,000 in the capital area."
+   ],
+   "ex": [
+    "`signs of stabilizing` 안정 조짐",
+    "`short-term supply` 단기 공급",
+    "`capital area` 수도권"
+   ],
+   "src": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612130531457300",
+   "ev": "URL 타임스탬프 2026-12-13 05:31 KST"
+  },
+  {
+   "country": "KR",
+   "category": "realestate",
+   "t": "정부 집값 하락 추세라는데…엇갈리는 서울 주간통계",
+   "te": "Government sees falling home prices, but Seoul's weekly statistics diverge",
+   "s": [
+    "12월 첫째 주 서울 아파트값은 한국부동산원 기준 0.05% 내렸지만 KB부동산 기준으로는 0.04% 올라 2주째 엇갈렸다.",
+    "국토부는 주간 통계 개선 방향을 검토 중이지만 결과를 내놓을 시점은 정하지 않았다."
+   ],
+   "se": [
+    "In the first week of December, Seoul apartment prices fell 0.05% by the Korea Real Estate Board's count but rose 0.04% by KB Real Estate's, diverging for a second week.",
+    "The land ministry is reviewing ways to improve the weekly statistics but has not set a timeline for the results."
+   ],
+   "ex": [
+    "`diverging` (diverge) 엇갈리다",
+    "`set a timeline` 시점·일정을 정하다"
+   ],
+   "src": "머니투데이",
+   "url": "https://www.mt.co.kr/estate/2026/12/13/2026121310472089926",
+   "ev": "URL 경로 2026/12/13, 타임스탬프 2026-12-13 10:47 KST"
+  },
+  {
+   "country": "KR",
+   "category": "mobility",
+   "t": "현대차·기아, 상암 무인 자율주행택시에 '셔클' 적용…15일 서비스 시작",
+   "te": "Hyundai and Kia bring Shucle to driverless robotaxis in Sangam, launching service on the 15th",
+   "s": [
+    "현대차·기아는 상암 자율주행 시범운행지구의 레벨4 자율주행택시에 호출 플랫폼 '셔클'을 적용해 15일부터 시민 대상 서비스를 시작한다고 13일 밝혔다.",
+    "차량은 라이드플럭스가 자율주행 시스템을 탑재한 제네시스 GV80으로, 국토부 무인 자율주행차 임시운행허가를 받은 국내 첫 사례이며 초기엔 조수석에 시험운전자가 탄다."
+   ],
+   "se": [
+    "Hyundai and Kia said on the 13th they will apply their Shucle ride-hailing platform to Level 4 robotaxis in Sangam's autonomous driving pilot zone, opening service to the public from the 15th.",
+    "The vehicle is a Genesis GV80 fitted with RideFlux's self-driving system, Korea's first to win a temporary permit for driverless operation, with a test driver in the passenger seat at first."
+   ],
+   "ex": [
+    "`ride-hailing platform` 차량 호출 플랫폼",
+    "`pilot zone` 시범운행지구",
+    "`temporary permit` 임시운행허가"
+   ],
+   "src": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612131127093846",
+   "ev": "URL 타임스탬프 2026-12-13 11:27 KST"
+  },
+  {
+   "country": "US",
+   "category": "economy",
+   "t": "국제유가, 이란 전쟁 제한 표결·네타냐후 실각에 8월 이후 최저",
+   "te": "Oil falls to lowest since August after House vote to curb Iran war and Netanyahu ouster",
+   "s": [
+    "11일 브렌트유는 4.7% 내린 배럴당 85.88달러, WTI 1월물은 5% 내린 77.81달러에 거래되며 8월 이후 최저 수준으로 떨어졌다.",
+    "미 하원의 이란 전쟁 제한 표결과 네타냐후 이스라엘 총리 실각으로 지정학적 위험 프리미엄이 줄어든 영향이다."
+   ],
+   "se": [
+    "On the 11th, Brent crude traded 4.7% lower at $85.88 a barrel and January WTI fell 5% to $77.81, the lowest levels since August.",
+    "A U.S. House vote to curb the Iran war and Israeli Prime Minister Netanyahu's ouster eroded the geopolitical risk premium."
+   ],
+   "ex": [
+    "`Brent crude` 브렌트유",
+    "`curb` 제한하다·억제하다",
+    "`geopolitical risk premium` 지정학적 위험 프리미엄"
+   ],
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html",
+   "ev": "URL 날짜 2026/12/11 (미 동부, KST 12/11 14:00 이후로 기간 내)"
+  },
+  {
+   "country": "US",
+   "category": "economy",
+   "t": "이번 주 뉴욕증시, 오라클·마이크론 실적과 물가·소매판매 지표 주목",
+   "te": "Wall Street this week: Oracle and Micron earnings, plus inflation and retail sales data, in focus",
+   "s": [
+    "14일 오라클, 17일 마이크론 실적이 AI 수요와 대규모 데이터센터 투자의 지속성을 가늠할 시험대가 될 전망이다.",
+    "15일 생산자물가지수, 16일 소매판매, 17일 주택착공·잠정주택판매 지표가 발표될 예정이다."
+   ],
+   "se": [
+    "Oracle's results on the 14th and Micron's on the 17th are expected to test demand for AI and the durability of massive data center investments.",
+    "The producer price index is due on the 15th, retail sales on the 16th, and housing starts and pending home sales on the 17th."
+   ],
+   "ex": [
+    "`durability` 지속성",
+    "`producer price index` 생산자물가지수",
+    "`housing starts` 주택 착공 건수"
+   ],
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html",
+   "ev": "URL 날짜 2026/12/11 (미 동부, 기간 내)"
+  },
+  {
+   "country": "US",
+   "category": "politics",
+   "t": "트럼프 \"푸틴, 우크라이나 휴일 휴전 동의\"…포로 3404명 교환",
+   "te": "Trump says Putin agreed to holiday ceasefires in Ukraine, with a swap of 3,404 prisoners",
+   "s": [
+    "트럼프 대통령은 푸틴 대통령이 12월 31일~1월 2일과 1월 6~8일 두 차례 우크라이나 휴전에 동의했다고 11일 밝혔다.",
+    "양측 포로 3404명을 교환하기로 했으며, 젤렌스키 대통령은 휴전을 지지하면서 12월 24~26일도 포함되길 바란다고 했다."
+   ],
+   "se": [
+    "President Trump said on the 11th that President Putin agreed to two ceasefires in Ukraine, from Dec. 31 to Jan. 2 and from Jan. 6 to 8.",
+    "The sides will exchange 3,404 prisoners, and President Zelenskyy backed the truce while saying he wants it to cover Dec. 24 to 26 as well."
+   ],
+   "ex": [
+    "`exchange` 교환하다",
+    "`backed` (back) 지지하다",
+    "`truce` 휴전"
+   ],
+   "src": "NBC News",
+   "url": "https://www.nbcnews.com/world/russia/trump-putin-holiday-ceasefires-ukraine-prisoner-exchange-rcna614095",
+   "ev": "검색 결과 본문: 미 동부 2026-12-11(금) 발표"
+  },
+  {
+   "country": "US",
+   "category": "politics",
+   "t": "美 대법원, 연방검사장 대행 임명 둘러싼 트럼프 행정부 상고 심리",
+   "te": "Supreme Court to hear Trump administration appeal over acting U.S. attorney appointments",
+   "s": [
+    "연방대법원은 상원 인준 없이 연방검사장을 대행으로 앉힌 트럼프 행정부 조치에 대한 상고를 심리하기로 11일 결정했다.",
+    "뉴욕의 존 사콘, 네바다의 시걸 채타 임명이 하급심에서 무효로 판단된 사건으로, 판결은 내년 6월 말까지 나올 전망이다."
+   ],
+   "se": [
+    "The Supreme Court agreed on the 11th to review the Trump administration's moves to keep U.S. attorneys in office without Senate confirmation.",
+    "Lower courts struck down the appointments of John Sarcone in New York and Sigal Chattah in Nevada, and a ruling is likely by the end of June."
+   ],
+   "ex": [
+    "`Senate confirmation` 상원 인준",
+    "`struck down` (strike down) 무효화하다"
+   ],
+   "src": "CBS News",
+   "url": "https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments",
+   "ev": "검색 결과 본문: 미 동부 2026-12-11(금) 결정, Inquirer URL 20261211"
+  },
+  {
+   "country": "US",
+   "category": "society",
+   "t": "메릴랜드, AI 활용 사이버 공격에 주 최초 비상사태 선포",
+   "te": "Maryland becomes first state to declare an emergency over AI-assisted cyberattacks",
+   "s": [
+    "웨스 무어 메릴랜드 주지사가 실업수당 시스템을 겨냥한 사이버 공격으로 주 정부 최초로 비상사태를 선포했다.",
+    "실업수당 포털이 일시 중단됐으며, 당국은 AI 도구가 공격에 쓰인 것으로 보고 있고 최소 17개 주가 피해를 입었다."
+   ],
+   "se": [
+    "Maryland Gov. Wes Moore became the first governor to declare a state of emergency over cyberattacks targeting the unemployment system.",
+    "The unemployment portal was taken offline, and officials believe AI tools were used in attacks that have hit at least 17 states."
+   ],
+   "ex": [
+    "`state of emergency` 비상사태",
+    "`taken offline` (take offline) 접속을 차단하다·가동을 멈추다"
+   ],
+   "src": "NPR",
+   "url": "https://www.npr.org/2026/12/12/nx-s1-6075916/maryland-declares-state-of-emergency-amid-payroll-and-benefits-cybersecurity-concern",
+   "ev": "URL 날짜 2026/12/12 (미 동부, 기간 내)"
+  },
+  {
+   "country": "US",
+   "category": "society",
+   "t": "뉴욕 지하철서 숨진 요리사 재키 량 추모 집회 100여개 도시서 열려",
+   "te": "Rallies in more than 100 cities honor Jacky Liang, chef killed in New York subway",
+   "s": [
+    "뉴욕 지하철에서 폭행당해 숨진 중국계 요리사 재키 량을 추모하는 집회가 12일 미국 100여개 도시에서 열렸다.",
+    "경찰은 지금까지 증오범죄라는 증거는 없다고 밝혔다."
+   ],
+   "se": [
+    "Vigils and rallies were held on the 12th in more than 100 U.S. cities for Jacky Liang, a Chinese chef fatally attacked on a New York subway.",
+    "Police have said there is no evidence so far that it was a hate crime."
+   ],
+   "ex": [
+    "`Vigils` (vigil) 추모 집회",
+    "`fatally attacked` 폭행당해 숨진",
+    "`hate crime` 증오범죄"
+   ],
+   "src": "NPR",
+   "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
+   "ev": "URL 날짜 2026/12/12 (미 동부, 기간 내)"
+  }
+ ],
+ "headlines": [
+  {
+   "ko": "현대차·기아가 상암 무인 자율주행택시에 '셔클'을 적용해 15일부터 시민 대상 서비스를 시작한다",
+   "en": "Hyundai and Kia will launch public driverless robotaxi service in Sangam on the 15th using their Shucle platform"
+  },
+  {
+   "ko": "10월 가계대출 금리가 연 5.02%로 5%를 넘었지만 은행권 가계대출은 한 달 새 4조7000억원 늘었다",
+   "en": "Household loan rates topped 5% at 5.02% in October, yet bank household loans rose 4.7 trillion won in a month"
+  },
+  {
+   "ko": "국제유가가 미 하원의 이란 전쟁 제한 표결 등에 급락해 8월 이후 최저 수준으로 떨어졌다",
+   "en": "Oil prices plunged to their lowest since August after a U.S. House vote to curb the Iran war, among other factors"
+  }
+ ],
+ "channels": {
+  "news": {
+   "channel": "C0C6NRNGE81",
+   "parent": {
+    "text": "📰 **Daily News Brief** | 2026-12-14 (월)\n_수집 기간: 12/11 06:00 ~ 12/14 06:00 KST_\n\n**오늘의 핵심**\n• 현대차·기아가 상암 무인 자율주행택시에 '셔클'을 적용해 15일부터 시민 대상 서비스를 시작한다\n• 10월 가계대출 금리가 연 5.02%로 5%를 넘었지만 은행권 가계대출은 한 달 새 4조7000억원 늘었다\n• 국제유가가 미 하원의 이란 전쟁 제한 표결 등에 급락해 8월 이후 최저 수준으로 떨어졌다\n\n🧵 상세 뉴스는 스레드에서 분야별로 확인: 🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+    "len": 325,
+    "verified": true,
+    "posted": true,
+    "ts": "1797196095.638169"
+   },
+   "replies": [
+    {
+     "id": "news+KR+economy+1/1",
+     "text": "🇰🇷 **한국 · 💰 경제**\n**1. 가계대출 금리 5% 돌파에도 빚은 매달 5조씩↑…30대·자영업자 부담 커져**\n• 10월 예금은행 신규취급 가계대출 금리는 연 5.02%로 2023년 11월 이후 처음 5%를 넘었다.\n• 지난달 말 은행권 가계대출 잔액은 1208조6000억원으로 한 달 새 4조7000억원 늘었다.\n• 한은은 기준금리가 0.25%p 오르면 가계 이자 부담이 연간 3조3000억원 늘어난다고 추산했다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612130650423042)",
+     "len": 295,
+     "verified": true,
+     "posted": true,
+     "ts": "1797196101.005779"
+    },
+    {
+     "id": "news+KR+politics+1/1",
+     "text": "🇰🇷 **한국 · 🏛️ 정치**\n**1. 헌재, 14일 재판관회의 열고 조희대 대법원장 탄핵심판 절차 본격화**\n• 헌법재판소는 14일 재판관회의를 열어 탄핵심판 전담연구팀 구성과 향후 심리 절차를 논의한다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612131818319670)\n\n**2. 국힘, '조희대 탄핵 반대' 범국민 서명운동 돌입…여론전 총력**\n• 국민의힘은 13일 온라인·오프라인 범국민 서명운동에 돌입하며 헌재의 탄핵안 기각을 촉구하는 여론전에 나섰다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612131113504002)",
+     "len": 340,
+     "verified": true,
+     "posted": true,
+     "ts": "1797196104.049639"
+    },
+    {
+     "id": "news+KR+society+1/1",
+     "text": "🇰🇷 **한국 · 👥 사회**\n**1. 정년퇴직 앞둔 60대 동료 차도로 밀어 숨지게 한 50대 긴급체포**\n• 광주 서부경찰서는 직장 동료를 차도로 밀어 숨지게 한 혐의(살인)로 50대 A씨를 긴급체포해 조사하고 있다.\n• 경찰은 처음 교통사고로 봤지만 인근 CCTV에서 A씨가 동료를 차도로 밀치는 장면을 확인했다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612130109294903)\n\n**2. 약수역 사거리 교통사고로 2명 사망…60대 운전자 구속영장 신청**\n• 11일 오후 서울 중구 약수역 사거리에서 60대 운전자의 승용차가 보행자와 차량을 잇달아 들이받아 2명이 숨졌다.\n• 서울 중부경찰서는 교통사고처리특례법상 치사 혐의로 운전자의 구속영장을 신청했으며, 운전자는 급발진을 주장하고 있다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612121724304178)",
+     "len": 473,
+     "verified": true,
+     "posted": true,
+     "ts": "1797196107.210069"
+    },
+    {
+     "id": "news+KR+realestate+1/1",
+     "text": "🇰🇷 **한국 · 🏠 부동산**\n**1. 국토장관 \"서울 주택시장 아직 안정 아냐…공급속도 획기적으로\"**\n• 홍지선 국토교통부 장관은 서울 주택시장에 안정 조짐이 나타나지만 안정세가 정착됐다고 판단하기엔 이르다고 말했다.\n• 신축매입임대 등 단기 공급 확대에 주력하고, 내년 매입임대주택을 수도권 5만가구를 포함해 총 6만3000가구 공급할 계획이다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612130531457300)\n\n**2. 정부 집값 하락 추세라는데…엇갈리는 서울 주간통계**\n• 12월 첫째 주 서울 아파트값은 한국부동산원 기준 0.05% 내렸지만 KB부동산 기준으로는 0.04% 올라 2주째 엇갈렸다.\n• 국토부는 주간 통계 개선 방향을 검토 중이지만 결과를 내놓을 시점은 정하지 않았다.\n🔗 [머니투데이](https://www.mt.co.kr/estate/2026/12/13/2026121310472089926)",
+     "len": 483,
+     "verified": true,
+     "posted": true,
+     "ts": "1797196110.747479"
+    },
+    {
+     "id": "news+KR+mobility+1/1",
+     "text": "🇰🇷 **한국 · 🚗 모빌리티**\n**1. 현대차·기아, 상암 무인 자율주행택시에 '셔클' 적용…15일 서비스 시작**\n• 현대차·기아는 상암 자율주행 시범운행지구의 레벨4 자율주행택시에 호출 플랫폼 '셔클'을 적용해 15일부터 시민 대상 서비스를 시작한다고 13일 밝혔다.\n• 차량은 라이드플럭스가 자율주행 시스템을 탑재한 제네시스 GV80으로, 국토부 무인 자율주행차 임시운행허가를 받은 국내 첫 사례이며 초기엔 조수석에 시험운전자가 탄다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612131127093846)",
+     "len": 307,
+     "verified": true,
+     "posted": true,
+     "ts": "1797196113.164559"
+    },
+    {
+     "id": "news+US+economy+1/1",
+     "text": "🇺🇸 **미국 · 💰 경제**\n**1. 국제유가, 이란 전쟁 제한 표결·네타냐후 실각에 8월 이후 최저**\n• 11일 브렌트유는 4.7% 내린 배럴당 85.88달러, WTI 1월물은 5% 내린 77.81달러에 거래되며 8월 이후 최저 수준으로 떨어졌다.\n• 미 하원의 이란 전쟁 제한 표결과 네타냐후 이스라엘 총리 실각으로 지정학적 위험 프리미엄이 줄어든 영향이다.\n🔗 [CNBC](https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html)\n\n**2. 이번 주 뉴욕증시, 오라클·마이크론 실적과 물가·소매판매 지표 주목**\n• 14일 오라클, 17일 마이크론 실적이 AI 수요와 대규모 데이터센터 투자의 지속성을 가늠할 시험대가 될 전망이다.\n• 15일 생산자물가지수, 16일 소매판매, 17일 주택착공·잠정주택판매 지표가 발표될 예정이다.\n🔗 [CNBC](https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html)",
+     "len": 550,
+     "verified": true,
+     "posted": true,
+     "ts": "1797196118.130489"
+    },
+    {
+     "id": "news+US+politics+1/1",
+     "text": "🇺🇸 **미국 · 🏛️ 정치**\n**1. 트럼프 \"푸틴, 우크라이나 휴일 휴전 동의\"…포로 3404명 교환**\n• 트럼프 대통령은 푸틴 대통령이 12월 31일~1월 2일과 1월 6~8일 두 차례 우크라이나 휴전에 동의했다고 11일 밝혔다.\n• 양측 포로 3404명을 교환하기로 했으며, 젤렌스키 대통령은 휴전을 지지하면서 12월 24~26일도 포함되길 바란다고 했다.\n🔗 [NBC News](https://www.nbcnews.com/world/russia/trump-putin-holiday-ceasefires-ukraine-prisoner-exchange-rcna614095)\n\n**2. 美 대법원, 연방검사장 대행 임명 둘러싼 트럼프 행정부 상고 심리**\n• 연방대법원은 상원 인준 없이 연방검사장을 대행으로 앉힌 트럼프 행정부 조치에 대한 상고를 심리하기로 11일 결정했다.\n• 뉴욕의 존 사콘, 네바다의 시걸 채타 임명이 하급심에서 무효로 판단된 사건으로, 판결은 내년 6월 말까지 나올 전망이다.\n🔗 [CBS News](https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments)",
+     "len": 602,
+     "verified": true,
+     "posted": true,
+     "ts": "1797196122.064389"
+    },
+    {
+     "id": "news+US+society+1/1",
+     "text": "🇺🇸 **미국 · 👥 사회**\n**1. 메릴랜드, AI 활용 사이버 공격에 주 최초 비상사태 선포**\n• 웨스 무어 메릴랜드 주지사가 실업수당 시스템을 겨냥한 사이버 공격으로 주 정부 최초로 비상사태를 선포했다.\n• 실업수당 포털이 일시 중단됐으며, 당국은 AI 도구가 공격에 쓰인 것으로 보고 있고 최소 17개 주가 피해를 입었다.\n🔗 [NPR](https://www.npr.org/2026/12/12/nx-s1-6075916/maryland-declares-state-of-emergency-amid-payroll-and-benefits-cybersecurity-concern)\n\n**2. 뉴욕 지하철서 숨진 요리사 재키 량 추모 집회 100여개 도시서 열려**\n• 뉴욕 지하철에서 폭행당해 숨진 중국계 요리사 재키 량을 추모하는 집회가 12일 미국 100여개 도시에서 열렸다.\n• 경찰은 지금까지 증오범죄라는 증거는 없다고 밝혔다.\n🔗 [NPR](https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally)",
+     "len": 546,
+     "verified": true,
+     "posted": true,
+     "ts": "1797196125.698069"
+    },
+    {
+     "id": "news+US+realestate+1/1",
+     "text": "🇺🇸 **미국 · 🏠 부동산**\n_해당 기간 새 기사 없음_",
+     "len": 33,
+     "verified": true,
+     "posted": true,
+     "ts": "1797196126.724139"
+    },
+    {
+     "id": "news+US+mobility+1/1",
+     "text": "🇺🇸 **미국 · 🚗 모빌리티**\n_해당 기간 새 기사 없음_",
+     "len": 34,
+     "verified": true,
+     "posted": true,
+     "ts": "1797196127.554619"
+    }
+   ]
+  },
+  "english": {
+   "channel": "C0C6KR1MEEP",
+   "parent": {
+    "text": "📚 **Daily News English Brief** | 2026-12-14 (월)\n_수집 기간: 12/11 06:00 ~ 12/14 06:00 KST_\n\n**Today's Headlines / 오늘의 핵심**\n• Hyundai and Kia will launch public driverless robotaxi service in Sangam on the 15th using their Shucle platform\n  _현대차·기아가 상암 무인 자율주행택시에 '셔클'을 적용해 15일부터 시민 대상 서비스를 시작한다_\n• Household loan rates topped 5% at 5.02% in October, yet bank household loans rose 4.7 trillion won in a month\n  _10월 가계대출 금리가 연 5.02%로 5%를 넘었지만 은행권 가계대출은 한 달 새 4조7000억원 늘었다_\n• Oil prices plunged to their lowest since August after a U.S. House vote to curb the Iran war, among other factors\n  _국제유가가 미 하원의 이란 전쟁 제한 표결 등에 급락해 8월 이후 최저 수준으로 떨어졌다_\n\n🧵 Category threads / 스레드에서 분야별 확인: 🇰🇷 Korea·🇺🇸 US (Economy · Politics · Society · Real Estate · Mobility)",
+    "len": 744,
+    "verified": true,
+    "posted": true,
+    "ts": "1797196135.009999"
+   },
+   "replies": [
+    {
+     "id": "english+KR+economy+1/1",
+     "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n**1. Household loan rates top 5%, yet debt still grows by 5 trillion won a month, weighing on people in their 30s and the self-employed**\n_가계대출 금리 5% 돌파에도 빚은 매달 5조씩↑…30대·자영업자 부담 커져_\n• The average rate on new household loans at deposit banks hit 5.02% in October, topping 5% for the first time since November 2023.\n  _10월 예금은행 신규취급 가계대출 금리는 연 5.02%로 2023년 11월 이후 처음 5%를 넘었다._\n• Outstanding household loans at banks stood at 1,208.6 trillion won at the end of last month, up 4.7 trillion won in a month.\n  _지난달 말 은행권 가계대출 잔액은 1208조6000억원으로 한 달 새 4조7000억원 늘었다._\n• The Bank of Korea estimates a 0.25 percentage point rate hike would add 3.3 trillion won a year to household interest burdens.\n  _한은은 기준금리가 0.25%p 오르면 가계 이자 부담이 연간 3조3000억원 늘어난다고 추산했다._\n📝 `new household loans` 신규 가계대출 · `Outstanding household loans` 가계대출 잔액 · `interest burdens` 이자 부담\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612130650423042)",
+     "len": 939,
+     "verified": true,
+     "posted": true,
+     "ts": "1797196140.094749"
+    },
+    {
+     "id": "english+KR+politics+1/1",
+     "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n**1. Constitutional Court to hold justices' meeting on the 14th, formally launching Chief Justice Jo Hee-de's impeachment trial**\n_헌재, 14일 재판관회의 열고 조희대 대법원장 탄핵심판 절차 본격화_\n• The Constitutional Court will meet on the 14th to set up a dedicated research team for the case and discuss how to proceed with hearings.\n  _헌법재판소는 14일 재판관회의를 열어 탄핵심판 전담연구팀 구성과 향후 심리 절차를 논의한다._\n📝 `set up` (set up) 구성하다·꾸리다 · `proceed with` ~을 진행하다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612131818319670)\n\n**2. People Power Party launches nationwide petition drive against Jo Hee-de's impeachment**\n_국힘, '조희대 탄핵 반대' 범국민 서명운동 돌입…여론전 총력_\n• The People Power Party launched an online and offline petition drive on the 13th, ramping up a public campaign urging the court to dismiss the impeachment.\n  _국민의힘은 13일 온라인·오프라인 범국민 서명운동에 돌입하며 헌재의 탄핵안 기각을 촉구하는 여론전에 나섰다._\n📝 `petition drive` 서명운동 · `ramping up` (ramp up) 강화하다·끌어올리다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612131113504002)",
+     "len": 988,
+     "verified": true,
+     "posted": true,
+     "ts": "1797196144.412509"
+    },
+    {
+     "id": "english+KR+society+1/1",
+     "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n**1. Man in his 50s arrested for pushing a coworker in his 60s, nearing retirement, into traffic to his death**\n_정년퇴직 앞둔 60대 동료 차도로 밀어 숨지게 한 50대 긴급체포_\n• Gwangju Seobu Police Station made an emergency arrest of a man in his 50s on murder charges for pushing a coworker into the road.\n  _광주 서부경찰서는 직장 동료를 차도로 밀어 숨지게 한 혐의(살인)로 50대 A씨를 긴급체포해 조사하고 있다._\n• Police first treated it as a traffic accident, but nearby CCTV footage showed him shoving the coworker into the roadway.\n  _경찰은 처음 교통사고로 봤지만 인근 CCTV에서 A씨가 동료를 차도로 밀치는 장면을 확인했다._\n📝 `emergency arrest` 긴급체포 · `murder charges` 살인 혐의 · `CCTV footage` CCTV 영상\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612130109294903)\n\n**2. Two killed in Yaksu Station intersection crash; police seek arrest warrant for driver in his 60s**\n_약수역 사거리 교통사고로 2명 사망…60대 운전자 구속영장 신청_\n• On the afternoon of the 11th, a car driven by a man in his 60s plowed into pedestrians and vehicles at Yaksu Station intersection in Jung-gu, Seoul, killing two.\n  _11일 오후 서울 중구 약수역 사거리에서 60대 운전자의 승용차가 보행자와 차량을 잇달아 들이받아 2명이 숨졌다._\n• Seoul Jungbu Police Station sought an arrest warrant on charges of causing death under the traffic accident special act, while the driver claims sudden unintended acceleration.\n  _서울 중부경찰서는 교통사고처리특례법상 치사 혐의로 운전자의 구속영장을 신청했으며, 운전자는 급발진을 주장하고 있다._\n📝 `plowed into` (plow into) ~을 들이받다 · `arrest warrant` 구속영장 · `sudden unintended acceleration` 급발진\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612121724304178)",
+     "len": 1478,
+     "verified": true,
+     "posted": true,
+     "ts": "1797196150.508499"
+    },
+    {
+     "id": "english+KR+realestate+1/1",
+     "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n**1. Land minister says Seoul housing market not yet stable, vows to sharply speed up supply**\n_국토장관 \"서울 주택시장 아직 안정 아냐…공급속도 획기적으로\"_\n• Hong Ji-sun, Minister of Land, Infrastructure and Transport, said Seoul's housing market shows signs of stabilizing but it is too early to call it settled.\n  _홍지선 국토교통부 장관은 서울 주택시장에 안정 조짐이 나타나지만 안정세가 정착됐다고 판단하기엔 이르다고 말했다._\n• The ministry will focus on boosting short-term supply such as newly built purchase-rental homes, planning 63,000 purchase-rental units next year, including 50,000 in the capital area.\n  _신축매입임대 등 단기 공급 확대에 주력하고, 내년 매입임대주택을 수도권 5만가구를 포함해 총 6만3000가구 공급할 계획이다._\n📝 `signs of stabilizing` 안정 조짐 · `short-term supply` 단기 공급 · `capital area` 수도권\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612130531457300)\n\n**2. Government sees falling home prices, but Seoul's weekly statistics diverge**\n_정부 집값 하락 추세라는데…엇갈리는 서울 주간통계_\n• In the first week of December, Seoul apartment prices fell 0.05% by the Korea Real Estate Board's count but rose 0.04% by KB Real Estate's, diverging for a second week.\n  _12월 첫째 주 서울 아파트값은 한국부동산원 기준 0.05% 내렸지만 KB부동산 기준으로는 0.04% 올라 2주째 엇갈렸다._\n• The land ministry is reviewing ways to improve the weekly statistics but has not set a timeline for the results.\n  _국토부는 주간 통계 개선 방향을 검토 중이지만 결과를 내놓을 시점은 정하지 않았다._\n📝 `diverging` (diverge) 엇갈리다 · `set a timeline` 시점·일정을 정하다\n🔗 [머니투데이](https://www.mt.co.kr/estate/2026/12/13/2026121310472089926)",
+     "len": 1449,
+     "verified": true,
+     "posted": true,
+     "ts": "1797196156.376669"
+    },
+    {
+     "id": "english+KR+mobility+1/1",
+     "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n**1. Hyundai and Kia bring Shucle to driverless robotaxis in Sangam, launching service on the 15th**\n_현대차·기아, 상암 무인 자율주행택시에 '셔클' 적용…15일 서비스 시작_\n• Hyundai and Kia said on the 13th they will apply their Shucle ride-hailing platform to Level 4 robotaxis in Sangam's autonomous driving pilot zone, opening service to the public from the 15th.\n  _현대차·기아는 상암 자율주행 시범운행지구의 레벨4 자율주행택시에 호출 플랫폼 '셔클'을 적용해 15일부터 시민 대상 서비스를 시작한다고 13일 밝혔다._\n• The vehicle is a Genesis GV80 fitted with RideFlux's self-driving system, Korea's first to win a temporary permit for driverless operation, with a test driver in the passenger seat at first.\n  _차량은 라이드플럭스가 자율주행 시스템을 탑재한 제네시스 GV80으로, 국토부 무인 자율주행차 임시운행허가를 받은 국내 첫 사례이며 초기엔 조수석에 시험운전자가 탄다._\n📝 `ride-hailing platform` 차량 호출 플랫폼 · `pilot zone` 시범운행지구 · `temporary permit` 임시운행허가\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612131127093846)",
+     "len": 900,
+     "verified": true,
+     "posted": true,
+     "ts": "1797196160.397659"
+    },
+    {
+     "id": "english+US+economy+1/1",
+     "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n**1. Oil falls to lowest since August after House vote to curb Iran war and Netanyahu ouster**\n_국제유가, 이란 전쟁 제한 표결·네타냐후 실각에 8월 이후 최저_\n• On the 11th, Brent crude traded 4.7% lower at $85.88 a barrel and January WTI fell 5% to $77.81, the lowest levels since August.\n  _11일 브렌트유는 4.7% 내린 배럴당 85.88달러, WTI 1월물은 5% 내린 77.81달러에 거래되며 8월 이후 최저 수준으로 떨어졌다._\n• A U.S. House vote to curb the Iran war and Israeli Prime Minister Netanyahu's ouster eroded the geopolitical risk premium.\n  _미 하원의 이란 전쟁 제한 표결과 네타냐후 이스라엘 총리 실각으로 지정학적 위험 프리미엄이 줄어든 영향이다._\n📝 `Brent crude` 브렌트유 · `curb` 제한하다·억제하다 · `geopolitical risk premium` 지정학적 위험 프리미엄\n🔗 [CNBC](https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html)\n\n**2. Wall Street this week: Oracle and Micron earnings, plus inflation and retail sales data, in focus**\n_이번 주 뉴욕증시, 오라클·마이크론 실적과 물가·소매판매 지표 주목_\n• Oracle's results on the 14th and Micron's on the 17th are expected to test demand for AI and the durability of massive data center investments.\n  _14일 오라클, 17일 마이크론 실적이 AI 수요와 대규모 데이터센터 투자의 지속성을 가늠할 시험대가 될 전망이다._\n• The producer price index is due on the 15th, retail sales on the 16th, and housing starts and pending home sales on the 17th.\n  _15일 생산자물가지수, 16일 소매판매, 17일 주택착공·잠정주택판매 지표가 발표될 예정이다._\n📝 `durability` 지속성 · `producer price index` 생산자물가지수 · `housing starts` 주택 착공 건수\n🔗 [CNBC](https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html)",
+     "len": 1456,
+     "verified": true,
+     "posted": true,
+     "ts": "1797196167.720289"
+    },
+    {
+     "id": "english+US+politics+1/1",
+     "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n**1. Trump says Putin agreed to holiday ceasefires in Ukraine, with a swap of 3,404 prisoners**\n_트럼프 \"푸틴, 우크라이나 휴일 휴전 동의\"…포로 3404명 교환_\n• President Trump said on the 11th that President Putin agreed to two ceasefires in Ukraine, from Dec. 31 to Jan. 2 and from Jan. 6 to 8.\n  _트럼프 대통령은 푸틴 대통령이 12월 31일~1월 2일과 1월 6~8일 두 차례 우크라이나 휴전에 동의했다고 11일 밝혔다._\n• The sides will exchange 3,404 prisoners, and President Zelenskyy backed the truce while saying he wants it to cover Dec. 24 to 26 as well.\n  _양측 포로 3404명을 교환하기로 했으며, 젤렌스키 대통령은 휴전을 지지하면서 12월 24~26일도 포함되길 바란다고 했다._\n📝 `exchange` 교환하다 · `backed` (back) 지지하다 · `truce` 휴전\n🔗 [NBC News](https://www.nbcnews.com/world/russia/trump-putin-holiday-ceasefires-ukraine-prisoner-exchange-rcna614095)\n\n**2. Supreme Court to hear Trump administration appeal over acting U.S. attorney appointments**\n_美 대법원, 연방검사장 대행 임명 둘러싼 트럼프 행정부 상고 심리_\n• The Supreme Court agreed on the 11th to review the Trump administration's moves to keep U.S. attorneys in office without Senate confirmation.\n  _연방대법원은 상원 인준 없이 연방검사장을 대행으로 앉힌 트럼프 행정부 조치에 대한 상고를 심리하기로 11일 결정했다._\n• Lower courts struck down the appointments of John Sarcone in New York and Sigal Chattah in Nevada, and a ruling is likely by the end of June.\n  _뉴욕의 존 사콘, 네바다의 시걸 채타 임명이 하급심에서 무효로 판단된 사건으로, 판결은 내년 6월 말까지 나올 전망이다._\n📝 `Senate confirmation` 상원 인준 · `struck down` (strike down) 무효화하다\n🔗 [CBS News](https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments)",
+     "len": 1495,
+     "verified": true,
+     "posted": true,
+     "ts": "1797196174.037219"
+    },
+    {
+     "id": "english+US+society+1/1",
+     "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n**1. Maryland becomes first state to declare an emergency over AI-assisted cyberattacks**\n_메릴랜드, AI 활용 사이버 공격에 주 최초 비상사태 선포_\n• Maryland Gov. Wes Moore became the first governor to declare a state of emergency over cyberattacks targeting the unemployment system.\n  _웨스 무어 메릴랜드 주지사가 실업수당 시스템을 겨냥한 사이버 공격으로 주 정부 최초로 비상사태를 선포했다._\n• The unemployment portal was taken offline, and officials believe AI tools were used in attacks that have hit at least 17 states.\n  _실업수당 포털이 일시 중단됐으며, 당국은 AI 도구가 공격에 쓰인 것으로 보고 있고 최소 17개 주가 피해를 입었다._\n📝 `state of emergency` 비상사태 · `taken offline` (take offline) 접속을 차단하다·가동을 멈추다\n🔗 [NPR](https://www.npr.org/2026/12/12/nx-s1-6075916/maryland-declares-state-of-emergency-amid-payroll-and-benefits-cybersecurity-concern)\n\n**2. Rallies in more than 100 cities honor Jacky Liang, chef killed in New York subway**\n_뉴욕 지하철서 숨진 요리사 재키 량 추모 집회 100여개 도시서 열려_\n• Vigils and rallies were held on the 12th in more than 100 U.S. cities for Jacky Liang, a Chinese chef fatally attacked on a New York subway.\n  _뉴욕 지하철에서 폭행당해 숨진 중국계 요리사 재키 량을 추모하는 집회가 12일 미국 100여개 도시에서 열렸다._\n• Police have said there is no evidence so far that it was a hate crime.\n  _경찰은 지금까지 증오범죄라는 증거는 없다고 밝혔다._\n📝 `Vigils` (vigil) 추모 집회 · `fatally attacked` 폭행당해 숨진 · `hate crime` 증오범죄\n🔗 [NPR](https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally)",
+     "len": 1374,
+     "verified": true,
+     "posted": true,
+     "ts": "1797196179.846909"
+    },
+    {
+     "id": "english+US+realestate+1/1",
+     "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n_No new articles in this period / 해당 기간 새 기사 없음_",
+     "len": 85,
+     "verified": true,
+     "posted": true,
+     "ts": "1797196180.882739"
+    },
+    {
+     "id": "english+US+mobility+1/1",
+     "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n_No new articles in this period / 해당 기간 새 기사 없음_",
+     "len": 83,
+     "verified": true,
+     "posted": true,
+     "ts": "1797196181.888989"
+    }
+   ]
+  }
+ },
+ "result": "완료"
+}
