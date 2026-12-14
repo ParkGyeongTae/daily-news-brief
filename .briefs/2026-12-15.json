@@ -1,0 +1,686 @@
+{
+ "date": "2026-12-15",
+ "period": "12/12 06:00 ~ 12/15 06:00 KST",
+ "articles": [
+  {
+   "country": "KR",
+   "category": "경제",
+   "title": "코스피, 66.92포인트 오른 5131.24 마감…기관 순매수에 반등",
+   "summary": [
+    "14일 코스피는 66.92포인트(1.32%) 오른 5131.24에, 코스닥은 3.71% 오른 734.17에 마감했다.",
+    "기관이 4183억원을 순매수한 반면 개인은 3922억원, 외국인은 9643억원을 순매도했다."
+   ],
+   "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/14/20261214500235",
+   "source": "서울신문",
+   "date_evidence": "URL 날짜 2026/12/14, 검색결과 '14일 오후 3시30분 기준' 마감 시황",
+   "title_en": "KOSPI closes up 66.92 points at 5,131.24, rebounding on institutional buying",
+   "summary_en": [
+    "On the 14th, the KOSPI closed up 66.92 points (1.32%) at 5,131.24, and the KOSDAQ ended 3.71% higher at 734.17.",
+    "Institutions were net buyers of 418.3 billion won, while individuals and foreigners were net sellers of 392.2 billion won and 964.3 billion won."
+   ],
+   "expressions": [
+    [
+     "closed up",
+     "~만큼 오른 채 마감하다"
+    ],
+    [
+     "net buyers",
+     "순매수 주체"
+    ],
+    [
+     "rebounding",
+     "(rebound) 반등하다"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "정치",
+   "title": "이 대통령, 한준호·강유정 장관 임명안 순방 중 재가…청문보고서 채택 4시간만",
+   "summary": [
+    "이재명 대통령은 14일 G20 정상회의 참석차 미국 순방 중 한준호 행정안전부 장관 등의 임명안을 전자결재로 재가했다.",
+    "청문보고서 채택 약 4시간 만으로, 한 장관의 임기는 15일 0시부터 시작된다."
+   ],
+   "url": "https://www.newsis.com/view/NISX20261214_0003908133",
+   "source": "뉴시스",
+   "date_evidence": "URL에 20261214, 검색결과 14일 재가 보도",
+   "title_en": "President Lee approves appointments of Ministers Han Jun-ho and Kang Yu-jeong while abroad, 4 hours after hearing reports",
+   "summary_en": [
+    "On the 14th, President Lee Jae-myung signed off electronically on the appointment of Interior Minister Han Jun-ho and others while in the U.S. for the G20 summit.",
+    "The approval came about four hours after the confirmation hearing report was adopted, and Han's term begins at midnight on the 15th."
+   ],
+   "expressions": [
+    [
+     "signed off",
+     "(sign off) 결재하다, 승인하다"
+    ],
+    [
+     "confirmation hearing",
+     "인사청문회"
+    ],
+    [
+     "term begins",
+     "임기가 시작되다"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "정치",
+   "title": "국민의힘, 의사일정 전면 보이콧·범국민 서명운동 돌입",
+   "summary": [
+    "국민의힘은 14일 의원총회에서 내년 1월8일까지 열리는 12월 임시국회 의사일정에 참여하지 않고 장외투쟁을 병행하기로 했다.",
+    "조희대 대법원장 탄핵소추와 한준호 장관 임명에 대한 반발로, 15일부터 출퇴근길 집중 투쟁에 나선다."
+   ],
+   "url": "https://www.khan.co.kr/article/202612141842001/",
+   "source": "경향신문",
+   "date_evidence": "기사ID 202612141842(12/14 18:42 KST), 출퇴근길 투쟁은 202612142104015",
+   "title_en": "People Power Party launches full boycott of Assembly schedule and nationwide petition drive",
+   "summary_en": [
+    "At a caucus meeting on the 14th, the People Power Party decided to skip the December extraordinary session, which runs until Jan. 8, and take its fight to the streets.",
+    "Protesting the impeachment of Chief Justice Jo Hee-de and Minister Han Jun-ho's appointment, it will stage rush-hour protests starting on the 15th."
+   ],
+   "expressions": [
+    [
+     "caucus meeting",
+     "의원총회"
+    ],
+    [
+     "extraordinary session",
+     "임시국회"
+    ],
+    [
+     "rush-hour",
+     "출퇴근 시간대의"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "title": "경찰, '세무사 수석 부정행위' 수법 재현…단독 범행 여부 검증",
+   "summary": [
+    "서울경찰청은 14일 국립과학수사연구원에서 세무사시험 수석 합격자 한모씨의 AI 부정행위 수법을 약 3시간 동안 시연했다.",
+    "경찰은 외부 조력 없이 혼자 범행이 가능했는지 검증해 구속영장 재신청 여부를 검토하고 있다."
+   ],
+   "url": "https://www.fnnews.com/news/202612141746594508",
+   "source": "파이낸셜뉴스",
+   "date_evidence": "기사ID 202612141746(12/14 17:46 KST)",
+   "title_en": "Police reenact top-scoring tax accountant exam cheating method to verify solo-crime claim",
+   "summary_en": [
+    "On the 14th, Seoul police spent about three hours at the National Forensic Service reenacting the AI cheating method of Han, the top scorer on the tax accountant exam.",
+    "Police are checking whether he could have acted alone without outside help as they weigh whether to seek an arrest warrant again."
+   ],
+   "expressions": [
+    [
+     "reenacting",
+     "(reenact) 재현하다"
+    ],
+    [
+     "acted alone",
+     "단독으로 범행하다"
+    ],
+    [
+     "arrest warrant",
+     "구속영장"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "title": "무비자 입국 하루 만에… 제주공항 군용기 등 100여장 무단 촬영 중국인 모자 검거",
+   "summary": [
+    "제주경찰청은 지난 6일 제주공항에서 군용기·민간 항공기 사진 100여장을 무단 촬영한 50대 중국인 여성과 10대 아들을 붙잡아 조사 중이라고 밝혔다.",
+    "이들은 하루 전 무비자로 입국했으며, 경찰은 출국정지 후 대공 혐의점을 수사하고 있다."
+   ],
+   "url": "https://www.seoul.co.kr/news/society/accident/2026/12/14/20261214500042",
+   "source": "서울신문",
+   "date_evidence": "URL 날짜 2026/12/14",
+   "title_en": "Chinese mother and son caught taking 100-plus unauthorized photos of military aircraft at Jeju Airport a day after visa-free entry",
+   "summary_en": [
+    "Jeju police said they caught and are questioning a Chinese woman in her 50s and her teenage son who took over 100 unauthorized photos of military and civilian aircraft at Jeju Airport on the 6th.",
+    "The pair had entered visa-free the day before, and police have barred them from leaving the country while probing possible espionage."
+   ],
+   "expressions": [
+    [
+     "unauthorized photos",
+     "무단 촬영 사진"
+    ],
+    [
+     "visa-free",
+     "무비자의"
+    ],
+    [
+     "barred them from leaving the country",
+     "(bar ~ from leaving the country) 출국을 금지하다"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "부동산",
+   "title": "\"강남3구·한강벨트 하락세\"… 서울·경기 12곳 토허구역 1년 연장 가닥",
+   "summary": [
+    "국토교통부가 이달 말 만료되는 서울 전역과 경기 12곳의 토지거래허가구역 지정을 1년 연장하는 쪽으로 가닥을 잡은 것으로 알려졌다.",
+    "강남3구는 하락세지만 서울 외곽은 상승세여서 수요 차단 기조를 이어갈 전망이다."
+   ],
+   "url": "https://www.fnnews.com/news/202612141834094900",
+   "source": "파이낸셜뉴스",
+   "date_evidence": "기사ID 202612141834(12/14 18:34 KST)",
+   "title_en": "Seoul and 12 Gyeonggi areas likely to see land transaction permit zones extended by a year despite Gangnam declines",
+   "summary_en": [
+    "The Ministry of Land, Infrastructure and Transport is reportedly leaning toward extending land transaction permit zones covering all of Seoul and 12 Gyeonggi areas, which expire this month, by one year.",
+    "Prices are falling in Gangnam's three districts but still rising in outer Seoul, so curbs on demand are expected to stay."
+   ],
+   "expressions": [
+    [
+     "leaning toward",
+     "~쪽으로 기울다"
+    ],
+    [
+     "land transaction permit zones",
+     "토지거래허가구역"
+    ],
+    [
+     "curbs on demand",
+     "수요 억제(책)"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "부동산",
+   "title": "'내 집 마련' 기회 빼앗는 부정청약…경찰, 1호 집중 수사과제 지정",
+   "summary": [
+    "경찰은 14일부터 내년 4월 13일까지 위장전입·위장미혼·청약자격 매매 등 부정청약을 집중 수사한다.",
+    "국토부가 수사 의뢰한 117건 중 위장전입이 114건이었고, 지역별로는 인천이 56건으로 가장 많았다."
+   ],
+   "url": "https://www.fnnews.com/news/202612140925517014",
+   "source": "파이낸셜뉴스",
+   "date_evidence": "기사ID 202612140925(12/14 09:25 KST)",
+   "title_en": "Police make housing subscription fraud their top real estate crime target",
+   "summary_en": [
+    "From the 14th through April 13 next year, police will crack down on subscription fraud such as fake addresses, fake single status and selling eligibility.",
+    "Of the 117 cases referred by the land ministry, 114 involved fake addresses, and Incheon had the most at 56."
+   ],
+   "expressions": [
+    [
+     "crack down on",
+     "~을 단속하다"
+    ],
+    [
+     "subscription fraud",
+     "부정청약"
+    ],
+    [
+     "referred",
+     "(refer) (수사를) 의뢰하다"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "부동산",
+   "title": "LH \"대출규제 완화 시기상조…향후 5~6년간 100만가구 공급\"",
+   "summary": [
+    "이성훈 LH 사장은 14일 간담회에서 집값이 안정되는 중에 대출규제를 완화하는 것은 아직 이르다고 말했다.",
+    "택지지구 아파트 80만호에 매입임대·비아파트를 더해 향후 5~6년간 100만호 넘게 공급할 수 있다고 설명했다."
+   ],
+   "url": "https://www.fnnews.com/news/202612141856312856",
+   "source": "파이낸셜뉴스",
+   "date_evidence": "기사ID 202612141856(12/14 18:56 KST)",
+   "title_en": "LH says easing loan rules is premature, plans 1 million homes over next 5-6 years",
+   "summary_en": [
+    "At a press meeting on the 14th, LH CEO Lee Sung-hoon said it is too early to ease lending rules while home prices are stabilizing.",
+    "He said LH can supply over 1 million homes in the next five to six years, including 800,000 apartments in housing sites plus purchased rentals and non-apartments."
+   ],
+   "expressions": [
+    [
+     "too early",
+     "시기상조인"
+    ],
+    [
+     "ease lending rules",
+     "대출 규제를 완화하다"
+    ],
+    [
+     "home prices are stabilizing",
+     "(stabilize) 집값이 안정되다"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "모빌리티",
+   "title": "AI 안경에 카톡·티맵 탑재… 메시지 보내고 길 안내까지",
+   "summary": [
+    "카카오와 티맵모빌리티가 10일 국내 출시된 삼성전자·구글의 AI 안경 '인텔리전트 아이웨어'에 카카오톡과 도보 길안내 기능을 넣었다.",
+    "티맵은 횡단보도·계단·육교 등 보행 환경 정보를 음성으로 안내하며, 초기에는 안드로이드 스마트폰과만 연동된다."
+   ],
+   "url": "https://www.fnnews.com/news/202612141815475555",
+   "source": "파이낸셜뉴스",
+   "date_evidence": "기사ID 202612141815(12/14 18:15 KST)",
+   "title_en": "KakaoTalk and TMAP come to AI glasses, from sending messages to giving directions",
+   "summary_en": [
+    "Kakao and TMAP Mobility added KakaoTalk and walking directions to Samsung Electronics and Google's AI glasses, Intelligent Eyewear, launched in Korea on the 10th.",
+    "TMAP gives voice guidance on crosswalks, stairs, overpasses and other walking conditions, and initially pairs only with Android smartphones."
+   ],
+   "expressions": [
+    [
+     "walking directions",
+     "도보 길안내"
+    ],
+    [
+     "voice guidance",
+     "음성 안내"
+    ],
+    [
+     "pairs only with",
+     "(pair with) ~와만 연동되다"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "경제",
+   "title": "오라클, 장 마감 후 실적 발표…투자자들 자본 비용 부담에 긴장",
+   "summary": [
+    "오라클은 14일 장 마감 후 회계연도 2분기 실적을 발표하며, 주가는 AI 인프라 투자 지속성 우려로 올해 50% 떨어졌다.",
+    "옵션시장은 실적 발표 후 15% 주가 변동을 반영해 2011년 이후 가장 큰 폭을 예상하고 있다."
+   ],
+   "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+   "source": "CNBC",
+   "date_evidence": "URL 날짜 2026/12/14, 14일 장 마감 전 발행된 실적 프리뷰",
+   "title_en": "Oracle set to report earnings after the bell as investors are nervous about capital costs",
+   "summary_en": [
+    "Oracle reports fiscal second-quarter results after the bell on the 14th, with its stock down 50% this year on concerns about the AI buildout.",
+    "Market makers are pricing in a 15% swing after earnings, the biggest implied move for the stock since 2011."
+   ],
+   "expressions": [
+    [
+     "after the bell",
+     "장 마감 후"
+    ],
+    [
+     "pricing in",
+     "(price in) 가격에 반영하다"
+    ],
+    [
+     "implied move",
+     "내재 변동폭"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "경제",
+   "title": "백악관, 리사 쿡 연준 이사 해임 사유 청문회 개최",
+   "summary": [
+    "케빈 해싯 국가경제위원회 위원장 등 행정부 인사 3명이 14일 비공개 청문회를 열고 쿡 이사 해임 사유가 있는지 트럼프 대통령에게 서면 권고할 예정이다.",
+    "쿡 이사 측은 청문회에 참석하지 않기로 했다."
+   ],
+   "url": "https://www.npr.org/2026/12/14/nx-s1-6073526/white-house-to-hold-hearing-on-charges-against-lisa-cook",
+   "source": "NPR",
+   "date_evidence": "URL 날짜 2026/12/14, 14일 당일 청문회 예고 기사",
+   "title_en": "White House to hold 'hearing' on charges against Fed Governor Lisa Cook",
+   "summary_en": [
+    "Three administration officials, including National Economic Council director Kevin Hassett, hold a closed-door hearing on the 14th and will send Trump a written recommendation on whether there is cause to remove Cook.",
+    "Cook's side decided not to attend the hearing."
+   ],
+   "expressions": [
+    [
+     "closed-door hearing",
+     "비공개 청문회"
+    ],
+    [
+     "written recommendation",
+     "서면 권고"
+    ],
+    [
+     "cause to remove",
+     "해임 사유"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "정치",
+   "title": "트럼프, G20서 러시아·우크라이나 성탄절 휴전 발표",
+   "summary": [
+    "트럼프 대통령은 14일 플로리다 도럴에서 열린 G20 정상회의 개막 연설에서 러시아와 우크라이나가 12월 24~26일 '완전한 휴전'에 합의했다고 밝혔다.",
+    "앞서 발표한 새해·정교회 성탄절 휴전에 더해진 것으로, 푸틴 대통령은 화상으로 회의에 참석했다."
+   ],
+   "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178",
+   "source": "ABC News",
+   "date_evidence": "12/14(월) 오전 개막 전체회의 연설(전체회의 후 오찬 일정), ET 기준 12/14 16:00 이전",
+   "title_en": "At G20, Trump announces Christmas ceasefire between Russia and Ukraine",
+   "summary_en": [
+    "In opening remarks at the G20 summit in Doral, Florida, on the 14th, Trump said Russia and Ukraine agreed to a \"complete ceasefire\" for Dec. 24-26.",
+    "It adds to the New Year's and Orthodox Christmas truces announced earlier, and Putin joined the meeting virtually."
+   ],
+   "expressions": [
+    [
+     "opening remarks",
+     "개막 연설"
+    ],
+    [
+     "complete ceasefire",
+     "완전한 휴전"
+    ],
+    [
+     "joined the meeting virtually",
+     "(join virtually) 화상으로 참석하다"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "정치",
+   "title": "법원, 트럼프의 워싱턴 DC 골프장 재개발에 제동",
+   "summary": [
+    "아나 레예스 연방판사는 12일 이스트 포토맥 골프장과 공원을 무기한 개방하라는 가처분 명령을 내렸다.",
+    "국립공원관리청이 공지·의견 수렴 등 법적 절차를 거치지 않았다는 판단이며, 행정부는 항소 방침이다."
+   ],
+   "url": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
+   "source": "NPR",
+   "date_evidence": "URL 날짜 2026/12/13 (기간 중간일)",
+   "title_en": "Judge blocks Trump's DC golf course redo",
+   "summary_en": [
+    "U.S. District Judge Ana Reyes issued a preliminary injunction on the 12th ordering East Potomac golf course and park to remain open indefinitely.",
+    "She found the National Park Service skipped required steps such as public notice and comment, and the administration plans to appeal."
+   ],
+   "expressions": [
+    [
+     "preliminary injunction",
+     "가처분 명령"
+    ],
+    [
+     "remain open indefinitely",
+     "무기한 개방 상태를 유지하다"
+    ],
+    [
+     "public notice and comment",
+     "공고 및 의견 수렴"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "사회",
+   "title": "레오 14세 교황, 첫 신임 추기경 7명 발표…뉴욕 대주교 포함",
+   "summary": [
+    "레오 14세 교황은 13일 첫 신임 추기경 7명을 발표했으며, 로널드 힉스 뉴욕 대주교가 포함됐다.",
+    "이들은 2월 22일 추기경 회의(콘시스토리)에서 서임된다."
+   ],
+   "url": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals",
+   "source": "NPR",
+   "date_evidence": "URL 날짜 2026/12/13 (기간 중간일)",
+   "title_en": "New York archbishop named among Pope Leo's first new cardinals",
+   "summary_en": [
+    "Pope Leo XIV announced his first seven new cardinals on the 13th, including New York Archbishop Ronald Hicks.",
+    "They will be elevated at a consistory on Feb. 22."
+   ],
+   "expressions": [
+    [
+     "named among",
+     "~ 중 하나로 지명된"
+    ],
+    [
+     "elevated",
+     "(elevate) 승격시키다, 서임하다"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "사회",
+   "title": "남부에 폭우·돌발홍수·강풍…동부 해안으로 북상",
+   "summary": [
+    "13일 남부에 폭우와 강풍이 몰아쳐 텍사스 남동부에서 플로리다 팬핸들까지 돌발홍수 위험이 이어졌다.",
+    "태평양 북서부에서 시작된 이 폭풍은 캐스케이드·로키산맥에 눈을 뿌린 뒤 14일 동부 해안으로 북상할 것으로 예보됐다."
+   ],
+   "url": "https://abcnews.com/US/rain-flash-floods-strong-winds-slamming-south-heading/story?id=138884232",
+   "source": "ABC News",
+   "date_evidence": "검색결과 12/13(일) 기사 (기간 중간일)",
+   "title_en": "Rain, flash floods, strong winds slam the South before heading up the East Coast",
+   "summary_en": [
+    "Heavy rain and strong winds hit the South on the 13th, with flash-flood threats stretching from Southeast Texas to the Florida Panhandle.",
+    "The storm, which began in the Pacific Northwest and dumped snow on the Cascades and Rockies, was forecast to move up the East Coast on the 14th."
+   ],
+   "expressions": [
+    [
+     "flash-flood threats",
+     "돌발홍수 위험"
+    ],
+    [
+     "dumped snow",
+     "(dump snow) 폭설을 쏟아붓다"
+    ],
+    [
+     "move up the East Coast",
+     "동부 해안을 따라 북상하다"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "부동산",
+   "title": "美 30년 고정 모기지 금리 7.04%…일주일 새 0.27%p 하락",
+   "summary": [
+    "질로우 자료에 따르면 14일 30년 고정 주택구입 모기지 평균 금리는 7.04%로 일주일 전보다 0.27%p 내렸다.",
+    "30년 고정 재융자 금리는 7.07%, 15년 고정 구입 금리는 6.37%였다."
+   ],
+   "url": "https://finance.yahoo.com/personal-finance/mortgages/article/mortgage-and-refinance-rates-today-monday-december-14-2026-fixed-purchase-rates-move-lower-compared-to-fixed-refinance-rates-110000783.html",
+   "source": "Yahoo Finance",
+   "date_evidence": "제목 'Monday, December 14, 2026', 당일 오전 금리 기사",
+   "title_en": "U.S. 30-year fixed mortgage rate at 7.04%, down 27 basis points in a week",
+   "summary_en": [
+    "According to Zillow data, the average 30-year fixed purchase mortgage rate on the 14th was 7.04%, down 0.27 percentage point from a week earlier.",
+    "The 30-year fixed refinance rate was 7.07%, and the 15-year fixed purchase rate was 6.37%."
+   ],
+   "expressions": [
+    [
+     "30-year fixed",
+     "30년 고정금리"
+    ],
+    [
+     "refinance rate",
+     "재융자 금리"
+    ],
+    [
+     "percentage point",
+     "퍼센트포인트"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "모빌리티",
+   "title": "스텔란티스, 북미 공장 9곳 가동 중단에 주가 사상 최저",
+   "summary": [
+    "스텔란티스는 안토니오 필로사 CEO 체제 구조조정 속에 재고·비용을 줄이기 위해 북미 9개 공장을 1~8주간 멈춘다고 밝혔다.",
+    "주가는 14일 장 초반 약 8% 내린 3.06달러로 사상 최저를 기록했으며, 올해 들어 72% 폭락했다."
+   ],
+   "url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+   "source": "CNBC",
+   "date_evidence": "URL 날짜 2026/12/14, 14일 장 초반 주가 기사",
+   "title_en": "Stellantis stock falls to record low as automaker idles nine North American plants",
+   "summary_en": [
+    "Stellantis said it will idle nine North American sites for one to eight weeks to cut inventories and costs as it restructures under CEO Antonio Filosa.",
+    "Shares fell about 8% in early trading on the 14th to a record low of $3.06, having collapsed 72% this year."
+   ],
+   "expressions": [
+    [
+     "idle",
+     "(공장을) 가동 중단하다"
+    ],
+    [
+     "cut inventories",
+     "재고를 줄이다"
+    ],
+    [
+     "record low",
+     "사상 최저치"
+    ]
+   ]
+  }
+ ],
+ "headlines": [
+  {
+   "ko": "카카오·티맵모빌리티가 삼성·구글 AI 안경에 카톡과 도보 길안내 기능을 탑재했다",
+   "en": "Kakao and TMAP Mobility put KakaoTalk and walking navigation on Samsung and Google's AI glasses"
+  },
+  {
+   "ko": "국토부가 서울 전역과 경기 12곳 토지거래허가구역을 1년 연장하는 쪽으로 가닥을 잡았다",
+   "en": "The land ministry is moving toward a one-year extension of permit zones across Seoul and 12 Gyeonggi areas"
+  },
+  {
+   "ko": "코스피가 기관 순매수에 1.32% 오른 5131.24로 마감하며 5100선을 회복했다",
+   "en": "The KOSPI rose 1.32% to close at 5,131.24 on institutional buying, reclaiming the 5,100 level"
+  }
+ ],
+ "channels": {
+  "news": {
+   "channel": "C0C6NRNGE81",
+   "parent": {
+    "text": "📰 **Daily News Brief** | 2026-12-15 (화)\n_수집 기간: 12/12 06:00 ~ 12/15 06:00 KST_\n\n**오늘의 핵심**\n• 카카오·티맵모빌리티가 삼성·구글 AI 안경에 카톡과 도보 길안내 기능을 탑재했다\n• 국토부가 서울 전역과 경기 12곳 토지거래허가구역을 1년 연장하는 쪽으로 가닥을 잡았다\n• 코스피가 기관 순매수에 1.32% 오른 5131.24로 마감하며 5100선을 회복했다\n\n🧵 상세 뉴스는 스레드에서 분야별로 확인: 🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+    "verified": true,
+    "ts": "1797282478.218429"
+   },
+   "replies": [
+    {
+     "id": "news-KR-경제-1/1",
+     "text": "🇰🇷 **한국 · 💰 경제**\n**1. 코스피, 66.92포인트 오른 5131.24 마감…기관 순매수에 반등**\n• 14일 코스피는 66.92포인트(1.32%) 오른 5131.24에, 코스닥은 3.71% 오른 734.17에 마감했다.\n• 기관이 4183억원을 순매수한 반면 개인은 3922억원, 외국인은 9643억원을 순매도했다.\n🔗 [서울신문](https://www.seoul.co.kr/news/economy/securities/2026/12/14/20261214500235)",
+     "verified": true,
+     "ts": "1797282489.146489"
+    },
+    {
+     "id": "news-KR-정치-1/1",
+     "text": "🇰🇷 **한국 · 🏛️ 정치**\n**1. 이 대통령, 한준호·강유정 장관 임명안 순방 중 재가…청문보고서 채택 4시간만**\n• 이재명 대통령은 14일 G20 정상회의 참석차 미국 순방 중 한준호 행정안전부 장관 등의 임명안을 전자결재로 재가했다.\n• 청문보고서 채택 약 4시간 만으로, 한 장관의 임기는 15일 0시부터 시작된다.\n🔗 [뉴시스](https://www.newsis.com/view/NISX20261214_0003908133)\n\n**2. 국민의힘, 의사일정 전면 보이콧·범국민 서명운동 돌입**\n• 국민의힘은 14일 의원총회에서 내년 1월8일까지 열리는 12월 임시국회 의사일정에 참여하지 않고 장외투쟁을 병행하기로 했다.\n• 조희대 대법원장 탄핵소추와 한준호 장관 임명에 대한 반발로, 15일부터 출퇴근길 집중 투쟁에 나선다.\n🔗 [경향신문](https://www.khan.co.kr/article/202612141842001/)",
+     "verified": true,
+     "ts": "1797282493.709909"
+    },
+    {
+     "id": "news-KR-사회-1/1",
+     "text": "🇰🇷 **한국 · 👥 사회**\n**1. 경찰, '세무사 수석 부정행위' 수법 재현…단독 범행 여부 검증**\n• 서울경찰청은 14일 국립과학수사연구원에서 세무사시험 수석 합격자 한모씨의 AI 부정행위 수법을 약 3시간 동안 시연했다.\n• 경찰은 외부 조력 없이 혼자 범행이 가능했는지 검증해 구속영장 재신청 여부를 검토하고 있다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612141746594508)\n\n**2. 무비자 입국 하루 만에… 제주공항 군용기 등 100여장 무단 촬영 중국인 모자 검거**\n• 제주경찰청은 지난 6일 제주공항에서 군용기·민간 항공기 사진 100여장을 무단 촬영한 50대 중국인 여성과 10대 아들을 붙잡아 조사 중이라고 밝혔다.\n• 이들은 하루 전 무비자로 입국했으며, 경찰은 출국정지 후 대공 혐의점을 수사하고 있다.\n🔗 [서울신문](https://www.seoul.co.kr/news/society/accident/2026/12/14/20261214500042)",
+     "verified": true,
+     "ts": "1797282497.214219"
+    },
+    {
+     "id": "news-KR-부동산-1/1",
+     "text": "🇰🇷 **한국 · 🏠 부동산**\n**1. \"강남3구·한강벨트 하락세\"… 서울·경기 12곳 토허구역 1년 연장 가닥**\n• 국토교통부가 이달 말 만료되는 서울 전역과 경기 12곳의 토지거래허가구역 지정을 1년 연장하는 쪽으로 가닥을 잡은 것으로 알려졌다.\n• 강남3구는 하락세지만 서울 외곽은 상승세여서 수요 차단 기조를 이어갈 전망이다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612141834094900)\n\n**2. '내 집 마련' 기회 빼앗는 부정청약…경찰, 1호 집중 수사과제 지정**\n• 경찰은 14일부터 내년 4월 13일까지 위장전입·위장미혼·청약자격 매매 등 부정청약을 집중 수사한다.\n• 국토부가 수사 의뢰한 117건 중 위장전입이 114건이었고, 지역별로는 인천이 56건으로 가장 많았다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612140925517014)\n\n**3. LH \"대출규제 완화 시기상조…향후 5~6년간 100만가구 공급\"**\n• 이성훈 LH 사장은 14일 간담회에서 집값이 안정되는 중에 대출규제를 완화하는 것은 아직 이르다고 말했다.\n• 택지지구 아파트 80만호에 매입임대·비아파트를 더해 향후 5~6년간 100만호 넘게 공급할 수 있다고 설명했다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612141856312856)",
+     "verified": true,
+     "ts": "1797282503.428829"
+    },
+    {
+     "id": "news-KR-모빌리티-1/1",
+     "text": "🇰🇷 **한국 · 🚗 모빌리티**\n**1. AI 안경에 카톡·티맵 탑재… 메시지 보내고 길 안내까지**\n• 카카오와 티맵모빌리티가 10일 국내 출시된 삼성전자·구글의 AI 안경 '인텔리전트 아이웨어'에 카카오톡과 도보 길안내 기능을 넣었다.\n• 티맵은 횡단보도·계단·육교 등 보행 환경 정보를 음성으로 안내하며, 초기에는 안드로이드 스마트폰과만 연동된다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612141815475555)",
+     "verified": true,
+     "ts": "1797282505.571109"
+    },
+    {
+     "id": "news-US-경제-1/1",
+     "text": "🇺🇸 **미국 · 💰 경제**\n**1. 오라클, 장 마감 후 실적 발표…투자자들 자본 비용 부담에 긴장**\n• 오라클은 14일 장 마감 후 회계연도 2분기 실적을 발표하며, 주가는 AI 인프라 투자 지속성 우려로 올해 50% 떨어졌다.\n• 옵션시장은 실적 발표 후 15% 주가 변동을 반영해 2011년 이후 가장 큰 폭을 예상하고 있다.\n🔗 [CNBC](https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html)\n\n**2. 백악관, 리사 쿡 연준 이사 해임 사유 청문회 개최**\n• 케빈 해싯 국가경제위원회 위원장 등 행정부 인사 3명이 14일 비공개 청문회를 열고 쿡 이사 해임 사유가 있는지 트럼프 대통령에게 서면 권고할 예정이다.\n• 쿡 이사 측은 청문회에 참석하지 않기로 했다.\n🔗 [NPR](https://www.npr.org/2026/12/14/nx-s1-6073526/white-house-to-hold-hearing-on-charges-against-lisa-cook)",
+     "verified": true,
+     "ts": "1797282510.367319"
+    },
+    {
+     "id": "news-US-정치-1/1",
+     "text": "🇺🇸 **미국 · 🏛️ 정치**\n**1. 트럼프, G20서 러시아·우크라이나 성탄절 휴전 발표**\n• 트럼프 대통령은 14일 플로리다 도럴에서 열린 G20 정상회의 개막 연설에서 러시아와 우크라이나가 12월 24~26일 '완전한 휴전'에 합의했다고 밝혔다.\n• 앞서 발표한 새해·정교회 성탄절 휴전에 더해진 것으로, 푸틴 대통령은 화상으로 회의에 참석했다.\n🔗 [ABC News](https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178)\n\n**2. 법원, 트럼프의 워싱턴 DC 골프장 재개발에 제동**\n• 아나 레예스 연방판사는 12일 이스트 포토맥 골프장과 공원을 무기한 개방하라는 가처분 명령을 내렸다.\n• 국립공원관리청이 공지·의견 수렴 등 법적 절차를 거치지 않았다는 판단이며, 행정부는 항소 방침이다.\n🔗 [NPR](https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo)",
+     "verified": true,
+     "ts": "1797282513.983789"
+    },
+    {
+     "id": "news-US-사회-1/1",
+     "text": "🇺🇸 **미국 · 👥 사회**\n**1. 레오 14세 교황, 첫 신임 추기경 7명 발표…뉴욕 대주교 포함**\n• 레오 14세 교황은 13일 첫 신임 추기경 7명을 발표했으며, 로널드 힉스 뉴욕 대주교가 포함됐다.\n• 이들은 2월 22일 추기경 회의(콘시스토리)에서 서임된다.\n🔗 [NPR](https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals)\n\n**2. 남부에 폭우·돌발홍수·강풍…동부 해안으로 북상**\n• 13일 남부에 폭우와 강풍이 몰아쳐 텍사스 남동부에서 플로리다 팬핸들까지 돌발홍수 위험이 이어졌다.\n• 태평양 북서부에서 시작된 이 폭풍은 캐스케이드·로키산맥에 눈을 뿌린 뒤 14일 동부 해안으로 북상할 것으로 예보됐다.\n🔗 [ABC News](https://abcnews.com/US/rain-flash-floods-strong-winds-slamming-south-heading/story?id=138884232)",
+     "verified": true,
+     "ts": "1797282518.486839"
+    },
+    {
+     "id": "news-US-부동산-1/1",
+     "text": "🇺🇸 **미국 · 🏠 부동산**\n**1. 美 30년 고정 모기지 금리 7.04%…일주일 새 0.27%p 하락**\n• 질로우 자료에 따르면 14일 30년 고정 주택구입 모기지 평균 금리는 7.04%로 일주일 전보다 0.27%p 내렸다.\n• 30년 고정 재융자 금리는 7.07%, 15년 고정 구입 금리는 6.37%였다.\n🔗 [Yahoo Finance](https://finance.yahoo.com/personal-finance/mortgages/article/mortgage-and-refinance-rates-today-monday-december-14-2026-fixed-purchase-rates-move-lower-compared-to-fixed-refinance-rates-110000783.html)",
+     "verified": true,
+     "ts": "1797282520.922409"
+    },
+    {
+     "id": "news-US-모빌리티-1/1",
+     "text": "🇺🇸 **미국 · 🚗 모빌리티**\n**1. 스텔란티스, 북미 공장 9곳 가동 중단에 주가 사상 최저**\n• 스텔란티스는 안토니오 필로사 CEO 체제 구조조정 속에 재고·비용을 줄이기 위해 북미 9개 공장을 1~8주간 멈춘다고 밝혔다.\n• 주가는 14일 장 초반 약 8% 내린 3.06달러로 사상 최저를 기록했으며, 올해 들어 72% 폭락했다.\n🔗 [CNBC](https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html)",
+     "verified": true,
+     "ts": "1797282523.052039"
+    }
+   ]
+  },
+  "english": {
+   "channel": "C0C6KR1MEEP",
+   "parent": {
+    "text": "📚 **Daily News English Brief** | 2026-12-15 (화)\n_수집 기간: 12/12 06:00 ~ 12/15 06:00 KST_\n\n**Today's Headlines / 오늘의 핵심**\n• Kakao and TMAP Mobility put KakaoTalk and walking navigation on Samsung and Google's AI glasses\n  _카카오·티맵모빌리티가 삼성·구글 AI 안경에 카톡과 도보 길안내 기능을 탑재했다_\n• The land ministry is moving toward a one-year extension of permit zones across Seoul and 12 Gyeonggi areas\n  _국토부가 서울 전역과 경기 12곳 토지거래허가구역을 1년 연장하는 쪽으로 가닥을 잡았다_\n• The KOSPI rose 1.32% to close at 5,131.24 on institutional buying, reclaiming the 5,100 level\n  _코스피가 기관 순매수에 1.32% 오른 5131.24로 마감하며 5100선을 회복했다_\n\n🧵 Category threads / 스레드에서 분야별 확인: 🇰🇷 Korea·🇺🇸 US (Economy · Politics · Society · Real Estate · Mobility)",
+    "verified": true,
+    "ts": "1797282531.181549"
+   },
+   "replies": [
+    {
+     "id": "english-KR-경제-1/1",
+     "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n**1. KOSPI closes up 66.92 points at 5,131.24, rebounding on institutional buying**\n_코스피, 66.92포인트 오른 5131.24 마감…기관 순매수에 반등_\n• On the 14th, the KOSPI closed up 66.92 points (1.32%) at 5,131.24, and the KOSDAQ ended 3.71% higher at 734.17.\n  _14일 코스피는 66.92포인트(1.32%) 오른 5131.24에, 코스닥은 3.71% 오른 734.17에 마감했다._\n• Institutions were net buyers of 418.3 billion won, while individuals and foreigners were net sellers of 392.2 billion won and 964.3 billion won.\n  _기관이 4183억원을 순매수한 반면 개인은 3922억원, 외국인은 9643억원을 순매도했다._\n📝 `closed up` ~만큼 오른 채 마감하다 · `net buyers` 순매수 주체 · `rebounding` (rebound) 반등하다\n🔗 [서울신문](https://www.seoul.co.kr/news/economy/securities/2026/12/14/20261214500235)",
+     "verified": true,
+     "ts": "1797282535.762159"
+    },
+    {
+     "id": "english-KR-정치-1/1",
+     "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n**1. President Lee approves appointments of Ministers Han Jun-ho and Kang Yu-jeong while abroad, 4 hours after hearing reports**\n_이 대통령, 한준호·강유정 장관 임명안 순방 중 재가…청문보고서 채택 4시간만_\n• On the 14th, President Lee Jae-myung signed off electronically on the appointment of Interior Minister Han Jun-ho and others while in the U.S. for the G20 summit.\n  _이재명 대통령은 14일 G20 정상회의 참석차 미국 순방 중 한준호 행정안전부 장관 등의 임명안을 전자결재로 재가했다._\n• The approval came about four hours after the confirmation hearing report was adopted, and Han's term begins at midnight on the 15th.\n  _청문보고서 채택 약 4시간 만으로, 한 장관의 임기는 15일 0시부터 시작된다._\n📝 `signed off` (sign off) 결재하다, 승인하다 · `confirmation hearing` 인사청문회 · `term begins` 임기가 시작되다\n🔗 [뉴시스](https://www.newsis.com/view/NISX20261214_0003908133)\n\n**2. People Power Party launches full boycott of Assembly schedule and nationwide petition drive**\n_국민의힘, 의사일정 전면 보이콧·범국민 서명운동 돌입_\n• At a caucus meeting on the 14th, the People Power Party decided to skip the December extraordinary session, which runs until Jan. 8, and take its fight to the streets.\n  _국민의힘은 14일 의원총회에서 내년 1월8일까지 열리는 12월 임시국회 의사일정에 참여하지 않고 장외투쟁을 병행하기로 했다._\n• Protesting the impeachment of Chief Justice Jo Hee-de and Minister Han Jun-ho's appointment, it will stage rush-hour protests starting on the 15th.\n  _조희대 대법원장 탄핵소추와 한준호 장관 임명에 대한 반발로, 15일부터 출퇴근길 집중 투쟁에 나선다._\n📝 `caucus meeting` 의원총회 · `extraordinary session` 임시국회 · `rush-hour` 출퇴근 시간대의\n🔗 [경향신문](https://www.khan.co.kr/article/202612141842001/)",
+     "verified": true,
+     "ts": "1797282541.724529"
+    },
+    {
+     "id": "english-KR-사회-1/1",
+     "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n**1. Police reenact top-scoring tax accountant exam cheating method to verify solo-crime claim**\n_경찰, '세무사 수석 부정행위' 수법 재현…단독 범행 여부 검증_\n• On the 14th, Seoul police spent about three hours at the National Forensic Service reenacting the AI cheating method of Han, the top scorer on the tax accountant exam.\n  _서울경찰청은 14일 국립과학수사연구원에서 세무사시험 수석 합격자 한모씨의 AI 부정행위 수법을 약 3시간 동안 시연했다._\n• Police are checking whether he could have acted alone without outside help as they weigh whether to seek an arrest warrant again.\n  _경찰은 외부 조력 없이 혼자 범행이 가능했는지 검증해 구속영장 재신청 여부를 검토하고 있다._\n📝 `reenacting` (reenact) 재현하다 · `acted alone` 단독으로 범행하다 · `arrest warrant` 구속영장\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612141746594508)\n\n**2. Chinese mother and son caught taking 100-plus unauthorized photos of military aircraft at Jeju Airport a day after visa-free entry**\n_무비자 입국 하루 만에… 제주공항 군용기 등 100여장 무단 촬영 중국인 모자 검거_\n• Jeju police said they caught and are questioning a Chinese woman in her 50s and her teenage son who took over 100 unauthorized photos of military and civilian aircraft at Jeju Airport on the 6th.\n  _제주경찰청은 지난 6일 제주공항에서 군용기·민간 항공기 사진 100여장을 무단 촬영한 50대 중국인 여성과 10대 아들을 붙잡아 조사 중이라고 밝혔다._\n• The pair had entered visa-free the day before, and police have barred them from leaving the country while probing possible espionage.\n  _이들은 하루 전 무비자로 입국했으며, 경찰은 출국정지 후 대공 혐의점을 수사하고 있다._\n📝 `unauthorized photos` 무단 촬영 사진 · `visa-free` 무비자의 · `barred them from leaving the country` (bar ~ from leaving the country) 출국을 금지하다\n🔗 [서울신문](https://www.seoul.co.kr/news/society/accident/2026/12/14/20261214500042)",
+     "verified": true,
+     "ts": "1797282549.319639"
+    },
+    {
+     "id": "english-KR-부동산-1/1",
+     "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n**1. Seoul and 12 Gyeonggi areas likely to see land transaction permit zones extended by a year despite Gangnam declines**\n_\"강남3구·한강벨트 하락세\"… 서울·경기 12곳 토허구역 1년 연장 가닥_\n• The Ministry of Land, Infrastructure and Transport is reportedly leaning toward extending land transaction permit zones covering all of Seoul and 12 Gyeonggi areas, which expire this month, by one year.\n  _국토교통부가 이달 말 만료되는 서울 전역과 경기 12곳의 토지거래허가구역 지정을 1년 연장하는 쪽으로 가닥을 잡은 것으로 알려졌다._\n• Prices are falling in Gangnam's three districts but still rising in outer Seoul, so curbs on demand are expected to stay.\n  _강남3구는 하락세지만 서울 외곽은 상승세여서 수요 차단 기조를 이어갈 전망이다._\n📝 `leaning toward` ~쪽으로 기울다 · `land transaction permit zones` 토지거래허가구역 · `curbs on demand` 수요 억제(책)\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612141834094900)\n\n**2. Police make housing subscription fraud their top real estate crime target**\n_'내 집 마련' 기회 빼앗는 부정청약…경찰, 1호 집중 수사과제 지정_\n• From the 14th through April 13 next year, police will crack down on subscription fraud such as fake addresses, fake single status and selling eligibility.\n  _경찰은 14일부터 내년 4월 13일까지 위장전입·위장미혼·청약자격 매매 등 부정청약을 집중 수사한다._\n• Of the 117 cases referred by the land ministry, 114 involved fake addresses, and Incheon had the most at 56.\n  _국토부가 수사 의뢰한 117건 중 위장전입이 114건이었고, 지역별로는 인천이 56건으로 가장 많았다._\n📝 `crack down on` ~을 단속하다 · `subscription fraud` 부정청약 · `referred` (refer) (수사를) 의뢰하다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612140925517014)\n\n**3. LH says easing loan rules is premature, plans 1 million homes over next 5-6 years**\n_LH \"대출규제 완화 시기상조…향후 5~6년간 100만가구 공급\"_\n• At a press meeting on the 14th, LH CEO Lee Sung-hoon said it is too early to ease lending rules while home prices are stabilizing.\n  _이성훈 LH 사장은 14일 간담회에서 집값이 안정되는 중에 대출규제를 완화하는 것은 아직 이르다고 말했다._\n• He said LH can supply over 1 million homes in the next five to six years, including 800,000 apartments in housing sites plus purchased rentals and non-apartments.\n  _택지지구 아파트 80만호에 매입임대·비아파트를 더해 향후 5~6년간 100만호 넘게 공급할 수 있다고 설명했다._\n📝 `too early` 시기상조인 · `ease lending rules` 대출 규제를 완화하다 · `home prices are stabilizing` (stabilize) 집값이 안정되다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612141856312856)",
+     "verified": true,
+     "ts": "1797282557.877909"
+    },
+    {
+     "id": "english-KR-모빌리티-1/1",
+     "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n**1. KakaoTalk and TMAP come to AI glasses, from sending messages to giving directions**\n_AI 안경에 카톡·티맵 탑재… 메시지 보내고 길 안내까지_\n• Kakao and TMAP Mobility added KakaoTalk and walking directions to Samsung Electronics and Google's AI glasses, Intelligent Eyewear, launched in Korea on the 10th.\n  _카카오와 티맵모빌리티가 10일 국내 출시된 삼성전자·구글의 AI 안경 '인텔리전트 아이웨어'에 카카오톡과 도보 길안내 기능을 넣었다._\n• TMAP gives voice guidance on crosswalks, stairs, overpasses and other walking conditions, and initially pairs only with Android smartphones.\n  _티맵은 횡단보도·계단·육교 등 보행 환경 정보를 음성으로 안내하며, 초기에는 안드로이드 스마트폰과만 연동된다._\n📝 `walking directions` 도보 길안내 · `voice guidance` 음성 안내 · `pairs only with` (pair with) ~와만 연동되다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612141815475555)",
+     "verified": true,
+     "ts": "1797282561.411879"
+    },
+    {
+     "id": "english-US-경제-1/1",
+     "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n**1. Oracle set to report earnings after the bell as investors are nervous about capital costs**\n_오라클, 장 마감 후 실적 발표…투자자들 자본 비용 부담에 긴장_\n• Oracle reports fiscal second-quarter results after the bell on the 14th, with its stock down 50% this year on concerns about the AI buildout.\n  _오라클은 14일 장 마감 후 회계연도 2분기 실적을 발표하며, 주가는 AI 인프라 투자 지속성 우려로 올해 50% 떨어졌다._\n• Market makers are pricing in a 15% swing after earnings, the biggest implied move for the stock since 2011.\n  _옵션시장은 실적 발표 후 15% 주가 변동을 반영해 2011년 이후 가장 큰 폭을 예상하고 있다._\n📝 `after the bell` 장 마감 후 · `pricing in` (price in) 가격에 반영하다 · `implied move` 내재 변동폭\n🔗 [CNBC](https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html)\n\n**2. White House to hold 'hearing' on charges against Fed Governor Lisa Cook**\n_백악관, 리사 쿡 연준 이사 해임 사유 청문회 개최_\n• Three administration officials, including National Economic Council director Kevin Hassett, hold a closed-door hearing on the 14th and will send Trump a written recommendation on whether there is cause to remove Cook.\n  _케빈 해싯 국가경제위원회 위원장 등 행정부 인사 3명이 14일 비공개 청문회를 열고 쿡 이사 해임 사유가 있는지 트럼프 대통령에게 서면 권고할 예정이다._\n• Cook's side decided not to attend the hearing.\n  _쿡 이사 측은 청문회에 참석하지 않기로 했다._\n📝 `closed-door hearing` 비공개 청문회 · `written recommendation` 서면 권고 · `cause to remove` 해임 사유\n🔗 [NPR](https://www.npr.org/2026/12/14/nx-s1-6073526/white-house-to-hold-hearing-on-charges-against-lisa-cook)",
+     "verified": true,
+     "ts": "1797282568.063179"
+    },
+    {
+     "id": "english-US-정치-1/1",
+     "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n**1. At G20, Trump announces Christmas ceasefire between Russia and Ukraine**\n_트럼프, G20서 러시아·우크라이나 성탄절 휴전 발표_\n• In opening remarks at the G20 summit in Doral, Florida, on the 14th, Trump said Russia and Ukraine agreed to a \"complete ceasefire\" for Dec. 24-26.\n  _트럼프 대통령은 14일 플로리다 도럴에서 열린 G20 정상회의 개막 연설에서 러시아와 우크라이나가 12월 24~26일 '완전한 휴전'에 합의했다고 밝혔다._\n• It adds to the New Year's and Orthodox Christmas truces announced earlier, and Putin joined the meeting virtually.\n  _앞서 발표한 새해·정교회 성탄절 휴전에 더해진 것으로, 푸틴 대통령은 화상으로 회의에 참석했다._\n📝 `opening remarks` 개막 연설 · `complete ceasefire` 완전한 휴전 · `joined the meeting virtually` (join virtually) 화상으로 참석하다\n🔗 [ABC News](https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178)\n\n**2. Judge blocks Trump's DC golf course redo**\n_법원, 트럼프의 워싱턴 DC 골프장 재개발에 제동_\n• U.S. District Judge Ana Reyes issued a preliminary injunction on the 12th ordering East Potomac golf course and park to remain open indefinitely.\n  _아나 레예스 연방판사는 12일 이스트 포토맥 골프장과 공원을 무기한 개방하라는 가처분 명령을 내렸다._\n• She found the National Park Service skipped required steps such as public notice and comment, and the administration plans to appeal.\n  _국립공원관리청이 공지·의견 수렴 등 법적 절차를 거치지 않았다는 판단이며, 행정부는 항소 방침이다._\n📝 `preliminary injunction` 가처분 명령 · `remain open indefinitely` 무기한 개방 상태를 유지하다 · `public notice and comment` 공고 및 의견 수렴\n🔗 [NPR](https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo)",
+     "verified": true,
+     "ts": "1797282574.326999"
+    },
+    {
+     "id": "english-US-사회-1/1",
+     "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n**1. New York archbishop named among Pope Leo's first new cardinals**\n_레오 14세 교황, 첫 신임 추기경 7명 발표…뉴욕 대주교 포함_\n• Pope Leo XIV announced his first seven new cardinals on the 13th, including New York Archbishop Ronald Hicks.\n  _레오 14세 교황은 13일 첫 신임 추기경 7명을 발표했으며, 로널드 힉스 뉴욕 대주교가 포함됐다._\n• They will be elevated at a consistory on Feb. 22.\n  _이들은 2월 22일 추기경 회의(콘시스토리)에서 서임된다._\n📝 `named among` ~ 중 하나로 지명된 · `elevated` (elevate) 승격시키다, 서임하다\n🔗 [NPR](https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals)\n\n**2. Rain, flash floods, strong winds slam the South before heading up the East Coast**\n_남부에 폭우·돌발홍수·강풍…동부 해안으로 북상_\n• Heavy rain and strong winds hit the South on the 13th, with flash-flood threats stretching from Southeast Texas to the Florida Panhandle.\n  _13일 남부에 폭우와 강풍이 몰아쳐 텍사스 남동부에서 플로리다 팬핸들까지 돌발홍수 위험이 이어졌다._\n• The storm, which began in the Pacific Northwest and dumped snow on the Cascades and Rockies, was forecast to move up the East Coast on the 14th.\n  _태평양 북서부에서 시작된 이 폭풍은 캐스케이드·로키산맥에 눈을 뿌린 뒤 14일 동부 해안으로 북상할 것으로 예보됐다._\n📝 `flash-flood threats` 돌발홍수 위험 · `dumped snow` (dump snow) 폭설을 쏟아붓다 · `move up the East Coast` 동부 해안을 따라 북상하다\n🔗 [ABC News](https://abcnews.com/US/rain-flash-floods-strong-winds-slamming-south-heading/story?id=138884232)",
+     "verified": true,
+     "ts": "1797282580.114619"
+    },
+    {
+     "id": "english-US-부동산-1/1",
+     "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n**1. U.S. 30-year fixed mortgage rate at 7.04%, down 27 basis points in a week**\n_美 30년 고정 모기지 금리 7.04%…일주일 새 0.27%p 하락_\n• According to Zillow data, the average 30-year fixed purchase mortgage rate on the 14th was 7.04%, down 0.27 percentage point from a week earlier.\n  _질로우 자료에 따르면 14일 30년 고정 주택구입 모기지 평균 금리는 7.04%로 일주일 전보다 0.27%p 내렸다._\n• The 30-year fixed refinance rate was 7.07%, and the 15-year fixed purchase rate was 6.37%.\n  _30년 고정 재융자 금리는 7.07%, 15년 고정 구입 금리는 6.37%였다._\n📝 `30-year fixed` 30년 고정금리 · `refinance rate` 재융자 금리 · `percentage point` 퍼센트포인트\n🔗 [Yahoo Finance](https://finance.yahoo.com/personal-finance/mortgages/article/mortgage-and-refinance-rates-today-monday-december-14-2026-fixed-purchase-rates-move-lower-compared-to-fixed-refinance-rates-110000783.html)",
+     "verified": true,
+     "ts": "1797282583.754489"
+    },
+    {
+     "id": "english-US-모빌리티-1/1",
+     "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n**1. Stellantis stock falls to record low as automaker idles nine North American plants**\n_스텔란티스, 북미 공장 9곳 가동 중단에 주가 사상 최저_\n• Stellantis said it will idle nine North American sites for one to eight weeks to cut inventories and costs as it restructures under CEO Antonio Filosa.\n  _스텔란티스는 안토니오 필로사 CEO 체제 구조조정 속에 재고·비용을 줄이기 위해 북미 9개 공장을 1~8주간 멈춘다고 밝혔다._\n• Shares fell about 8% in early trading on the 14th to a record low of $3.06, having collapsed 72% this year.\n  _주가는 14일 장 초반 약 8% 내린 3.06달러로 사상 최저를 기록했으며, 올해 들어 72% 폭락했다._\n📝 `idle` (공장을) 가동 중단하다 · `cut inventories` 재고를 줄이다 · `record low` 사상 최저치\n🔗 [CNBC](https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html)",
+     "verified": true,
+     "ts": "1797282587.017979"
+    }
+   ]
+  }
+ },
+ "result": "완료: news 1+10, english 1+10 게시"
+}
