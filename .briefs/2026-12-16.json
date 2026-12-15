@@ -1,0 +1,890 @@
+{
+ "date": "2026-12-16",
+ "period": "12/13 06:00 ~ 12/16 06:00 KST",
+ "articles": [
+  {
+   "country": "KR",
+   "category": "econ",
+   "ko_title": "코스피, 외국인 2조8029억원 순매도에 2.36% 급락…5010.04 마감",
+   "ko": [
+    "15일 코스피는 121.20포인트(2.36%) 내린 5010.04로 마감했고, 장중 4899.99까지 밀렸다.",
+    "외국인이 2조8029억원을 순매도한 반면 개인은 1조6905억원, 기관은 3015억원을 순매수했다."
+   ],
+   "en_title": "KOSPI tumbles 2.36% to 5,010.04 as foreigners net sell 2.8029 trillion won",
+   "en": [
+    "The KOSPI fell 121.20 points, or 2.36%, to close at 5,010.04 on the 15th, after sliding as low as 4,899.99 intraday.",
+    "Foreign investors were net sellers of 2.8029 trillion won, while individuals and institutions net bought 1.6905 trillion won and 301.5 billion won."
+   ],
+   "expr": [
+    [
+     "tumbles",
+     "tumble",
+     "급락하다"
+    ],
+    [
+     "intraday",
+     null,
+     "장중"
+    ],
+    [
+     "net sellers",
+     null,
+     "순매도 주체"
+    ]
+   ],
+   "source": "서울신문",
+   "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/15/20261215500167",
+   "date_evidence": "URL 2026/12/15, 15일 장 마감 시황(15:30 KST)"
+  },
+  {
+   "country": "KR",
+   "category": "econ",
+   "ko_title": "한은, 물가목표 2% 2년 더 유지…신현송 \"물가 안정 확신 들 때까지 대응\"",
+   "ko": [
+    "한국은행이 소비자물가 상승률 2%를 목표로 하는 현행 물가안정목표제를 앞으로 2년간 유지하기로 했다.",
+    "신현송 총재는 물가가 목표 수준에 안정적으로 수렴한다는 확신이 들 때까지 대응하겠다며 추가 금리 인상 가능성을 열어뒀다."
+   ],
+   "en_title": "BOK keeps its 2% inflation target for two more years; Governor Shin vows to act until price stability is assured",
+   "en": [
+    "The Bank of Korea decided to keep its current inflation-targeting framework, aiming for 2% consumer price growth, for the next two years.",
+    "Governor Shin Hyun-song said the bank will respond until it is confident prices are settling at the target, leaving the door open to further rate hikes."
+   ],
+   "expr": [
+    [
+     "inflation target",
+     null,
+     "물가 목표"
+    ],
+    [
+     "leaving the door open to",
+     "leave the door open to",
+     "~의 가능성을 열어두다"
+    ],
+    [
+     "rate hikes",
+     null,
+     "금리 인상"
+    ]
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612151432221052",
+   "date_evidence": "기사 ID 2026-12-15 14:32 KST"
+  },
+  {
+   "country": "KR",
+   "category": "pol",
+   "ko_title": "한동훈, 영남대 앞 집회서 날아든 물체에 맞아…70대 여성 경찰 조사",
+   "ko": [
+    "15일 경북 경산 영남대 앞 대학생 집회에 참석한 한동훈 무소속 의원이 날아든 물체에 오른쪽 눈 부위를 맞았으나 큰 외상은 없는 것으로 파악됐다.",
+    "경산경찰서는 물체를 던진 70대 여성 A씨를 임의동행해 조사 중이며, A씨는 혐의를 시인한 것으로 알려졌다."
+   ],
+   "en_title": "Han Dong-hoon hit by thrown object at Yeungnam University rally; woman in her 70s questioned by police",
+   "en": [
+    "Independent lawmaker Han Dong-hoon was hit near his right eye by a thrown object at a student rally outside Yeungnam University in Gyeongsan, North Gyeongsang Province, on the 15th, but suffered no serious injury.",
+    "Gyeongsan police took the woman in her 70s, identified as A, in for voluntary questioning, and she reportedly admitted to the act."
+   ],
+   "expr": [
+    [
+     "thrown object",
+     null,
+     "던져진 물체"
+    ],
+    [
+     "voluntary questioning",
+     null,
+     "임의동행 조사"
+    ],
+    [
+     "admitted to",
+     "admit to",
+     "~을 시인하다"
+    ]
+   ],
+   "source": "서울신문",
+   "url": "https://www.seoul.co.kr/news/society/2026/12/15/20261215500234",
+   "date_evidence": "URL 2026/12/15, 기사 내 '15일' 사건"
+  },
+  {
+   "country": "KR",
+   "category": "pol",
+   "ko_title": "한준호 행안부 장관 취임 첫날…민주당 \"무분별한 인신공격으로 청문회 취지 훼손, 제도 개선\"",
+   "ko": [
+    "더불어민주당은 15일 한준호 행정안전부 장관 취임 첫날 무분별한 인신공격으로 인사청문회 취지가 훼손됐다며 제도를 개선하겠다고 밝혔다."
+   ],
+   "en_title": "On Interior Minister Han Joon-ho's first day, Democrats vow reform, saying indiscriminate personal attacks undermined the hearing",
+   "en": [
+    "On the 15th, Interior Minister Han Joon-ho's first day in office, the Democratic Party said indiscriminate personal attacks had undermined the purpose of confirmation hearings and vowed to reform the system."
+   ],
+   "expr": [
+    [
+     "personal attacks",
+     null,
+     "인신공격"
+    ],
+    [
+     "confirmation hearings",
+     null,
+     "인사청문회"
+    ],
+    [
+     "first day in office",
+     null,
+     "취임 첫날"
+    ]
+   ],
+   "source": "경향신문",
+   "url": "https://www.khan.co.kr/article/202612151100001/",
+   "date_evidence": "기사 ID 2026-12-15 11:00 KST"
+  },
+  {
+   "country": "KR",
+   "category": "pol",
+   "ko_title": "이 대통령, G20서 \"성장 기회 나누는 것이 더 큰 성장 원동력…모두의 성장\"",
+   "ko": [
+    "G20 정상회의에 참석한 이재명 대통령은 성장 기회를 나누는 것이 더 큰 성장의 원동력이라며 '모두의 성장'을 강조했다."
+   ],
+   "en_title": "At the G20, President Lee says sharing growth opportunities drives bigger growth, calling for 'growth for all'",
+   "en": [
+    "President Lee Jae-myung, attending the G20 summit, said sharing growth opportunities is a bigger driver of growth, stressing 'growth for all.'"
+   ],
+   "expr": [
+    [
+     "growth opportunities",
+     null,
+     "성장 기회"
+    ],
+    [
+     "driver of growth",
+     null,
+     "성장 원동력"
+    ]
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612150159526990",
+   "date_evidence": "기사 ID 2026-12-15 01:59 KST"
+  },
+  {
+   "country": "KR",
+   "category": "soc",
+   "ko_title": "충남 서산서 횡단보도 건너던 초등학생, 통근버스에 치여 숨져",
+   "ko": [
+    "15일 오후 충남 서산시 어린이보호구역 횡단보도에서 통근버스가 초등학생을 들이받아 학생이 숨졌다.",
+    "버스 기사는 운전 중 학생을 발견하지 못했다고 진술한 것으로 알려졌고, 경찰이 사고 경위를 조사하고 있다."
+   ],
+   "en_title": "Elementary student killed by commuter bus at crosswalk in Seosan, South Chungcheong",
+   "en": [
+    "A commuter bus struck and killed an elementary school student at a crosswalk in a school zone in Seosan, South Chungcheong Province, on the afternoon of the 15th.",
+    "The driver reportedly told police they did not see the student while driving, and police are investigating the circumstances of the crash."
+   ],
+   "expr": [
+    [
+     "struck and killed",
+     "strike and kill",
+     "치어 숨지게 하다"
+    ],
+    [
+     "school zone",
+     null,
+     "어린이보호구역"
+    ],
+    [
+     "circumstances of the crash",
+     null,
+     "사고 경위"
+    ]
+   ],
+   "source": "서울신문",
+   "url": "https://www.seoul.co.kr/news/society/2026/12/15/20261215500235",
+   "date_evidence": "URL 2026/12/15, 기사 내 '15일 오후' 사고"
+  },
+  {
+   "country": "KR",
+   "category": "soc",
+   "ko_title": "\"엄마를 신고합니다\" 초등생의 112 문자…생성형 AI 조언 따른 것",
+   "ko": [
+    "서울 은평구의 한 초등학생이 생성형 AI 챗봇 '제미나이'의 조언을 따라 엄마를 신고하는 112 문자를 보냈다.",
+    "경찰은 아동학대 신고로 접수해 출동했지만 학대 정황이 없다고 판단해 사건을 종결했다."
+   ],
+   "en_title": "'I'm reporting my mom': an elementary student's 112 text was prompted by generative AI",
+   "en": [
+    "An elementary school student in Eunpyeong, Seoul, texted the 112 emergency line to report their mother after following advice from the generative AI chatbot Gemini.",
+    "Police treated it as a child abuse report and responded, but closed the case after finding no signs of abuse."
+   ],
+   "expr": [
+    [
+     "emergency line",
+     null,
+     "긴급 신고 전화"
+    ],
+    [
+     "child abuse report",
+     null,
+     "아동학대 신고"
+    ],
+    [
+     "closed the case",
+     "close the case",
+     "사건을 종결하다"
+    ]
+   ],
+   "source": "서울신문",
+   "url": "https://www.seoul.co.kr/news/society/accident/2026/12/15/20261215500082",
+   "date_evidence": "URL 2026/12/15 (수집 기간 중간 날짜)"
+  },
+  {
+   "country": "KR",
+   "category": "soc",
+   "ko_title": "고려대 강의실 무단 침입한 지명수배자 도주…경찰 추적",
+   "ko": [
+    "절도 등 전과가 있는 40대 지명수배자 남성이 고려대 강의실에 무단으로 들어갔다가 발각되자 달아나 성북경찰서가 행방을 쫓고 있다."
+   ],
+   "en_title": "Wanted man flees after sneaking into Korea University lecture room; police in pursuit",
+   "en": [
+    "A wanted man in his 40s with prior convictions including theft fled after being caught in a Korea University lecture room he had entered without permission, and Seongbuk police are tracking him down."
+   ],
+   "expr": [
+    [
+     "prior convictions",
+     null,
+     "전과"
+    ],
+    [
+     "tracking him down",
+     "track down",
+     "추적하다"
+    ]
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612151107084716",
+   "date_evidence": "기사 ID 2026-12-15 11:07 KST"
+  },
+  {
+   "country": "KR",
+   "category": "re",
+   "ko_title": "서울 아파트값 상승폭 0.24%로 둔화…전셋값은 0.69% 올라 매매보다 더 올랐다",
+   "ko": [
+    "한국부동산원의 11월 전국주택가격동향조사에서 서울 아파트 매매가격은 전월 대비 0.24% 올라 10월(0.54%)보다 상승폭이 줄었고, 송파·강남은 하락했다.",
+    "서울 아파트 전세가격은 0.69% 올라 매매보다 상승률이 높았고, 올해 누적 상승률은 9.79%로 지난해 같은 기간(3.06%)을 크게 웃돌았다."
+   ],
+   "en_title": "Seoul apartment price gains slow to 0.24%, while jeonse prices rise 0.69%, outpacing sale prices",
+   "en": [
+    "In the Korea Real Estate Board's November housing price survey, Seoul apartment sale prices rose 0.24% from a month earlier, slowing from 0.54% in October, with Songpa and Gangnam falling.",
+    "Seoul apartment jeonse prices rose 0.69%, outpacing sale prices, and are up 9.79% so far this year, far above 3.06% in the same period last year."
+   ],
+   "expr": [
+    [
+     "outpacing",
+     "outpace",
+     "~을 앞지르다"
+    ],
+    [
+     "from a month earlier",
+     null,
+     "전월 대비"
+    ],
+    [
+     "so far this year",
+     null,
+     "올해 들어 지금까지"
+    ]
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612151103270322",
+   "date_evidence": "기사 ID 2026-12-15 11:03 KST, 15일 발표 통계"
+  },
+  {
+   "country": "KR",
+   "category": "mob",
+   "ko_title": "운전석 비운 레벨4 로보택시, 15일 상암서 운행 시작…세계 세 번째",
+   "ko": [
+    "서울시는 15일부터 상암 DMC 일대에서 순수 국내 기술로 개발한 국내 최초 레벨4 무인택시 운행을 시작했으며, 운전석을 비운 로보택시는 미국·중국에 이어 세계 세 번째다."
+   ],
+   "en_title": "Level 4 robotaxis with an empty driver's seat start running in Sangam on the 15th, the world's third",
+   "en": [
+    "Seoul began operating Korea's first Level 4 driverless taxis, built with purely domestic technology, around Sangam DMC on the 15th, the world's third robotaxis with an empty driver's seat after the U.S. and China."
+   ],
+   "expr": [
+    [
+     "driverless taxis",
+     null,
+     "무인 택시"
+    ],
+    [
+     "domestic technology",
+     null,
+     "국내 기술"
+    ]
+   ],
+   "source": "아주경제",
+   "url": "https://www.ajunews.com/view/20261215143527261",
+   "date_evidence": "기사 ID 2026-12-15 14:35 KST; 12/14 브리핑(15일 개시 예고)의 실제 운행 개시라는 새 전개"
+  },
+  {
+   "country": "US",
+   "category": "econ",
+   "ko_title": "美 11월 도매물가 0.1% 하락…근원 PPI는 0.4% 올라 예상 웃돌아",
+   "ko": [
+    "11월 생산자물가지수(PPI)는 전월보다 0.1% 내렸고, 연간 상승률은 5.7%였다.",
+    "식품·에너지를 제외한 근원 PPI는 0.4% 올라 예상치(0.2%)를 웃돌았다."
+   ],
+   "en_title": "U.S. wholesale prices fall 0.1% in November, but core PPI rises 0.4%, above forecasts",
+   "en": [
+    "The producer price index fell 0.1% in November from the prior month, with the annual rate at 5.7%.",
+    "Core PPI, which excludes food and energy, rose 0.4%, above the 0.2% forecast."
+   ],
+   "expr": [
+    [
+     "wholesale prices",
+     null,
+     "도매물가"
+    ],
+    [
+     "producer price index",
+     null,
+     "생산자물가지수"
+    ],
+    [
+     "excludes food and energy",
+     "exclude",
+     "식품·에너지를 제외하다"
+    ]
+   ],
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+   "date_evidence": "URL 2026/12/15, PPI 발표 08:30 ET(=22:30 KST 15일)"
+  },
+  {
+   "country": "US",
+   "category": "econ",
+   "ko_title": "오라클, 2분기 실적 예상 상회에 주가 10% 급등",
+   "ko": [
+    "오라클의 회계연도 2분기 조정 주당순이익은 2.04달러, 매출은 221억달러로 예상치(1.89달러, 213억2000만달러)를 웃돌았다.",
+    "실적 발표 다음 날인 15일 주가는 약 10% 올랐지만 올해 들어서는 43% 하락한 상태다."
+   ],
+   "en_title": "Oracle shares pop 10% after second-quarter results top estimates",
+   "en": [
+    "Oracle's fiscal second-quarter adjusted earnings per share came in at $2.04 and revenue at $22.1 billion, beating estimates of $1.89 and $21.32 billion.",
+    "Shares rose about 10% on the 15th, the day after the report, but are still down 43% year to date."
+   ],
+   "expr": [
+    [
+     "top estimates",
+     "top",
+     "예상치를 웃돌다"
+    ],
+    [
+     "earnings per share",
+     null,
+     "주당순이익"
+    ],
+    [
+     "year to date",
+     null,
+     "연초 대비"
+    ]
+   ],
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
+   "date_evidence": "URL 2026/12/15, 15일 장중 주가 기사(16:00 ET 이전)"
+  },
+  {
+   "country": "US",
+   "category": "pol",
+   "ko_title": "법원, 코미 전 FBI 국장 기소 또 기각…트럼프 법무부 세 번째 시도 무산",
+   "ko": [
+    "트레버 맥패든 연방판사는 국가 방위 정보 부적절 취급 혐의 2건으로 제임스 코미 전 FBI 국장을 기소하려던 법무부의 세 번째 시도를 기각했다.",
+    "판사는 검찰이 대배심 기소 대신 쓴 약식기소장을 '법적 무효'라고 했지만, 기한 내 기소까지 막는 것은 아니라고 밝혔다."
+   ],
+   "en_title": "Judge tosses Trump DOJ's third attempt to charge ex-FBI Director James Comey",
+   "en": [
+    "U.S. District Judge Trevor McFadden dismissed the Justice Department's third attempt to charge former FBI Director James Comey on two counts of mishandling national defense information.",
+    "The judge called the criminal information prosecutors used instead of a grand jury indictment a 'legal nullity,' but said it does not bar a timely indictment."
+   ],
+   "expr": [
+    [
+     "mishandling",
+     "mishandle",
+     "부적절하게 취급하다"
+    ],
+    [
+     "legal nullity",
+     null,
+     "법적 무효"
+    ],
+    [
+     "grand jury indictment",
+     null,
+     "대배심 기소"
+    ]
+   ],
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6078889/judge-dismisses-case-against-ex-fbi-director-james-comey",
+   "date_evidence": "URL 2026/12/15, 같은 날 아침 NPR Up First·NBC Morning Rundown에 수록"
+  },
+  {
+   "country": "US",
+   "category": "pol",
+   "ko_title": "트럼프, G20 둘째 날 시진핑과 일대일 회담 예정…1월 만료 무역 휴전 연장 기대",
+   "ko": [
+    "마이애미 G20 정상회의 둘째 날인 15일 트럼프 대통령은 시진핑 중국 국가주석과 일대일로 만날 예정이며, 1월 만료되는 미·중 무역 휴전 연장이 예상된다.",
+    "푸틴 러시아 대통령은 화상 연설에서 우크라이나와의 평화적 해결에 열려 있다고 밝혔고, 무함마드 빈살만 사우디 왕세자는 불참했다."
+   ],
+   "en_title": "Trump to meet Xi one-on-one on the G20's second day; extension of trade truce expiring in January expected",
+   "en": [
+    "On the 15th, the second day of the G20 summit in Miami, President Trump is set to meet Chinese President Xi Jinping one-on-one, with the U.S. and China expected to extend a trade truce expiring in January.",
+    "Russian President Vladimir Putin told the summit by video that Moscow is open to a peaceful settlement with Ukraine, while Saudi Crown Prince Mohammed bin Salman skipped it."
+   ],
+   "expr": [
+    [
+     "trade truce",
+     null,
+     "무역 휴전"
+    ],
+    [
+     "one-on-one",
+     null,
+     "일대일로"
+    ],
+    [
+     "peaceful settlement",
+     null,
+     "평화적 해결"
+    ]
+   ],
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+   "date_evidence": "URL 2026/12/15, 15일 아침 뉴스레터"
+  },
+  {
+   "country": "US",
+   "category": "soc",
+   "ko_title": "JFK 공항서 엘알·엔데버항공 여객기 꼬리 충돌…3명 부상",
+   "ko": [
+    "15일 0시11분께 뉴욕 JFK 공항에서 견인되던 엘알 보잉 787의 꼬리가 엔데버항공 CRJ900의 꼬리와 부딪쳤다.",
+    "항만청은 3명이 생명에 지장 없는 부상을 입었다고 밝혔으며, 미 연방항공청(FAA)이 조사에 나선다."
+   ],
+   "en_title": "El Al and Endeavor Air jets clip tails at JFK; 3 injured",
+   "en": [
+    "Around 12:11 a.m. on the 15th at New York's JFK airport, the tail of an El Al Boeing 787 being towed struck the tail of an Endeavor Air CRJ900.",
+    "The Port Authority said three people suffered non-life-threatening injuries, and the FAA will investigate."
+   ],
+   "expr": [
+    [
+     "clip tails",
+     "clip",
+     "스치다·부딪치다"
+    ],
+    [
+     "being towed",
+     "tow",
+     "견인되다"
+    ],
+    [
+     "non-life-threatening injuries",
+     null,
+     "생명에 지장 없는 부상"
+    ]
+   ],
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
+   "date_evidence": "15일 0시11분(ET) 사고 보도, NBC 15일 Morning Rundown 수록"
+  },
+  {
+   "country": "US",
+   "category": "soc",
+   "ko_title": "美 대법원, 공립학교 교실 십계명 게시 의무화 법 유지",
+   "ko": [
+    "연방대법원은 14일 텍사스·루이지애나주의 공립학교 교실 십계명 게시 의무화 법을 그대로 두었으며, 이유는 밝히지 않았다."
+   ],
+   "en_title": "Supreme Court lets stand laws requiring Ten Commandments in public schools",
+   "en": [
+    "The Supreme Court on the 14th left in place laws in Texas and Louisiana requiring the Ten Commandments to be posted in public school classrooms, giving no explanation."
+   ],
+   "expr": [
+    [
+     "lets stand",
+     "let stand",
+     "유지되게 하다"
+    ],
+    [
+     "left in place",
+     "leave in place",
+     "그대로 두다"
+    ]
+   ],
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
+   "date_evidence": "URL 2026/12/14 (ET 14일 = KST 14일 14시~15일 14시, 기간 내)"
+  },
+  {
+   "country": "US",
+   "category": "soc",
+   "ko_title": "재키 량 지하철 폭행 사망 사건 17세 피고, 성인으로 재판받는다",
+   "ko": [
+    "뉴욕 브루클린 법원은 14일 중국계 요리사 재키 량을 숨지게 한 지하철 폭행 사건의 17세 피고를 성인으로 재판하기로 결정했다.",
+    "피고는 2급 살인 등 혐의를 받고 있으며 유죄가 확정되면 종신형에 처해질 수 있다."
+   ],
+   "en_title": "17-year-old in Jacky Liang subway killing to be tried as an adult",
+   "en": [
+    "A Brooklyn judge ruled on the 14th that the 17-year-old defendant in the deadly subway attack on Chinese immigrant chef Jacky Liang will be tried as an adult.",
+    "The defendant faces charges including second-degree murder and could face life in prison if convicted."
+   ],
+   "expr": [
+    [
+     "tried as an adult",
+     "try as an adult",
+     "성인으로 재판하다"
+    ],
+    [
+     "second-degree murder",
+     null,
+     "2급 살인"
+    ],
+    [
+     "life in prison",
+     null,
+     "종신형"
+    ]
+   ],
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/14/nx-s1-6078252/17-year-old-in-deadly-nyc-subway-attack-will-be-tried-as-an-adult-judge-rules",
+   "date_evidence": "URL 2026/12/14; 12/14 브리핑 추모 집회 이후 성인 재판 결정이라는 새 전개"
+  },
+  {
+   "country": "US",
+   "category": "re",
+   "ko_title": "美 주택 경기침체 본격화…높은 모기지 금리에 매수자·매도자 모두 압박",
+   "ko": [
+    "블룸버그는 높은 모기지 금리와 경제적 부담이 내년까지 이어질 수 있어 이미 침체된 주택시장을 더 얼어붙게 할 것이라고 보도했다.",
+    "보스턴 교외의 한 건설업자는 뉴턴에 있는 298만달러 매물의 가격을 7만달러 낮췄다."
+   ],
+   "en_title": "A housing recession takes hold across the U.S., hurting both buyers and sellers",
+   "en": [
+    "Bloomberg reported that high mortgage rates and economic strains threaten to last into next year, further chilling an already moribund housing market.",
+    "A suburban Boston builder cut $70,000 from a $2.98 million listing in Newton."
+   ],
+   "expr": [
+    [
+     "housing recession",
+     null,
+     "주택 경기 침체"
+    ],
+    [
+     "moribund",
+     null,
+     "침체된, 활기 없는"
+    ],
+    [
+     "listing",
+     null,
+     "매물"
+    ]
+   ],
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/features/2026-12-14/high-mortgage-rates-puts-us-homebuyers-sellers-under-pressure",
+   "date_evidence": "URL 2026-12-14 (ET 14일, 기간 내)"
+  },
+  {
+   "country": "US",
+   "category": "re",
+   "ko_title": "美 11월 집값 1.1% 상승…14년 만의 최저 수준 근처",
+   "ko": [
+    "퍼스트아메리칸 데이터앤애널리틱스에 따르면 11월 미국 집값은 전년 대비 1.1% 올라 14년 만의 최저 수준 근처에 머물렀다.",
+    "50대 대도시 중 30곳에서 가격이 보합이거나 올라 지역별로 엇갈렸다."
+   ],
+   "en_title": "U.S. house prices hover near a 14-year low in November as local markets diverge",
+   "en": [
+    "U.S. home prices rose 1.1% year over year in November, hovering near a 14-year low, according to First American Data & Analytics.",
+    "Prices were flat or rising in 30 of the 50 largest markets, as local markets diverged."
+   ],
+   "expr": [
+    [
+     "year over year",
+     null,
+     "전년 대비"
+    ],
+    [
+     "hovering near",
+     "hover near",
+     "~근처에 머물다"
+    ],
+    [
+     "diverged",
+     "diverge",
+     "엇갈리다"
+    ]
+   ],
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/real-estate/articles/u-house-prices-hover-near-140000405.html",
+   "date_evidence": "검색 결과상 12/15 발표 보도자료(14:00 UTC 배포 ID), 기간 내"
+  },
+  {
+   "country": "US",
+   "category": "mob",
+   "ko_title": "테슬라 운전보조 소프트웨어, EU 회원국 투표로 역내 판매 승인",
+   "ko": [
+    "EU 회원국들은 15일 테슬라의 감독형 운전보조 소프트웨어를 EU 전역에서 승인하는 방안을 투표로 통과시켰다.",
+    "테슬라는 속도 제한, 명칭 변경, 운전자 모니터링 강화 등에 동의했으며, 유럽연합 집행위원회가 승인을 공표하면 고객 배포를 시작한다고 밝혔다."
+   ],
+   "en_title": "Tesla gets green light to sell its assisted driving software across the EU",
+   "en": [
+    "EU member states voted on the 15th to approve Tesla's supervised driver-assistance software across the bloc.",
+    "Tesla agreed to changes including speed limits, a name change and better driver monitoring, and said rollout will begin once the European Commission publishes its approval."
+   ],
+   "expr": [
+    [
+     "gets green light",
+     "get the green light",
+     "승인을 받다"
+    ],
+    [
+     "driver-assistance software",
+     null,
+     "운전보조 소프트웨어"
+    ],
+    [
+     "rollout",
+     null,
+     "배포·출시"
+    ]
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+   "date_evidence": "URL 2026/12/15, 유럽 업무시간 중 투표(ET 오전, 16:00 ET 이전)"
+  },
+  {
+   "country": "US",
+   "category": "mob",
+   "ko_title": "원격 운전 차량공유 베이, 오스틴 진출…라스베이거스 이어 두 번째 시장",
+   "ko": [
+    "원격으로 운전한 차를 고객에게 보내는 차량공유 스타트업 베이가 약 20대로 두 번째 시장인 오스틴에 진출한다.",
+    "베이는 라스베이거스에서 200대를 운영하며 누적 20만건 넘는 고객 이용을 기록했다."
+   ],
+   "en_title": "Vay brings its remotely driven cars to Austin, its second market after Las Vegas",
+   "en": [
+    "Car-sharing startup Vay, which remotely drives cars to customers, is expanding to Austin, its second market, with about 20 vehicles to start.",
+    "Vay runs 200 vehicles in Las Vegas and has completed more than 200,000 customer trips."
+   ],
+   "expr": [
+    [
+     "remotely driven",
+     null,
+     "원격 운전되는"
+    ],
+    [
+     "Car-sharing startup",
+     null,
+     "차량공유 스타트업"
+    ],
+    [
+     "customer trips",
+     null,
+     "고객 이용 건수"
+    ]
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/",
+   "date_evidence": "URL 2026/12/14 (ET 14일, 기간 내)"
+  }
+ ],
+ "headlines": [
+  {
+   "ko": "운전석 비운 레벨4 로보택시가 15일 상암에서 운행을 시작해 미국·중국에 이어 세계 세 번째가 됐다",
+   "en": "Level 4 robotaxis with no one in the driver's seat began running in Sangam on the 15th, the world's third after the U.S. and China"
+  },
+  {
+   "ko": "코스피가 외국인 2조8029억원 순매도에 2.36% 급락한 5010.04로 마감했다",
+   "en": "The KOSPI plunged 2.36% to close at 5,010.04 as foreigners net sold 2.8029 trillion won"
+  },
+  {
+   "ko": "11월 서울 아파트값 상승률이 0.24%로 둔화했지만 전셋값은 0.69% 올랐다",
+   "en": "Seoul apartment price growth slowed to 0.24% in November, while jeonse prices rose 0.69%"
+  }
+ ],
+ "channels": {
+  "news": {
+   "channel": "C0C6NRNGE81",
+   "parent": {
+    "text": "📰 **Daily News Brief** | 2026-12-16 (수)\n_수집 기간: 12/13 06:00 ~ 12/16 06:00 KST_\n\n**오늘의 핵심**\n• 운전석 비운 레벨4 로보택시가 15일 상암에서 운행을 시작해 미국·중국에 이어 세계 세 번째가 됐다\n• 코스피가 외국인 2조8029억원 순매도에 2.36% 급락한 5010.04로 마감했다\n• 11월 서울 아파트값 상승률이 0.24%로 둔화했지만 전셋값은 0.69% 올랐다\n\n🧵 상세 뉴스는 스레드에서 분야별로 확인: 🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+    "len": 309,
+    "verified": true,
+    "ts": "1797368910.122189",
+    "result": "posted"
+   },
+   "replies": [
+    {
+     "id": "news+KR+econ+1/1",
+     "text": "🇰🇷 **한국 · 💰 경제**\n**1. 코스피, 외국인 2조8029억원 순매도에 2.36% 급락…5010.04 마감**\n• 15일 코스피는 121.20포인트(2.36%) 내린 5010.04로 마감했고, 장중 4899.99까지 밀렸다.\n• 외국인이 2조8029억원을 순매도한 반면 개인은 1조6905억원, 기관은 3015억원을 순매수했다.\n🔗 [서울신문](https://www.seoul.co.kr/news/economy/securities/2026/12/15/20261215500167)\n\n**2. 한은, 물가목표 2% 2년 더 유지…신현송 \"물가 안정 확신 들 때까지 대응\"**\n• 한국은행이 소비자물가 상승률 2%를 목표로 하는 현행 물가안정목표제를 앞으로 2년간 유지하기로 했다.\n• 신현송 총재는 물가가 목표 수준에 안정적으로 수렴한다는 확신이 들 때까지 대응하겠다며 추가 금리 인상 가능성을 열어뒀다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612151432221052)",
+     "len": 512,
+     "verified": true,
+     "ts": "1797368914.761699",
+     "result": "posted"
+    },
+    {
+     "id": "news+KR+pol+1/1",
+     "text": "🇰🇷 **한국 · 🏛️ 정치**\n**1. 한동훈, 영남대 앞 집회서 날아든 물체에 맞아…70대 여성 경찰 조사**\n• 15일 경북 경산 영남대 앞 대학생 집회에 참석한 한동훈 무소속 의원이 날아든 물체에 오른쪽 눈 부위를 맞았으나 큰 외상은 없는 것으로 파악됐다.\n• 경산경찰서는 물체를 던진 70대 여성 A씨를 임의동행해 조사 중이며, A씨는 혐의를 시인한 것으로 알려졌다.\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/15/20261215500234)\n\n**2. 한준호 행안부 장관 취임 첫날…민주당 \"무분별한 인신공격으로 청문회 취지 훼손, 제도 개선\"**\n• 더불어민주당은 15일 한준호 행정안전부 장관 취임 첫날 무분별한 인신공격으로 인사청문회 취지가 훼손됐다며 제도를 개선하겠다고 밝혔다.\n🔗 [경향신문](https://www.khan.co.kr/article/202612151100001/)\n\n**3. 이 대통령, G20서 \"성장 기회 나누는 것이 더 큰 성장 원동력…모두의 성장\"**\n• G20 정상회의에 참석한 이재명 대통령은 성장 기회를 나누는 것이 더 큰 성장의 원동력이라며 '모두의 성장'을 강조했다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612150159526990)",
+     "len": 660,
+     "verified": true,
+     "ts": "1797368919.218039",
+     "result": "posted"
+    },
+    {
+     "id": "news+KR+soc+1/1",
+     "text": "🇰🇷 **한국 · 👥 사회**\n**1. 충남 서산서 횡단보도 건너던 초등학생, 통근버스에 치여 숨져**\n• 15일 오후 충남 서산시 어린이보호구역 횡단보도에서 통근버스가 초등학생을 들이받아 학생이 숨졌다.\n• 버스 기사는 운전 중 학생을 발견하지 못했다고 진술한 것으로 알려졌고, 경찰이 사고 경위를 조사하고 있다.\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/15/20261215500235)\n\n**2. \"엄마를 신고합니다\" 초등생의 112 문자…생성형 AI 조언 따른 것**\n• 서울 은평구의 한 초등학생이 생성형 AI 챗봇 '제미나이'의 조언을 따라 엄마를 신고하는 112 문자를 보냈다.\n• 경찰은 아동학대 신고로 접수해 출동했지만 학대 정황이 없다고 판단해 사건을 종결했다.\n🔗 [서울신문](https://www.seoul.co.kr/news/society/accident/2026/12/15/20261215500082)\n\n**3. 고려대 강의실 무단 침입한 지명수배자 도주…경찰 추적**\n• 절도 등 전과가 있는 40대 지명수배자 남성이 고려대 강의실에 무단으로 들어갔다가 발각되자 달아나 성북경찰서가 행방을 쫓고 있다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612151107084716)",
+     "len": 665,
+     "verified": true,
+     "ts": "1797368923.587839",
+     "result": "posted"
+    },
+    {
+     "id": "news+KR+re+1/1",
+     "text": "🇰🇷 **한국 · 🏠 부동산**\n**1. 서울 아파트값 상승폭 0.24%로 둔화…전셋값은 0.69% 올라 매매보다 더 올랐다**\n• 한국부동산원의 11월 전국주택가격동향조사에서 서울 아파트 매매가격은 전월 대비 0.24% 올라 10월(0.54%)보다 상승폭이 줄었고, 송파·강남은 하락했다.\n• 서울 아파트 전세가격은 0.69% 올라 매매보다 상승률이 높았고, 올해 누적 상승률은 9.79%로 지난해 같은 기간(3.06%)을 크게 웃돌았다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612151103270322)",
+     "len": 305,
+     "verified": true,
+     "ts": "1797368926.038549",
+     "result": "posted"
+    },
+    {
+     "id": "news+KR+mob+1/1",
+     "text": "🇰🇷 **한국 · 🚗 모빌리티**\n**1. 운전석 비운 레벨4 로보택시, 15일 상암서 운행 시작…세계 세 번째**\n• 서울시는 15일부터 상암 DMC 일대에서 순수 국내 기술로 개발한 국내 최초 레벨4 무인택시 운행을 시작했으며, 운전석을 비운 로보택시는 미국·중국에 이어 세계 세 번째다.\n🔗 [아주경제](https://www.ajunews.com/view/20261215143527261)",
+     "len": 220,
+     "verified": true,
+     "ts": "1797368927.881069",
+     "result": "posted"
+    },
+    {
+     "id": "news+US+econ+1/1",
+     "text": "🇺🇸 **미국 · 💰 경제**\n**1. 美 11월 도매물가 0.1% 하락…근원 PPI는 0.4% 올라 예상 웃돌아**\n• 11월 생산자물가지수(PPI)는 전월보다 0.1% 내렸고, 연간 상승률은 5.7%였다.\n• 식품·에너지를 제외한 근원 PPI는 0.4% 올라 예상치(0.2%)를 웃돌았다.\n🔗 [CNBC](https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html)\n\n**2. 오라클, 2분기 실적 예상 상회에 주가 10% 급등**\n• 오라클의 회계연도 2분기 조정 주당순이익은 2.04달러, 매출은 221억달러로 예상치(1.89달러, 213억2000만달러)를 웃돌았다.\n• 실적 발표 다음 날인 15일 주가는 약 10% 올랐지만 올해 들어서는 43% 하락한 상태다.\n🔗 [CNBC](https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html)",
+     "len": 552,
+     "verified": true,
+     "ts": "1797368932.313009",
+     "result": "posted"
+    },
+    {
+     "id": "news+US+pol+1/1",
+     "text": "🇺🇸 **미국 · 🏛️ 정치**\n**1. 법원, 코미 전 FBI 국장 기소 또 기각…트럼프 법무부 세 번째 시도 무산**\n• 트레버 맥패든 연방판사는 국가 방위 정보 부적절 취급 혐의 2건으로 제임스 코미 전 FBI 국장을 기소하려던 법무부의 세 번째 시도를 기각했다.\n• 판사는 검찰이 대배심 기소 대신 쓴 약식기소장을 '법적 무효'라고 했지만, 기한 내 기소까지 막는 것은 아니라고 밝혔다.\n🔗 [NPR](https://www.npr.org/2026/12/15/nx-s1-6078889/judge-dismisses-case-against-ex-fbi-director-james-comey)\n\n**2. 트럼프, G20 둘째 날 시진핑과 일대일 회담 예정…1월 만료 무역 휴전 연장 기대**\n• 마이애미 G20 정상회의 둘째 날인 15일 트럼프 대통령은 시진핑 중국 국가주석과 일대일로 만날 예정이며, 1월 만료되는 미·중 무역 휴전 연장이 예상된다.\n• 푸틴 러시아 대통령은 화상 연설에서 우크라이나와의 평화적 해결에 열려 있다고 밝혔고, 무함마드 빈살만 사우디 왕세자는 불참했다.\n🔗 [NPR](https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai)",
+     "len": 668,
+     "verified": true,
+     "ts": "1797368936.703959",
+     "result": "posted"
+    },
+    {
+     "id": "news+US+soc+1/1",
+     "text": "🇺🇸 **미국 · 👥 사회**\n**1. JFK 공항서 엘알·엔데버항공 여객기 꼬리 충돌…3명 부상**\n• 15일 0시11분께 뉴욕 JFK 공항에서 견인되던 엘알 보잉 787의 꼬리가 엔데버항공 CRJ900의 꼬리와 부딪쳤다.\n• 항만청은 3명이 생명에 지장 없는 부상을 입었다고 밝혔으며, 미 연방항공청(FAA)이 조사에 나선다.\n🔗 [CBS News](https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/)\n\n**2. 美 대법원, 공립학교 교실 십계명 게시 의무화 법 유지**\n• 연방대법원은 14일 텍사스·루이지애나주의 공립학교 교실 십계명 게시 의무화 법을 그대로 두었으며, 이유는 밝히지 않았다.\n🔗 [NPR](https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments)\n\n**3. 재키 량 지하철 폭행 사망 사건 17세 피고, 성인으로 재판받는다**\n• 뉴욕 브루클린 법원은 14일 중국계 요리사 재키 량을 숨지게 한 지하철 폭행 사건의 17세 피고를 성인으로 재판하기로 결정했다.\n• 피고는 2급 살인 등 혐의를 받고 있으며 유죄가 확정되면 종신형에 처해질 수 있다.\n🔗 [NPR](https://www.npr.org/2026/12/14/nx-s1-6078252/17-year-old-in-deadly-nyc-subway-attack-will-be-tried-as-an-adult-judge-rules)",
+     "len": 783,
+     "verified": true,
+     "ts": "1797368941.610539",
+     "result": "posted"
+    },
+    {
+     "id": "news+US+re+1/1",
+     "text": "🇺🇸 **미국 · 🏠 부동산**\n**1. 美 주택 경기침체 본격화…높은 모기지 금리에 매수자·매도자 모두 압박**\n• 블룸버그는 높은 모기지 금리와 경제적 부담이 내년까지 이어질 수 있어 이미 침체된 주택시장을 더 얼어붙게 할 것이라고 보도했다.\n• 보스턴 교외의 한 건설업자는 뉴턴에 있는 298만달러 매물의 가격을 7만달러 낮췄다.\n🔗 [Bloomberg](https://www.bloomberg.com/news/features/2026-12-14/high-mortgage-rates-puts-us-homebuyers-sellers-under-pressure)\n\n**2. 美 11월 집값 1.1% 상승…14년 만의 최저 수준 근처**\n• 퍼스트아메리칸 데이터앤애널리틱스에 따르면 11월 미국 집값은 전년 대비 1.1% 올라 14년 만의 최저 수준 근처에 머물렀다.\n• 50대 대도시 중 30곳에서 가격이 보합이거나 올라 지역별로 엇갈렸다.\n🔗 [Yahoo Finance](https://finance.yahoo.com/real-estate/articles/u-house-prices-hover-near-140000405.html)",
+     "len": 578,
+     "verified": true,
+     "ts": "1797368945.275279",
+     "result": "posted"
+    },
+    {
+     "id": "news+US+mob+1/1",
+     "text": "🇺🇸 **미국 · 🚗 모빌리티**\n**1. 테슬라 운전보조 소프트웨어, EU 회원국 투표로 역내 판매 승인**\n• EU 회원국들은 15일 테슬라의 감독형 운전보조 소프트웨어를 EU 전역에서 승인하는 방안을 투표로 통과시켰다.\n• 테슬라는 속도 제한, 명칭 변경, 운전자 모니터링 강화 등에 동의했으며, 유럽연합 집행위원회가 승인을 공표하면 고객 배포를 시작한다고 밝혔다.\n🔗 [TechCrunch](https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/)\n\n**2. 원격 운전 차량공유 베이, 오스틴 진출…라스베이거스 이어 두 번째 시장**\n• 원격으로 운전한 차를 고객에게 보내는 차량공유 스타트업 베이가 약 20대로 두 번째 시장인 오스틴에 진출한다.\n• 베이는 라스베이거스에서 200대를 운영하며 누적 20만건 넘는 고객 이용을 기록했다.\n🔗 [TechCrunch](https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/)",
+     "len": 607,
+     "verified": true,
+     "ts": "1797368948.989149",
+     "result": "posted"
+    }
+   ]
+  },
+  "english": {
+   "channel": "C0C6KR1MEEP",
+   "parent": {
+    "text": "📚 **Daily News English Brief** | 2026-12-16 (수)\n_수집 기간: 12/13 06:00 ~ 12/16 06:00 KST_\n\n**Today's Headlines / 오늘의 핵심**\n• Level 4 robotaxis with no one in the driver's seat began running in Sangam on the 15th, the world's third after the U.S. and China\n  _운전석 비운 레벨4 로보택시가 15일 상암에서 운행을 시작해 미국·중국에 이어 세계 세 번째가 됐다_\n• The KOSPI plunged 2.36% to close at 5,010.04 as foreigners net sold 2.8029 trillion won\n  _코스피가 외국인 2조8029억원 순매도에 2.36% 급락한 5010.04로 마감했다_\n• Seoul apartment price growth slowed to 0.24% in November, while jeonse prices rose 0.69%\n  _11월 서울 아파트값 상승률이 0.24%로 둔화했지만 전셋값은 0.69% 올랐다_\n\n🧵 Category threads / 스레드에서 분야별 확인: 🇰🇷 Korea·🇺🇸 US (Economy · Politics · Society · Real Estate · Mobility)",
+    "len": 699,
+    "verified": true,
+    "ts": "1797368956.649259",
+    "result": "posted"
+   },
+   "replies": [
+    {
+     "id": "english+KR+econ+1/1",
+     "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n**1. KOSPI tumbles 2.36% to 5,010.04 as foreigners net sell 2.8029 trillion won**\n_코스피, 외국인 2조8029억원 순매도에 2.36% 급락…5010.04 마감_\n• The KOSPI fell 121.20 points, or 2.36%, to close at 5,010.04 on the 15th, after sliding as low as 4,899.99 intraday.\n  _15일 코스피는 121.20포인트(2.36%) 내린 5010.04로 마감했고, 장중 4899.99까지 밀렸다._\n• Foreign investors were net sellers of 2.8029 trillion won, while individuals and institutions net bought 1.6905 trillion won and 301.5 billion won.\n  _외국인이 2조8029억원을 순매도한 반면 개인은 1조6905억원, 기관은 3015억원을 순매수했다._\n📝 `tumbles` (tumble) 급락하다 · `intraday` 장중 · `net sellers` 순매도 주체\n🔗 [서울신문](https://www.seoul.co.kr/news/economy/securities/2026/12/15/20261215500167)\n\n**2. BOK keeps its 2% inflation target for two more years; Governor Shin vows to act until price stability is assured**\n_한은, 물가목표 2% 2년 더 유지…신현송 \"물가 안정 확신 들 때까지 대응\"_\n• The Bank of Korea decided to keep its current inflation-targeting framework, aiming for 2% consumer price growth, for the next two years.\n  _한국은행이 소비자물가 상승률 2%를 목표로 하는 현행 물가안정목표제를 앞으로 2년간 유지하기로 했다._\n• Governor Shin Hyun-song said the bank will respond until it is confident prices are settling at the target, leaving the door open to further rate hikes.\n  _신현송 총재는 물가가 목표 수준에 안정적으로 수렴한다는 확신이 들 때까지 대응하겠다며 추가 금리 인상 가능성을 열어뒀다._\n📝 `inflation target` 물가 목표 · `leaving the door open to` (leave the door open to) ~의 가능성을 열어두다 · `rate hikes` 금리 인상\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612151432221052)",
+     "len": 1474,
+     "verified": true,
+     "ts": "1797368963.724519",
+     "result": "posted"
+    },
+    {
+     "id": "english+KR+pol+1/1",
+     "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n**1. Han Dong-hoon hit by thrown object at Yeungnam University rally; woman in her 70s questioned by police**\n_한동훈, 영남대 앞 집회서 날아든 물체에 맞아…70대 여성 경찰 조사_\n• Independent lawmaker Han Dong-hoon was hit near his right eye by a thrown object at a student rally outside Yeungnam University in Gyeongsan, North Gyeongsang Province, on the 15th, but suffered no serious injury.\n  _15일 경북 경산 영남대 앞 대학생 집회에 참석한 한동훈 무소속 의원이 날아든 물체에 오른쪽 눈 부위를 맞았으나 큰 외상은 없는 것으로 파악됐다._\n• Gyeongsan police took the woman in her 70s, identified as A, in for voluntary questioning, and she reportedly admitted to the act.\n  _경산경찰서는 물체를 던진 70대 여성 A씨를 임의동행해 조사 중이며, A씨는 혐의를 시인한 것으로 알려졌다._\n📝 `thrown object` 던져진 물체 · `voluntary questioning` 임의동행 조사 · `admitted to` (admit to) ~을 시인하다\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/15/20261215500234)\n\n**2. On Interior Minister Han Joon-ho's first day, Democrats vow reform, saying indiscriminate personal attacks undermined the hearing**\n_한준호 행안부 장관 취임 첫날…민주당 \"무분별한 인신공격으로 청문회 취지 훼손, 제도 개선\"_\n• On the 15th, Interior Minister Han Joon-ho's first day in office, the Democratic Party said indiscriminate personal attacks had undermined the purpose of confirmation hearings and vowed to reform the system.\n  _더불어민주당은 15일 한준호 행정안전부 장관 취임 첫날 무분별한 인신공격으로 인사청문회 취지가 훼손됐다며 제도를 개선하겠다고 밝혔다._\n📝 `personal attacks` 인신공격 · `confirmation hearings` 인사청문회 · `first day in office` 취임 첫날\n🔗 [경향신문](https://www.khan.co.kr/article/202612151100001/)\n\n**3. At the G20, President Lee says sharing growth opportunities drives bigger growth, calling for 'growth for all'**\n_이 대통령, G20서 \"성장 기회 나누는 것이 더 큰 성장 원동력…모두의 성장\"_\n• President Lee Jae-myung, attending the G20 summit, said sharing growth opportunities is a bigger driver of growth, stressing 'growth for all.'\n  _G20 정상회의에 참석한 이재명 대통령은 성장 기회를 나누는 것이 더 큰 성장의 원동력이라며 '모두의 성장'을 강조했다._\n📝 `growth opportunities` 성장 기회 · `driver of growth` 성장 원동력\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612150159526990)",
+     "len": 1982,
+     "verified": true,
+     "ts": "1797368971.564429",
+     "result": "posted"
+    },
+    {
+     "id": "english+KR+soc+1/1",
+     "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n**1. Elementary student killed by commuter bus at crosswalk in Seosan, South Chungcheong**\n_충남 서산서 횡단보도 건너던 초등학생, 통근버스에 치여 숨져_\n• A commuter bus struck and killed an elementary school student at a crosswalk in a school zone in Seosan, South Chungcheong Province, on the afternoon of the 15th.\n  _15일 오후 충남 서산시 어린이보호구역 횡단보도에서 통근버스가 초등학생을 들이받아 학생이 숨졌다._\n• The driver reportedly told police they did not see the student while driving, and police are investigating the circumstances of the crash.\n  _버스 기사는 운전 중 학생을 발견하지 못했다고 진술한 것으로 알려졌고, 경찰이 사고 경위를 조사하고 있다._\n📝 `struck and killed` (strike and kill) 치어 숨지게 하다 · `school zone` 어린이보호구역 · `circumstances of the crash` 사고 경위\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/15/20261215500235)\n\n**2. 'I'm reporting my mom': an elementary student's 112 text was prompted by generative AI**\n_\"엄마를 신고합니다\" 초등생의 112 문자…생성형 AI 조언 따른 것_\n• An elementary school student in Eunpyeong, Seoul, texted the 112 emergency line to report their mother after following advice from the generative AI chatbot Gemini.\n  _서울 은평구의 한 초등학생이 생성형 AI 챗봇 '제미나이'의 조언을 따라 엄마를 신고하는 112 문자를 보냈다._\n• Police treated it as a child abuse report and responded, but closed the case after finding no signs of abuse.\n  _경찰은 아동학대 신고로 접수해 출동했지만 학대 정황이 없다고 판단해 사건을 종결했다._\n📝 `emergency line` 긴급 신고 전화 · `child abuse report` 아동학대 신고 · `closed the case` (close the case) 사건을 종결하다\n🔗 [서울신문](https://www.seoul.co.kr/news/society/accident/2026/12/15/20261215500082)\n\n**3. Wanted man flees after sneaking into Korea University lecture room; police in pursuit**\n_고려대 강의실 무단 침입한 지명수배자 도주…경찰 추적_\n• A wanted man in his 40s with prior convictions including theft fled after being caught in a Korea University lecture room he had entered without permission, and Seongbuk police are tracking him down.\n  _절도 등 전과가 있는 40대 지명수배자 남성이 고려대 강의실에 무단으로 들어갔다가 발각되자 달아나 성북경찰서가 행방을 쫓고 있다._\n📝 `prior convictions` 전과 · `tracking him down` (track down) 추적하다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612151107084716)",
+     "len": 2024,
+     "verified": true,
+     "ts": "1797368979.077109",
+     "result": "posted"
+    },
+    {
+     "id": "english+KR+re+1/1",
+     "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n**1. Seoul apartment price gains slow to 0.24%, while jeonse prices rise 0.69%, outpacing sale prices**\n_서울 아파트값 상승폭 0.24%로 둔화…전셋값은 0.69% 올라 매매보다 더 올랐다_\n• In the Korea Real Estate Board's November housing price survey, Seoul apartment sale prices rose 0.24% from a month earlier, slowing from 0.54% in October, with Songpa and Gangnam falling.\n  _한국부동산원의 11월 전국주택가격동향조사에서 서울 아파트 매매가격은 전월 대비 0.24% 올라 10월(0.54%)보다 상승폭이 줄었고, 송파·강남은 하락했다._\n• Seoul apartment jeonse prices rose 0.69%, outpacing sale prices, and are up 9.79% so far this year, far above 3.06% in the same period last year.\n  _서울 아파트 전세가격은 0.69% 올라 매매보다 상승률이 높았고, 올해 누적 상승률은 9.79%로 지난해 같은 기간(3.06%)을 크게 웃돌았다._\n📝 `outpacing` (outpace) ~을 앞지르다 · `from a month earlier` 전월 대비 · `so far this year` 올해 들어 지금까지\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612151103270322)",
+     "len": 864,
+     "verified": true,
+     "ts": "1797368983.111279",
+     "result": "posted"
+    },
+    {
+     "id": "english+KR+mob+1/1",
+     "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n**1. Level 4 robotaxis with an empty driver's seat start running in Sangam on the 15th, the world's third**\n_운전석 비운 레벨4 로보택시, 15일 상암서 운행 시작…세계 세 번째_\n• Seoul began operating Korea's first Level 4 driverless taxis, built with purely domestic technology, around Sangam DMC on the 15th, the world's third robotaxis with an empty driver's seat after the U.S. and China.\n  _서울시는 15일부터 상암 DMC 일대에서 순수 국내 기술로 개발한 국내 최초 레벨4 무인택시 운행을 시작했으며, 운전석을 비운 로보택시는 미국·중국에 이어 세계 세 번째다._\n📝 `driverless taxis` 무인 택시 · `domestic technology` 국내 기술\n🔗 [아주경제](https://www.ajunews.com/view/20261215143527261)",
+     "len": 617,
+     "verified": true,
+     "ts": "1797368985.929859",
+     "result": "posted"
+    },
+    {
+     "id": "english+US+econ+1/1",
+     "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n**1. U.S. wholesale prices fall 0.1% in November, but core PPI rises 0.4%, above forecasts**\n_美 11월 도매물가 0.1% 하락…근원 PPI는 0.4% 올라 예상 웃돌아_\n• The producer price index fell 0.1% in November from the prior month, with the annual rate at 5.7%.\n  _11월 생산자물가지수(PPI)는 전월보다 0.1% 내렸고, 연간 상승률은 5.7%였다._\n• Core PPI, which excludes food and energy, rose 0.4%, above the 0.2% forecast.\n  _식품·에너지를 제외한 근원 PPI는 0.4% 올라 예상치(0.2%)를 웃돌았다._\n📝 `wholesale prices` 도매물가 · `producer price index` 생산자물가지수 · `excludes food and energy` (exclude) 식품·에너지를 제외하다\n🔗 [CNBC](https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html)\n\n**2. Oracle shares pop 10% after second-quarter results top estimates**\n_오라클, 2분기 실적 예상 상회에 주가 10% 급등_\n• Oracle's fiscal second-quarter adjusted earnings per share came in at $2.04 and revenue at $22.1 billion, beating estimates of $1.89 and $21.32 billion.\n  _오라클의 회계연도 2분기 조정 주당순이익은 2.04달러, 매출은 221억달러로 예상치(1.89달러, 213억2000만달러)를 웃돌았다._\n• Shares rose about 10% on the 15th, the day after the report, but are still down 43% year to date.\n  _실적 발표 다음 날인 15일 주가는 약 10% 올랐지만 올해 들어서는 43% 하락한 상태다._\n📝 `top estimates` (top) 예상치를 웃돌다 · `earnings per share` 주당순이익 · `year to date` 연초 대비\n🔗 [CNBC](https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html)",
+     "len": 1362,
+     "verified": true,
+     "ts": "1797368992.834859",
+     "result": "posted"
+    },
+    {
+     "id": "english+US+pol+1/1",
+     "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n**1. Judge tosses Trump DOJ's third attempt to charge ex-FBI Director James Comey**\n_법원, 코미 전 FBI 국장 기소 또 기각…트럼프 법무부 세 번째 시도 무산_\n• U.S. District Judge Trevor McFadden dismissed the Justice Department's third attempt to charge former FBI Director James Comey on two counts of mishandling national defense information.\n  _트레버 맥패든 연방판사는 국가 방위 정보 부적절 취급 혐의 2건으로 제임스 코미 전 FBI 국장을 기소하려던 법무부의 세 번째 시도를 기각했다._\n• The judge called the criminal information prosecutors used instead of a grand jury indictment a 'legal nullity,' but said it does not bar a timely indictment.\n  _판사는 검찰이 대배심 기소 대신 쓴 약식기소장을 '법적 무효'라고 했지만, 기한 내 기소까지 막는 것은 아니라고 밝혔다._\n📝 `mishandling` (mishandle) 부적절하게 취급하다 · `legal nullity` 법적 무효 · `grand jury indictment` 대배심 기소\n🔗 [NPR](https://www.npr.org/2026/12/15/nx-s1-6078889/judge-dismisses-case-against-ex-fbi-director-james-comey)\n\n**2. Trump to meet Xi one-on-one on the G20's second day; extension of trade truce expiring in January expected**\n_트럼프, G20 둘째 날 시진핑과 일대일 회담 예정…1월 만료 무역 휴전 연장 기대_\n• On the 15th, the second day of the G20 summit in Miami, President Trump is set to meet Chinese President Xi Jinping one-on-one, with the U.S. and China expected to extend a trade truce expiring in January.\n  _마이애미 G20 정상회의 둘째 날인 15일 트럼프 대통령은 시진핑 중국 국가주석과 일대일로 만날 예정이며, 1월 만료되는 미·중 무역 휴전 연장이 예상된다._\n• Russian President Vladimir Putin told the summit by video that Moscow is open to a peaceful settlement with Ukraine, while Saudi Crown Prince Mohammed bin Salman skipped it.\n  _푸틴 러시아 대통령은 화상 연설에서 우크라이나와의 평화적 해결에 열려 있다고 밝혔고, 무함마드 빈살만 사우디 왕세자는 불참했다._\n📝 `trade truce` 무역 휴전 · `one-on-one` 일대일로 · `peaceful settlement` 평화적 해결\n🔗 [NPR](https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai)",
+     "len": 1782,
+     "verified": true,
+     "ts": "1797368999.989169",
+     "result": "posted"
+    },
+    {
+     "id": "english+US+soc+1/1",
+     "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n**1. El Al and Endeavor Air jets clip tails at JFK; 3 injured**\n_JFK 공항서 엘알·엔데버항공 여객기 꼬리 충돌…3명 부상_\n• Around 12:11 a.m. on the 15th at New York's JFK airport, the tail of an El Al Boeing 787 being towed struck the tail of an Endeavor Air CRJ900.\n  _15일 0시11분께 뉴욕 JFK 공항에서 견인되던 엘알 보잉 787의 꼬리가 엔데버항공 CRJ900의 꼬리와 부딪쳤다._\n• The Port Authority said three people suffered non-life-threatening injuries, and the FAA will investigate.\n  _항만청은 3명이 생명에 지장 없는 부상을 입었다고 밝혔으며, 미 연방항공청(FAA)이 조사에 나선다._\n📝 `clip tails` (clip) 스치다·부딪치다 · `being towed` (tow) 견인되다 · `non-life-threatening injuries` 생명에 지장 없는 부상\n🔗 [CBS News](https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/)\n\n**2. Supreme Court lets stand laws requiring Ten Commandments in public schools**\n_美 대법원, 공립학교 교실 십계명 게시 의무화 법 유지_\n• The Supreme Court on the 14th left in place laws in Texas and Louisiana requiring the Ten Commandments to be posted in public school classrooms, giving no explanation.\n  _연방대법원은 14일 텍사스·루이지애나주의 공립학교 교실 십계명 게시 의무화 법을 그대로 두었으며, 이유는 밝히지 않았다._\n📝 `lets stand` (let stand) 유지되게 하다 · `left in place` (leave in place) 그대로 두다\n🔗 [NPR](https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments)\n\n**3. 17-year-old in Jacky Liang subway killing to be tried as an adult**\n_재키 량 지하철 폭행 사망 사건 17세 피고, 성인으로 재판받는다_\n• A Brooklyn judge ruled on the 14th that the 17-year-old defendant in the deadly subway attack on Chinese immigrant chef Jacky Liang will be tried as an adult.\n  _뉴욕 브루클린 법원은 14일 중국계 요리사 재키 량을 숨지게 한 지하철 폭행 사건의 17세 피고를 성인으로 재판하기로 결정했다._\n• The defendant faces charges including second-degree murder and could face life in prison if convicted.\n  _피고는 2급 살인 등 혐의를 받고 있으며 유죄가 확정되면 종신형에 처해질 수 있다._\n📝 `tried as an adult` (try as an adult) 성인으로 재판하다 · `second-degree murder` 2급 살인 · `life in prison` 종신형\n🔗 [NPR](https://www.npr.org/2026/12/14/nx-s1-6078252/17-year-old-in-deadly-nyc-subway-attack-will-be-tried-as-an-adult-judge-rules)",
+     "len": 1989,
+     "verified": true,
+     "ts": "1797369008.129519",
+     "result": "posted"
+    },
+    {
+     "id": "english+US+re+1/1",
+     "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n**1. A housing recession takes hold across the U.S., hurting both buyers and sellers**\n_美 주택 경기침체 본격화…높은 모기지 금리에 매수자·매도자 모두 압박_\n• Bloomberg reported that high mortgage rates and economic strains threaten to last into next year, further chilling an already moribund housing market.\n  _블룸버그는 높은 모기지 금리와 경제적 부담이 내년까지 이어질 수 있어 이미 침체된 주택시장을 더 얼어붙게 할 것이라고 보도했다._\n• A suburban Boston builder cut $70,000 from a $2.98 million listing in Newton.\n  _보스턴 교외의 한 건설업자는 뉴턴에 있는 298만달러 매물의 가격을 7만달러 낮췄다._\n📝 `housing recession` 주택 경기 침체 · `moribund` 침체된, 활기 없는 · `listing` 매물\n🔗 [Bloomberg](https://www.bloomberg.com/news/features/2026-12-14/high-mortgage-rates-puts-us-homebuyers-sellers-under-pressure)\n\n**2. U.S. house prices hover near a 14-year low in November as local markets diverge**\n_美 11월 집값 1.1% 상승…14년 만의 최저 수준 근처_\n• U.S. home prices rose 1.1% year over year in November, hovering near a 14-year low, according to First American Data & Analytics.\n  _퍼스트아메리칸 데이터앤애널리틱스에 따르면 11월 미국 집값은 전년 대비 1.1% 올라 14년 만의 최저 수준 근처에 머물렀다._\n• Prices were flat or rising in 30 of the 50 largest markets, as local markets diverged.\n  _50대 대도시 중 30곳에서 가격이 보합이거나 올라 지역별로 엇갈렸다._\n📝 `year over year` 전년 대비 · `hovering near` (hover near) ~근처에 머물다 · `diverged` (diverge) 엇갈리다\n🔗 [Yahoo Finance](https://finance.yahoo.com/real-estate/articles/u-house-prices-hover-near-140000405.html)",
+     "len": 1386,
+     "verified": true,
+     "ts": "1797369013.820969",
+     "result": "posted"
+    },
+    {
+     "id": "english+US+mob+1/1",
+     "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n**1. Tesla gets green light to sell its assisted driving software across the EU**\n_테슬라 운전보조 소프트웨어, EU 회원국 투표로 역내 판매 승인_\n• EU member states voted on the 15th to approve Tesla's supervised driver-assistance software across the bloc.\n  _EU 회원국들은 15일 테슬라의 감독형 운전보조 소프트웨어를 EU 전역에서 승인하는 방안을 투표로 통과시켰다._\n• Tesla agreed to changes including speed limits, a name change and better driver monitoring, and said rollout will begin once the European Commission publishes its approval.\n  _테슬라는 속도 제한, 명칭 변경, 운전자 모니터링 강화 등에 동의했으며, 유럽연합 집행위원회가 승인을 공표하면 고객 배포를 시작한다고 밝혔다._\n📝 `gets green light` (get the green light) 승인을 받다 · `driver-assistance software` 운전보조 소프트웨어 · `rollout` 배포·출시\n🔗 [TechCrunch](https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/)\n\n**2. Vay brings its remotely driven cars to Austin, its second market after Las Vegas**\n_원격 운전 차량공유 베이, 오스틴 진출…라스베이거스 이어 두 번째 시장_\n• Car-sharing startup Vay, which remotely drives cars to customers, is expanding to Austin, its second market, with about 20 vehicles to start.\n  _원격으로 운전한 차를 고객에게 보내는 차량공유 스타트업 베이가 약 20대로 두 번째 시장인 오스틴에 진출한다._\n• Vay runs 200 vehicles in Las Vegas and has completed more than 200,000 customer trips.\n  _베이는 라스베이거스에서 200대를 운영하며 누적 20만건 넘는 고객 이용을 기록했다._\n📝 `remotely driven` 원격 운전되는 · `Car-sharing startup` 차량공유 스타트업 · `customer trips` 고객 이용 건수\n🔗 [TechCrunch](https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/)",
+     "len": 1510,
+     "verified": true,
+     "ts": "1797369019.935449",
+     "result": "posted"
+    }
+   ]
+  }
+ }
+}
