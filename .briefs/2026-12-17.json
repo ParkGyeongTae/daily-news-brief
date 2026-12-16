@@ -1,0 +1,567 @@
+{
+ "date": "2026-12-17",
+ "period": "12/14 06:00 ~ 12/17 06:00 KST",
+ "articles": [
+  {
+   "c": "KR",
+   "k": "econ",
+   "t": "코스피, 장중 4800선 밀렸다 반등…0.59% 오른 5039.69 마감",
+   "et": "KOSPI rebounds from an intraday slide to the 4,800 level, closing 0.59% higher at 5,039.69",
+   "s": [
+    "16일 코스피는 29.65포인트(0.59%) 오른 5039.69에 마감하며 장중 4800선까지 밀렸다가 5000선을 회복했다.",
+    "외국인은 8713억원을 순매도해 9거래일 연속 팔았고, 기관은 2360억원을 순매수했다."
+   ],
+   "es": [
+    "On the 16th, the KOSPI rose 29.65 points, or 0.59%, to 5,039.69, reclaiming 5,000 after an intraday slide to the 4,800 level.",
+    "Foreigners were net sellers of 871.3 billion won for a ninth straight session, while institutions net bought 236 billion won."
+   ],
+   "ex": [
+    [
+     "intraday slide",
+     "장중 하락"
+    ],
+    [
+     "net sellers",
+     "순매도 주체"
+    ],
+    [
+     "ninth straight session",
+     "9거래일 연속"
+    ]
+   ],
+   "src": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612161614203528",
+   "ev": "URL 202612161614 → 2026-12-16 16:14 KST, 검색 결과 '16일 마감시황'"
+  },
+  {
+   "c": "KR",
+   "k": "pol",
+   "t": "국민의힘, 조희대 대법원장 탄핵 사유 6가지 반박 보고서 공개",
+   "et": "People Power Party releases a report rebutting six grounds for impeaching Chief Justice Jo Hee-de",
+   "s": [
+    "국민의힘 정책위원회와 여의도연구원은 16일 국회에서 보고대회를 열고 민주당의 탄핵 사유 6가지를 반박하는 87쪽 분량의 대국민 보고서를 공개했다.",
+    "장동혁 대표는 대법원장 탄핵이 결국 정권을 끌어내리는 기폭제가 될 것이라고 주장했다."
+   ],
+   "es": [
+    "On the 16th, the People Power Party's policy committee and the Yeouido Institute held a briefing at the National Assembly and released an 87-page public report rebutting the Democratic Party's six grounds for impeachment.",
+    "Party leader Jang Dong-hyuk argued the chief justice's impeachment would ultimately become the trigger that brings down the administration."
+   ],
+   "ex": [
+    [
+     "grounds for impeachment",
+     "탄핵 사유"
+    ],
+    [
+     "rebutting",
+     "(rebut) 반박하다"
+    ],
+    [
+     "brings down",
+     "(bring down) 무너뜨리다"
+    ]
+   ],
+   "src": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612161543397296",
+   "ev": "URL 202612161543 → 2026-12-16 15:43 KST, 검색 결과 '국민의힘이 16일'"
+  },
+  {
+   "c": "KR",
+   "k": "soc",
+   "t": "같은 학교 여학생 불법촬영·합성물 유포 중학생 입건",
+   "et": "Middle school student booked for secretly filming schoolmates and spreading doctored images",
+   "s": [
+    "전남경찰청은 같은 학교 여학생들의 신체를 몰래 촬영해 성적 허위 영상물로 합성한 뒤 온라인에 유포한 혐의로 10대 중학생 A군을 불구속 입건했다.",
+    "1월부터 6월까지 피해를 본 여학생은 10명으로 확인됐다."
+   ],
+   "es": [
+    "South Jeolla police booked a teenage middle school student without detention for secretly filming female schoolmates, turning the footage into sexual deepfakes and posting them online.",
+    "Ten female students were confirmed as victims between January and June."
+   ],
+   "ex": [
+    [
+     "booked",
+     "(book) 입건하다"
+    ],
+    [
+     "without detention",
+     "불구속으로"
+    ],
+    [
+     "sexual deepfakes",
+     "성적 허위 영상물"
+    ]
+   ],
+   "src": "서울신문",
+   "url": "https://www.seoul.co.kr/news/society/2026/12/16/20261216500352",
+   "ev": "URL 2026/12/16, 검색 결과 '오늘자(12월 16일) 보도'"
+  },
+  {
+   "c": "KR",
+   "k": "soc",
+   "t": "인천 연안부두서 차량 바다로 추락…탑승자 1명 숨져",
+   "et": "Car plunges into the sea at Incheon's Yeonan Pier, killing one person inside",
+   "s": [
+    "16일 오전 1시쯤 인천 연안부두에서 주행 중이던 차량이 바다로 추락했다는 신고가 접수됐고, 차 안에서 발견된 탑승자 1명은 병원 이송 전 숨졌다."
+   ],
+   "es": [
+    "Around 1 a.m. on the 16th, a report came in that a moving car had plunged into the sea at Incheon's Yeonan Pier, and one occupant found inside died before reaching the hospital."
+   ],
+   "ex": [
+    [
+     "plunged into",
+     "(plunge into) ~로 추락하다"
+    ],
+    [
+     "occupant",
+     "탑승자"
+    ]
+   ],
+   "src": "서울신문",
+   "url": "https://www.seoul.co.kr/news/society/2026/12/16/20261216500041",
+   "ev": "URL 2026/12/16, 기사 '16일 인천해양경찰서에 따르면 이날 오전 1시쯤'"
+  },
+  {
+   "c": "KR",
+   "k": "re",
+   "t": "전국 아파트 평균 월세 100만원… 서울은 170만원 찍었다",
+   "et": "Average apartment monthly rent hits 1 million won nationwide, 1.7 million won in Seoul",
+   "s": [
+    "한국부동산원 통계에 따르면 지난 11월 전국 아파트 평균 월세가격이 100만원을 기록했다.",
+    "서울 아파트 평균 월세는 170만원에 달했다."
+   ],
+   "es": [
+    "According to Korea Real Estate Board data, the average monthly rent for apartments nationwide reached 1 million won in November.",
+    "In Seoul, the average apartment monthly rent hit 1.7 million won."
+   ],
+   "ex": [
+    [
+     "monthly rent",
+     "월세"
+    ],
+    [
+     "Korea Real Estate Board",
+     "한국부동산원"
+    ]
+   ],
+   "src": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612161811577041",
+   "ev": "URL 202612161811 → 2026-12-16 18:11 KST"
+  },
+  {
+   "c": "US",
+   "k": "econ",
+   "t": "美 11월 소매판매 보합…휘발유 가격 하락이 다른 소비 증가 가려",
+   "et": "U.S. retail sales flatten in November as lower gas prices mask strong spending elsewhere",
+   "s": [
+    "상무부에 따르면 11월 소매판매는 전월과 같았으며, 10월은 0.3% 증가로 수정됐다.",
+    "주유소 매출이 5.3% 줄었지만 주유소를 제외한 판매는 0.5%, 온라인 판매는 0.9% 늘었다."
+   ],
+   "es": [
+    "Retail sales were unchanged in November, according to the Commerce Department, after a revised 0.3% increase in October.",
+    "While gas station receipts dropped 5.3%, sales excluding gas stations rose 0.5% and online sales climbed 0.9%."
+   ],
+   "ex": [
+    [
+     "Commerce Department",
+     "상무부"
+    ],
+    [
+     "revised",
+     "수정된"
+    ],
+    [
+     "gas station receipts",
+     "주유소 매출"
+    ]
+   ],
+   "src": "AP(ClickOnDetroit)",
+   "url": "https://www.clickondetroit.com/business/2026/12/16/retail-sales-flatten-in-november-from-october-but-lower-gas-prices-masked-strong-spending-elsewhere/",
+   "ev": "URL 2026/12/16, 상무부 발표 12/16 08:30 ET(=12/16 22:30 KST) 이후 기사, 기간 종료(12/16 16:00 ET) 이전"
+  },
+  {
+   "c": "US",
+   "k": "pol",
+   "t": "美 대법원, 트럼프의 E. 진 캐럴 8300만달러 배상 판결 상고 심리하기로",
+   "et": "Supreme Court will hear Trump's appeal of the $83 million verdict won by E. Jean Carroll",
+   "s": [
+    "연방대법원은 16일 작가 E. 진 캐럴이 트럼프 대통령을 상대로 이긴 8300만달러 명예훼손 배상 판결에 대한 상고를 심리하기로 했다.",
+    "법무부는 공무 수행 중 공무원을 보호하는 웨스트폴법을 근거로 들며, 이기면 연방정부가 피고를 대신하고 평결은 무효가 된다."
+   ],
+   "es": [
+    "On the 16th, the Supreme Court agreed to hear an appeal of the $83 million defamation verdict writer E. Jean Carroll won against President Trump.",
+    "The Justice Department cites the Westfall Act, which shields officials carrying out official duties; a win would substitute the government as defendant and toss the verdict."
+   ],
+   "ex": [
+    [
+     "defamation verdict",
+     "명예훼손 평결"
+    ],
+    [
+     "shields",
+     "(shield) 보호하다"
+    ],
+    [
+     "toss the verdict",
+     "평결을 무효화하다"
+    ]
+   ],
+   "src": "Yahoo News(AP)",
+   "url": "https://www.yahoo.com/news/us/articles/supreme-court-hear-appeal-83-144141683.html",
+   "ev": "검색 결과 '12/16(수) 상고 허가', Yahoo ID 144141 → 14:41 UTC(=12/16 23:41 KST)"
+  },
+  {
+   "c": "US",
+   "k": "soc",
+   "t": "알렉스 프레티 사망 사건, 국경순찰대원 2급 살인 혐의 기소",
+   "et": "Border Patrol agent charged with murder in Alex Pretti's killing",
+   "s": [
+    "미네소타 헤너핀카운티 검찰은 15일 1월 미니애폴리스에서 중환자실 간호사 알렉스 프레티를 숨지게 한 국경순찰대원 헤수스 오초아를 2급 살인 혐의 2건으로 기소했다.",
+    "검찰은 오초아가 5초 안에 프레티에게 명중한 10발 중 8발을 쐈다고 밝혔으며, 전국 체포영장이 발부됐다."
+   ],
+   "es": [
+    "On the 15th, Hennepin County prosecutors charged Border Patrol agent Jesus Ochoa with two counts of second-degree murder in the January killing of ICU nurse Alex Pretti in Minneapolis.",
+    "Prosecutors say Ochoa fired eight of the 10 shots that struck Pretti within five seconds, and a nationwide warrant was issued."
+   ],
+   "ex": [
+    [
+     "second-degree murder",
+     "2급 살인"
+    ],
+    [
+     "nationwide warrant",
+     "전국 체포영장"
+    ],
+    [
+     "two counts of",
+     "~혐의 2건"
+    ]
+   ],
+   "src": "CBS News",
+   "url": "https://www.cbsnews.com/minnesota/news/border-patrol-officer-charged-murder-alex-pretti-killing-minneapolis/",
+   "ev": "검색 결과 '화요일(12/15 CST) 기소, 화요일 밤 기준 미체포' → 12/16 KST, 기간 내"
+  },
+  {
+   "c": "US",
+   "k": "soc",
+   "t": "인디애나폴리스 첫눈에 13중 추돌…최소 2명 사망",
+   "et": "Deadly 13-vehicle pileup in Indianapolis follows season's first measurable snow",
+   "s": [
+    "15일 새벽 3시36분께 인디애나폴리스 I-69 북행에서 I-465 서행으로 이어지는 램프에서 차량 13대가 연쇄 추돌해 최소 2명이 숨졌다.",
+    "이 지역 첫 적설 몇 시간 뒤 일어난 사고로, 경찰은 정확한 원인을 조사 중이다."
+   ],
+   "es": [
+    "Around 3:36 a.m. on the 15th, 13 vehicles collided on the ramp from northbound I-69 to westbound I-465 in Indianapolis, killing at least two people.",
+    "The crash came hours after the area's first measurable snow, and police are investigating the exact cause."
+   ],
+   "ex": [
+    [
+     "collided",
+     "(collide) 충돌하다"
+    ],
+    [
+     "measurable snow",
+     "유의미한 적설"
+    ]
+   ],
+   "src": "Yahoo News(AccuWeather)",
+   "url": "https://www.yahoo.com/news/weather-news/articles/deadly-13-vehicle-pileup-indianapolis-145645064.html",
+   "ev": "사고 12/15 03:36 EST(=12/15 17:36 KST), 검색 결과 12/16 보도, Yahoo ID 145645 → 12/16 14:56 UTC(=12/16 23:56 KST)"
+  },
+  {
+   "c": "US",
+   "k": "re",
+   "t": "美 주택건설업체 체감지수 24로 하락…15년 만의 최저",
+   "et": "Homebuilder sentiment drops to a 15-year low as builders warn of a frozen housing market",
+   "s": [
+    "12월 NAHB/웰스파고 주택시장지수는 전월보다 1포인트 내린 24로 2012년 4월 이후 최저를 기록했다.",
+    "가격을 내린 업체 비중은 42%로 줄었지만 평균 인하 폭은 7%로 2022년 12월 이후 가장 컸고, NAHB는 2027년 단독주택 착공 추가 감소를 전망했다."
+   ],
+   "es": [
+    "The NAHB/Wells Fargo Housing Market Index fell one point to 24 in December, its lowest since April 2012.",
+    "The share of builders cutting prices fell to 42%, but the average price reduction of 7% was the largest since December 2022, and NAHB forecasts a further decline in single-family construction in 2027."
+   ],
+   "ex": [
+    [
+     "Housing Market Index",
+     "주택시장지수"
+    ],
+    [
+     "price reduction",
+     "가격 인하"
+    ],
+    [
+     "single-family construction",
+     "단독주택 건설"
+    ]
+   ],
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
+   "ev": "URL 2026/12/16, NAHB 지수 12/16 10:00 ET(=12/17 00:00 KST) 발표, AOL 전재 ID 150642 → 15:06 UTC(=12/17 00:06 KST)"
+  },
+  {
+   "c": "US",
+   "k": "mob",
+   "t": "테슬라, 캘리포니아에 무인 자율주행 시험 허가 신청",
+   "et": "Tesla applies for a driverless testing permit in California",
+   "s": [
+    "캘리포니아 차량국(DMV)은 테슬라의 무인 시험운행 허가 신청을 받아 검토 중이라고 밝혔다.",
+    "테슬라는 현재 안전요원이 탑승한 시험 허가만 갖고 있으며, 이번 허가로는 유료 운행을 할 수 없고 별도 배치 허가와 CPUC 승인이 필요하다."
+   ],
+   "es": [
+    "The California DMV said it has received Tesla's application for a driverless testing permit and is reviewing it.",
+    "Tesla currently holds only a permit for testing with a safety driver, and this permit would not allow paid rides, which require a separate deployment permit and CPUC approval."
+   ],
+   "ex": [
+    [
+     "driverless testing permit",
+     "무인 시험운행 허가"
+    ],
+    [
+     "safety driver",
+     "안전요원"
+    ],
+    [
+     "deployment permit",
+     "상용 배치 허가"
+    ]
+   ],
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/tesla-applies-driverless-testing-permit-161736925.html",
+   "ev": "검색 결과 12/16 보도, Yahoo ID 161736 → 12/16 16:17 UTC(=12/17 01:17 KST)"
+  }
+ ],
+ "headlines": [
+  [
+   "테슬라가 캘리포니아 차량국에 무인 자율주행 시험 허가를 신청했다",
+   "Tesla applied to the California DMV for a driverless autonomous testing permit"
+  ],
+  [
+   "11월 전국 아파트 평균 월세가 100만원, 서울은 170만원을 기록했다",
+   "Average apartment monthly rent hit 1 million won nationwide and 1.7 million won in Seoul in November"
+  ],
+  [
+   "코스피가 장중 4800선까지 밀렸다가 0.59% 오른 5039.69로 마감했다",
+   "The KOSPI slid to the 4,800 level intraday before closing up 0.59% at 5,039.69"
+  ]
+ ],
+ "parents": {
+  "news": {
+   "text": "📰 **Daily News Brief** | 2026-12-17 (목)\n_수집 기간: 12/14 06:00 ~ 12/17 06:00 KST_\n\n**오늘의 핵심**\n• 테슬라가 캘리포니아 차량국에 무인 자율주행 시험 허가를 신청했다\n• 11월 전국 아파트 평균 월세가 100만원, 서울은 170만원을 기록했다\n• 코스피가 장중 4800선까지 밀렸다가 0.59% 오른 5039.69로 마감했다\n\n🧵 상세 뉴스는 스레드에서 분야별로 확인: 🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+   "ts": "1797455221.001049",
+   "status": "posted",
+   "len": 282
+  },
+  "english": {
+   "text": "📚 **Daily News English Brief** | 2026-12-17 (목)\n_수집 기간: 12/14 06:00 ~ 12/17 06:00 KST_\n\n**Today's Headlines / 오늘의 핵심**\n• Tesla applied to the California DMV for a driverless autonomous testing permit\n  _테슬라가 캘리포니아 차량국에 무인 자율주행 시험 허가를 신청했다_\n• Average apartment monthly rent hit 1 million won nationwide and 1.7 million won in Seoul in November\n  _11월 전국 아파트 평균 월세가 100만원, 서울은 170만원을 기록했다_\n• The KOSPI slid to the 4,800 level intraday before closing up 0.59% at 5,039.69\n  _코스피가 장중 4800선까지 밀렸다가 0.59% 오른 5039.69로 마감했다_\n\n🧵 Category threads / 스레드에서 분야별 확인: 🇰🇷 Korea·🇺🇸 US (Economy · Politics · Society · Real Estate · Mobility)",
+   "ts": "1797455252.574439",
+   "status": "posted",
+   "len": 623
+  }
+ },
+ "replies": {
+  "news": [
+   {
+    "id": "news+KR+econ+1/1",
+    "country": "KR",
+    "category": "econ",
+    "text": "🇰🇷 **한국 · 💰 경제**\n**1. 코스피, 장중 4800선 밀렸다 반등…0.59% 오른 5039.69 마감**\n• 16일 코스피는 29.65포인트(0.59%) 오른 5039.69에 마감하며 장중 4800선까지 밀렸다가 5000선을 회복했다.\n• 외국인은 8713억원을 순매도해 9거래일 연속 팔았고, 기관은 2360억원을 순매수했다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612161614203528)",
+    "len": 248,
+    "verified": true,
+    "ts": "1797455225.254829",
+    "status": "posted"
+   },
+   {
+    "id": "news+KR+pol+1/1",
+    "country": "KR",
+    "category": "pol",
+    "text": "🇰🇷 **한국 · 🏛️ 정치**\n**1. 국민의힘, 조희대 대법원장 탄핵 사유 6가지 반박 보고서 공개**\n• 국민의힘 정책위원회와 여의도연구원은 16일 국회에서 보고대회를 열고 민주당의 탄핵 사유 6가지를 반박하는 87쪽 분량의 대국민 보고서를 공개했다.\n• 장동혁 대표는 대법원장 탄핵이 결국 정권을 끌어내리는 기폭제가 될 것이라고 주장했다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612161543397296)",
+    "len": 252,
+    "verified": true,
+    "ts": "1797455227.645889",
+    "status": "posted"
+   },
+   {
+    "id": "news+KR+soc+1/1",
+    "country": "KR",
+    "category": "soc",
+    "text": "🇰🇷 **한국 · 👥 사회**\n**1. 같은 학교 여학생 불법촬영·합성물 유포 중학생 입건**\n• 전남경찰청은 같은 학교 여학생들의 신체를 몰래 촬영해 성적 허위 영상물로 합성한 뒤 온라인에 유포한 혐의로 10대 중학생 A군을 불구속 입건했다.\n• 1월부터 6월까지 피해를 본 여학생은 10명으로 확인됐다.\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/16/20261216500352)\n\n**2. 인천 연안부두서 차량 바다로 추락…탑승자 1명 숨져**\n• 16일 오전 1시쯤 인천 연안부두에서 주행 중이던 차량이 바다로 추락했다는 신고가 접수됐고, 차 안에서 발견된 탑승자 1명은 병원 이송 전 숨졌다.\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/16/20261216500041)",
+    "len": 439,
+    "verified": true,
+    "ts": "1797455230.717819",
+    "status": "posted"
+   },
+   {
+    "id": "news+KR+re+1/1",
+    "country": "KR",
+    "category": "re",
+    "text": "🇰🇷 **한국 · 🏠 부동산**\n**1. 전국 아파트 평균 월세 100만원… 서울은 170만원 찍었다**\n• 한국부동산원 통계에 따르면 지난 11월 전국 아파트 평균 월세가격이 100만원을 기록했다.\n• 서울 아파트 평균 월세는 170만원에 달했다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612161811577041)",
+    "len": 198,
+    "verified": true,
+    "ts": "1797455232.511499",
+    "status": "posted"
+   },
+   {
+    "id": "news+KR+mob+1/1",
+    "country": "KR",
+    "category": "mob",
+    "text": "🇰🇷 **한국 · 🚗 모빌리티**\n_해당 기간 새 기사 없음_",
+    "len": 34,
+    "verified": true,
+    "ts": "1797455233.303219",
+    "status": "posted"
+   },
+   {
+    "id": "news+US+econ+1/1",
+    "country": "US",
+    "category": "econ",
+    "text": "🇺🇸 **미국 · 💰 경제**\n**1. 美 11월 소매판매 보합…휘발유 가격 하락이 다른 소비 증가 가려**\n• 상무부에 따르면 11월 소매판매는 전월과 같았으며, 10월은 0.3% 증가로 수정됐다.\n• 주유소 매출이 5.3% 줄었지만 주유소를 제외한 판매는 0.5%, 온라인 판매는 0.9% 늘었다.\n🔗 [AP(ClickOnDetroit)](https://www.clickondetroit.com/business/2026/12/16/retail-sales-flatten-in-november-from-october-but-lower-gas-prices-masked-strong-spending-elsewhere/)",
+    "len": 344,
+    "verified": true,
+    "ts": "1797455237.237629",
+    "status": "posted"
+   },
+   {
+    "id": "news+US+pol+1/1",
+    "country": "US",
+    "category": "pol",
+    "text": "🇺🇸 **미국 · 🏛️ 정치**\n**1. 美 대법원, 트럼프의 E. 진 캐럴 8300만달러 배상 판결 상고 심리하기로**\n• 연방대법원은 16일 작가 E. 진 캐럴이 트럼프 대통령을 상대로 이긴 8300만달러 명예훼손 배상 판결에 대한 상고를 심리하기로 했다.\n• 법무부는 공무 수행 중 공무원을 보호하는 웨스트폴법을 근거로 들며, 이기면 연방정부가 피고를 대신하고 평결은 무효가 된다.\n🔗 [Yahoo News(AP)](https://www.yahoo.com/news/us/articles/supreme-court-hear-appeal-83-144141683.html)",
+    "len": 319,
+    "verified": true,
+    "ts": "1797455239.746379",
+    "status": "posted"
+   },
+   {
+    "id": "news+US+soc+1/1",
+    "country": "US",
+    "category": "soc",
+    "text": "🇺🇸 **미국 · 👥 사회**\n**1. 알렉스 프레티 사망 사건, 국경순찰대원 2급 살인 혐의 기소**\n• 미네소타 헤너핀카운티 검찰은 15일 1월 미니애폴리스에서 중환자실 간호사 알렉스 프레티를 숨지게 한 국경순찰대원 헤수스 오초아를 2급 살인 혐의 2건으로 기소했다.\n• 검찰은 오초아가 5초 안에 프레티에게 명중한 10발 중 8발을 쐈다고 밝혔으며, 전국 체포영장이 발부됐다.\n🔗 [CBS News](https://www.cbsnews.com/minnesota/news/border-patrol-officer-charged-murder-alex-pretti-killing-minneapolis/)\n\n**2. 인디애나폴리스 첫눈에 13중 추돌…최소 2명 사망**\n• 15일 새벽 3시36분께 인디애나폴리스 I-69 북행에서 I-465 서행으로 이어지는 램프에서 차량 13대가 연쇄 추돌해 최소 2명이 숨졌다.\n• 이 지역 첫 적설 몇 시간 뒤 일어난 사고로, 경찰은 정확한 원인을 조사 중이다.\n🔗 [Yahoo News(AccuWeather)](https://www.yahoo.com/news/weather-news/articles/deadly-13-vehicle-pileup-indianapolis-145645064.html)",
+    "len": 633,
+    "verified": true,
+    "ts": "1797455243.816269",
+    "status": "posted"
+   },
+   {
+    "id": "news+US+re+1/1",
+    "country": "US",
+    "category": "re",
+    "text": "🇺🇸 **미국 · 🏠 부동산**\n**1. 美 주택건설업체 체감지수 24로 하락…15년 만의 최저**\n• 12월 NAHB/웰스파고 주택시장지수는 전월보다 1포인트 내린 24로 2012년 4월 이후 최저를 기록했다.\n• 가격을 내린 업체 비중은 42%로 줄었지만 평균 인하 폭은 7%로 2022년 12월 이후 가장 컸고, NAHB는 2027년 단독주택 착공 추가 감소를 전망했다.\n🔗 [CNBC](https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html)",
+    "len": 323,
+    "verified": true,
+    "ts": "1797455246.182729",
+    "status": "posted"
+   },
+   {
+    "id": "news+US+mob+1/1",
+    "country": "US",
+    "category": "mob",
+    "text": "🇺🇸 **미국 · 🚗 모빌리티**\n**1. 테슬라, 캘리포니아에 무인 자율주행 시험 허가 신청**\n• 캘리포니아 차량국(DMV)은 테슬라의 무인 시험운행 허가 신청을 받아 검토 중이라고 밝혔다.\n• 테슬라는 현재 안전요원이 탑승한 시험 허가만 갖고 있으며, 이번 허가로는 유료 운행을 할 수 없고 별도 배치 허가와 CPUC 승인이 필요하다.\n🔗 [Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/tesla-applies-driverless-testing-permit-161736925.html)",
+    "len": 313,
+    "verified": true,
+    "ts": "1797455248.408019",
+    "status": "posted"
+   }
+  ],
+  "english": [
+   {
+    "id": "english+KR+econ+1/1",
+    "country": "KR",
+    "category": "econ",
+    "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n**1. KOSPI rebounds from an intraday slide to the 4,800 level, closing 0.59% higher at 5,039.69**\n_코스피, 장중 4800선 밀렸다 반등…0.59% 오른 5039.69 마감_\n• On the 16th, the KOSPI rose 29.65 points, or 0.59%, to 5,039.69, reclaiming 5,000 after an intraday slide to the 4,800 level.\n  _16일 코스피는 29.65포인트(0.59%) 오른 5039.69에 마감하며 장중 4800선까지 밀렸다가 5000선을 회복했다._\n• Foreigners were net sellers of 871.3 billion won for a ninth straight session, while institutions net bought 236 billion won.\n  _외국인은 8713억원을 순매도해 9거래일 연속 팔았고, 기관은 2360억원을 순매수했다._\n📝 `intraday slide` 장중 하락 · `net sellers` 순매도 주체 · `ninth straight session` 9거래일 연속\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612161614203528)",
+    "len": 702,
+    "verified": true,
+    "ts": "1797455257.330299",
+    "status": "posted"
+   },
+   {
+    "id": "english+KR+pol+1/1",
+    "country": "KR",
+    "category": "pol",
+    "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n**1. People Power Party releases a report rebutting six grounds for impeaching Chief Justice Jo Hee-de**\n_국민의힘, 조희대 대법원장 탄핵 사유 6가지 반박 보고서 공개_\n• On the 16th, the People Power Party's policy committee and the Yeouido Institute held a briefing at the National Assembly and released an 87-page public report rebutting the Democratic Party's six grounds for impeachment.\n  _국민의힘 정책위원회와 여의도연구원은 16일 국회에서 보고대회를 열고 민주당의 탄핵 사유 6가지를 반박하는 87쪽 분량의 대국민 보고서를 공개했다._\n• Party leader Jang Dong-hyuk argued the chief justice's impeachment would ultimately become the trigger that brings down the administration.\n  _장동혁 대표는 대법원장 탄핵이 결국 정권을 끌어내리는 기폭제가 될 것이라고 주장했다._\n📝 `grounds for impeachment` 탄핵 사유 · `rebutting` (rebut) 반박하다 · `brings down` (bring down) 무너뜨리다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612161543397296)",
+    "len": 837,
+    "verified": true,
+    "ts": "1797455261.058259",
+    "status": "posted"
+   },
+   {
+    "id": "english+KR+soc+1/1",
+    "country": "KR",
+    "category": "soc",
+    "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n**1. Middle school student booked for secretly filming schoolmates and spreading doctored images**\n_같은 학교 여학생 불법촬영·합성물 유포 중학생 입건_\n• South Jeolla police booked a teenage middle school student without detention for secretly filming female schoolmates, turning the footage into sexual deepfakes and posting them online.\n  _전남경찰청은 같은 학교 여학생들의 신체를 몰래 촬영해 성적 허위 영상물로 합성한 뒤 온라인에 유포한 혐의로 10대 중학생 A군을 불구속 입건했다._\n• Ten female students were confirmed as victims between January and June.\n  _1월부터 6월까지 피해를 본 여학생은 10명으로 확인됐다._\n📝 `booked` (book) 입건하다 · `without detention` 불구속으로 · `sexual deepfakes` 성적 허위 영상물\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/16/20261216500352)\n\n**2. Car plunges into the sea at Incheon's Yeonan Pier, killing one person inside**\n_인천 연안부두서 차량 바다로 추락…탑승자 1명 숨져_\n• Around 1 a.m. on the 16th, a report came in that a moving car had plunged into the sea at Incheon's Yeonan Pier, and one occupant found inside died before reaching the hospital.\n  _16일 오전 1시쯤 인천 연안부두에서 주행 중이던 차량이 바다로 추락했다는 신고가 접수됐고, 차 안에서 발견된 탑승자 1명은 병원 이송 전 숨졌다._\n📝 `plunged into` (plunge into) ~로 추락하다 · `occupant` 탑승자\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/16/20261216500041)",
+    "len": 1215,
+    "verified": true,
+    "ts": "1797455266.044269",
+    "status": "posted"
+   },
+   {
+    "id": "english+KR+re+1/1",
+    "country": "KR",
+    "category": "re",
+    "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n**1. Average apartment monthly rent hits 1 million won nationwide, 1.7 million won in Seoul**\n_전국 아파트 평균 월세 100만원… 서울은 170만원 찍었다_\n• According to Korea Real Estate Board data, the average monthly rent for apartments nationwide reached 1 million won in November.\n  _한국부동산원 통계에 따르면 지난 11월 전국 아파트 평균 월세가격이 100만원을 기록했다._\n• In Seoul, the average apartment monthly rent hit 1.7 million won.\n  _서울 아파트 평균 월세는 170만원에 달했다._\n📝 `monthly rent` 월세 · `Korea Real Estate Board` 한국부동산원\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612161811577041)",
+    "len": 567,
+    "verified": true,
+    "ts": "1797455268.761879",
+    "status": "posted"
+   },
+   {
+    "id": "english+KR+mob+1/1",
+    "country": "KR",
+    "category": "mob",
+    "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n_No new articles in this period / 해당 기간 새 기사 없음_",
+    "len": 86,
+    "verified": true,
+    "ts": "1797455269.734359",
+    "status": "posted"
+   },
+   {
+    "id": "english+US+econ+1/1",
+    "country": "US",
+    "category": "econ",
+    "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n**1. U.S. retail sales flatten in November as lower gas prices mask strong spending elsewhere**\n_美 11월 소매판매 보합…휘발유 가격 하락이 다른 소비 증가 가려_\n• Retail sales were unchanged in November, according to the Commerce Department, after a revised 0.3% increase in October.\n  _상무부에 따르면 11월 소매판매는 전월과 같았으며, 10월은 0.3% 증가로 수정됐다._\n• While gas station receipts dropped 5.3%, sales excluding gas stations rose 0.5% and online sales climbed 0.9%.\n  _주유소 매출이 5.3% 줄었지만 주유소를 제외한 판매는 0.5%, 온라인 판매는 0.9% 늘었다._\n📝 `Commerce Department` 상무부 · `revised` 수정된 · `gas station receipts` 주유소 매출\n🔗 [AP(ClickOnDetroit)](https://www.clickondetroit.com/business/2026/12/16/retail-sales-flatten-in-november-from-october-but-lower-gas-prices-masked-strong-spending-elsewhere/)",
+    "len": 766,
+    "verified": true,
+    "ts": "1797455274.227779",
+    "status": "posted"
+   },
+   {
+    "id": "english+US+pol+1/1",
+    "country": "US",
+    "category": "pol",
+    "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n**1. Supreme Court will hear Trump's appeal of the $83 million verdict won by E. Jean Carroll**\n_美 대법원, 트럼프의 E. 진 캐럴 8300만달러 배상 판결 상고 심리하기로_\n• On the 16th, the Supreme Court agreed to hear an appeal of the $83 million defamation verdict writer E. Jean Carroll won against President Trump.\n  _연방대법원은 16일 작가 E. 진 캐럴이 트럼프 대통령을 상대로 이긴 8300만달러 명예훼손 배상 판결에 대한 상고를 심리하기로 했다._\n• The Justice Department cites the Westfall Act, which shields officials carrying out official duties; a win would substitute the government as defendant and toss the verdict.\n  _법무부는 공무 수행 중 공무원을 보호하는 웨스트폴법을 근거로 들며, 이기면 연방정부가 피고를 대신하고 평결은 무효가 된다._\n📝 `defamation verdict` 명예훼손 평결 · `shields` (shield) 보호하다 · `toss the verdict` 평결을 무효화하다\n🔗 [Yahoo News(AP)](https://www.yahoo.com/news/us/articles/supreme-court-hear-appeal-83-144141683.html)",
+    "len": 842,
+    "verified": true,
+    "ts": "1797455277.996529",
+    "status": "posted"
+   },
+   {
+    "id": "english+US+soc+1/1",
+    "country": "US",
+    "category": "soc",
+    "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n**1. Border Patrol agent charged with murder in Alex Pretti's killing**\n_알렉스 프레티 사망 사건, 국경순찰대원 2급 살인 혐의 기소_\n• On the 15th, Hennepin County prosecutors charged Border Patrol agent Jesus Ochoa with two counts of second-degree murder in the January killing of ICU nurse Alex Pretti in Minneapolis.\n  _미네소타 헤너핀카운티 검찰은 15일 1월 미니애폴리스에서 중환자실 간호사 알렉스 프레티를 숨지게 한 국경순찰대원 헤수스 오초아를 2급 살인 혐의 2건으로 기소했다._\n• Prosecutors say Ochoa fired eight of the 10 shots that struck Pretti within five seconds, and a nationwide warrant was issued.\n  _검찰은 오초아가 5초 안에 프레티에게 명중한 10발 중 8발을 쐈다고 밝혔으며, 전국 체포영장이 발부됐다._\n📝 `second-degree murder` 2급 살인 · `nationwide warrant` 전국 체포영장 · `two counts of` ~혐의 2건\n🔗 [CBS News](https://www.cbsnews.com/minnesota/news/border-patrol-officer-charged-murder-alex-pretti-killing-minneapolis/)\n\n**2. Deadly 13-vehicle pileup in Indianapolis follows season's first measurable snow**\n_인디애나폴리스 첫눈에 13중 추돌…최소 2명 사망_\n• Around 3:36 a.m. on the 15th, 13 vehicles collided on the ramp from northbound I-69 to westbound I-465 in Indianapolis, killing at least two people.\n  _15일 새벽 3시36분께 인디애나폴리스 I-69 북행에서 I-465 서행으로 이어지는 램프에서 차량 13대가 연쇄 추돌해 최소 2명이 숨졌다._\n• The crash came hours after the area's first measurable snow, and police are investigating the exact cause.\n  _이 지역 첫 적설 몇 시간 뒤 일어난 사고로, 경찰은 정확한 원인을 조사 중이다._\n📝 `collided` (collide) 충돌하다 · `measurable snow` 유의미한 적설\n🔗 [Yahoo News(AccuWeather)](https://www.yahoo.com/news/weather-news/articles/deadly-13-vehicle-pileup-indianapolis-145645064.html)",
+    "len": 1524,
+    "verified": true,
+    "ts": "1797455284.453559",
+    "status": "posted"
+   },
+   {
+    "id": "english+US+re+1/1",
+    "country": "US",
+    "category": "re",
+    "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n**1. Homebuilder sentiment drops to a 15-year low as builders warn of a frozen housing market**\n_美 주택건설업체 체감지수 24로 하락…15년 만의 최저_\n• The NAHB/Wells Fargo Housing Market Index fell one point to 24 in December, its lowest since April 2012.\n  _12월 NAHB/웰스파고 주택시장지수는 전월보다 1포인트 내린 24로 2012년 4월 이후 최저를 기록했다._\n• The share of builders cutting prices fell to 42%, but the average price reduction of 7% was the largest since December 2022, and NAHB forecasts a further decline in single-family construction in 2027.\n  _가격을 내린 업체 비중은 42%로 줄었지만 평균 인하 폭은 7%로 2022년 12월 이후 가장 컸고, NAHB는 2027년 단독주택 착공 추가 감소를 전망했다._\n📝 `Housing Market Index` 주택시장지수 · `price reduction` 가격 인하 · `single-family construction` 단독주택 건설\n🔗 [CNBC](https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html)",
+    "len": 844,
+    "verified": true,
+    "ts": "1797455288.678919",
+    "status": "posted"
+   },
+   {
+    "id": "english+US+mob+1/1",
+    "country": "US",
+    "category": "mob",
+    "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n**1. Tesla applies for a driverless testing permit in California**\n_테슬라, 캘리포니아에 무인 자율주행 시험 허가 신청_\n• The California DMV said it has received Tesla's application for a driverless testing permit and is reviewing it.\n  _캘리포니아 차량국(DMV)은 테슬라의 무인 시험운행 허가 신청을 받아 검토 중이라고 밝혔다._\n• Tesla currently holds only a permit for testing with a safety driver, and this permit would not allow paid rides, which require a separate deployment permit and CPUC approval.\n  _테슬라는 현재 안전요원이 탑승한 시험 허가만 갖고 있으며, 이번 허가로는 유료 운행을 할 수 없고 별도 배치 허가와 CPUC 승인이 필요하다._\n📝 `driverless testing permit` 무인 시험운행 허가 · `safety driver` 안전요원 · `deployment permit` 상용 배치 허가\n🔗 [Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/tesla-applies-driverless-testing-permit-161736925.html)",
+    "len": 783,
+    "verified": true,
+    "ts": "1797455291.432119",
+    "status": "posted"
+   }
+  ]
+ }
+}
