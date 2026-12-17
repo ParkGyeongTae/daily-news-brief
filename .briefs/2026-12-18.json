@@ -1,0 +1,1160 @@
+{
+ "date": "2026-12-18",
+ "period": "12/15 06:00 ~ 12/18 06:00 KST",
+ "articles": [
+  {
+   "c": "KR",
+   "cat": "economy",
+   "ko": "코스피, 기관 8375억원 순매수에 2.26% 오른 5153.66 마감",
+   "en": "KOSPI closes up 2.26% at 5,153.66 as institutions net buy 837.5 billion won",
+   "s": [
+    [
+     "17일 코스피는 113.97포인트(2.26%) 오른 5153.66으로 마감하며 5150선을 회복했다.",
+     "The KOSPI rose 113.97 points, or 2.26%, to close at 5,153.66 on the 17th, reclaiming the 5,150 level."
+    ],
+    [
+     "기관이 8375억원을 순매수한 반면 외국인은 4827억원을 순매도해 10거래일 연속 매도세를 이어갔다.",
+     "Institutions were net buyers of 837.5 billion won, while foreigners net sold 482.7 billion won, extending their selling streak to 10 sessions."
+    ]
+   ],
+   "x": [
+    [
+     "reclaiming",
+     "reclaim",
+     "되찾다"
+    ],
+    [
+     "net buyers",
+     null,
+     "순매수 주체"
+    ],
+    [
+     "selling streak",
+     null,
+     "연속 매도세"
+    ]
+   ],
+   "src": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612171556334713",
+   "ev": "URL 202612171556(12/17 15:56 KST), [fn마감시황] 12/17 장 마감 기사",
+   "country": "KR",
+   "category": "economy",
+   "title_ko": "코스피, 기관 8375억원 순매수에 2.26% 오른 5153.66 마감",
+   "title_en": "KOSPI closes up 2.26% at 5,153.66 as institutions net buy 837.5 billion won",
+   "summary": [
+    [
+     "17일 코스피는 113.97포인트(2.26%) 오른 5153.66으로 마감하며 5150선을 회복했다.",
+     "The KOSPI rose 113.97 points, or 2.26%, to close at 5,153.66 on the 17th, reclaiming the 5,150 level."
+    ],
+    [
+     "기관이 8375억원을 순매수한 반면 외국인은 4827억원을 순매도해 10거래일 연속 매도세를 이어갔다.",
+     "Institutions were net buyers of 837.5 billion won, while foreigners net sold 482.7 billion won, extending their selling streak to 10 sessions."
+    ]
+   ],
+   "expressions": [
+    [
+     "reclaiming",
+     "reclaim",
+     "되찾다"
+    ],
+    [
+     "net buyers",
+     null,
+     "순매수 주체"
+    ],
+    [
+     "selling streak",
+     null,
+     "연속 매도세"
+    ]
+   ],
+   "source": "파이낸셜뉴스",
+   "date_evidence": "URL 202612171556(12/17 15:56 KST), [fn마감시황] 12/17 장 마감 기사"
+  },
+  {
+   "c": "KR",
+   "cat": "economy",
+   "ko": "한은 세종 이전 논의에 부서장 성명·노조 파업 검토…집단 반발",
+   "en": "Bank of Korea staff push back against Sejong relocation talks with a statement and strike review",
+   "s": [
+    [
+     "한은 본부 부서장과 지역본부장들은 17일 성명을 내고 본점 지방 이전 논의의 즉각 중단을 요구했다.",
+     "The BOK's department heads and regional branch chiefs issued a statement on the 17th demanding an immediate halt to talks on moving its head office out of Seoul."
+    ],
+    [
+     "노조는 파업 찬반 총투표 추진 방침을 밝혔으며, 실제 파업 시 1950년 창립 이후 첫 파업이 된다.",
+     "The labor union said it will push for a strike vote, and a walkout would be the first since the bank's founding in 1950."
+    ],
+    [
+     "정부는 2029년 세종 이전을 목표로 논의에 들어간 것으로 알려졌으나 공식 방침은 나오지 않았다.",
+     "The government is reportedly in talks aiming for a move to Sejong in 2029, but no official plan has been announced."
+    ]
+   ],
+   "x": [
+    [
+     "push back",
+     null,
+     "반발하다"
+    ],
+    [
+     "immediate halt",
+     null,
+     "즉각 중단"
+    ],
+    [
+     "strike vote",
+     null,
+     "파업 찬반 투표"
+    ]
+   ],
+   "src": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612171133597361",
+   "ev": "URL 202612171133(12/17 11:33 KST)",
+   "country": "KR",
+   "category": "economy",
+   "title_ko": "한은 세종 이전 논의에 부서장 성명·노조 파업 검토…집단 반발",
+   "title_en": "Bank of Korea staff push back against Sejong relocation talks with a statement and strike review",
+   "summary": [
+    [
+     "한은 본부 부서장과 지역본부장들은 17일 성명을 내고 본점 지방 이전 논의의 즉각 중단을 요구했다.",
+     "The BOK's department heads and regional branch chiefs issued a statement on the 17th demanding an immediate halt to talks on moving its head office out of Seoul."
+    ],
+    [
+     "노조는 파업 찬반 총투표 추진 방침을 밝혔으며, 실제 파업 시 1950년 창립 이후 첫 파업이 된다.",
+     "The labor union said it will push for a strike vote, and a walkout would be the first since the bank's founding in 1950."
+    ],
+    [
+     "정부는 2029년 세종 이전을 목표로 논의에 들어간 것으로 알려졌으나 공식 방침은 나오지 않았다.",
+     "The government is reportedly in talks aiming for a move to Sejong in 2029, but no official plan has been announced."
+    ]
+   ],
+   "expressions": [
+    [
+     "push back",
+     null,
+     "반발하다"
+    ],
+    [
+     "immediate halt",
+     null,
+     "즉각 중단"
+    ],
+    [
+     "strike vote",
+     null,
+     "파업 찬반 투표"
+    ]
+   ],
+   "source": "파이낸셜뉴스",
+   "date_evidence": "URL 202612171133(12/17 11:33 KST)"
+  },
+  {
+   "c": "KR",
+   "cat": "politics",
+   "ko": "국민의힘 불참 속 합참의장 청문회…민주당 \"전작권 전환 2028년 못박아야\"",
+   "en": "JCS chairman hearing held without the PPP as Democrats call for a 2028 OPCON transfer date",
+   "s": [
+    [
+     "국회 국방위원회는 17일 김규하 합참의장 후보자 인사청문회를 열었으나 국민의힘은 보이콧했다.",
+     "The National Assembly's defense committee held a confirmation hearing on the 17th for Joint Chiefs of Staff chairman nominee Kim Gyu-ha, which the People Power Party boycotted."
+    ],
+    [
+     "민주당 김병주 간사는 내년 초 한미안보협의회의(SCM)에서 전작권 전환 시점을 최소 2028년까지로 못박아야 한다고 주장했다.",
+     "Rep. Kim Byung-joo, the Democratic Party's lead member on the committee, said the OPCON transfer date must be pinned down as 2028 at the latest at the Security Consultative Meeting (SCM) early next year."
+    ],
+    [
+     "김 후보자는 전작권 전환 후에도 한미연합사령부를 해체하는 것은 아니라고 밝혔다.",
+     "The nominee said the Combined Forces Command would not be dismantled after the transfer of wartime operational control."
+    ]
+   ],
+   "x": [
+    [
+     "confirmation hearing",
+     null,
+     "인사청문회"
+    ],
+    [
+     "pinned down",
+     "pin down",
+     "확정하다"
+    ],
+    [
+     "wartime operational control",
+     null,
+     "전시작전통제권"
+    ]
+   ],
+   "src": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612172115406832",
+   "ev": "URL 202612172115(12/17 21:15 KST)",
+   "country": "KR",
+   "category": "politics",
+   "title_ko": "국민의힘 불참 속 합참의장 청문회…민주당 \"전작권 전환 2028년 못박아야\"",
+   "title_en": "JCS chairman hearing held without the PPP as Democrats call for a 2028 OPCON transfer date",
+   "summary": [
+    [
+     "국회 국방위원회는 17일 김규하 합참의장 후보자 인사청문회를 열었으나 국민의힘은 보이콧했다.",
+     "The National Assembly's defense committee held a confirmation hearing on the 17th for Joint Chiefs of Staff chairman nominee Kim Gyu-ha, which the People Power Party boycotted."
+    ],
+    [
+     "민주당 김병주 간사는 내년 초 한미안보협의회의(SCM)에서 전작권 전환 시점을 최소 2028년까지로 못박아야 한다고 주장했다.",
+     "Rep. Kim Byung-joo, the Democratic Party's lead member on the committee, said the OPCON transfer date must be pinned down as 2028 at the latest at the Security Consultative Meeting (SCM) early next year."
+    ],
+    [
+     "김 후보자는 전작권 전환 후에도 한미연합사령부를 해체하는 것은 아니라고 밝혔다.",
+     "The nominee said the Combined Forces Command would not be dismantled after the transfer of wartime operational control."
+    ]
+   ],
+   "expressions": [
+    [
+     "confirmation hearing",
+     null,
+     "인사청문회"
+    ],
+    [
+     "pinned down",
+     "pin down",
+     "확정하다"
+    ],
+    [
+     "wartime operational control",
+     null,
+     "전시작전통제권"
+    ]
+   ],
+   "source": "파이낸셜뉴스",
+   "date_evidence": "URL 202612172115(12/17 21:15 KST)"
+  },
+  {
+   "c": "KR",
+   "cat": "politics",
+   "ko": "현직 법원장 첫 사의…\"법관직 수행 어려워\"",
+   "en": "A sitting court chief offers to resign for the first time, saying it is \"difficult to serve as a judge\"",
+   "s": [
+    [
+     "윤상도 서울북부지법원장이 조희대 대법원장 탄핵소추 이후 현직 법원장으로는 처음으로 사의를 밝혔다.",
+     "Seoul Northern District Court Chief Judge Yoon Sang-do became the first sitting court chief to offer to resign since Chief Justice Jo Hee-de was impeached by the National Assembly."
+    ]
+   ],
+   "x": [
+    [
+     "sitting court chief",
+     null,
+     "현직 법원장"
+    ],
+    [
+     "offer to resign",
+     null,
+     "사의를 표명하다"
+    ],
+    [
+     "impeached",
+     "impeach",
+     "탄핵 소추하다"
+    ]
+   ],
+   "src": "서울신문",
+   "url": "https://www.seoul.co.kr/news/society/law/2026/12/17/20261217001004",
+   "ev": "URL 2026/12/17 지면 기사, 검색 결과상 12/16 밤 온라인 게재(KST) — 기간 내",
+   "country": "KR",
+   "category": "politics",
+   "title_ko": "현직 법원장 첫 사의…\"법관직 수행 어려워\"",
+   "title_en": "A sitting court chief offers to resign for the first time, saying it is \"difficult to serve as a judge\"",
+   "summary": [
+    [
+     "윤상도 서울북부지법원장이 조희대 대법원장 탄핵소추 이후 현직 법원장으로는 처음으로 사의를 밝혔다.",
+     "Seoul Northern District Court Chief Judge Yoon Sang-do became the first sitting court chief to offer to resign since Chief Justice Jo Hee-de was impeached by the National Assembly."
+    ]
+   ],
+   "expressions": [
+    [
+     "sitting court chief",
+     null,
+     "현직 법원장"
+    ],
+    [
+     "offer to resign",
+     null,
+     "사의를 표명하다"
+    ],
+    [
+     "impeached",
+     "impeach",
+     "탄핵 소추하다"
+    ]
+   ],
+   "source": "서울신문",
+   "date_evidence": "URL 2026/12/17 지면 기사, 검색 결과상 12/16 밤 온라인 게재(KST) — 기간 내"
+  },
+  {
+   "c": "KR",
+   "cat": "society",
+   "ko": "'담뱃불 실화' 서대문 빌라 화재로 7명 중경상…20대 여성 구속영장 신청",
+   "en": "Arrest warrant sought for woman in her 20s over cigarette fire that injured 7 at Seodaemun villa",
+   "s": [
+    [
+     "서울 서대문경찰서는 17일 중실화·중과실치상 혐의로 20대 여성 A씨에 대해 구속영장을 신청했다고 밝혔다.",
+     "Seoul's Seodaemun Police Station said on the 17th it had sought an arrest warrant for a woman in her 20s on charges of gross negligence causing fire and injury."
+    ],
+    [
+     "남가좌동 빌라 화재로 주민 7명이 다쳤으며, 심정지 상태로 옮겨진 2명은 맥박을 되찾았지만 의식이 없다.",
+     "Seven residents were hurt in the fire at a villa in Namgajwa-dong, and two taken to hospital in cardiac arrest regained a pulse but remain unconscious."
+    ]
+   ],
+   "x": [
+    [
+     "sought an arrest warrant",
+     "seek an arrest warrant",
+     "구속영장을 신청하다"
+    ],
+    [
+     "gross negligence",
+     null,
+     "중과실"
+    ],
+    [
+     "cardiac arrest",
+     null,
+     "심정지"
+    ]
+   ],
+   "src": "서울신문",
+   "url": "https://www.seoul.co.kr/news/society/accident/2026/12/17/20261217500232",
+   "ev": "URL 2026/12/17, 기사 내 '17일' 구속영장 신청",
+   "country": "KR",
+   "category": "society",
+   "title_ko": "'담뱃불 실화' 서대문 빌라 화재로 7명 중경상…20대 여성 구속영장 신청",
+   "title_en": "Arrest warrant sought for woman in her 20s over cigarette fire that injured 7 at Seodaemun villa",
+   "summary": [
+    [
+     "서울 서대문경찰서는 17일 중실화·중과실치상 혐의로 20대 여성 A씨에 대해 구속영장을 신청했다고 밝혔다.",
+     "Seoul's Seodaemun Police Station said on the 17th it had sought an arrest warrant for a woman in her 20s on charges of gross negligence causing fire and injury."
+    ],
+    [
+     "남가좌동 빌라 화재로 주민 7명이 다쳤으며, 심정지 상태로 옮겨진 2명은 맥박을 되찾았지만 의식이 없다.",
+     "Seven residents were hurt in the fire at a villa in Namgajwa-dong, and two taken to hospital in cardiac arrest regained a pulse but remain unconscious."
+    ]
+   ],
+   "expressions": [
+    [
+     "sought an arrest warrant",
+     "seek an arrest warrant",
+     "구속영장을 신청하다"
+    ],
+    [
+     "gross negligence",
+     null,
+     "중과실"
+    ],
+    [
+     "cardiac arrest",
+     null,
+     "심정지"
+    ]
+   ],
+   "source": "서울신문",
+   "date_evidence": "URL 2026/12/17, 기사 내 '17일' 구속영장 신청"
+  },
+  {
+   "c": "KR",
+   "cat": "society",
+   "ko": "공소청 사건심의위, MBK 김병주 회장 기소 권고",
+   "en": "Prosecution review panel recommends indicting MBK Partners Chairman Michael Kim",
+   "s": [
+    [
+     "서울광역공소청 사건심의위원회는 17일 홈플러스 전자단기사채 사기 의혹을 받는 MBK파트너스 김병주 회장에 대한 공소 제기 의견을 의결했다.",
+     "The Seoul Metropolitan Prosecution Service's case review committee voted on the 17th to recommend indicting MBK Partners Chairman Michael Kim over alleged fraud involving Homeplus electronic short-term bonds."
+    ],
+    [
+     "다만 위원회 권고에는 강제성이 없다.",
+     "The committee's recommendation, however, is not binding."
+    ]
+   ],
+   "x": [
+    [
+     "case review committee",
+     null,
+     "사건심의위원회"
+    ],
+    [
+     "short-term bonds",
+     null,
+     "단기사채"
+    ],
+    [
+     "not binding",
+     null,
+     "구속력이 없는"
+    ]
+   ],
+   "src": "서울신문",
+   "url": "https://www.seoul.co.kr/news/society/2026/12/17/20261217500357",
+   "ev": "URL 2026/12/17, 기사 내 '17일' 의결",
+   "country": "KR",
+   "category": "society",
+   "title_ko": "공소청 사건심의위, MBK 김병주 회장 기소 권고",
+   "title_en": "Prosecution review panel recommends indicting MBK Partners Chairman Michael Kim",
+   "summary": [
+    [
+     "서울광역공소청 사건심의위원회는 17일 홈플러스 전자단기사채 사기 의혹을 받는 MBK파트너스 김병주 회장에 대한 공소 제기 의견을 의결했다.",
+     "The Seoul Metropolitan Prosecution Service's case review committee voted on the 17th to recommend indicting MBK Partners Chairman Michael Kim over alleged fraud involving Homeplus electronic short-term bonds."
+    ],
+    [
+     "다만 위원회 권고에는 강제성이 없다.",
+     "The committee's recommendation, however, is not binding."
+    ]
+   ],
+   "expressions": [
+    [
+     "case review committee",
+     null,
+     "사건심의위원회"
+    ],
+    [
+     "short-term bonds",
+     null,
+     "단기사채"
+    ],
+    [
+     "not binding",
+     null,
+     "구속력이 없는"
+    ]
+   ],
+   "source": "서울신문",
+   "date_evidence": "URL 2026/12/17, 기사 내 '17일' 의결"
+  },
+  {
+   "c": "KR",
+   "cat": "realestate",
+   "ko": "서울 집값 3주째 하락…노원·도봉 상승폭 절반 이하로",
+   "en": "Seoul home prices fall for a third week as gains in Nowon and Dobong shrink by more than half",
+   "s": [
+    [
+     "한국부동산원에 따르면 12월 둘째 주(14일 기준) 서울 아파트 매매가격은 전주보다 0.10% 내려 3주 연속 하락했다.",
+     "Seoul apartment prices fell 0.10% in the second week of December (as of the 14th), a third straight weekly decline, according to the Korea Real Estate Board."
+    ],
+    [
+     "송파구가 0.76% 떨어져 서울에서 낙폭이 가장 컸고, 노원구(0.09%)·도봉구(0.08%)는 상승폭이 전주의 절반 아래로 줄었다.",
+     "Songpa-gu posted the steepest drop in Seoul at 0.76%, while gains in Nowon-gu (0.09%) and Dobong-gu (0.08%) narrowed to less than half of the previous week."
+    ],
+    [
+     "서울 아파트 전셋값 상승률은 0.06%로 전주(0.10%)보다 낮아졌다.",
+     "Growth in Seoul apartment jeonse prices slowed to 0.06% from 0.10% a week earlier."
+    ]
+   ],
+   "x": [
+    [
+     "third straight weekly decline",
+     null,
+     "3주 연속 하락"
+    ],
+    [
+     "steepest drop",
+     null,
+     "가장 큰 낙폭"
+    ],
+    [
+     "narrowed to",
+     "narrow",
+     "줄어들다"
+    ]
+   ],
+   "src": "아주경제",
+   "url": "https://www.ajunews.com/view/20261217113814887",
+   "ev": "URL 20261217113814(12/17 11:38 KST), 부동산원 12/17 발표",
+   "country": "KR",
+   "category": "realestate",
+   "title_ko": "서울 집값 3주째 하락…노원·도봉 상승폭 절반 이하로",
+   "title_en": "Seoul home prices fall for a third week as gains in Nowon and Dobong shrink by more than half",
+   "summary": [
+    [
+     "한국부동산원에 따르면 12월 둘째 주(14일 기준) 서울 아파트 매매가격은 전주보다 0.10% 내려 3주 연속 하락했다.",
+     "Seoul apartment prices fell 0.10% in the second week of December (as of the 14th), a third straight weekly decline, according to the Korea Real Estate Board."
+    ],
+    [
+     "송파구가 0.76% 떨어져 서울에서 낙폭이 가장 컸고, 노원구(0.09%)·도봉구(0.08%)는 상승폭이 전주의 절반 아래로 줄었다.",
+     "Songpa-gu posted the steepest drop in Seoul at 0.76%, while gains in Nowon-gu (0.09%) and Dobong-gu (0.08%) narrowed to less than half of the previous week."
+    ],
+    [
+     "서울 아파트 전셋값 상승률은 0.06%로 전주(0.10%)보다 낮아졌다.",
+     "Growth in Seoul apartment jeonse prices slowed to 0.06% from 0.10% a week earlier."
+    ]
+   ],
+   "expressions": [
+    [
+     "third straight weekly decline",
+     null,
+     "3주 연속 하락"
+    ],
+    [
+     "steepest drop",
+     null,
+     "가장 큰 낙폭"
+    ],
+    [
+     "narrowed to",
+     "narrow",
+     "줄어들다"
+    ]
+   ],
+   "source": "아주경제",
+   "date_evidence": "URL 20261217113814(12/17 11:38 KST), 부동산원 12/17 발표"
+  },
+  {
+   "c": "KR",
+   "cat": "mobility",
+   "ko": "정부, 내년 자율주행차 3000대 투입…2028년 로보택시 상용화",
+   "en": "Government to deploy 3,000 self-driving cars next year and commercialize robotaxis from 2028",
+   "s": [
+    [
+     "국토교통부는 17일 광주에서 '자율주행 AI 실증 및 상용화 로드맵'을 발표하고 내년 광주에 1000대, 3월까지 추가 선정할 실증도시 4~5곳에 2000대를 배치한다고 밝혔다.",
+     "The Ministry of Land, Infrastructure and Transport unveiled its autonomous driving AI testing and commercialization roadmap in Gwangju on the 17th, planning 1,000 vehicles for Gwangju next year and 2,000 for four to five more test cities to be picked by March."
+    ],
+    [
+     "2028년부터 실증차량을 로보택시 등으로 순차 전환하고 2029년까지 5억㎞ 이상의 운행실적을 확보한다는 목표다.",
+     "Test vehicles will be gradually converted into robotaxis and other services from 2028, with a goal of logging over 500 million km of driving by 2029."
+    ],
+    [
+     "다수의 무인차 운행을 관리하는 '서비스 사업자' 제도를 도입하고 보험제도와 사이버보안 대응체계를 정비한다.",
+     "The ministry will introduce a \"service operator\" system to manage fleets of driverless cars and overhaul insurance and cybersecurity rules."
+    ]
+   ],
+   "x": [
+    [
+     "commercialization roadmap",
+     null,
+     "상용화 로드맵"
+    ],
+    [
+     "gradually converted",
+     "gradually convert",
+     "순차 전환하다"
+    ],
+    [
+     "service operator",
+     null,
+     "서비스 사업자"
+    ]
+   ],
+   "src": "아주경제",
+   "url": "https://www.ajunews.com/view/20261217152533668",
+   "ev": "URL 20261217152533(12/17 15:25 KST)",
+   "country": "KR",
+   "category": "mobility",
+   "title_ko": "정부, 내년 자율주행차 3000대 투입…2028년 로보택시 상용화",
+   "title_en": "Government to deploy 3,000 self-driving cars next year and commercialize robotaxis from 2028",
+   "summary": [
+    [
+     "국토교통부는 17일 광주에서 '자율주행 AI 실증 및 상용화 로드맵'을 발표하고 내년 광주에 1000대, 3월까지 추가 선정할 실증도시 4~5곳에 2000대를 배치한다고 밝혔다.",
+     "The Ministry of Land, Infrastructure and Transport unveiled its autonomous driving AI testing and commercialization roadmap in Gwangju on the 17th, planning 1,000 vehicles for Gwangju next year and 2,000 for four to five more test cities to be picked by March."
+    ],
+    [
+     "2028년부터 실증차량을 로보택시 등으로 순차 전환하고 2029년까지 5억㎞ 이상의 운행실적을 확보한다는 목표다.",
+     "Test vehicles will be gradually converted into robotaxis and other services from 2028, with a goal of logging over 500 million km of driving by 2029."
+    ],
+    [
+     "다수의 무인차 운행을 관리하는 '서비스 사업자' 제도를 도입하고 보험제도와 사이버보안 대응체계를 정비한다.",
+     "The ministry will introduce a \"service operator\" system to manage fleets of driverless cars and overhaul insurance and cybersecurity rules."
+    ]
+   ],
+   "expressions": [
+    [
+     "commercialization roadmap",
+     null,
+     "상용화 로드맵"
+    ],
+    [
+     "gradually converted",
+     "gradually convert",
+     "순차 전환하다"
+    ],
+    [
+     "service operator",
+     null,
+     "서비스 사업자"
+    ]
+   ],
+   "source": "아주경제",
+   "date_evidence": "URL 20261217152533(12/17 15:25 KST)"
+  },
+  {
+   "c": "US",
+   "cat": "economy",
+   "ko": "러트닉 \"엔비디아 칩 중국 직행 가능성 낮아\"…기술주 시총 1조5000억달러 증가",
+   "en": "Tech stocks gain $1.5 trillion in value after Lutnick says Nvidia chips \"unlikely\" went directly to China",
+   "s": [
+    [
+     "하워드 러트닉 상무장관이 17일 상원 은행위원회 청문회에서 엔비디아 칩이 중국으로 직접 넘어갔을 가능성은 낮다고 말한 뒤 기술주 시가총액이 1조5000억달러 늘었다.",
+     "Tech stocks added $1.5 trillion in market value after Commerce Secretary Howard Lutnick told a Senate Banking Committee hearing on the 17th that Nvidia chips were unlikely to have gone directly to China."
+    ]
+   ],
+   "x": [
+    [
+     "market value",
+     null,
+     "시가총액"
+    ],
+    [
+     "Commerce Secretary",
+     null,
+     "상무장관"
+    ],
+    [
+     "went directly to",
+     "go directly to",
+     "~로 직행하다"
+    ]
+   ],
+   "src": "NBC News",
+   "url": "https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198",
+   "ev": "12/17(ET) 오전 청문회 후 장중 기사(12/17 ET 16:00=KST 12/18 06:00 이전), 실행 시점 검색(21:10 UTC)에 이미 색인",
+   "country": "US",
+   "category": "economy",
+   "title_ko": "러트닉 \"엔비디아 칩 중국 직행 가능성 낮아\"…기술주 시총 1조5000억달러 증가",
+   "title_en": "Tech stocks gain $1.5 trillion in value after Lutnick says Nvidia chips \"unlikely\" went directly to China",
+   "summary": [
+    [
+     "하워드 러트닉 상무장관이 17일 상원 은행위원회 청문회에서 엔비디아 칩이 중국으로 직접 넘어갔을 가능성은 낮다고 말한 뒤 기술주 시가총액이 1조5000억달러 늘었다.",
+     "Tech stocks added $1.5 trillion in market value after Commerce Secretary Howard Lutnick told a Senate Banking Committee hearing on the 17th that Nvidia chips were unlikely to have gone directly to China."
+    ]
+   ],
+   "expressions": [
+    [
+     "market value",
+     null,
+     "시가총액"
+    ],
+    [
+     "Commerce Secretary",
+     null,
+     "상무장관"
+    ],
+    [
+     "went directly to",
+     "go directly to",
+     "~로 직행하다"
+    ]
+   ],
+   "source": "NBC News",
+   "date_evidence": "12/17(ET) 오전 청문회 후 장중 기사(12/17 ET 16:00=KST 12/18 06:00 이전), 실행 시점 검색(21:10 UTC)에 이미 색인"
+  },
+  {
+   "c": "US",
+   "cat": "politics",
+   "ko": "美 의회, 트럼프의 엡스타인 파일 법안 거부권 무효화…법무부는 법적 대응 예고",
+   "en": "Congress overrides Trump's veto of Epstein files bill as DOJ plans legal challenge",
+   "s": [
+    [
+     "하원은 17일 415대 5, 상원은 98대 1로 트럼프 대통령의 엡스타인 파일 추가 공개 법안 거부권을 무효화해 법안이 법률이 됐다.",
+     "The House voted 415-5 and the Senate 98-1 on the 17th to override President Trump's veto of a bill to release more Epstein files, making it law."
+    ],
+    [
+     "트럼프 대통령은 16일 밤 법안이 자동으로 법률이 되기 직전 거부권을 행사했다.",
+     "Trump vetoed the bill overnight on the 16th, shortly before it was set to become law automatically."
+    ],
+    [
+     "토드 블랜치 법무장관은 법무부가 새 법에 대해 법정에서 다투겠다고 밝혔다.",
+     "Attorney General Todd Blanche said the Justice Department would challenge the new law in court."
+    ]
+   ],
+   "x": [
+    [
+     "to override",
+     "override",
+     "거부권을 무효화하다"
+    ],
+    [
+     "become law",
+     null,
+     "법률이 되다"
+    ],
+    [
+     "legal challenge",
+     null,
+     "법적 대응"
+    ]
+   ],
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+   "ev": "URL 2026/12/17(ET); 하원 12/17 오전·상원 수시간 뒤 표결 후 게재(16:00 ET 이전), 검색 시점 색인",
+   "country": "US",
+   "category": "politics",
+   "title_ko": "美 의회, 트럼프의 엡스타인 파일 법안 거부권 무효화…법무부는 법적 대응 예고",
+   "title_en": "Congress overrides Trump's veto of Epstein files bill as DOJ plans legal challenge",
+   "summary": [
+    [
+     "하원은 17일 415대 5, 상원은 98대 1로 트럼프 대통령의 엡스타인 파일 추가 공개 법안 거부권을 무효화해 법안이 법률이 됐다.",
+     "The House voted 415-5 and the Senate 98-1 on the 17th to override President Trump's veto of a bill to release more Epstein files, making it law."
+    ],
+    [
+     "트럼프 대통령은 16일 밤 법안이 자동으로 법률이 되기 직전 거부권을 행사했다.",
+     "Trump vetoed the bill overnight on the 16th, shortly before it was set to become law automatically."
+    ],
+    [
+     "토드 블랜치 법무장관은 법무부가 새 법에 대해 법정에서 다투겠다고 밝혔다.",
+     "Attorney General Todd Blanche said the Justice Department would challenge the new law in court."
+    ]
+   ],
+   "expressions": [
+    [
+     "to override",
+     "override",
+     "거부권을 무효화하다"
+    ],
+    [
+     "become law",
+     null,
+     "법률이 되다"
+    ],
+    [
+     "legal challenge",
+     null,
+     "법적 대응"
+    ]
+   ],
+   "source": "CNBC",
+   "date_evidence": "URL 2026/12/17(ET); 하원 12/17 오전·상원 수시간 뒤 표결 후 게재(16:00 ET 이전), 검색 시점 색인"
+  },
+  {
+   "c": "US",
+   "cat": "society",
+   "ko": "美 주 법무장관들, 오픈AI·메타·앤트로픽·中 AI 기업 '재앙적 위험' 이유로 제소",
+   "en": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over \"catastrophic\" risks",
+   "s": [
+    [
+     "초당적 주 법무장관 그룹이 앤트로픽·오픈AI·구글·메타 등 미국과 중국 AI 기업 9곳을 상대로 소송을 냈다.",
+     "A bipartisan group of state attorneys general sued nine U.S. and Chinese AI companies, including Anthropic, OpenAI, Google and Meta."
+    ],
+    [
+     "이들은 독립 전문가가 안전성을 검증할 때까지 고위험 AI 시스템의 학습과 출시를 중단하는 등 안전장치 마련을 법원이 강제해 달라고 요구했다.",
+     "They asked the court to compel the companies to adopt safeguards, including halting the training and release of high-risk AI systems until independent experts verify they are safe."
+    ]
+   ],
+   "x": [
+    [
+     "bipartisan group",
+     null,
+     "초당적 그룹"
+    ],
+    [
+     "attorneys general",
+     null,
+     "법무장관들"
+    ],
+    [
+     "high-risk AI systems",
+     null,
+     "고위험 AI 시스템"
+    ]
+   ],
+   "src": "NPR",
+   "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+   "ev": "URL 2026/12/16(ET) = KST 12/16 14:00~12/17 14:00, 기간 내",
+   "country": "US",
+   "category": "society",
+   "title_ko": "美 주 법무장관들, 오픈AI·메타·앤트로픽·中 AI 기업 '재앙적 위험' 이유로 제소",
+   "title_en": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over \"catastrophic\" risks",
+   "summary": [
+    [
+     "초당적 주 법무장관 그룹이 앤트로픽·오픈AI·구글·메타 등 미국과 중국 AI 기업 9곳을 상대로 소송을 냈다.",
+     "A bipartisan group of state attorneys general sued nine U.S. and Chinese AI companies, including Anthropic, OpenAI, Google and Meta."
+    ],
+    [
+     "이들은 독립 전문가가 안전성을 검증할 때까지 고위험 AI 시스템의 학습과 출시를 중단하는 등 안전장치 마련을 법원이 강제해 달라고 요구했다.",
+     "They asked the court to compel the companies to adopt safeguards, including halting the training and release of high-risk AI systems until independent experts verify they are safe."
+    ]
+   ],
+   "expressions": [
+    [
+     "bipartisan group",
+     null,
+     "초당적 그룹"
+    ],
+    [
+     "attorneys general",
+     null,
+     "법무장관들"
+    ],
+    [
+     "high-risk AI systems",
+     null,
+     "고위험 AI 시스템"
+    ]
+   ],
+   "source": "NPR",
+   "date_evidence": "URL 2026/12/16(ET) = KST 12/16 14:00~12/17 14:00, 기간 내"
+  },
+  {
+   "c": "US",
+   "cat": "realestate",
+   "ko": "美 11월 주택 착공 7.1% 급감…6개월 만의 최저",
+   "en": "U.S. housing starts plunge 7.1% to a six-month low in November",
+   "s": [
+    [
+     "상무부에 따르면 11월 주택 착공 건수는 전월보다 7.1% 줄어든 계절조정 연율 119만1000채로 예상치(126만채)를 밑돌았다.",
+     "Housing starts fell 7.1% to a seasonally adjusted annual rate of 1.191 million in November, below the 1.26 million expected, the Commerce Department said."
+    ],
+    [
+     "단독주택 착공은 6.5% 감소한 78만6000채로 2020년 5월 이후 최저를 기록했다.",
+     "Single-family starts dropped 6.5% to 786,000, the lowest since May 2020."
+    ]
+   ],
+   "x": [
+    [
+     "housing starts",
+     null,
+     "주택 착공 건수"
+    ],
+    [
+     "seasonally adjusted annual rate",
+     null,
+     "계절조정 연율"
+    ],
+    [
+     "Single-family starts",
+     null,
+     "단독주택 착공"
+    ]
+   ],
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/real-estate/articles/us-housing-starts-plunge-six-183331792.html",
+   "ev": "상무부 11월 지표 12/17(목) 08:30 ET(KST 12/17 22:30) 발표 후 게재, 검색 시점 색인",
+   "country": "US",
+   "category": "realestate",
+   "title_ko": "美 11월 주택 착공 7.1% 급감…6개월 만의 최저",
+   "title_en": "U.S. housing starts plunge 7.1% to a six-month low in November",
+   "summary": [
+    [
+     "상무부에 따르면 11월 주택 착공 건수는 전월보다 7.1% 줄어든 계절조정 연율 119만1000채로 예상치(126만채)를 밑돌았다.",
+     "Housing starts fell 7.1% to a seasonally adjusted annual rate of 1.191 million in November, below the 1.26 million expected, the Commerce Department said."
+    ],
+    [
+     "단독주택 착공은 6.5% 감소한 78만6000채로 2020년 5월 이후 최저를 기록했다.",
+     "Single-family starts dropped 6.5% to 786,000, the lowest since May 2020."
+    ]
+   ],
+   "expressions": [
+    [
+     "housing starts",
+     null,
+     "주택 착공 건수"
+    ],
+    [
+     "seasonally adjusted annual rate",
+     null,
+     "계절조정 연율"
+    ],
+    [
+     "Single-family starts",
+     null,
+     "단독주택 착공"
+    ]
+   ],
+   "source": "Yahoo Finance",
+   "date_evidence": "상무부 11월 지표 12/17(목) 08:30 ET(KST 12/17 22:30) 발표 후 게재, 검색 시점 색인"
+  },
+  {
+   "c": "US",
+   "cat": "mobility",
+   "ko": "우버, 로보택시 압박 속 사상 최장 9거래일 연속 하락 끊어",
+   "en": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+   "s": [
+    [
+     "우버 주가는 16일 장중 2024년 8월 이후 최저치까지 내렸다가 반등해 상승 마감하며 사상 최장인 9거래일 연속 하락을 끝냈다.",
+     "Uber shares hit their lowest intraday level since August 2024 on the 16th but recovered to close higher, ending a record nine-day losing streak."
+    ],
+    [
+     "웨이모·테슬라 로보택시와의 경쟁 우려로 애널리스트들의 투자의견 하향이 잇따르며 주가는 2일 이후 약 12% 떨어졌다.",
+     "The stock has lost about 12% since the 2nd as analysts issued a string of downgrades over competition from Waymo and Tesla robotaxis."
+    ]
+   ],
+   "x": [
+    [
+     "snaps",
+     "snap",
+     "끊다"
+    ],
+    [
+     "losing streak",
+     null,
+     "연속 하락"
+    ],
+    [
+     "string of downgrades",
+     null,
+     "잇단 투자의견 하향"
+    ]
+   ],
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
+   "ev": "URL 2026/12/16(ET), 16일 장 마감 후 기사 = KST 12/17, 기간 내",
+   "country": "US",
+   "category": "mobility",
+   "title_ko": "우버, 로보택시 압박 속 사상 최장 9거래일 연속 하락 끊어",
+   "title_en": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+   "summary": [
+    [
+     "우버 주가는 16일 장중 2024년 8월 이후 최저치까지 내렸다가 반등해 상승 마감하며 사상 최장인 9거래일 연속 하락을 끝냈다.",
+     "Uber shares hit their lowest intraday level since August 2024 on the 16th but recovered to close higher, ending a record nine-day losing streak."
+    ],
+    [
+     "웨이모·테슬라 로보택시와의 경쟁 우려로 애널리스트들의 투자의견 하향이 잇따르며 주가는 2일 이후 약 12% 떨어졌다.",
+     "The stock has lost about 12% since the 2nd as analysts issued a string of downgrades over competition from Waymo and Tesla robotaxis."
+    ]
+   ],
+   "expressions": [
+    [
+     "snaps",
+     "snap",
+     "끊다"
+    ],
+    [
+     "losing streak",
+     null,
+     "연속 하락"
+    ],
+    [
+     "string of downgrades",
+     null,
+     "잇단 투자의견 하향"
+    ]
+   ],
+   "source": "CNBC",
+   "date_evidence": "URL 2026/12/16(ET), 16일 장 마감 후 기사 = KST 12/17, 기간 내"
+  }
+ ],
+ "headlines": [
+  [
+   "국토부가 내년 자율주행차 3000대를 투입하고 2028년부터 로보택시로 순차 전환하는 로드맵을 발표했다",
+   "The transport ministry unveiled a roadmap to deploy 3,000 self-driving cars next year and gradually shift to robotaxis from 2028"
+  ],
+  [
+   "서울 아파트값이 0.10% 내려 3주 연속 하락했고 송파구는 0.76% 떨어졌다",
+   "Seoul apartment prices fell 0.10% for a third consecutive week, with Songpa-gu down 0.76%"
+  ],
+  [
+   "코스피가 기관 순매수에 2.26% 오른 5153.66으로 마감하며 5150선을 회복했다",
+   "The KOSPI closed up 2.26% at 5,153.66 on institutional buying, recovering the 5,150 mark"
+  ]
+ ],
+ "parents": {
+  "news": {
+   "text": "📰 **Daily News Brief** | 2026-12-18 (금)\n_수집 기간: 12/15 06:00 ~ 12/18 06:00 KST_\n\n**오늘의 핵심**\n• 국토부가 내년 자율주행차 3000대를 투입하고 2028년부터 로보택시로 순차 전환하는 로드맵을 발표했다\n• 서울 아파트값이 0.10% 내려 3주 연속 하락했고 송파구는 0.76% 떨어졌다\n• 코스피가 기관 순매수에 2.26% 오른 5153.66으로 마감하며 5150선을 회복했다\n\n🧵 상세 뉴스는 스레드에서 분야별로 확인: 🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+   "verified": true,
+   "ts": "1797541716.284949",
+   "status": "posted",
+   "link": "https://w1791107191-jny771144.slack.com/archives/C0C6NRNGE81/p1797541716284949"
+  },
+  "english": {
+   "text": "📚 **Daily News English Brief** | 2026-12-18 (금)\n_수집 기간: 12/15 06:00 ~ 12/18 06:00 KST_\n\n**Today's Headlines / 오늘의 핵심**\n• The transport ministry unveiled a roadmap to deploy 3,000 self-driving cars next year and gradually shift to robotaxis from 2028\n  _국토부가 내년 자율주행차 3000대를 투입하고 2028년부터 로보택시로 순차 전환하는 로드맵을 발표했다_\n• Seoul apartment prices fell 0.10% for a third consecutive week, with Songpa-gu down 0.76%\n  _서울 아파트값이 0.10% 내려 3주 연속 하락했고 송파구는 0.76% 떨어졌다_\n• The KOSPI closed up 2.26% at 5,153.66 on institutional buying, recovering the 5,150 mark\n  _코스피가 기관 순매수에 2.26% 오른 5153.66으로 마감하며 5150선을 회복했다_\n\n🧵 Category threads / 스레드에서 분야별 확인: 🇰🇷 Korea·🇺🇸 US (Economy · Politics · Society · Real Estate · Mobility)",
+   "verified": true,
+   "ts": "1797541755.814829",
+   "status": "posted",
+   "link": "https://w1791107191-jny771144.slack.com/archives/C0C6KR1MEEP/p1797541755814829"
+  }
+ },
+ "replies": [
+  {
+   "channel": "news",
+   "country": "KR",
+   "category": "economy",
+   "id": "news+KR+economy+1/1",
+   "text": "🇰🇷 **한국 · 💰 경제**\n**1. 코스피, 기관 8375억원 순매수에 2.26% 오른 5153.66 마감**\n• 17일 코스피는 113.97포인트(2.26%) 오른 5153.66으로 마감하며 5150선을 회복했다.\n• 기관이 8375억원을 순매수한 반면 외국인은 4827억원을 순매도해 10거래일 연속 매도세를 이어갔다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612171556334713)\n\n**2. 한은 세종 이전 논의에 부서장 성명·노조 파업 검토…집단 반발**\n• 한은 본부 부서장과 지역본부장들은 17일 성명을 내고 본점 지방 이전 논의의 즉각 중단을 요구했다.\n• 노조는 파업 찬반 총투표 추진 방침을 밝혔으며, 실제 파업 시 1950년 창립 이후 첫 파업이 된다.\n• 정부는 2029년 세종 이전을 목표로 논의에 들어간 것으로 알려졌으나 공식 방침은 나오지 않았다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612171133597361)",
+   "verified": true,
+   "ts": "1797541723.920109",
+   "status": "posted"
+  },
+  {
+   "channel": "english",
+   "country": "KR",
+   "category": "economy",
+   "id": "english+KR+economy+1/1",
+   "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n**1. KOSPI closes up 2.26% at 5,153.66 as institutions net buy 837.5 billion won**\n_코스피, 기관 8375억원 순매수에 2.26% 오른 5153.66 마감_\n• The KOSPI rose 113.97 points, or 2.26%, to close at 5,153.66 on the 17th, reclaiming the 5,150 level.\n  _17일 코스피는 113.97포인트(2.26%) 오른 5153.66으로 마감하며 5150선을 회복했다._\n• Institutions were net buyers of 837.5 billion won, while foreigners net sold 482.7 billion won, extending their selling streak to 10 sessions.\n  _기관이 8375억원을 순매수한 반면 외국인은 4827억원을 순매도해 10거래일 연속 매도세를 이어갔다._\n📝 `reclaiming` (reclaim) 되찾다 · `net buyers` 순매수 주체 · `selling streak` 연속 매도세\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612171556334713)\n\n**2. Bank of Korea staff push back against Sejong relocation talks with a statement and strike review**\n_한은 세종 이전 논의에 부서장 성명·노조 파업 검토…집단 반발_\n• The BOK's department heads and regional branch chiefs issued a statement on the 17th demanding an immediate halt to talks on moving its head office out of Seoul.\n  _한은 본부 부서장과 지역본부장들은 17일 성명을 내고 본점 지방 이전 논의의 즉각 중단을 요구했다._\n• The labor union said it will push for a strike vote, and a walkout would be the first since the bank's founding in 1950.\n  _노조는 파업 찬반 총투표 추진 방침을 밝혔으며, 실제 파업 시 1950년 창립 이후 첫 파업이 된다._\n• The government is reportedly in talks aiming for a move to Sejong in 2029, but no official plan has been announced.\n  _정부는 2029년 세종 이전을 목표로 논의에 들어간 것으로 알려졌으나 공식 방침은 나오지 않았다._\n📝 `push back` 반발하다 · `immediate halt` 즉각 중단 · `strike vote` 파업 찬반 투표\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612171133597361)",
+   "verified": true,
+   "ts": "1797541762.962229",
+   "status": "posted"
+  },
+  {
+   "channel": "news",
+   "country": "KR",
+   "category": "politics",
+   "id": "news+KR+politics+1/1",
+   "text": "🇰🇷 **한국 · 🏛️ 정치**\n**1. 국민의힘 불참 속 합참의장 청문회…민주당 \"전작권 전환 2028년 못박아야\"**\n• 국회 국방위원회는 17일 김규하 합참의장 후보자 인사청문회를 열었으나 국민의힘은 보이콧했다.\n• 민주당 김병주 간사는 내년 초 한미안보협의회의(SCM)에서 전작권 전환 시점을 최소 2028년까지로 못박아야 한다고 주장했다.\n• 김 후보자는 전작권 전환 후에도 한미연합사령부를 해체하는 것은 아니라고 밝혔다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612172115406832)\n\n**2. 현직 법원장 첫 사의…\"법관직 수행 어려워\"**\n• 윤상도 서울북부지법원장이 조희대 대법원장 탄핵소추 이후 현직 법원장으로는 처음으로 사의를 밝혔다.\n🔗 [서울신문](https://www.seoul.co.kr/news/society/law/2026/12/17/20261217001004)",
+   "verified": true,
+   "ts": "1797541727.254139",
+   "status": "posted"
+  },
+  {
+   "channel": "english",
+   "country": "KR",
+   "category": "politics",
+   "id": "english+KR+politics+1/1",
+   "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n**1. JCS chairman hearing held without the PPP as Democrats call for a 2028 OPCON transfer date**\n_국민의힘 불참 속 합참의장 청문회…민주당 \"전작권 전환 2028년 못박아야\"_\n• The National Assembly's defense committee held a confirmation hearing on the 17th for Joint Chiefs of Staff chairman nominee Kim Gyu-ha, which the People Power Party boycotted.\n  _국회 국방위원회는 17일 김규하 합참의장 후보자 인사청문회를 열었으나 국민의힘은 보이콧했다._\n• Rep. Kim Byung-joo, the Democratic Party's lead member on the committee, said the OPCON transfer date must be pinned down as 2028 at the latest at the Security Consultative Meeting (SCM) early next year.\n  _민주당 김병주 간사는 내년 초 한미안보협의회의(SCM)에서 전작권 전환 시점을 최소 2028년까지로 못박아야 한다고 주장했다._\n• The nominee said the Combined Forces Command would not be dismantled after the transfer of wartime operational control.\n  _김 후보자는 전작권 전환 후에도 한미연합사령부를 해체하는 것은 아니라고 밝혔다._\n📝 `confirmation hearing` 인사청문회 · `pinned down` (pin down) 확정하다 · `wartime operational control` 전시작전통제권\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612172115406832)\n\n**2. A sitting court chief offers to resign for the first time, saying it is \"difficult to serve as a judge\"**\n_현직 법원장 첫 사의…\"법관직 수행 어려워\"_\n• Seoul Northern District Court Chief Judge Yoon Sang-do became the first sitting court chief to offer to resign since Chief Justice Jo Hee-de was impeached by the National Assembly.\n  _윤상도 서울북부지법원장이 조희대 대법원장 탄핵소추 이후 현직 법원장으로는 처음으로 사의를 밝혔다._\n📝 `sitting court chief` 현직 법원장 · `offer to resign` 사의를 표명하다 · `impeached` (impeach) 탄핵 소추하다\n🔗 [서울신문](https://www.seoul.co.kr/news/society/law/2026/12/17/20261217001004)",
+   "verified": true,
+   "ts": "1797541769.107679",
+   "status": "posted"
+  },
+  {
+   "channel": "news",
+   "country": "KR",
+   "category": "society",
+   "id": "news+KR+society+1/1",
+   "text": "🇰🇷 **한국 · 👥 사회**\n**1. '담뱃불 실화' 서대문 빌라 화재로 7명 중경상…20대 여성 구속영장 신청**\n• 서울 서대문경찰서는 17일 중실화·중과실치상 혐의로 20대 여성 A씨에 대해 구속영장을 신청했다고 밝혔다.\n• 남가좌동 빌라 화재로 주민 7명이 다쳤으며, 심정지 상태로 옮겨진 2명은 맥박을 되찾았지만 의식이 없다.\n🔗 [서울신문](https://www.seoul.co.kr/news/society/accident/2026/12/17/20261217500232)\n\n**2. 공소청 사건심의위, MBK 김병주 회장 기소 권고**\n• 서울광역공소청 사건심의위원회는 17일 홈플러스 전자단기사채 사기 의혹을 받는 MBK파트너스 김병주 회장에 대한 공소 제기 의견을 의결했다.\n• 다만 위원회 권고에는 강제성이 없다.\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/17/20261217500357)",
+   "verified": true,
+   "ts": "1797541730.791999",
+   "status": "posted"
+  },
+  {
+   "channel": "english",
+   "country": "KR",
+   "category": "society",
+   "id": "english+KR+society+1/1",
+   "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n**1. Arrest warrant sought for woman in her 20s over cigarette fire that injured 7 at Seodaemun villa**\n_'담뱃불 실화' 서대문 빌라 화재로 7명 중경상…20대 여성 구속영장 신청_\n• Seoul's Seodaemun Police Station said on the 17th it had sought an arrest warrant for a woman in her 20s on charges of gross negligence causing fire and injury.\n  _서울 서대문경찰서는 17일 중실화·중과실치상 혐의로 20대 여성 A씨에 대해 구속영장을 신청했다고 밝혔다._\n• Seven residents were hurt in the fire at a villa in Namgajwa-dong, and two taken to hospital in cardiac arrest regained a pulse but remain unconscious.\n  _남가좌동 빌라 화재로 주민 7명이 다쳤으며, 심정지 상태로 옮겨진 2명은 맥박을 되찾았지만 의식이 없다._\n📝 `sought an arrest warrant` (seek an arrest warrant) 구속영장을 신청하다 · `gross negligence` 중과실 · `cardiac arrest` 심정지\n🔗 [서울신문](https://www.seoul.co.kr/news/society/accident/2026/12/17/20261217500232)\n\n**2. Prosecution review panel recommends indicting MBK Partners Chairman Michael Kim**\n_공소청 사건심의위, MBK 김병주 회장 기소 권고_\n• The Seoul Metropolitan Prosecution Service's case review committee voted on the 17th to recommend indicting MBK Partners Chairman Michael Kim over alleged fraud involving Homeplus electronic short-term bonds.\n  _서울광역공소청 사건심의위원회는 17일 홈플러스 전자단기사채 사기 의혹을 받는 MBK파트너스 김병주 회장에 대한 공소 제기 의견을 의결했다._\n• The committee's recommendation, however, is not binding.\n  _다만 위원회 권고에는 강제성이 없다._\n📝 `case review committee` 사건심의위원회 · `short-term bonds` 단기사채 · `not binding` 구속력이 없는\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/17/20261217500357)",
+   "verified": true,
+   "ts": "1797541775.115259",
+   "status": "posted"
+  },
+  {
+   "channel": "news",
+   "country": "KR",
+   "category": "realestate",
+   "id": "news+KR+realestate+1/1",
+   "text": "🇰🇷 **한국 · 🏠 부동산**\n**1. 서울 집값 3주째 하락…노원·도봉 상승폭 절반 이하로**\n• 한국부동산원에 따르면 12월 둘째 주(14일 기준) 서울 아파트 매매가격은 전주보다 0.10% 내려 3주 연속 하락했다.\n• 송파구가 0.76% 떨어져 서울에서 낙폭이 가장 컸고, 노원구(0.09%)·도봉구(0.08%)는 상승폭이 전주의 절반 아래로 줄었다.\n• 서울 아파트 전셋값 상승률은 0.06%로 전주(0.10%)보다 낮아졌다.\n🔗 [아주경제](https://www.ajunews.com/view/20261217113814887)",
+   "verified": true,
+   "ts": "1797541733.280119",
+   "status": "posted"
+  },
+  {
+   "channel": "english",
+   "country": "KR",
+   "category": "realestate",
+   "id": "english+KR+realestate+1/1",
+   "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n**1. Seoul home prices fall for a third week as gains in Nowon and Dobong shrink by more than half**\n_서울 집값 3주째 하락…노원·도봉 상승폭 절반 이하로_\n• Seoul apartment prices fell 0.10% in the second week of December (as of the 14th), a third straight weekly decline, according to the Korea Real Estate Board.\n  _한국부동산원에 따르면 12월 둘째 주(14일 기준) 서울 아파트 매매가격은 전주보다 0.10% 내려 3주 연속 하락했다._\n• Songpa-gu posted the steepest drop in Seoul at 0.76%, while gains in Nowon-gu (0.09%) and Dobong-gu (0.08%) narrowed to less than half of the previous week.\n  _송파구가 0.76% 떨어져 서울에서 낙폭이 가장 컸고, 노원구(0.09%)·도봉구(0.08%)는 상승폭이 전주의 절반 아래로 줄었다._\n• Growth in Seoul apartment jeonse prices slowed to 0.06% from 0.10% a week earlier.\n  _서울 아파트 전셋값 상승률은 0.06%로 전주(0.10%)보다 낮아졌다._\n📝 `third straight weekly decline` 3주 연속 하락 · `steepest drop` 가장 큰 낙폭 · `narrowed to` (narrow) 줄어들다\n🔗 [아주경제](https://www.ajunews.com/view/20261217113814887)",
+   "verified": true,
+   "ts": "1797541779.351599",
+   "status": "posted"
+  },
+  {
+   "channel": "news",
+   "country": "KR",
+   "category": "mobility",
+   "id": "news+KR+mobility+1/1",
+   "text": "🇰🇷 **한국 · 🚗 모빌리티**\n**1. 정부, 내년 자율주행차 3000대 투입…2028년 로보택시 상용화**\n• 국토교통부는 17일 광주에서 '자율주행 AI 실증 및 상용화 로드맵'을 발표하고 내년 광주에 1000대, 3월까지 추가 선정할 실증도시 4~5곳에 2000대를 배치한다고 밝혔다.\n• 2028년부터 실증차량을 로보택시 등으로 순차 전환하고 2029년까지 5억㎞ 이상의 운행실적을 확보한다는 목표다.\n• 다수의 무인차 운행을 관리하는 '서비스 사업자' 제도를 도입하고 보험제도와 사이버보안 대응체계를 정비한다.\n🔗 [아주경제](https://www.ajunews.com/view/20261217152533668)",
+   "verified": true,
+   "ts": "1797541735.872349",
+   "status": "posted"
+  },
+  {
+   "channel": "english",
+   "country": "KR",
+   "category": "mobility",
+   "id": "english+KR+mobility+1/1",
+   "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n**1. Government to deploy 3,000 self-driving cars next year and commercialize robotaxis from 2028**\n_정부, 내년 자율주행차 3000대 투입…2028년 로보택시 상용화_\n• The Ministry of Land, Infrastructure and Transport unveiled its autonomous driving AI testing and commercialization roadmap in Gwangju on the 17th, planning 1,000 vehicles for Gwangju next year and 2,000 for four to five more test cities to be picked by March.\n  _국토교통부는 17일 광주에서 '자율주행 AI 실증 및 상용화 로드맵'을 발표하고 내년 광주에 1000대, 3월까지 추가 선정할 실증도시 4~5곳에 2000대를 배치한다고 밝혔다._\n• Test vehicles will be gradually converted into robotaxis and other services from 2028, with a goal of logging over 500 million km of driving by 2029.\n  _2028년부터 실증차량을 로보택시 등으로 순차 전환하고 2029년까지 5억㎞ 이상의 운행실적을 확보한다는 목표다._\n• The ministry will introduce a \"service operator\" system to manage fleets of driverless cars and overhaul insurance and cybersecurity rules.\n  _다수의 무인차 운행을 관리하는 '서비스 사업자' 제도를 도입하고 보험제도와 사이버보안 대응체계를 정비한다._\n📝 `commercialization roadmap` 상용화 로드맵 · `gradually converted` (gradually convert) 순차 전환하다 · `service operator` 서비스 사업자\n🔗 [아주경제](https://www.ajunews.com/view/20261217152533668)",
+   "verified": true,
+   "ts": "1797541783.793319",
+   "status": "posted"
+  },
+  {
+   "channel": "news",
+   "country": "US",
+   "category": "economy",
+   "id": "news+US+economy+1/1",
+   "text": "🇺🇸 **미국 · 💰 경제**\n**1. 러트닉 \"엔비디아 칩 중국 직행 가능성 낮아\"…기술주 시총 1조5000억달러 증가**\n• 하워드 러트닉 상무장관이 17일 상원 은행위원회 청문회에서 엔비디아 칩이 중국으로 직접 넘어갔을 가능성은 낮다고 말한 뒤 기술주 시가총액이 1조5000억달러 늘었다.\n🔗 [NBC News](https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198)",
+   "verified": true,
+   "ts": "1797541739.063479",
+   "status": "posted"
+  },
+  {
+   "channel": "english",
+   "country": "US",
+   "category": "economy",
+   "id": "english+US+economy+1/1",
+   "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n**1. Tech stocks gain $1.5 trillion in value after Lutnick says Nvidia chips \"unlikely\" went directly to China**\n_러트닉 \"엔비디아 칩 중국 직행 가능성 낮아\"…기술주 시총 1조5000억달러 증가_\n• Tech stocks added $1.5 trillion in market value after Commerce Secretary Howard Lutnick told a Senate Banking Committee hearing on the 17th that Nvidia chips were unlikely to have gone directly to China.\n  _하워드 러트닉 상무장관이 17일 상원 은행위원회 청문회에서 엔비디아 칩이 중국으로 직접 넘어갔을 가능성은 낮다고 말한 뒤 기술주 시가총액이 1조5000억달러 늘었다._\n📝 `market value` 시가총액 · `Commerce Secretary` 상무장관 · `went directly to` (go directly to) ~로 직행하다\n🔗 [NBC News](https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198)",
+   "verified": true,
+   "ts": "1797541788.304279",
+   "status": "posted"
+  },
+  {
+   "channel": "news",
+   "country": "US",
+   "category": "politics",
+   "id": "news+US+politics+1/1",
+   "text": "🇺🇸 **미국 · 🏛️ 정치**\n**1. 美 의회, 트럼프의 엡스타인 파일 법안 거부권 무효화…법무부는 법적 대응 예고**\n• 하원은 17일 415대 5, 상원은 98대 1로 트럼프 대통령의 엡스타인 파일 추가 공개 법안 거부권을 무효화해 법안이 법률이 됐다.\n• 트럼프 대통령은 16일 밤 법안이 자동으로 법률이 되기 직전 거부권을 행사했다.\n• 토드 블랜치 법무장관은 법무부가 새 법에 대해 법정에서 다투겠다고 밝혔다.\n🔗 [CNBC](https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html)",
+   "verified": true,
+   "ts": "1797541741.876329",
+   "status": "posted"
+  },
+  {
+   "channel": "english",
+   "country": "US",
+   "category": "politics",
+   "id": "english+US+politics+1/1",
+   "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n**1. Congress overrides Trump's veto of Epstein files bill as DOJ plans legal challenge**\n_美 의회, 트럼프의 엡스타인 파일 법안 거부권 무효화…법무부는 법적 대응 예고_\n• The House voted 415-5 and the Senate 98-1 on the 17th to override President Trump's veto of a bill to release more Epstein files, making it law.\n  _하원은 17일 415대 5, 상원은 98대 1로 트럼프 대통령의 엡스타인 파일 추가 공개 법안 거부권을 무효화해 법안이 법률이 됐다._\n• Trump vetoed the bill overnight on the 16th, shortly before it was set to become law automatically.\n  _트럼프 대통령은 16일 밤 법안이 자동으로 법률이 되기 직전 거부권을 행사했다._\n• Attorney General Todd Blanche said the Justice Department would challenge the new law in court.\n  _토드 블랜치 법무장관은 법무부가 새 법에 대해 법정에서 다투겠다고 밝혔다._\n📝 `to override` (override) 거부권을 무효화하다 · `become law` 법률이 되다 · `legal challenge` 법적 대응\n🔗 [CNBC](https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html)",
+   "verified": true,
+   "ts": "1797541792.215269",
+   "status": "posted"
+  },
+  {
+   "channel": "news",
+   "country": "US",
+   "category": "society",
+   "id": "news+US+society+1/1",
+   "text": "🇺🇸 **미국 · 👥 사회**\n**1. 美 주 법무장관들, 오픈AI·메타·앤트로픽·中 AI 기업 '재앙적 위험' 이유로 제소**\n• 초당적 주 법무장관 그룹이 앤트로픽·오픈AI·구글·메타 등 미국과 중국 AI 기업 9곳을 상대로 소송을 냈다.\n• 이들은 독립 전문가가 안전성을 검증할 때까지 고위험 AI 시스템의 학습과 출시를 중단하는 등 안전장치 마련을 법원이 강제해 달라고 요구했다.\n🔗 [NPR](https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic)",
+   "verified": true,
+   "ts": "1797541744.160939",
+   "status": "posted"
+  },
+  {
+   "channel": "english",
+   "country": "US",
+   "category": "society",
+   "id": "english+US+society+1/1",
+   "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n**1. States sue OpenAI, Meta, Anthropic and Chinese AI giants over \"catastrophic\" risks**\n_美 주 법무장관들, 오픈AI·메타·앤트로픽·中 AI 기업 '재앙적 위험' 이유로 제소_\n• A bipartisan group of state attorneys general sued nine U.S. and Chinese AI companies, including Anthropic, OpenAI, Google and Meta.\n  _초당적 주 법무장관 그룹이 앤트로픽·오픈AI·구글·메타 등 미국과 중국 AI 기업 9곳을 상대로 소송을 냈다._\n• They asked the court to compel the companies to adopt safeguards, including halting the training and release of high-risk AI systems until independent experts verify they are safe.\n  _이들은 독립 전문가가 안전성을 검증할 때까지 고위험 AI 시스템의 학습과 출시를 중단하는 등 안전장치 마련을 법원이 강제해 달라고 요구했다._\n📝 `bipartisan group` 초당적 그룹 · `attorneys general` 법무장관들 · `high-risk AI systems` 고위험 AI 시스템\n🔗 [NPR](https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic)",
+   "verified": true,
+   "ts": "1797541796.053419",
+   "status": "posted"
+  },
+  {
+   "channel": "news",
+   "country": "US",
+   "category": "realestate",
+   "id": "news+US+realestate+1/1",
+   "text": "🇺🇸 **미국 · 🏠 부동산**\n**1. 美 11월 주택 착공 7.1% 급감…6개월 만의 최저**\n• 상무부에 따르면 11월 주택 착공 건수는 전월보다 7.1% 줄어든 계절조정 연율 119만1000채로 예상치(126만채)를 밑돌았다.\n• 단독주택 착공은 6.5% 감소한 78만6000채로 2020년 5월 이후 최저를 기록했다.\n🔗 [Yahoo Finance](https://finance.yahoo.com/real-estate/articles/us-housing-starts-plunge-six-183331792.html)",
+   "verified": true,
+   "ts": "1797541746.319599",
+   "status": "posted"
+  },
+  {
+   "channel": "english",
+   "country": "US",
+   "category": "realestate",
+   "id": "english+US+realestate+1/1",
+   "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n**1. U.S. housing starts plunge 7.1% to a six-month low in November**\n_美 11월 주택 착공 7.1% 급감…6개월 만의 최저_\n• Housing starts fell 7.1% to a seasonally adjusted annual rate of 1.191 million in November, below the 1.26 million expected, the Commerce Department said.\n  _상무부에 따르면 11월 주택 착공 건수는 전월보다 7.1% 줄어든 계절조정 연율 119만1000채로 예상치(126만채)를 밑돌았다._\n• Single-family starts dropped 6.5% to 786,000, the lowest since May 2020.\n  _단독주택 착공은 6.5% 감소한 78만6000채로 2020년 5월 이후 최저를 기록했다._\n📝 `housing starts` 주택 착공 건수 · `seasonally adjusted annual rate` 계절조정 연율 · `Single-family starts` 단독주택 착공\n🔗 [Yahoo Finance](https://finance.yahoo.com/real-estate/articles/us-housing-starts-plunge-six-183331792.html)",
+   "verified": true,
+   "ts": "1797541799.837979",
+   "status": "posted"
+  },
+  {
+   "channel": "news",
+   "country": "US",
+   "category": "mobility",
+   "id": "news+US+mobility+1/1",
+   "text": "🇺🇸 **미국 · 🚗 모빌리티**\n**1. 우버, 로보택시 압박 속 사상 최장 9거래일 연속 하락 끊어**\n• 우버 주가는 16일 장중 2024년 8월 이후 최저치까지 내렸다가 반등해 상승 마감하며 사상 최장인 9거래일 연속 하락을 끝냈다.\n• 웨이모·테슬라 로보택시와의 경쟁 우려로 애널리스트들의 투자의견 하향이 잇따르며 주가는 2일 이후 약 12% 떨어졌다.\n🔗 [CNBC](https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html)",
+   "verified": true,
+   "ts": "1797541748.560339",
+   "status": "posted"
+  },
+  {
+   "channel": "english",
+   "country": "US",
+   "category": "mobility",
+   "id": "english+US+mobility+1/1",
+   "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n**1. Uber snaps record losing streak as robotaxi pressure drags on the stock**\n_우버, 로보택시 압박 속 사상 최장 9거래일 연속 하락 끊어_\n• Uber shares hit their lowest intraday level since August 2024 on the 16th but recovered to close higher, ending a record nine-day losing streak.\n  _우버 주가는 16일 장중 2024년 8월 이후 최저치까지 내렸다가 반등해 상승 마감하며 사상 최장인 9거래일 연속 하락을 끝냈다._\n• The stock has lost about 12% since the 2nd as analysts issued a string of downgrades over competition from Waymo and Tesla robotaxis.\n  _웨이모·테슬라 로보택시와의 경쟁 우려로 애널리스트들의 투자의견 하향이 잇따르며 주가는 2일 이후 약 12% 떨어졌다._\n📝 `snaps` (snap) 끊다 · `losing streak` 연속 하락 · `string of downgrades` 잇단 투자의견 하향\n🔗 [CNBC](https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html)",
+   "verified": true,
+   "ts": "1797541802.815549",
+   "status": "posted"
+  }
+ ],
+ "result": "완료"
+}
