@@ -1,0 +1,717 @@
+{
+ "date": "2026-12-19",
+ "period": "12/16 06:00 ~ 12/19 06:00 KST",
+ "articles": [
+  {
+   "country": "KR",
+   "category": "경제",
+   "no": 1,
+   "title": "코스피, 기관 순매수에도 0.06% 내린 5150.48 마감",
+   "summary": [
+    "18일 코스피는 전 거래일보다 3.18포인트(0.06%) 내린 5150.48에 장을 마감했다.",
+    "기관이 4228억원을 순매수했지만 외국인(2949억원)과 개인(1997억원)은 순매도했다."
+   ],
+   "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/18/20261218500242",
+   "source": "서울신문",
+   "date_evidence": "서울신문 URL 2026/12/18 마감시황(18일 장 마감 후 게재)",
+   "title_en": "KOSPI slips 0.06% to 5,150.48 despite institutional buying",
+   "summary_en": [
+    "On the 18th, the KOSPI closed down 3.18 points, or 0.06%, at 5,150.48.",
+    "Institutions were net buyers of 422.8 billion won, while foreigners (294.9 billion won) and individuals (199.7 billion won) were net sellers."
+   ],
+   "expressions": [
+    [
+     "closed down",
+     "하락 마감하다"
+    ],
+    [
+     "net buyers",
+     "순매수 주체"
+    ],
+    [
+     "net sellers",
+     "순매도 주체"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "경제",
+   "no": 2,
+   "title": "내년 정책금융 260.5조원 공급…5대 중점분야에 62% 투입",
+   "summary": [
+    "금융위원회가 내년 정책금융 공급 목표액을 260조5000억원으로 정했다.",
+    "전체의 62%를 5대 중점분야에 투입한다."
+   ],
+   "url": "https://www.seoul.co.kr/news/economy/finance/2026/12/18/20261218500113",
+   "source": "서울신문",
+   "date_evidence": "서울신문 URL 2026/12/18, 아주경제 20261218090806(12/18 09:08 KST) 동일 보도",
+   "title_en": "Policy financing set at 260.5 trillion won for next year, with 62% for five priority areas",
+   "summary_en": [
+    "The Financial Services Commission set next year's policy financing supply target at 260.5 trillion won.",
+    "Sixty-two percent of the total will be channeled into five priority areas."
+   ],
+   "expressions": [
+    [
+     "policy financing",
+     "정책금융"
+    ],
+    [
+     "supply target",
+     "공급 목표"
+    ],
+    [
+     "channeled into",
+     "(channel into) ~에 투입하다"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "경제",
+   "no": 3,
+   "title": "재경부, 한은 지방이전 집단반발에 \"파업 언급 과해…책임있는 자세 필요\"",
+   "summary": [
+    "재정경제부는 18일 한국은행 노사의 본점 지방 이전 집단 반발에 대해 파업 언급은 과하다며 공공기관으로서 책임있는 자세가 필요하다고 밝혔다.",
+    "강기룡 재경부 차관보는 한은이 통화정책을 안정적으로 운영할 수 있도록 지속적으로 협의하겠다고 말했다."
+   ],
+   "url": "https://www.fnnews.com/news/202612181200538627",
+   "source": "파이낸셜뉴스",
+   "date_evidence": "파이낸셜뉴스 URL 202612181200(12/18 12:00 KST)",
+   "title_en": "Finance ministry says strike talk is excessive amid BOK backlash over relocation",
+   "summary_en": [
+    "On the 18th, the Ministry of Economy and Finance said talk of a strike was excessive and urged the Bank of Korea to act responsibly as a public institution amid its staff's collective backlash over relocating its headquarters.",
+    "Deputy Minister Kang Ki-ryong said the ministry would keep consulting with the BOK so it can run monetary policy stably."
+   ],
+   "expressions": [
+    [
+     "collective backlash",
+     "집단 반발"
+    ],
+    [
+     "public institution",
+     "공공기관"
+    ],
+    [
+     "monetary policy",
+     "통화정책"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "정치",
+   "no": 1,
+   "title": "日 안보 3문서에 또 독도 영유권 주장…외교·국방부 초치 항의",
+   "summary": [
+    "일본 정부가 18일 개정한 안보 3문서에 독도 영유권 주장을 다시 담자 외교부는 추조 가즈오 주한 일본대사관 총괄공사를 초치했다.",
+    "외교부는 대변인 성명에서 강력히 항의하며 즉각 철회를 촉구했고, 국방부도 나가요시 다케시 주한 일본 방위주재관을 초치했다."
+   ],
+   "url": "https://www.seoul.co.kr/news/politics/2026/12/18/20261218500310",
+   "source": "서울신문",
+   "date_evidence": "서울신문 URL 2026/12/18, 파이낸셜뉴스 202612181912(12/18 19:12 KST) 동일 보도",
+   "title_en": "Japan repeats Dokdo claim in security documents; Seoul summons Japanese diplomats",
+   "summary_en": [
+    "After Japan reinserted its claim to Dokdo in three security documents revised on the 18th, the Foreign Ministry summoned Kazuo Chujo, minister at the Japanese Embassy in Seoul.",
+    "In a spokesperson's statement, the ministry lodged a strong protest and demanded an immediate withdrawal, and the Defense Ministry also summoned Japanese defense attache Takeshi Nagayoshi."
+   ],
+   "expressions": [
+    [
+     "summoned",
+     "(summon) 초치하다"
+    ],
+    [
+     "lodged a strong protest",
+     "(lodge a protest) 강력히 항의하다"
+    ],
+    [
+     "immediate withdrawal",
+     "즉각 철회"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "정치",
+   "no": 2,
+   "title": "박지원, 광주 최고위서 지도부 비판 \"최소한 사과의 말이라도 있어야\"",
+   "summary": [
+    "18일 광주에서 열린 민주당 최고위원회의에서 박지원 의원은 지도부가 예산 성과만 자랑하고 끝내려 한다며 시민 앞 사과를 요구했다.",
+    "김민석 대표는 더 노력하겠다고 답했다."
+   ],
+   "url": "https://www.seoul.co.kr/news/politics/2026/12/18/20261218500144",
+   "source": "서울신문",
+   "date_evidence": "서울신문 URL 2026/12/18, 기사 본문 '18일' 최고위",
+   "title_en": "Park Jie-won criticizes party leadership in Gwangju: 'There should at least be an apology'",
+   "summary_en": [
+    "At a Democratic Party Supreme Council meeting in Gwangju on the 18th, Rep. Park Jie-won accused the leadership of merely touting budget wins and demanded an apology to citizens.",
+    "Party leader Kim Min-seok responded that the party would try harder."
+   ],
+   "expressions": [
+    [
+     "touting budget wins",
+     "(tout) 예산 성과를 자랑하다"
+    ],
+    [
+     "demanded an apology",
+     "(demand an apology) 사과를 요구하다"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "no": 1,
+   "title": "평택 위험물 창고 선반 붕괴…고립 작업자 2명 모두 숨져",
+   "summary": [
+    "17일 오후 2시 12분쯤 평택의 위험물 보관 창고에서 높이 20m가량의 철제 선반이 무너져 작업자 2명이 고립됐다.",
+    "고립자 2명은 사고 21시간 만에 모두 숨진 채 발견됐고, 고용노동부는 전면 작업중지를 명령했다."
+   ],
+   "url": "https://www.seoul.co.kr/news/society/2026/12/18/20261218500180",
+   "source": "서울신문",
+   "date_evidence": "서울신문 URL 2026/12/18, 파이낸셜뉴스 202612181310(12/18 13:10 KST)",
+   "title_en": "Rack collapse at Pyeongtaek hazardous materials warehouse kills both trapped workers",
+   "summary_en": [
+    "At around 2:12 p.m. on the 17th, a roughly 20-meter steel rack collapsed at a hazardous materials warehouse in Pyeongtaek, trapping two workers.",
+    "Both were found dead 21 hours after the accident, and the Ministry of Employment and Labor ordered a full work stoppage."
+   ],
+   "expressions": [
+    [
+     "hazardous materials",
+     "위험물"
+    ],
+    [
+     "found dead",
+     "숨진 채 발견되다"
+    ],
+    [
+     "work stoppage",
+     "작업 중지"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "no": 2,
+   "title": "밀양 20대 여성 피습 피의자, 과거 성범죄로 징역 12년 전력",
+   "summary": [
+    "밀양에서 20대 여성을 공격한 혐의로 구속된 30대 남성이 2008년 울산에서 성범죄로 징역 12년을 선고받은 전력이 있는 것으로 파악됐다.",
+    "경찰은 최근 한 달간의 행적을 확인하며 수사를 확대하고 있다."
+   ],
+   "url": "https://www.fnnews.com/news/202612180858287264",
+   "source": "파이낸셜뉴스",
+   "date_evidence": "파이낸셜뉴스 URL 202612180858(12/18 08:58 KST)",
+   "title_en": "Suspect in Miryang attack on woman in her 20s had served 12 years for sex crime",
+   "summary_en": [
+    "A man in his 30s arrested for attacking a woman in her 20s in Miryang was found to have been sentenced to 12 years in prison for a sex crime in Ulsan in 2008.",
+    "Police are widening the investigation by tracing his movements over the past month."
+   ],
+   "expressions": [
+    [
+     "sex crime",
+     "성범죄"
+    ],
+    [
+     "widening the investigation",
+     "(widen an investigation) 수사를 확대하다"
+    ],
+    [
+     "tracing his movements",
+     "(trace movements) 행적을 추적하다"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "no": 3,
+   "title": "선관위 특검, 선관위 직원 2명 구속영장 청구…\"업체 선정 기준 완화해 특혜\"",
+   "summary": [
+    "6·3 지방선거 투표용지 부족 사태를 수사하는 특검이 선관위 5급 공무원 2명에 대해 구속영장을 청구했다.",
+    "이들은 특정 업체가 투표지분류기 납품업체로 선정되도록 기준을 완화한 혐의를 받는다."
+   ],
+   "url": "https://www.seoul.co.kr/news/society/2026/12/18/20261218500319",
+   "source": "서울신문",
+   "date_evidence": "서울신문 URL 2026/12/18",
+   "title_en": "Special counsel seeks arrest warrants for two NEC officials over contractor favoritism",
+   "summary_en": [
+    "The special counsel probing the ballot shortage in the June 3 local elections sought arrest warrants for two grade-5 officials of the National Election Commission.",
+    "They are accused of easing the criteria so a particular company would be picked as the supplier of ballot sorting machines."
+   ],
+   "expressions": [
+    [
+     "special counsel",
+     "특별검사"
+    ],
+    [
+     "sought arrest warrants",
+     "(seek an arrest warrant) 구속영장을 청구하다"
+    ],
+    [
+     "easing the criteria",
+     "(ease criteria) 기준을 완화하다"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "부동산",
+   "no": 1,
+   "title": "수도권 집 임대하고 지방 이주해도 주택연금 계속 받는다",
+   "summary": [
+    "국토교통부 등은 17일 주택연금 가입 후 '전월세 안심신탁'으로 임대하면 비수도권으로 이주해도 연금을 계속 받는 제도를 내년 1월 1일부터 시행한다고 밝혔다.",
+    "정부는 8억2000만원 아파트를 가진 76세·72세 부부가 주택연금 274만원과 임대수익 189만원 등 월 463만원을 받을 수 있다고 추산했다."
+   ],
+   "url": "https://www.seoul.co.kr/news/economy/2026/12/17/20261217500356",
+   "source": "서울신문",
+   "date_evidence": "서울신문 URL 2026/12/17, 아주경제 20261217094844(12/17 09:48 KST), 17일 발표",
+   "title_en": "Seniors can keep reverse mortgage payouts even after renting out Seoul-area homes and moving to the provinces",
+   "summary_en": [
+    "The Ministry of Land, Infrastructure and Transport and other agencies said on the 17th that, from January 1 next year, homeowners who join the reverse mortgage program and lease through a 'rental safety trust' can keep receiving payouts after moving outside the capital area.",
+    "The government estimated that a couple aged 76 and 72 with an 820 million won apartment could receive 4.63 million won a month, including 2.74 million won in pension and 1.89 million won in rental income."
+   ],
+   "expressions": [
+    [
+     "reverse mortgage",
+     "주택연금(역모기지)"
+    ],
+    [
+     "keep receiving payouts",
+     "(keep receiving) 연금을 계속 받다"
+    ],
+    [
+     "rental income",
+     "임대 수익"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "부동산",
+   "no": 2,
+   "title": "김이탁 국토1차관 \"재초환 폐지, 찬반 양론…국회서 논의할 사안\"",
+   "summary": [
+    "김이탁 국토교통부 1차관은 16일 SBS Biz 방송에서 재건축초과이익환수제 폐지 요구에 대해 찬반 양론이 있다며 국회에서 논의할 사안이라고 밝혔다.",
+    "재건축·재개발 속도를 높이기 위한 도시정비법 개정안이 국회 본회의에 계류 중이라며 조속한 통과를 요청했다."
+   ],
+   "url": "https://www.ajunews.com/view/20261216175025291",
+   "source": "아주경제",
+   "date_evidence": "아주경제 URL 20261216175025(12/16 17:50 KST), 16일 오후 방송 발언",
+   "title_en": "Vice land minister says scrapping redevelopment gains levy is divisive and up to the National Assembly",
+   "summary_en": [
+    "Kim Yi-tak, First Vice Minister of Land, Infrastructure and Transport, said on SBS Biz on the 16th that calls to scrap the reconstruction excess profit levy draw arguments on both sides and are a matter for the National Assembly.",
+    "He urged swift passage of a pending urban redevelopment bill aimed at speeding up reconstruction and redevelopment."
+   ],
+   "expressions": [
+    [
+     "excess profit levy",
+     "초과이익 환수(부담금)"
+    ],
+    [
+     "arguments on both sides",
+     "찬반 양론"
+    ],
+    [
+     "swift passage",
+     "조속한 통과"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "모빌리티",
+   "no": 1,
+   "title": "테슬라 FSD 유럽 27개국 승인…현대차·기아 압박 커진다",
+   "summary": [
+    "테슬라가 EU 27개국에서 감독형 완전자율주행(FSD) 사용 승인을 받았으며, 유럽에서는 TAD라는 명칭의 레벨2 운전자 보조 기능으로 분류된다.",
+    "올해 1~11월 테슬라의 국내 신규 등록 대수는 11만1019대로 전년 동기 대비 99.7% 늘어 현대차·기아의 부담이 커지고 있다."
+   ],
+   "url": "https://zdnet.co.kr/view/?no=20261216114524",
+   "source": "ZDNet Korea",
+   "date_evidence": "ZDNet Korea URL 20261216114524(12/16 11:45 KST)",
+   "title_en": "Tesla FSD wins approval across 27 EU countries, raising pressure on Hyundai and Kia",
+   "summary_en": [
+    "Tesla won approval to use its supervised Full Self-Driving (FSD) in 27 EU countries, where it is classified as a Level 2 driver-assistance feature named TAD.",
+    "Tesla's new registrations in Korea rose 99.7% year on year to 111,019 units in January-November, adding to the burden on Hyundai and Kia."
+   ],
+   "expressions": [
+    [
+     "driver-assistance feature",
+     "운전자 보조 기능"
+    ],
+    [
+     "new registrations",
+     "신규 등록 대수"
+    ],
+    [
+     "year on year",
+     "전년 동기 대비"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "모빌리티",
+   "no": 2,
+   "title": "흥국증권, 쏘카 목표주가 1만2500원으로 하향…'매수' 유지",
+   "summary": [
+    "흥국증권은 17일 쏘카의 올해와 내년 실적 전망치를 소폭 낮추고 목표 주가매출비율(PSR)을 1.14배에서 0.89배로 하향했다.",
+    "목표주가는 1만2500원으로 내렸지만 투자의견은 '매수'를 유지했다."
+   ],
+   "url": "https://www.ajunews.com/view/20261217085553041",
+   "source": "아주경제",
+   "date_evidence": "아주경제 URL 20261217085553(12/17 08:55 KST)",
+   "title_en": "Heungkuk Securities cuts Socar target price to 12,500 won, keeps 'buy'",
+   "summary_en": [
+    "On the 17th, Heungkuk Securities trimmed its earnings forecasts for Socar for this year and next, lowering its target price-to-sales ratio (PSR) from 1.14 to 0.89 times.",
+    "It cut the target price to 12,500 won but maintained its 'buy' rating."
+   ],
+   "expressions": [
+    [
+     "earnings forecasts",
+     "실적 전망치"
+    ],
+    [
+     "price-to-sales ratio",
+     "주가매출비율"
+    ],
+    [
+     "maintained its 'buy' rating",
+     "(maintain a rating) 매수 의견을 유지하다"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "경제",
+   "no": 1,
+   "title": "마이크론, 분기 매출 636억달러로 예상 상회에도 시간외 주가 하락",
+   "summary": [
+    "마이크론은 17일(현지시간) 2027회계연도 1분기 매출이 636억1000만달러로 예상치(약 621억2000만달러)를 웃돌았다고 발표했다.",
+    "2분기 매출 전망으로 665억~695억달러를 제시했지만 일부 높은 기대에 못 미쳐 주가는 시간외 거래에서 하락했다."
+   ],
+   "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+   "source": "CNBC",
+   "date_evidence": "CNBC URL 2026/12/17, 17일 장 마감 후 실적 발표(ET 12/17 = KST 12/18)",
+   "title_en": "Micron tops estimates with $63.6 billion in quarterly revenue, but shares fall after hours",
+   "summary_en": [
+    "Micron reported on the 17th (local time) fiscal first-quarter 2027 revenue of $63.61 billion, above estimates of about $62.12 billion.",
+    "It guided second-quarter revenue to $66.5 billion to $69.5 billion, but the outlook fell short of some lofty expectations and the stock fell in after-hours trading."
+   ],
+   "expressions": [
+    [
+     "guided",
+     "(guide) 실적 전망을 제시하다"
+    ],
+    [
+     "fell short of",
+     "(fall short of) ~에 못 미치다"
+    ],
+    [
+     "after-hours trading",
+     "시간외 거래"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "정치",
+   "no": 1,
+   "title": "워싱턴DC 법무장관, 트럼프 건설사업 승인 표결 막아달라며 소송",
+   "summary": [
+    "브라이언 슈왈브 DC 법무장관은 17일 국가수도계획위원회가 12월 31일 표결하려는 이스트포토맥공원 골프장 개보수 등 3개 사업을 막아달라며 트럼프 행정부를 제소했다.",
+    "그는 민주당이 1월 3일 하원 다수당이 되기 직전에 위원회가 계획을 승인하려 한다고 주장했다."
+   ],
+   "url": "https://www.nbcnews.com/politics/trump-administration/dc-attorney-general-sues-block-key-vote-trumps-proposed-construction-p-rcna615260",
+   "source": "NBC News",
+   "date_evidence": "NBC News·CBS News 보도: 'sued on Thursday, Dec. 17, 2026'(ET 12/17 = KST 12/18)",
+   "title_en": "D.C. attorney general sues to block key vote on Trump's construction projects",
+   "summary_en": [
+    "D.C. Attorney General Brian Schwalb sued the Trump administration on the 17th to block a Dec. 31 National Capital Planning Commission vote on three projects, including an East Potomac Park golf course renovation.",
+    "He argued the commission aims to approve the plans just before Democrats take over the House majority on Jan. 3."
+   ],
+   "expressions": [
+    [
+     "sued",
+     "(sue) 제소하다"
+    ],
+    [
+     "take over the House majority",
+     "(take over) 하원 다수당이 되다"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "사회",
+   "no": 1,
+   "title": "'세 번 사형 직전' 리처드 글로십, 징역 35년에 복역기간 인정…재수감 피해",
+   "summary": [
+    "오클라호마 법원은 17일 1997년 모텔 살인 사건의 공범 혐의로 유죄를 인정한 리처드 글로십에게 징역 35년을 선고하되 복역 기간을 인정하고 보호관찰을 명령했다.",
+    "검찰은 최고형인 징역 45년을 구형했다."
+   ],
+   "url": "https://www.nbcnews.com/news/us-news/oklahoma-man-three-last-meals-death-row-back-court-rcna615112",
+   "source": "NBC News",
+   "date_evidence": "NBC·CBS 보도 'A judge on Thursday sentenced'(Thursday = ET 12/17 = KST 12/18)",
+   "title_en": "Richard Glossip, nearly executed three times, gets time served and won't return to prison",
+   "summary_en": [
+    "An Oklahoma judge on the 17th sentenced Richard Glossip, who pleaded guilty as an accessory in a 1997 motel killing, to 35 years but credited time served and ordered probation.",
+    "Prosecutors had sought the maximum 45 years."
+   ],
+   "expressions": [
+    [
+     "pleaded guilty",
+     "(plead guilty) 유죄를 인정하다"
+    ],
+    [
+     "credited time served",
+     "(credit time served) 복역 기간을 인정하다"
+    ],
+    [
+     "ordered probation",
+     "(order probation) 보호관찰을 명령하다"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "부동산",
+   "no": 1,
+   "title": "美 30년 모기지 금리 7.15%로 하락…11월 중순 이후 최저",
+   "summary": [
+    "프레디맥에 따르면 30년 고정 모기지 평균 금리는 전주 7.23%에서 7.15%로 내려 11월 중순 이후 가장 낮았다.",
+    "다만 9월 말 이후 7%를 웃도는 수준이 이어지고 있으며 1년 전에는 6.21%였다."
+   ],
+   "url": "https://finance.yahoo.com/news/freddie-mac-says-average-rate-170236704.html",
+   "source": "Yahoo Finance(AP)",
+   "date_evidence": "프레디맥 목요일 발표(ET 12/17), Yahoo Finance 'Thursday, December 17, 2026' 기사와 동일 수치",
+   "title_en": "Average US 30-year mortgage rate eases to 7.15%, lowest since mid-November",
+   "summary_en": [
+    "The average 30-year fixed mortgage rate eased to 7.15% from 7.23% a week earlier, its lowest since mid-November, according to Freddie Mac.",
+    "Still, it has stayed above 7% since late September, compared with 6.21% a year ago."
+   ],
+   "expressions": [
+    [
+     "fixed mortgage rate",
+     "고정 모기지 금리"
+    ],
+    [
+     "eased to",
+     "(ease to) ~로 완화되다"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "모빌리티",
+   "no": 1,
+   "title": "테슬라 무인 사이버캡, 텍사스서 가드레일 충돌…라운드록 운행 중단",
+   "summary": [
+    "15일 텍사스 라운드록에서 무인 테슬라 사이버캡이 충돌 회피 동작을 하다 가드레일 끝단을 들이받았으며 부상자는 없었다.",
+    "테슬라는 라운드록과 인근 플루거빌 운행을 일시 중단했고, 미 도로교통안전국(NHTSA)은 정식 조사에 착수하지 않았다."
+   ],
+   "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+   "source": "TechCrunch",
+   "date_evidence": "TechCrunch URL 2026/12/17(ET 12/17 = KST 12/17 14:00~12/18 14:00, 기간 내)",
+   "title_en": "Driverless Tesla Cybercab crashes in Texas, halting service in Round Rock",
+   "summary_en": [
+    "On the 15th in Round Rock, Texas, a driverless Tesla Cybercab struck a guardrail end cap while taking evasive action, with no injuries.",
+    "Tesla temporarily suspended rides in Round Rock and nearby Pflugerville, and the National Highway Traffic Safety Administration (NHTSA) has not opened a formal investigation."
+   ],
+   "expressions": [
+    [
+     "taking evasive action",
+     "(take evasive action) 회피 동작을 하다"
+    ],
+    [
+     "temporarily suspended",
+     "(suspend) 일시 중단하다"
+    ],
+    [
+     "formal investigation",
+     "정식 조사"
+    ]
+   ]
+  }
+ ],
+ "headlines": [
+  {
+   "ko": "테슬라 무인 사이버캡이 텍사스에서 가드레일과 충돌해 라운드록 일대 운행을 일시 중단했다",
+   "en": "A driverless Tesla Cybercab hit a guardrail in Texas, prompting a temporary halt to service around Round Rock"
+  },
+  {
+   "ko": "수도권 집을 안심신탁으로 임대하고 지방으로 이주해도 내년부터 주택연금을 계속 받는다",
+   "en": "From next year, seniors can keep receiving reverse mortgage payments even after leasing Seoul-area homes via a safety trust and moving to the provinces"
+  },
+  {
+   "ko": "마이크론이 분기 매출 636억달러로 예상을 웃돌았지만 시간외 거래에서 주가가 하락했다",
+   "en": "Micron beat forecasts with $63.6 billion in quarterly revenue, but its shares slid in extended trading"
+  }
+ ],
+ "channels": {
+  "news": {
+   "channel": "C0C6NRNGE81",
+   "parent": {
+    "text": "📰 **Daily News Brief** | 2026-12-19 (토)\n_수집 기간: 12/16 06:00 ~ 12/19 06:00 KST_\n\n**오늘의 핵심**\n• 테슬라 무인 사이버캡이 텍사스에서 가드레일과 충돌해 라운드록 일대 운행을 일시 중단했다\n• 수도권 집을 안심신탁으로 임대하고 지방으로 이주해도 내년부터 주택연금을 계속 받는다\n• 마이크론이 분기 매출 636억달러로 예상을 웃돌았지만 시간외 거래에서 주가가 하락했다\n\n🧵 상세 뉴스는 스레드에서 분야별로 확인: 🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+    "verified": true,
+    "ts": "1797628112.582169",
+    "status": "posted"
+   },
+   "replies": [
+    {
+     "id": "news+KR+경제+1/1",
+     "text": "🇰🇷 **한국 · 💰 경제**\n**1. 코스피, 기관 순매수에도 0.06% 내린 5150.48 마감**\n• 18일 코스피는 전 거래일보다 3.18포인트(0.06%) 내린 5150.48에 장을 마감했다.\n• 기관이 4228억원을 순매수했지만 외국인(2949억원)과 개인(1997억원)은 순매도했다.\n🔗 [서울신문](https://www.seoul.co.kr/news/economy/securities/2026/12/18/20261218500242)\n\n**2. 내년 정책금융 260.5조원 공급…5대 중점분야에 62% 투입**\n• 금융위원회가 내년 정책금융 공급 목표액을 260조5000억원으로 정했다.\n• 전체의 62%를 5대 중점분야에 투입한다.\n🔗 [서울신문](https://www.seoul.co.kr/news/economy/finance/2026/12/18/20261218500113)\n\n**3. 재경부, 한은 지방이전 집단반발에 \"파업 언급 과해…책임있는 자세 필요\"**\n• 재정경제부는 18일 한국은행 노사의 본점 지방 이전 집단 반발에 대해 파업 언급은 과하다며 공공기관으로서 책임있는 자세가 필요하다고 밝혔다.\n• 강기룡 재경부 차관보는 한은이 통화정책을 안정적으로 운영할 수 있도록 지속적으로 협의하겠다고 말했다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612181200538627)",
+     "verified": true,
+     "ts": "1797628122.030179",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+정치+1/1",
+     "text": "🇰🇷 **한국 · 🏛️ 정치**\n**1. 日 안보 3문서에 또 독도 영유권 주장…외교·국방부 초치 항의**\n• 일본 정부가 18일 개정한 안보 3문서에 독도 영유권 주장을 다시 담자 외교부는 추조 가즈오 주한 일본대사관 총괄공사를 초치했다.\n• 외교부는 대변인 성명에서 강력히 항의하며 즉각 철회를 촉구했고, 국방부도 나가요시 다케시 주한 일본 방위주재관을 초치했다.\n🔗 [서울신문](https://www.seoul.co.kr/news/politics/2026/12/18/20261218500310)\n\n**2. 박지원, 광주 최고위서 지도부 비판 \"최소한 사과의 말이라도 있어야\"**\n• 18일 광주에서 열린 민주당 최고위원회의에서 박지원 의원은 지도부가 예산 성과만 자랑하고 끝내려 한다며 시민 앞 사과를 요구했다.\n• 김민석 대표는 더 노력하겠다고 답했다.\n🔗 [서울신문](https://www.seoul.co.kr/news/politics/2026/12/18/20261218500144)",
+     "verified": true,
+     "ts": "1797628125.559939",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+사회+1/1",
+     "text": "🇰🇷 **한국 · 👥 사회**\n**1. 평택 위험물 창고 선반 붕괴…고립 작업자 2명 모두 숨져**\n• 17일 오후 2시 12분쯤 평택의 위험물 보관 창고에서 높이 20m가량의 철제 선반이 무너져 작업자 2명이 고립됐다.\n• 고립자 2명은 사고 21시간 만에 모두 숨진 채 발견됐고, 고용노동부는 전면 작업중지를 명령했다.\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/18/20261218500180)\n\n**2. 밀양 20대 여성 피습 피의자, 과거 성범죄로 징역 12년 전력**\n• 밀양에서 20대 여성을 공격한 혐의로 구속된 30대 남성이 2008년 울산에서 성범죄로 징역 12년을 선고받은 전력이 있는 것으로 파악됐다.\n• 경찰은 최근 한 달간의 행적을 확인하며 수사를 확대하고 있다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612180858287264)\n\n**3. 선관위 특검, 선관위 직원 2명 구속영장 청구…\"업체 선정 기준 완화해 특혜\"**\n• 6·3 지방선거 투표용지 부족 사태를 수사하는 특검이 선관위 5급 공무원 2명에 대해 구속영장을 청구했다.\n• 이들은 특정 업체가 투표지분류기 납품업체로 선정되도록 기준을 완화한 혐의를 받는다.\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/18/20261218500319)",
+     "verified": true,
+     "ts": "1797628130.371889",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+부동산+1/1",
+     "text": "🇰🇷 **한국 · 🏠 부동산**\n**1. 수도권 집 임대하고 지방 이주해도 주택연금 계속 받는다**\n• 국토교통부 등은 17일 주택연금 가입 후 '전월세 안심신탁'으로 임대하면 비수도권으로 이주해도 연금을 계속 받는 제도를 내년 1월 1일부터 시행한다고 밝혔다.\n• 정부는 8억2000만원 아파트를 가진 76세·72세 부부가 주택연금 274만원과 임대수익 189만원 등 월 463만원을 받을 수 있다고 추산했다.\n🔗 [서울신문](https://www.seoul.co.kr/news/economy/2026/12/17/20261217500356)\n\n**2. 김이탁 국토1차관 \"재초환 폐지, 찬반 양론…국회서 논의할 사안\"**\n• 김이탁 국토교통부 1차관은 16일 SBS Biz 방송에서 재건축초과이익환수제 폐지 요구에 대해 찬반 양론이 있다며 국회에서 논의할 사안이라고 밝혔다.\n• 재건축·재개발 속도를 높이기 위한 도시정비법 개정안이 국회 본회의에 계류 중이라며 조속한 통과를 요청했다.\n🔗 [아주경제](https://www.ajunews.com/view/20261216175025291)",
+     "verified": true,
+     "ts": "1797628134.264449",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+모빌리티+1/1",
+     "text": "🇰🇷 **한국 · 🚗 모빌리티**\n**1. 테슬라 FSD 유럽 27개국 승인…현대차·기아 압박 커진다**\n• 테슬라가 EU 27개국에서 감독형 완전자율주행(FSD) 사용 승인을 받았으며, 유럽에서는 TAD라는 명칭의 레벨2 운전자 보조 기능으로 분류된다.\n• 올해 1~11월 테슬라의 국내 신규 등록 대수는 11만1019대로 전년 동기 대비 99.7% 늘어 현대차·기아의 부담이 커지고 있다.\n🔗 [ZDNet Korea](https://zdnet.co.kr/view/?no=20261216114524)\n\n**2. 흥국증권, 쏘카 목표주가 1만2500원으로 하향…'매수' 유지**\n• 흥국증권은 17일 쏘카의 올해와 내년 실적 전망치를 소폭 낮추고 목표 주가매출비율(PSR)을 1.14배에서 0.89배로 하향했다.\n• 목표주가는 1만2500원으로 내렸지만 투자의견은 '매수'를 유지했다.\n🔗 [아주경제](https://www.ajunews.com/view/20261217085553041)",
+     "verified": true,
+     "ts": "1797628137.729099",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+경제+1/1",
+     "text": "🇺🇸 **미국 · 💰 경제**\n**1. 마이크론, 분기 매출 636억달러로 예상 상회에도 시간외 주가 하락**\n• 마이크론은 17일(현지시간) 2027회계연도 1분기 매출이 636억1000만달러로 예상치(약 621억2000만달러)를 웃돌았다고 발표했다.\n• 2분기 매출 전망으로 665억~695억달러를 제시했지만 일부 높은 기대에 못 미쳐 주가는 시간외 거래에서 하락했다.\n🔗 [CNBC](https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html)",
+     "verified": true,
+     "ts": "1797628141.430819",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+정치+1/1",
+     "text": "🇺🇸 **미국 · 🏛️ 정치**\n**1. 워싱턴DC 법무장관, 트럼프 건설사업 승인 표결 막아달라며 소송**\n• 브라이언 슈왈브 DC 법무장관은 17일 국가수도계획위원회가 12월 31일 표결하려는 이스트포토맥공원 골프장 개보수 등 3개 사업을 막아달라며 트럼프 행정부를 제소했다.\n• 그는 민주당이 1월 3일 하원 다수당이 되기 직전에 위원회가 계획을 승인하려 한다고 주장했다.\n🔗 [NBC News](https://www.nbcnews.com/politics/trump-administration/dc-attorney-general-sues-block-key-vote-trumps-proposed-construction-p-rcna615260)",
+     "verified": true,
+     "ts": "1797628144.045809",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+사회+1/1",
+     "text": "🇺🇸 **미국 · 👥 사회**\n**1. '세 번 사형 직전' 리처드 글로십, 징역 35년에 복역기간 인정…재수감 피해**\n• 오클라호마 법원은 17일 1997년 모텔 살인 사건의 공범 혐의로 유죄를 인정한 리처드 글로십에게 징역 35년을 선고하되 복역 기간을 인정하고 보호관찰을 명령했다.\n• 검찰은 최고형인 징역 45년을 구형했다.\n🔗 [NBC News](https://www.nbcnews.com/news/us-news/oklahoma-man-three-last-meals-death-row-back-court-rcna615112)",
+     "verified": true,
+     "ts": "1797628146.308949",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+부동산+1/1",
+     "text": "🇺🇸 **미국 · 🏠 부동산**\n**1. 美 30년 모기지 금리 7.15%로 하락…11월 중순 이후 최저**\n• 프레디맥에 따르면 30년 고정 모기지 평균 금리는 전주 7.23%에서 7.15%로 내려 11월 중순 이후 가장 낮았다.\n• 다만 9월 말 이후 7%를 웃도는 수준이 이어지고 있으며 1년 전에는 6.21%였다.\n🔗 [Yahoo Finance(AP)](https://finance.yahoo.com/news/freddie-mac-says-average-rate-170236704.html)",
+     "verified": true,
+     "ts": "1797628148.613249",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+모빌리티+1/1",
+     "text": "🇺🇸 **미국 · 🚗 모빌리티**\n**1. 테슬라 무인 사이버캡, 텍사스서 가드레일 충돌…라운드록 운행 중단**\n• 15일 텍사스 라운드록에서 무인 테슬라 사이버캡이 충돌 회피 동작을 하다 가드레일 끝단을 들이받았으며 부상자는 없었다.\n• 테슬라는 라운드록과 인근 플루거빌 운행을 일시 중단했고, 미 도로교통안전국(NHTSA)은 정식 조사에 착수하지 않았다.\n🔗 [TechCrunch](https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/)",
+     "verified": true,
+     "ts": "1797628151.061109",
+     "status": "posted"
+    }
+   ]
+  },
+  "english": {
+   "channel": "C0C6KR1MEEP",
+   "parent": {
+    "text": "📚 **Daily News English Brief** | 2026-12-19 (토)\n_수집 기간: 12/16 06:00 ~ 12/19 06:00 KST_\n\n**Today's Headlines / 오늘의 핵심**\n• A driverless Tesla Cybercab hit a guardrail in Texas, prompting a temporary halt to service around Round Rock\n  _테슬라 무인 사이버캡이 텍사스에서 가드레일과 충돌해 라운드록 일대 운행을 일시 중단했다_\n• From next year, seniors can keep receiving reverse mortgage payments even after leasing Seoul-area homes via a safety trust and moving to the provinces\n  _수도권 집을 안심신탁으로 임대하고 지방으로 이주해도 내년부터 주택연금을 계속 받는다_\n• Micron beat forecasts with $63.6 billion in quarterly revenue, but its shares slid in extended trading\n  _마이크론이 분기 매출 636억달러로 예상을 웃돌았지만 시간외 거래에서 주가가 하락했다_\n\n🧵 Category threads / 스레드에서 분야별 확인: 🇰🇷 Korea·🇺🇸 US (Economy · Politics · Society · Real Estate · Mobility)",
+    "verified": true,
+    "ts": "1797628159.819019",
+    "status": "posted"
+   },
+   "replies": [
+    {
+     "id": "english+KR+경제+1/1",
+     "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n**1. KOSPI slips 0.06% to 5,150.48 despite institutional buying**\n_코스피, 기관 순매수에도 0.06% 내린 5150.48 마감_\n• On the 18th, the KOSPI closed down 3.18 points, or 0.06%, at 5,150.48.\n  _18일 코스피는 전 거래일보다 3.18포인트(0.06%) 내린 5150.48에 장을 마감했다._\n• Institutions were net buyers of 422.8 billion won, while foreigners (294.9 billion won) and individuals (199.7 billion won) were net sellers.\n  _기관이 4228억원을 순매수했지만 외국인(2949억원)과 개인(1997억원)은 순매도했다._\n📝 `closed down` 하락 마감하다 · `net buyers` 순매수 주체 · `net sellers` 순매도 주체\n🔗 [서울신문](https://www.seoul.co.kr/news/economy/securities/2026/12/18/20261218500242)\n\n**2. Policy financing set at 260.5 trillion won for next year, with 62% for five priority areas**\n_내년 정책금융 260.5조원 공급…5대 중점분야에 62% 투입_\n• The Financial Services Commission set next year's policy financing supply target at 260.5 trillion won.\n  _금융위원회가 내년 정책금융 공급 목표액을 260조5000억원으로 정했다._\n• Sixty-two percent of the total will be channeled into five priority areas.\n  _전체의 62%를 5대 중점분야에 투입한다._\n📝 `policy financing` 정책금융 · `supply target` 공급 목표 · `channeled into` (channel into) ~에 투입하다\n🔗 [서울신문](https://www.seoul.co.kr/news/economy/finance/2026/12/18/20261218500113)\n\n**3. Finance ministry says strike talk is excessive amid BOK backlash over relocation**\n_재경부, 한은 지방이전 집단반발에 \"파업 언급 과해…책임있는 자세 필요\"_\n• On the 18th, the Ministry of Economy and Finance said talk of a strike was excessive and urged the Bank of Korea to act responsibly as a public institution amid its staff's collective backlash over relocating its headquarters.\n  _재정경제부는 18일 한국은행 노사의 본점 지방 이전 집단 반발에 대해 파업 언급은 과하다며 공공기관으로서 책임있는 자세가 필요하다고 밝혔다._\n• Deputy Minister Kang Ki-ryong said the ministry would keep consulting with the BOK so it can run monetary policy stably.\n  _강기룡 재경부 차관보는 한은이 통화정책을 안정적으로 운영할 수 있도록 지속적으로 협의하겠다고 말했다._\n📝 `collective backlash` 집단 반발 · `public institution` 공공기관 · `monetary policy` 통화정책\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612181200538627)",
+     "verified": true,
+     "ts": "1797628169.034119",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+정치+1/1",
+     "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n**1. Japan repeats Dokdo claim in security documents; Seoul summons Japanese diplomats**\n_日 안보 3문서에 또 독도 영유권 주장…외교·국방부 초치 항의_\n• After Japan reinserted its claim to Dokdo in three security documents revised on the 18th, the Foreign Ministry summoned Kazuo Chujo, minister at the Japanese Embassy in Seoul.\n  _일본 정부가 18일 개정한 안보 3문서에 독도 영유권 주장을 다시 담자 외교부는 추조 가즈오 주한 일본대사관 총괄공사를 초치했다._\n• In a spokesperson's statement, the ministry lodged a strong protest and demanded an immediate withdrawal, and the Defense Ministry also summoned Japanese defense attache Takeshi Nagayoshi.\n  _외교부는 대변인 성명에서 강력히 항의하며 즉각 철회를 촉구했고, 국방부도 나가요시 다케시 주한 일본 방위주재관을 초치했다._\n📝 `summoned` (summon) 초치하다 · `lodged a strong protest` (lodge a protest) 강력히 항의하다 · `immediate withdrawal` 즉각 철회\n🔗 [서울신문](https://www.seoul.co.kr/news/politics/2026/12/18/20261218500310)\n\n**2. Park Jie-won criticizes party leadership in Gwangju: 'There should at least be an apology'**\n_박지원, 광주 최고위서 지도부 비판 \"최소한 사과의 말이라도 있어야\"_\n• At a Democratic Party Supreme Council meeting in Gwangju on the 18th, Rep. Park Jie-won accused the leadership of merely touting budget wins and demanded an apology to citizens.\n  _18일 광주에서 열린 민주당 최고위원회의에서 박지원 의원은 지도부가 예산 성과만 자랑하고 끝내려 한다며 시민 앞 사과를 요구했다._\n• Party leader Kim Min-seok responded that the party would try harder.\n  _김민석 대표는 더 노력하겠다고 답했다._\n📝 `touting budget wins` (tout) 예산 성과를 자랑하다 · `demanded an apology` (demand an apology) 사과를 요구하다\n🔗 [서울신문](https://www.seoul.co.kr/news/politics/2026/12/18/20261218500144)",
+     "verified": true,
+     "ts": "1797628175.269229",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+사회+1/1",
+     "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n**1. Rack collapse at Pyeongtaek hazardous materials warehouse kills both trapped workers**\n_평택 위험물 창고 선반 붕괴…고립 작업자 2명 모두 숨져_\n• At around 2:12 p.m. on the 17th, a roughly 20-meter steel rack collapsed at a hazardous materials warehouse in Pyeongtaek, trapping two workers.\n  _17일 오후 2시 12분쯤 평택의 위험물 보관 창고에서 높이 20m가량의 철제 선반이 무너져 작업자 2명이 고립됐다._\n• Both were found dead 21 hours after the accident, and the Ministry of Employment and Labor ordered a full work stoppage.\n  _고립자 2명은 사고 21시간 만에 모두 숨진 채 발견됐고, 고용노동부는 전면 작업중지를 명령했다._\n📝 `hazardous materials` 위험물 · `found dead` 숨진 채 발견되다 · `work stoppage` 작업 중지\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/18/20261218500180)\n\n**2. Suspect in Miryang attack on woman in her 20s had served 12 years for sex crime**\n_밀양 20대 여성 피습 피의자, 과거 성범죄로 징역 12년 전력_\n• A man in his 30s arrested for attacking a woman in her 20s in Miryang was found to have been sentenced to 12 years in prison for a sex crime in Ulsan in 2008.\n  _밀양에서 20대 여성을 공격한 혐의로 구속된 30대 남성이 2008년 울산에서 성범죄로 징역 12년을 선고받은 전력이 있는 것으로 파악됐다._\n• Police are widening the investigation by tracing his movements over the past month.\n  _경찰은 최근 한 달간의 행적을 확인하며 수사를 확대하고 있다._\n📝 `sex crime` 성범죄 · `widening the investigation` (widen an investigation) 수사를 확대하다 · `tracing his movements` (trace movements) 행적을 추적하다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612180858287264)\n\n**3. Special counsel seeks arrest warrants for two NEC officials over contractor favoritism**\n_선관위 특검, 선관위 직원 2명 구속영장 청구…\"업체 선정 기준 완화해 특혜\"_\n• The special counsel probing the ballot shortage in the June 3 local elections sought arrest warrants for two grade-5 officials of the National Election Commission.\n  _6·3 지방선거 투표용지 부족 사태를 수사하는 특검이 선관위 5급 공무원 2명에 대해 구속영장을 청구했다._\n• They are accused of easing the criteria so a particular company would be picked as the supplier of ballot sorting machines.\n  _이들은 특정 업체가 투표지분류기 납품업체로 선정되도록 기준을 완화한 혐의를 받는다._\n📝 `special counsel` 특별검사 · `sought arrest warrants` (seek an arrest warrant) 구속영장을 청구하다 · `easing the criteria` (ease criteria) 기준을 완화하다\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/18/20261218500319)",
+     "verified": true,
+     "ts": "1797628183.504549",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+부동산+1/1",
+     "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n**1. Seniors can keep reverse mortgage payouts even after renting out Seoul-area homes and moving to the provinces**\n_수도권 집 임대하고 지방 이주해도 주택연금 계속 받는다_\n• The Ministry of Land, Infrastructure and Transport and other agencies said on the 17th that, from January 1 next year, homeowners who join the reverse mortgage program and lease through a 'rental safety trust' can keep receiving payouts after moving outside the capital area.\n  _국토교통부 등은 17일 주택연금 가입 후 '전월세 안심신탁'으로 임대하면 비수도권으로 이주해도 연금을 계속 받는 제도를 내년 1월 1일부터 시행한다고 밝혔다._\n• The government estimated that a couple aged 76 and 72 with an 820 million won apartment could receive 4.63 million won a month, including 2.74 million won in pension and 1.89 million won in rental income.\n  _정부는 8억2000만원 아파트를 가진 76세·72세 부부가 주택연금 274만원과 임대수익 189만원 등 월 463만원을 받을 수 있다고 추산했다._\n📝 `reverse mortgage` 주택연금(역모기지) · `keep receiving payouts` (keep receiving) 연금을 계속 받다 · `rental income` 임대 수익\n🔗 [서울신문](https://www.seoul.co.kr/news/economy/2026/12/17/20261217500356)\n\n**2. Vice land minister says scrapping redevelopment gains levy is divisive and up to the National Assembly**\n_김이탁 국토1차관 \"재초환 폐지, 찬반 양론…국회서 논의할 사안\"_\n• Kim Yi-tak, First Vice Minister of Land, Infrastructure and Transport, said on SBS Biz on the 16th that calls to scrap the reconstruction excess profit levy draw arguments on both sides and are a matter for the National Assembly.\n  _김이탁 국토교통부 1차관은 16일 SBS Biz 방송에서 재건축초과이익환수제 폐지 요구에 대해 찬반 양론이 있다며 국회에서 논의할 사안이라고 밝혔다._\n• He urged swift passage of a pending urban redevelopment bill aimed at speeding up reconstruction and redevelopment.\n  _재건축·재개발 속도를 높이기 위한 도시정비법 개정안이 국회 본회의에 계류 중이라며 조속한 통과를 요청했다._\n📝 `excess profit levy` 초과이익 환수(부담금) · `arguments on both sides` 찬반 양론 · `swift passage` 조속한 통과\n🔗 [아주경제](https://www.ajunews.com/view/20261216175025291)",
+     "verified": true,
+     "ts": "1797628190.461739",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+모빌리티+1/1",
+     "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n**1. Tesla FSD wins approval across 27 EU countries, raising pressure on Hyundai and Kia**\n_테슬라 FSD 유럽 27개국 승인…현대차·기아 압박 커진다_\n• Tesla won approval to use its supervised Full Self-Driving (FSD) in 27 EU countries, where it is classified as a Level 2 driver-assistance feature named TAD.\n  _테슬라가 EU 27개국에서 감독형 완전자율주행(FSD) 사용 승인을 받았으며, 유럽에서는 TAD라는 명칭의 레벨2 운전자 보조 기능으로 분류된다._\n• Tesla's new registrations in Korea rose 99.7% year on year to 111,019 units in January-November, adding to the burden on Hyundai and Kia.\n  _올해 1~11월 테슬라의 국내 신규 등록 대수는 11만1019대로 전년 동기 대비 99.7% 늘어 현대차·기아의 부담이 커지고 있다._\n📝 `driver-assistance feature` 운전자 보조 기능 · `new registrations` 신규 등록 대수 · `year on year` 전년 동기 대비\n🔗 [ZDNet Korea](https://zdnet.co.kr/view/?no=20261216114524)\n\n**2. Heungkuk Securities cuts Socar target price to 12,500 won, keeps 'buy'**\n_흥국증권, 쏘카 목표주가 1만2500원으로 하향…'매수' 유지_\n• On the 17th, Heungkuk Securities trimmed its earnings forecasts for Socar for this year and next, lowering its target price-to-sales ratio (PSR) from 1.14 to 0.89 times.\n  _흥국증권은 17일 쏘카의 올해와 내년 실적 전망치를 소폭 낮추고 목표 주가매출비율(PSR)을 1.14배에서 0.89배로 하향했다._\n• It cut the target price to 12,500 won but maintained its 'buy' rating.\n  _목표주가는 1만2500원으로 내렸지만 투자의견은 '매수'를 유지했다._\n📝 `earnings forecasts` 실적 전망치 · `price-to-sales ratio` 주가매출비율 · `maintained its 'buy' rating` (maintain a rating) 매수 의견을 유지하다\n🔗 [아주경제](https://www.ajunews.com/view/20261217085553041)",
+     "verified": true,
+     "ts": "1797628196.553019",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+경제+1/1",
+     "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n**1. Micron tops estimates with $63.6 billion in quarterly revenue, but shares fall after hours**\n_마이크론, 분기 매출 636억달러로 예상 상회에도 시간외 주가 하락_\n• Micron reported on the 17th (local time) fiscal first-quarter 2027 revenue of $63.61 billion, above estimates of about $62.12 billion.\n  _마이크론은 17일(현지시간) 2027회계연도 1분기 매출이 636억1000만달러로 예상치(약 621억2000만달러)를 웃돌았다고 발표했다._\n• It guided second-quarter revenue to $66.5 billion to $69.5 billion, but the outlook fell short of some lofty expectations and the stock fell in after-hours trading.\n  _2분기 매출 전망으로 665억~695억달러를 제시했지만 일부 높은 기대에 못 미쳐 주가는 시간외 거래에서 하락했다._\n📝 `guided` (guide) 실적 전망을 제시하다 · `fell short of` (fall short of) ~에 못 미치다 · `after-hours trading` 시간외 거래\n🔗 [CNBC](https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html)",
+     "verified": true,
+     "ts": "1797628201.899429",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+정치+1/1",
+     "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n**1. D.C. attorney general sues to block key vote on Trump's construction projects**\n_워싱턴DC 법무장관, 트럼프 건설사업 승인 표결 막아달라며 소송_\n• D.C. Attorney General Brian Schwalb sued the Trump administration on the 17th to block a Dec. 31 National Capital Planning Commission vote on three projects, including an East Potomac Park golf course renovation.\n  _브라이언 슈왈브 DC 법무장관은 17일 국가수도계획위원회가 12월 31일 표결하려는 이스트포토맥공원 골프장 개보수 등 3개 사업을 막아달라며 트럼프 행정부를 제소했다._\n• He argued the commission aims to approve the plans just before Democrats take over the House majority on Jan. 3.\n  _그는 민주당이 1월 3일 하원 다수당이 되기 직전에 위원회가 계획을 승인하려 한다고 주장했다._\n📝 `sued` (sue) 제소하다 · `take over the House majority` (take over) 하원 다수당이 되다\n🔗 [NBC News](https://www.nbcnews.com/politics/trump-administration/dc-attorney-general-sues-block-key-vote-trumps-proposed-construction-p-rcna615260)",
+     "verified": true,
+     "ts": "1797628205.638269",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+사회+1/1",
+     "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n**1. Richard Glossip, nearly executed three times, gets time served and won't return to prison**\n_'세 번 사형 직전' 리처드 글로십, 징역 35년에 복역기간 인정…재수감 피해_\n• An Oklahoma judge on the 17th sentenced Richard Glossip, who pleaded guilty as an accessory in a 1997 motel killing, to 35 years but credited time served and ordered probation.\n  _오클라호마 법원은 17일 1997년 모텔 살인 사건의 공범 혐의로 유죄를 인정한 리처드 글로십에게 징역 35년을 선고하되 복역 기간을 인정하고 보호관찰을 명령했다._\n• Prosecutors had sought the maximum 45 years.\n  _검찰은 최고형인 징역 45년을 구형했다._\n📝 `pleaded guilty` (plead guilty) 유죄를 인정하다 · `credited time served` (credit time served) 복역 기간을 인정하다 · `ordered probation` (order probation) 보호관찰을 명령하다\n🔗 [NBC News](https://www.nbcnews.com/news/us-news/oklahoma-man-three-last-meals-death-row-back-court-rcna615112)",
+     "verified": true,
+     "ts": "1797628209.201819",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+부동산+1/1",
+     "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n**1. Average US 30-year mortgage rate eases to 7.15%, lowest since mid-November**\n_美 30년 모기지 금리 7.15%로 하락…11월 중순 이후 최저_\n• The average 30-year fixed mortgage rate eased to 7.15% from 7.23% a week earlier, its lowest since mid-November, according to Freddie Mac.\n  _프레디맥에 따르면 30년 고정 모기지 평균 금리는 전주 7.23%에서 7.15%로 내려 11월 중순 이후 가장 낮았다._\n• Still, it has stayed above 7% since late September, compared with 6.21% a year ago.\n  _다만 9월 말 이후 7%를 웃도는 수준이 이어지고 있으며 1년 전에는 6.21%였다._\n📝 `fixed mortgage rate` 고정 모기지 금리 · `eased to` (ease to) ~로 완화되다\n🔗 [Yahoo Finance(AP)](https://finance.yahoo.com/news/freddie-mac-says-average-rate-170236704.html)",
+     "verified": true,
+     "ts": "1797628212.445209",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+모빌리티+1/1",
+     "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n**1. Driverless Tesla Cybercab crashes in Texas, halting service in Round Rock**\n_테슬라 무인 사이버캡, 텍사스서 가드레일 충돌…라운드록 운행 중단_\n• On the 15th in Round Rock, Texas, a driverless Tesla Cybercab struck a guardrail end cap while taking evasive action, with no injuries.\n  _15일 텍사스 라운드록에서 무인 테슬라 사이버캡이 충돌 회피 동작을 하다 가드레일 끝단을 들이받았으며 부상자는 없었다._\n• Tesla temporarily suspended rides in Round Rock and nearby Pflugerville, and the National Highway Traffic Safety Administration (NHTSA) has not opened a formal investigation.\n  _테슬라는 라운드록과 인근 플루거빌 운행을 일시 중단했고, 미 도로교통안전국(NHTSA)은 정식 조사에 착수하지 않았다._\n📝 `taking evasive action` (take evasive action) 회피 동작을 하다 · `temporarily suspended` (suspend) 일시 중단하다 · `formal investigation` 정식 조사\n🔗 [TechCrunch](https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/)",
+     "verified": true,
+     "ts": "1797628216.199979",
+     "status": "posted"
+    }
+   ]
+  }
+ },
+ "result": "완료"
+}
