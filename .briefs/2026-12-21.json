@@ -1,0 +1,777 @@
+{
+ "date": "2026-12-21",
+ "period": "12/18 06:00 ~ 12/21 06:00 KST",
+ "articles": [
+  {
+   "country": "KR",
+   "category": "경제",
+   "title_ko": "당정청, 정년연장 숨 고르기…\"상생고용 추진단 구성해 영향 점검\"",
+   "title_en": "Ruling bloc takes a breather on retirement age extension, plans task force to review impact",
+   "lines": [
+    [
+     "당정청은 20일 경제부총리를 단장으로 하는 추진단을 꾸려 정년연장이 업종·지역·세대·직종별로 미칠 영향을 점검하기로 했다.",
+     "On the 20th, the ruling party, government and presidential office agreed to form a task force led by the deputy prime minister for economy to assess the extension's impact by industry, region, generation and job type."
+    ],
+    [
+     "민주당은 2029년부터 법정 정년을 2년마다 1세씩 늘리는 법안의 연내 입법을 목표로 했으나, 청년 일자리 우려 속에 속도 조절에 들어갔다는 해석이 나온다.",
+     "The Democratic Party had aimed to pass a bill this year raising the legal retirement age by one year every two years from 2029, but the move is seen as slowing amid youth job concerns."
+    ]
+   ],
+   "source": "아주경제",
+   "url": "https://www.ajunews.com/view/20261220200315724",
+   "evidence": "URL 20261220 2003 KST",
+   "expressions": [
+    [
+     "takes a breather",
+     "take a breather",
+     "숨을 고르다"
+    ],
+    [
+     "task force",
+     null,
+     "추진단"
+    ],
+    [
+     "youth job concerns",
+     null,
+     "청년 일자리 우려"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "경제",
+   "title_ko": "개인회생·파산 부채증명서 한 번에 발급…비용 5000원",
+   "title_en": "Debt certificates for personal rehabilitation and bankruptcy available in one go for 5,000 won",
+   "lines": [
+    [
+     "금융위원회는 21일부터 법원행정처·한국신용정보원·신용회복위원회와 함께 개인회생·파산 신청용 '통합 부채증명서 발급 서비스'를 시행한다고 20일 밝혔다.",
+     "The Financial Services Commission said on the 20th it will launch an integrated debt certificate service for personal rehabilitation and bankruptcy filings from the 21st, with the court administration, Korea Credit Information Services and the Credit Counseling and Recovery Service."
+    ],
+    [
+     "법원 제출용은 수수료 5000원에 발급받을 수 있으며, 기존에는 금융기관별로 최대 1만원이 들었다.",
+     "Copies for court submission cost a 5,000 won fee, compared with up to 10,000 won per financial institution previously."
+    ]
+   ],
+   "source": "아주경제",
+   "url": "https://www.ajunews.com/view/20261220142704187",
+   "evidence": "URL 20261220 1427 KST",
+   "expressions": [
+    [
+     "in one go",
+     null,
+     "한 번에"
+    ],
+    [
+     "personal rehabilitation",
+     null,
+     "개인회생"
+    ],
+    [
+     "bankruptcy filings",
+     null,
+     "파산 신청"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "정치",
+   "title_ko": "李대통령 \"청와대·국회도 세종 이전…한은 이전, 전라도 퍼주기 아냐\"",
+   "title_en": "President Lee: \"Presidential office and National Assembly also moving to Sejong; BOK relocation isn't a handout to Jeolla\"",
+   "lines": [
+    [
+     "이재명 대통령은 20일 X에 청와대와 국회도 세종으로 이전한다며 청와대는 임기 안에 옮기는 것이 목표라고 밝혔다.",
+     "President Lee Jae Myung wrote on X on the 20th that the presidential office and the National Assembly will also relocate to Sejong, aiming to move the presidential office within his term."
+    ],
+    [
+     "한국은행 지방 이전 비판에는 전라도에 퍼주려는 것이 아니라 공평하게 각 지방에 이전하려는 것이라고 반박했다.",
+     "Responding to criticism of the Bank of Korea's relocation, he countered that it is not meant to favor Jeolla but to spread relocations fairly across regions."
+    ]
+   ],
+   "source": "서울신문",
+   "url": "https://www.seoul.co.kr/news/politics/2026/12/20/20261220500099",
+   "evidence": "URL 2026/12/20, 기사 내용 20일 X 게시",
+   "expressions": [
+    [
+     "within his term",
+     null,
+     "임기 안에"
+    ],
+    [
+     "handout",
+     null,
+     "퍼주기"
+    ],
+    [
+     "countered",
+     "counter",
+     "반박하다"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "정치",
+   "title_ko": "曺탄핵 국회 대리인단, 한동수·서상범 등 9명으로 구성",
+   "title_en": "Assembly's legal team for Jo impeachment set at nine, including Han Dong-soo and Seo Sang-beom",
+   "lines": [
+    [
+     "국회 조희대 대법원장 탄핵소추단은 20일 한동수 변호사 등 9명으로 구성된 법률대리인단을 발표했다.",
+     "The National Assembly's impeachment prosecution team against Chief Justice Jo Hee-de unveiled a nine-member legal team including attorney Han Dong-soo on the 20th."
+    ],
+    [
+     "서영교 탄핵소추단장은 \"전관예우가 아니라 실력과 전문성을 중심으로 구성했다\"고 밝혔으며, 조 대법원장 측 대리인단은 이종석 전 헌재소장 등 4명이다.",
+     "Team head Seo Young-kyo said it was \"built on skill and expertise, not favoritism toward former officials,\" while Jo's side has four lawyers including former Constitutional Court President Lee Jong-seok."
+    ]
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612201057082592",
+   "evidence": "URL 202612201057 KST",
+   "expressions": [
+    [
+     "impeachment prosecution team",
+     null,
+     "탄핵소추단"
+    ],
+    [
+     "legal team",
+     null,
+     "법률대리인단"
+    ],
+    [
+     "favoritism toward former officials",
+     null,
+     "전관예우"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "title_ko": "전자발찌 남성, 중고거래 여성 흉기 위협 후 숨진 채 발견",
+   "title_en": "Man with electronic ankle monitor found dead after threatening woman with weapon in secondhand deal",
+   "lines": [
+    [
+     "관악경찰서에 따르면 중고거래 중 여성을 흉기로 위협한 전자발찌 착용 남성이 20일 오후 3시 30분쯤 경기 의왕시에서 숨진 채 발견됐다.",
+     "According to Gwanak Police Station, a man wearing an electronic ankle monitor who threatened a woman with a weapon during a secondhand deal was found dead in Uiwang, Gyeonggi Province, around 3:30 p.m. on the 20th."
+    ],
+    [
+     "피해 여성은 치료를 받았으며 생명에는 지장이 없는 것으로 전해졌다.",
+     "The woman received treatment, and her injuries are reportedly not life-threatening."
+    ]
+   ],
+   "source": "서울신문",
+   "url": "https://www.seoul.co.kr/news/society/2026/12/20/20261220500100",
+   "evidence": "URL 2026/12/20, 20일 오후 발견",
+   "expressions": [
+    [
+     "ankle monitor",
+     null,
+     "전자발찌"
+    ],
+    [
+     "secondhand deal",
+     null,
+     "중고거래"
+    ],
+    [
+     "not life-threatening",
+     null,
+     "생명에 지장이 없는"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "title_ko": "경찰, 롯데리아 탈의실서 여직원 불법촬영한 매니저 수사",
+   "title_en": "Police probe Lotteria manager over illegal filming of female staff in changing room",
+   "lines": [
+    [
+     "서울 마포경찰서는 롯데리아 매장 탈의실에서 여직원들을 불법촬영한 매니저였던 30대 남성을 성폭력처벌법 위반 혐의로 입건해 수사 중이라고 20일 밝혔다.",
+     "Seoul's Mapo Police Station said on the 20th it has booked a man in his 30s, a former manager at a Lotteria store, for illegally filming female employees in the changing room under the Sexual Violence Punishment Act."
+    ],
+    [
+     "피해자는 10명이 넘을 것으로 추정된다.",
+     "The number of victims is estimated to exceed 10."
+    ]
+   ],
+   "source": "서울신문",
+   "url": "https://www.seoul.co.kr/news/society/accident/2026/12/20/20261220500109",
+   "evidence": "URL 2026/12/20, 20일 경찰 발표",
+   "expressions": [
+    [
+     "illegal filming",
+     null,
+     "불법촬영"
+    ],
+    [
+     "booked",
+     "book",
+     "입건하다"
+    ],
+    [
+     "changing room",
+     null,
+     "탈의실"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "title_ko": "형소법 개정 후폭풍…검사 요구사건 70% 증가",
+   "title_en": "Fallout from Criminal Procedure Act revision: prosecutor-requested cases up 70%",
+   "lines": [
+    [
+     "경찰청에 따르면 개정 형사소송법 시행 후인 10~11월 검사 요구사건은 3만4680건으로 전년 동기보다 67.9% 늘었다.",
+     "According to the National Police Agency, prosecutor-requested cases reached 34,680 in October-November after the revised Criminal Procedure Act took effect, up 67.9% from a year earlier."
+    ],
+    [
+     "검사가 직접 하던 보완수사 업무가 경찰로 넘어온 영향으로 풀이되며, 일선 수사관들은 처리기한과 실적 압박을 지적한다.",
+     "The rise is attributed to supplementary investigations once handled by prosecutors shifting to police, and frontline investigators point to deadline and performance pressure."
+    ]
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612201842062251",
+   "evidence": "URL 202612201842 KST",
+   "expressions": [
+    [
+     "Fallout",
+     null,
+     "후폭풍"
+    ],
+    [
+     "supplementary investigations",
+     null,
+     "보완수사"
+    ],
+    [
+     "frontline investigators",
+     null,
+     "일선 수사관"
+    ]
+   ]
+  },
+  {
+   "country": "KR",
+   "category": "부동산",
+   "title_ko": "집값 내리고 성장전망 밝은데…내년 대출규제 어떻게",
+   "title_en": "Home prices falling, growth outlook bright: what's next for lending rules next year?",
+   "lines": [
+    [
+     "금융당국은 집값 하락세에도 내년 가계대출 관리 기조를 유지할 계획이며, 한 고위 관계자는 \"완화 계획은 현재로선 특별히 없다\"고 말했다.",
+     "Financial authorities plan to keep their household loan management stance next year despite falling home prices, with a senior official saying there are \"no particular plans to ease for now.\""
+    ],
+    [
+     "금융권에서는 내년 가계부채 총량 증가율 목표가 3~4% 수준으로 정해질 것이라는 관측이 나온다.",
+     "The financial sector expects next year's household debt growth target to be set at around 3-4%."
+    ]
+   ],
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612200633401554",
+   "evidence": "URL 202612200633 KST",
+   "expressions": [
+    [
+     "growth outlook",
+     null,
+     "성장 전망"
+    ],
+    [
+     "household debt growth target",
+     null,
+     "가계부채 증가율 목표"
+    ],
+    [
+     "lending rules",
+     null,
+     "대출 규제"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "경제",
+   "title_ko": "美 증시, 성탄절 단축 거래 주간…23일 11월 PCE 물가 주목",
+   "title_en": "Wall Street enters holiday-shortened week with November PCE inflation in focus on the 23rd",
+   "lines": [
+    [
+     "23일 연준이 선호하는 물가 지표인 11월 개인소비지출(PCE) 물가와 3분기 GDP 확정치가 발표되며, 근원 PCE는 전년 대비 3.2% 상승이 예상된다.",
+     "The Fed's preferred inflation gauge, November PCE, and the final estimate of third-quarter GDP are due on the 23rd, with core PCE expected to rise 3.2% year over year."
+    ],
+    [
+     "증시는 24일 오후 1시에 조기 폐장하고 25일 성탄절에는 휴장한다.",
+     "Markets will close early at 1 p.m. on the 24th and stay closed on Christmas Day, the 25th."
+    ]
+   ],
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
+   "evidence": "URL 2026/12/20 (ET 12/20, 일요일 주간 전망 기사)",
+   "expressions": [
+    [
+     "holiday-shortened week",
+     null,
+     "연휴로 단축된 주"
+    ],
+    [
+     "preferred inflation gauge",
+     null,
+     "선호 물가 지표"
+    ],
+    [
+     "close early",
+     null,
+     "조기 폐장하다"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "정치",
+   "title_ko": "美 상원, 국방수권법안 진행 실패…FISA는 단기 연장안 통과",
+   "title_en": "Senate fails to advance defense policy bill, passes short-term FISA extension",
+   "lines": [
+    [
+     "상원은 20일 새벽 국방수권법(NDAA)안 절차 표결에서 민주당의 반대로 56대 42에 그쳐 법안 진행에 실패했다.",
+     "Early on the 20th, Democrats blocked the National Defense Authorization Act (NDAA) from advancing in a 56-42 procedural vote in the Senate."
+    ],
+    [
+     "이란 전쟁의 공격 작전 예산을 제한하는 문구가 쟁점이 됐다.",
+     "The dispute centered on language restricting funding for offensive operations in the Iran war."
+    ],
+    [
+     "같은 심야 회의에서 해외정보감시법(FISA) 702조 단기 재승인안은 73대 25로 통과돼 트럼프 대통령에게 송부됐다.",
+     "In the same overnight session, a short-term reauthorization of FISA Section 702 passed 73-25 and was sent to President Trump."
+    ]
+   ],
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/politics/congress/congress-fisa-spy-powers-trump-defense-bill-iran-rcna615594",
+   "evidence": "표결 ET 12/20 새벽(일), 기사 ID가 12/20 11:33 ET 매시 기사(rcna615611)보다 앞섬 → 12/20 16:00 ET(=12/21 06:00 KST) 이전",
+   "expressions": [
+    [
+     "procedural vote",
+     null,
+     "절차 표결"
+    ],
+    [
+     "centered on",
+     "center on",
+     "~이 쟁점이 되다"
+    ],
+    [
+     "overnight session",
+     null,
+     "심야 회의"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "정치",
+   "title_ko": "매시 의원 \"트럼프, 헌법 읽어보라\"…엡스타인 파일법 위헌 주장 일축",
+   "title_en": "Massie says Trump \"should read the Constitution,\" dismissing claims the Epstein files law is unconstitutional",
+   "lines": [
+    [
+     "의회의 거부권 무효화로 엡스타인 파일 투명성법 II가 법률이 된 가운데, 토머스 매시 하원의원은 20일 NBC '미트 더 프레스'에서 위헌이라는 트럼프 측 주장을 일축했다.",
+     "With the Epstein Files Transparency Act II now law after Congress overrode the veto, Rep. Thomas Massie rejected the Trump side's unconstitutionality claims on NBC's \"Meet the Press\" on the 20th."
+    ],
+    [
+     "매시는 논란이 된 조항을 트럼프 대통령이 이번 임기에 처음 서명한 레이큰 라일리법에서 그대로 가져왔다고 말했다.",
+     "Massie said the disputed provision was copied from the Laken Riley Act, the first law Trump signed this term."
+    ]
+   ],
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/politics/congress/thomas-massie-trump-epstein-files-veto-override-rcna615611",
+   "evidence": "Dec. 20, 2026, 11:33 AM EST (=12/21 01:33 KST)",
+   "expressions": [
+    [
+     "overrode the veto",
+     "override a veto",
+     "거부권을 무효화하다"
+    ],
+    [
+     "disputed provision",
+     null,
+     "논란이 된 조항"
+    ],
+    [
+     "dismissing claims",
+     "dismiss a claim",
+     "주장을 일축하다"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "사회",
+   "title_ko": "크리스마스 앞두고 美 동부에 대형 폭풍…연휴 이동 차질 우려",
+   "title_en": "Massive storm threatens Christmas travel across the eastern U.S.",
+   "lines": [
+    [
+     "성탄절 전 미국 동부 대부분에 눈이나 폭우·강풍을 동반한 폭풍이 예상되며, 국립기상청은 23일 이동이 특히 어려울 수 있다고 경고했다.",
+     "A storm bringing snow or heavy rain and gusty winds is expected across most of the eastern U.S. before Christmas, and the National Weather Service warned travel on the 23rd could be quite difficult."
+    ],
+    [
+     "연방항공청(FAA)은 22일과 23일에 각각 4만9000편 이상이 운항할 것으로 예상했다.",
+     "The Federal Aviation Administration expects more than 49,000 flights on each of the 22nd and 23rd."
+    ]
+   ],
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/weather/winter-weather/massive-storm-threatens-travel-ahead-christmas-eastern-half-us-rcna615491",
+   "evidence": "AP 전재 기사 Dec. 19, 2026 (ET 12/19 = 기간 중간일)",
+   "expressions": [
+    [
+     "gusty winds",
+     null,
+     "돌풍"
+    ],
+    [
+     "threatens",
+     "threaten",
+     "위협하다, 차질을 빚을 우려가 있다"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "사회",
+   "title_ko": "샌프란시스코 보복운전 총격 사망 사건, 목격자 911 신고서 위협 정황",
+   "title_en": "Witness's 911 call reported threat in fatal San Francisco road rage shooting",
+   "lines": [
+    [
+     "샌프란시스코 경찰은 비번이던 세관국경보호국(CBP) 요원이 보조교사 올리비아 킴 퀸(50)에게 총을 쏜 사건과 관련해, 총격 신고 1분 뒤 한 목격자가 여성이 차를 쫓아가며 운전자를 죽이겠다고 위협했다고 911에 신고했다고 밝혔다.",
+     "San Francisco police said that one minute after the first report of an off-duty CBP officer shooting teacher's aide Olivia Kim Quinn, 50, a witness called 911 saying a woman was following a car and threatening to kill its driver."
+    ],
+    [
+     "총격범은 기소되지 않았으며 검찰은 정당방위 여부를 아직 판단하지 않았다.",
+     "The shooter has not been charged, and the district attorney has yet to decide whether the shooting was justified."
+    ]
+   ],
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/news/us-news/witness-called-911-reported-threat-san-francisco-road-rage-shooting-rcna615470",
+   "evidence": "경찰 발표 금요일(ET 12/18), 기사 ET 12/18~19 (rcna615352[12/18]~615491[12/19] 사이)",
+   "expressions": [
+    [
+     "road rage",
+     null,
+     "보복운전"
+    ],
+    [
+     "off-duty",
+     null,
+     "비번의"
+    ],
+    [
+     "has yet to decide",
+     "have yet to",
+     "아직 ~하지 않았다"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "부동산",
+   "title_ko": "美 주택건설업체 체감경기 2012년 이후 최저",
+   "title_en": "U.S. homebuilder confidence sinks to its lowest since 2012",
+   "lines": [
+    [
+     "전미주택건설업협회(NAHB)·웰스파고 주택시장지수가 12월 24로 1포인트 내려 2012년 이후 최저를 기록했다.",
+     "The NAHB/Wells Fargo Housing Market Index fell 1 point to 24 in December, its lowest reading since 2012."
+    ],
+    [
+     "건설업체의 42%가 가격을 내렸고 평균 인하폭은 7%로 커졌으며, 11월 주택 착공은 연율 119만건이었다.",
+     "Some 42% of builders cut prices with the average discount rising to 7%, while November housing starts came in at an annualized 1.19 million."
+    ]
+   ],
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/real-estate/articles/homebuilder-confidence-just-plunged-15-165159587.html",
+   "evidence": "검색 결과 기사 일자 Dec. 19, 2026 (기간 중간일)",
+   "expressions": [
+    [
+     "homebuilder confidence",
+     null,
+     "주택건설업체 체감경기"
+    ],
+    [
+     "housing starts",
+     null,
+     "주택 착공 건수"
+    ],
+    [
+     "annualized",
+     null,
+     "연율 환산한"
+    ]
+   ]
+  },
+  {
+   "country": "US",
+   "category": "모빌리티",
+   "title_ko": "코디악 AI, 안전 운전자 없이 이케아 화물 무인 운송",
+   "title_en": "Kodiak AI hauls Ikea freight with no safety driver",
+   "lines": [
+    [
+     "자율주행 트럭 업체 코디악 AI가 이달 트럭 운전석에서 안전 운전자를 빼고 이케아의 상업 화물 무인 운송을 완료했다.",
+     "Self-driving truck company Kodiak AI pulled the human safety driver from the cab this month and completed driverless commercial freight deliveries for Ikea."
+    ]
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+   "evidence": "9:05 AM PST, December 20, 2026 (=12/21 02:05 KST)",
+   "expressions": [
+    [
+     "hauls",
+     "haul",
+     "운송하다"
+    ],
+    [
+     "safety driver",
+     null,
+     "안전 운전자"
+    ],
+    [
+     "freight deliveries",
+     null,
+     "화물 배송"
+    ]
+   ]
+  }
+ ],
+ "headlines": [
+  [
+   "금융당국이 집값 하락에도 내년 대출규제를 완화할 계획이 없다고 밝혔다",
+   "Financial regulators said they have no plans to ease lending curbs next year despite falling home prices"
+  ],
+  [
+   "당정청이 정년연장 영향을 점검할 추진단을 꾸리기로 하며 입법 속도 조절에 들어갔다",
+   "The ruling party, government and presidential office will form a task force to review a retirement age extension, slowing the legislative push"
+  ],
+  [
+   "미 상원에서 국방수권법안이 56대 42로 진행에 실패했다",
+   "The defense policy bill failed to advance in the U.S. Senate on a 56-42 vote"
+  ]
+ ],
+ "channels": {
+  "news": {
+   "channel": "C0C6NRNGE81",
+   "parent": "📰 **Daily News Brief** | 2026-12-21 (월)\n_수집 기간: 12/18 06:00 ~ 12/21 06:00 KST_\n\n**오늘의 핵심**\n• 금융당국이 집값 하락에도 내년 대출규제를 완화할 계획이 없다고 밝혔다\n• 당정청이 정년연장 영향을 점검할 추진단을 꾸리기로 하며 입법 속도 조절에 들어갔다\n• 미 상원에서 국방수권법안이 56대 42로 진행에 실패했다\n\n🧵 상세 뉴스는 스레드에서 분야별로 확인: 🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+   "parent_len": 278,
+   "parent_ts": "1797801002.296429",
+   "replies": [
+    {
+     "id": "news+KR+경제+1/1",
+     "country": "KR",
+     "category": "경제",
+     "text": "🇰🇷 **한국 · 💰 경제**\n**1. 당정청, 정년연장 숨 고르기…\"상생고용 추진단 구성해 영향 점검\"**\n• 당정청은 20일 경제부총리를 단장으로 하는 추진단을 꾸려 정년연장이 업종·지역·세대·직종별로 미칠 영향을 점검하기로 했다.\n• 민주당은 2029년부터 법정 정년을 2년마다 1세씩 늘리는 법안의 연내 입법을 목표로 했으나, 청년 일자리 우려 속에 속도 조절에 들어갔다는 해석이 나온다.\n🔗 [아주경제](https://www.ajunews.com/view/20261220200315724)\n\n**2. 개인회생·파산 부채증명서 한 번에 발급…비용 5000원**\n• 금융위원회는 21일부터 법원행정처·한국신용정보원·신용회복위원회와 함께 개인회생·파산 신청용 '통합 부채증명서 발급 서비스'를 시행한다고 20일 밝혔다.\n• 법원 제출용은 수수료 5000원에 발급받을 수 있으며, 기존에는 금융기관별로 최대 1만원이 들었다.\n🔗 [아주경제](https://www.ajunews.com/view/20261220142704187)",
+     "len": 519,
+     "verified": true,
+     "ts": "1797801008.853649",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+정치+1/1",
+     "country": "KR",
+     "category": "정치",
+     "text": "🇰🇷 **한국 · 🏛️ 정치**\n**1. 李대통령 \"청와대·국회도 세종 이전…한은 이전, 전라도 퍼주기 아냐\"**\n• 이재명 대통령은 20일 X에 청와대와 국회도 세종으로 이전한다며 청와대는 임기 안에 옮기는 것이 목표라고 밝혔다.\n• 한국은행 지방 이전 비판에는 전라도에 퍼주려는 것이 아니라 공평하게 각 지방에 이전하려는 것이라고 반박했다.\n🔗 [서울신문](https://www.seoul.co.kr/news/politics/2026/12/20/20261220500099)\n\n**2. 曺탄핵 국회 대리인단, 한동수·서상범 등 9명으로 구성**\n• 국회 조희대 대법원장 탄핵소추단은 20일 한동수 변호사 등 9명으로 구성된 법률대리인단을 발표했다.\n• 서영교 탄핵소추단장은 \"전관예우가 아니라 실력과 전문성을 중심으로 구성했다\"고 밝혔으며, 조 대법원장 측 대리인단은 이종석 전 헌재소장 등 4명이다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612201057082592)",
+     "len": 508,
+     "verified": true,
+     "ts": "1797801012.625409",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+사회+1/1",
+     "country": "KR",
+     "category": "사회",
+     "text": "🇰🇷 **한국 · 👥 사회**\n**1. 전자발찌 남성, 중고거래 여성 흉기 위협 후 숨진 채 발견**\n• 관악경찰서에 따르면 중고거래 중 여성을 흉기로 위협한 전자발찌 착용 남성이 20일 오후 3시 30분쯤 경기 의왕시에서 숨진 채 발견됐다.\n• 피해 여성은 치료를 받았으며 생명에는 지장이 없는 것으로 전해졌다.\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/20/20261220500100)\n\n**2. 경찰, 롯데리아 탈의실서 여직원 불법촬영한 매니저 수사**\n• 서울 마포경찰서는 롯데리아 매장 탈의실에서 여직원들을 불법촬영한 매니저였던 30대 남성을 성폭력처벌법 위반 혐의로 입건해 수사 중이라고 20일 밝혔다.\n• 피해자는 10명이 넘을 것으로 추정된다.\n🔗 [서울신문](https://www.seoul.co.kr/news/society/accident/2026/12/20/20261220500109)\n\n**3. 형소법 개정 후폭풍…검사 요구사건 70% 증가**\n• 경찰청에 따르면 개정 형사소송법 시행 후인 10~11월 검사 요구사건은 3만4680건으로 전년 동기보다 67.9% 늘었다.\n• 검사가 직접 하던 보완수사 업무가 경찰로 넘어온 영향으로 풀이되며, 일선 수사관들은 처리기한과 실적 압박을 지적한다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612201842062251)",
+     "len": 713,
+     "verified": true,
+     "ts": "1797801017.461149",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+부동산+1/1",
+     "country": "KR",
+     "category": "부동산",
+     "text": "🇰🇷 **한국 · 🏠 부동산**\n**1. 집값 내리고 성장전망 밝은데…내년 대출규제 어떻게**\n• 금융당국은 집값 하락세에도 내년 가계대출 관리 기조를 유지할 계획이며, 한 고위 관계자는 \"완화 계획은 현재로선 특별히 없다\"고 말했다.\n• 금융권에서는 내년 가계부채 총량 증가율 목표가 3~4% 수준으로 정해질 것이라는 관측이 나온다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612200633401554)",
+     "len": 246,
+     "verified": true,
+     "ts": "1797801019.677419",
+     "status": "posted"
+    },
+    {
+     "id": "news+KR+모빌리티+1/1",
+     "country": "KR",
+     "category": "모빌리티",
+     "text": "🇰🇷 **한국 · 🚗 모빌리티**\n_해당 기간 새 기사 없음_",
+     "len": 34,
+     "verified": true,
+     "ts": "1797801020.522869",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+경제+1/1",
+     "country": "US",
+     "category": "경제",
+     "text": "🇺🇸 **미국 · 💰 경제**\n**1. 美 증시, 성탄절 단축 거래 주간…23일 11월 PCE 물가 주목**\n• 23일 연준이 선호하는 물가 지표인 11월 개인소비지출(PCE) 물가와 3분기 GDP 확정치가 발표되며, 근원 PCE는 전년 대비 3.2% 상승이 예상된다.\n• 증시는 24일 오후 1시에 조기 폐장하고 25일 성탄절에는 휴장한다.\n🔗 [CNBC](https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html)",
+     "len": 323,
+     "verified": true,
+     "ts": "1797801025.153719",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+정치+1/1",
+     "country": "US",
+     "category": "정치",
+     "text": "🇺🇸 **미국 · 🏛️ 정치**\n**1. 美 상원, 국방수권법안 진행 실패…FISA는 단기 연장안 통과**\n• 상원은 20일 새벽 국방수권법(NDAA)안 절차 표결에서 민주당의 반대로 56대 42에 그쳐 법안 진행에 실패했다.\n• 이란 전쟁의 공격 작전 예산을 제한하는 문구가 쟁점이 됐다.\n• 같은 심야 회의에서 해외정보감시법(FISA) 702조 단기 재승인안은 73대 25로 통과돼 트럼프 대통령에게 송부됐다.\n🔗 [NBC News](https://www.nbcnews.com/politics/congress/congress-fisa-spy-powers-trump-defense-bill-iran-rcna615594)\n\n**2. 매시 의원 \"트럼프, 헌법 읽어보라\"…엡스타인 파일법 위헌 주장 일축**\n• 의회의 거부권 무효화로 엡스타인 파일 투명성법 II가 법률이 된 가운데, 토머스 매시 하원의원은 20일 NBC '미트 더 프레스'에서 위헌이라는 트럼프 측 주장을 일축했다.\n• 매시는 논란이 된 조항을 트럼프 대통령이 이번 임기에 처음 서명한 레이큰 라일리법에서 그대로 가져왔다고 말했다.\n🔗 [NBC News](https://www.nbcnews.com/politics/congress/thomas-massie-trump-epstein-files-veto-override-rcna615611)",
+     "len": 673,
+     "verified": true,
+     "ts": "1797801029.771469",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+사회+1/1",
+     "country": "US",
+     "category": "사회",
+     "text": "🇺🇸 **미국 · 👥 사회**\n**1. 크리스마스 앞두고 美 동부에 대형 폭풍…연휴 이동 차질 우려**\n• 성탄절 전 미국 동부 대부분에 눈이나 폭우·강풍을 동반한 폭풍이 예상되며, 국립기상청은 23일 이동이 특히 어려울 수 있다고 경고했다.\n• 연방항공청(FAA)은 22일과 23일에 각각 4만9000편 이상이 운항할 것으로 예상했다.\n🔗 [NBC News](https://www.nbcnews.com/weather/winter-weather/massive-storm-threatens-travel-ahead-christmas-eastern-half-us-rcna615491)\n\n**2. 샌프란시스코 보복운전 총격 사망 사건, 목격자 911 신고서 위협 정황**\n• 샌프란시스코 경찰은 비번이던 세관국경보호국(CBP) 요원이 보조교사 올리비아 킴 퀸(50)에게 총을 쏜 사건과 관련해, 총격 신고 1분 뒤 한 목격자가 여성이 차를 쫓아가며 운전자를 죽이겠다고 위협했다고 911에 신고했다고 밝혔다.\n• 총격범은 기소되지 않았으며 검찰은 정당방위 여부를 아직 판단하지 않았다.\n🔗 [NBC News](https://www.nbcnews.com/news/us-news/witness-called-911-reported-threat-san-francisco-road-rage-shooting-rcna615470)",
+     "len": 676,
+     "verified": true,
+     "ts": "1797801033.769039",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+부동산+1/1",
+     "country": "US",
+     "category": "부동산",
+     "text": "🇺🇸 **미국 · 🏠 부동산**\n**1. 美 주택건설업체 체감경기 2012년 이후 최저**\n• 전미주택건설업협회(NAHB)·웰스파고 주택시장지수가 12월 24로 1포인트 내려 2012년 이후 최저를 기록했다.\n• 건설업체의 42%가 가격을 내렸고 평균 인하폭은 7%로 커졌으며, 11월 주택 착공은 연율 119만건이었다.\n🔗 [Yahoo Finance](https://finance.yahoo.com/real-estate/articles/homebuilder-confidence-just-plunged-15-165159587.html)",
+     "len": 299,
+     "verified": true,
+     "ts": "1797801036.055039",
+     "status": "posted"
+    },
+    {
+     "id": "news+US+모빌리티+1/1",
+     "country": "US",
+     "category": "모빌리티",
+     "text": "🇺🇸 **미국 · 🚗 모빌리티**\n**1. 코디악 AI, 안전 운전자 없이 이케아 화물 무인 운송**\n• 자율주행 트럭 업체 코디악 AI가 이달 트럭 운전석에서 안전 운전자를 빼고 이케아의 상업 화물 무인 운송을 완료했다.\n🔗 [TechCrunch](https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/)",
+     "len": 242,
+     "verified": true,
+     "ts": "1797801038.190329",
+     "status": "posted"
+    }
+   ],
+   "parent_status": "posted"
+  },
+  "english": {
+   "channel": "C0C6KR1MEEP",
+   "parent": "📚 **Daily News English Brief** | 2026-12-21 (월)\n_수집 기간: 12/18 06:00 ~ 12/21 06:00 KST_\n\n**Today's Headlines / 오늘의 핵심**\n• Financial regulators said they have no plans to ease lending curbs next year despite falling home prices\n  _금융당국이 집값 하락에도 내년 대출규제를 완화할 계획이 없다고 밝혔다_\n• The ruling party, government and presidential office will form a task force to review a retirement age extension, slowing the legislative push\n  _당정청이 정년연장 영향을 점검할 추진단을 꾸리기로 하며 입법 속도 조절에 들어갔다_\n• The defense policy bill failed to advance in the U.S. Senate on a 56-42 vote\n  _미 상원에서 국방수권법안이 56대 42로 진행에 실패했다_\n\n🧵 Category threads / 스레드에서 분야별 확인: 🇰🇷 Korea·🇺🇸 US (Economy · Politics · Society · Real Estate · Mobility)",
+   "parent_len": 685,
+   "parent_ts": "1797801045.816049",
+   "replies": [
+    {
+     "id": "english+KR+경제+1/1",
+     "country": "KR",
+     "category": "경제",
+     "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n**1. Ruling bloc takes a breather on retirement age extension, plans task force to review impact**\n_당정청, 정년연장 숨 고르기…\"상생고용 추진단 구성해 영향 점검\"_\n• On the 20th, the ruling party, government and presidential office agreed to form a task force led by the deputy prime minister for economy to assess the extension's impact by industry, region, generation and job type.\n  _당정청은 20일 경제부총리를 단장으로 하는 추진단을 꾸려 정년연장이 업종·지역·세대·직종별로 미칠 영향을 점검하기로 했다._\n• The Democratic Party had aimed to pass a bill this year raising the legal retirement age by one year every two years from 2029, but the move is seen as slowing amid youth job concerns.\n  _민주당은 2029년부터 법정 정년을 2년마다 1세씩 늘리는 법안의 연내 입법을 목표로 했으나, 청년 일자리 우려 속에 속도 조절에 들어갔다는 해석이 나온다._\n📝 `takes a breather` (take a breather) 숨을 고르다 · `task force` 추진단 · `youth job concerns` 청년 일자리 우려\n🔗 [아주경제](https://www.ajunews.com/view/20261220200315724)\n\n**2. Debt certificates for personal rehabilitation and bankruptcy available in one go for 5,000 won**\n_개인회생·파산 부채증명서 한 번에 발급…비용 5000원_\n• The Financial Services Commission said on the 20th it will launch an integrated debt certificate service for personal rehabilitation and bankruptcy filings from the 21st, with the court administration, Korea Credit Information Services and the Credit Counseling and Recovery Service.\n  _금융위원회는 21일부터 법원행정처·한국신용정보원·신용회복위원회와 함께 개인회생·파산 신청용 '통합 부채증명서 발급 서비스'를 시행한다고 20일 밝혔다._\n• Copies for court submission cost a 5,000 won fee, compared with up to 10,000 won per financial institution previously.\n  _법원 제출용은 수수료 5000원에 발급받을 수 있으며, 기존에는 금융기관별로 최대 1만원이 들었다._\n📝 `in one go` 한 번에 · `personal rehabilitation` 개인회생 · `bankruptcy filings` 파산 신청\n🔗 [아주경제](https://www.ajunews.com/view/20261220142704187)",
+     "len": 1729,
+     "verified": true,
+     "ts": "1797801054.354449",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+정치+1/1",
+     "country": "KR",
+     "category": "정치",
+     "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n**1. President Lee: \"Presidential office and National Assembly also moving to Sejong; BOK relocation isn't a handout to Jeolla\"**\n_李대통령 \"청와대·국회도 세종 이전…한은 이전, 전라도 퍼주기 아냐\"_\n• President Lee Jae Myung wrote on X on the 20th that the presidential office and the National Assembly will also relocate to Sejong, aiming to move the presidential office within his term.\n  _이재명 대통령은 20일 X에 청와대와 국회도 세종으로 이전한다며 청와대는 임기 안에 옮기는 것이 목표라고 밝혔다._\n• Responding to criticism of the Bank of Korea's relocation, he countered that it is not meant to favor Jeolla but to spread relocations fairly across regions.\n  _한국은행 지방 이전 비판에는 전라도에 퍼주려는 것이 아니라 공평하게 각 지방에 이전하려는 것이라고 반박했다._\n📝 `within his term` 임기 안에 · `handout` 퍼주기 · `countered` (counter) 반박하다\n🔗 [서울신문](https://www.seoul.co.kr/news/politics/2026/12/20/20261220500099)\n\n**2. Assembly's legal team for Jo impeachment set at nine, including Han Dong-soo and Seo Sang-beom**\n_曺탄핵 국회 대리인단, 한동수·서상범 등 9명으로 구성_\n• The National Assembly's impeachment prosecution team against Chief Justice Jo Hee-de unveiled a nine-member legal team including attorney Han Dong-soo on the 20th.\n  _국회 조희대 대법원장 탄핵소추단은 20일 한동수 변호사 등 9명으로 구성된 법률대리인단을 발표했다._\n• Team head Seo Young-kyo said it was \"built on skill and expertise, not favoritism toward former officials,\" while Jo's side has four lawyers including former Constitutional Court President Lee Jong-seok.\n  _서영교 탄핵소추단장은 \"전관예우가 아니라 실력과 전문성을 중심으로 구성했다\"고 밝혔으며, 조 대법원장 측 대리인단은 이종석 전 헌재소장 등 4명이다._\n📝 `impeachment prosecution team` 탄핵소추단 · `legal team` 법률대리인단 · `favoritism toward former officials` 전관예우\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612201057082592)",
+     "len": 1655,
+     "verified": true,
+     "ts": "1797801060.806849",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+사회+1/1",
+     "country": "KR",
+     "category": "사회",
+     "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n**1. Man with electronic ankle monitor found dead after threatening woman with weapon in secondhand deal**\n_전자발찌 남성, 중고거래 여성 흉기 위협 후 숨진 채 발견_\n• According to Gwanak Police Station, a man wearing an electronic ankle monitor who threatened a woman with a weapon during a secondhand deal was found dead in Uiwang, Gyeonggi Province, around 3:30 p.m. on the 20th.\n  _관악경찰서에 따르면 중고거래 중 여성을 흉기로 위협한 전자발찌 착용 남성이 20일 오후 3시 30분쯤 경기 의왕시에서 숨진 채 발견됐다._\n• The woman received treatment, and her injuries are reportedly not life-threatening.\n  _피해 여성은 치료를 받았으며 생명에는 지장이 없는 것으로 전해졌다._\n📝 `ankle monitor` 전자발찌 · `secondhand deal` 중고거래 · `not life-threatening` 생명에 지장이 없는\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/20/20261220500100)\n\n**2. Police probe Lotteria manager over illegal filming of female staff in changing room**\n_경찰, 롯데리아 탈의실서 여직원 불법촬영한 매니저 수사_\n• Seoul's Mapo Police Station said on the 20th it has booked a man in his 30s, a former manager at a Lotteria store, for illegally filming female employees in the changing room under the Sexual Violence Punishment Act.\n  _서울 마포경찰서는 롯데리아 매장 탈의실에서 여직원들을 불법촬영한 매니저였던 30대 남성을 성폭력처벌법 위반 혐의로 입건해 수사 중이라고 20일 밝혔다._\n• The number of victims is estimated to exceed 10.\n  _피해자는 10명이 넘을 것으로 추정된다._\n📝 `illegal filming` 불법촬영 · `booked` (book) 입건하다 · `changing room` 탈의실\n🔗 [서울신문](https://www.seoul.co.kr/news/society/accident/2026/12/20/20261220500109)\n\n**3. Fallout from Criminal Procedure Act revision: prosecutor-requested cases up 70%**\n_형소법 개정 후폭풍…검사 요구사건 70% 증가_\n• According to the National Police Agency, prosecutor-requested cases reached 34,680 in October-November after the revised Criminal Procedure Act took effect, up 67.9% from a year earlier.\n  _경찰청에 따르면 개정 형사소송법 시행 후인 10~11월 검사 요구사건은 3만4680건으로 전년 동기보다 67.9% 늘었다._\n• The rise is attributed to supplementary investigations once handled by prosecutors shifting to police, and frontline investigators point to deadline and performance pressure.\n  _검사가 직접 하던 보완수사 업무가 경찰로 넘어온 영향으로 풀이되며, 일선 수사관들은 처리기한과 실적 압박을 지적한다._\n📝 `Fallout` 후폭풍 · `supplementary investigations` 보완수사 · `frontline investigators` 일선 수사관\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612201842062251)",
+     "len": 2195,
+     "verified": true,
+     "ts": "1797801069.425469",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+부동산+1/1",
+     "country": "KR",
+     "category": "부동산",
+     "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n**1. Home prices falling, growth outlook bright: what's next for lending rules next year?**\n_집값 내리고 성장전망 밝은데…내년 대출규제 어떻게_\n• Financial authorities plan to keep their household loan management stance next year despite falling home prices, with a senior official saying there are \"no particular plans to ease for now.\"\n  _금융당국은 집값 하락세에도 내년 가계대출 관리 기조를 유지할 계획이며, 한 고위 관계자는 \"완화 계획은 현재로선 특별히 없다\"고 말했다._\n• The financial sector expects next year's household debt growth target to be set at around 3-4%.\n  _금융권에서는 내년 가계부채 총량 증가율 목표가 3~4% 수준으로 정해질 것이라는 관측이 나온다._\n📝 `growth outlook` 성장 전망 · `household debt growth target` 가계부채 증가율 목표 · `lending rules` 대출 규제\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612200633401554)",
+     "len": 745,
+     "verified": true,
+     "ts": "1797801072.344939",
+     "status": "posted"
+    },
+    {
+     "id": "english+KR+모빌리티+1/1",
+     "country": "KR",
+     "category": "모빌리티",
+     "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n_No new articles in this period / 해당 기간 새 기사 없음_",
+     "len": 86,
+     "verified": true,
+     "ts": "1797801073.499709",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+경제+1/1",
+     "country": "US",
+     "category": "경제",
+     "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n**1. Wall Street enters holiday-shortened week with November PCE inflation in focus on the 23rd**\n_美 증시, 성탄절 단축 거래 주간…23일 11월 PCE 물가 주목_\n• The Fed's preferred inflation gauge, November PCE, and the final estimate of third-quarter GDP are due on the 23rd, with core PCE expected to rise 3.2% year over year.\n  _23일 연준이 선호하는 물가 지표인 11월 개인소비지출(PCE) 물가와 3분기 GDP 확정치가 발표되며, 근원 PCE는 전년 대비 3.2% 상승이 예상된다._\n• Markets will close early at 1 p.m. on the 24th and stay closed on Christmas Day, the 25th.\n  _증시는 24일 오후 1시에 조기 폐장하고 25일 성탄절에는 휴장한다._\n📝 `holiday-shortened week` 연휴로 단축된 주 · `preferred inflation gauge` 선호 물가 지표 · `close early` 조기 폐장하다\n🔗 [CNBC](https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html)",
+     "len": 798,
+     "verified": true,
+     "ts": "1797801079.223439",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+정치+1/1",
+     "country": "US",
+     "category": "정치",
+     "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n**1. Senate fails to advance defense policy bill, passes short-term FISA extension**\n_美 상원, 국방수권법안 진행 실패…FISA는 단기 연장안 통과_\n• Early on the 20th, Democrats blocked the National Defense Authorization Act (NDAA) from advancing in a 56-42 procedural vote in the Senate.\n  _상원은 20일 새벽 국방수권법(NDAA)안 절차 표결에서 민주당의 반대로 56대 42에 그쳐 법안 진행에 실패했다._\n• The dispute centered on language restricting funding for offensive operations in the Iran war.\n  _이란 전쟁의 공격 작전 예산을 제한하는 문구가 쟁점이 됐다._\n• In the same overnight session, a short-term reauthorization of FISA Section 702 passed 73-25 and was sent to President Trump.\n  _같은 심야 회의에서 해외정보감시법(FISA) 702조 단기 재승인안은 73대 25로 통과돼 트럼프 대통령에게 송부됐다._\n📝 `procedural vote` 절차 표결 · `centered on` (center on) ~이 쟁점이 되다 · `overnight session` 심야 회의\n🔗 [NBC News](https://www.nbcnews.com/politics/congress/congress-fisa-spy-powers-trump-defense-bill-iran-rcna615594)\n\n**2. Massie says Trump \"should read the Constitution,\" dismissing claims the Epstein files law is unconstitutional**\n_매시 의원 \"트럼프, 헌법 읽어보라\"…엡스타인 파일법 위헌 주장 일축_\n• With the Epstein Files Transparency Act II now law after Congress overrode the veto, Rep. Thomas Massie rejected the Trump side's unconstitutionality claims on NBC's \"Meet the Press\" on the 20th.\n  _의회의 거부권 무효화로 엡스타인 파일 투명성법 II가 법률이 된 가운데, 토머스 매시 하원의원은 20일 NBC '미트 더 프레스'에서 위헌이라는 트럼프 측 주장을 일축했다._\n• Massie said the disputed provision was copied from the Laken Riley Act, the first law Trump signed this term.\n  _매시는 논란이 된 조항을 트럼프 대통령이 이번 임기에 처음 서명한 레이큰 라일리법에서 그대로 가져왔다고 말했다._\n📝 `overrode the veto` (override a veto) 거부권을 무효화하다 · `disputed provision` 논란이 된 조항 · `dismissing claims` (dismiss a claim) 주장을 일축하다\n🔗 [NBC News](https://www.nbcnews.com/politics/congress/thomas-massie-trump-epstein-files-veto-override-rcna615611)",
+     "len": 1792,
+     "verified": true,
+     "ts": "1797801086.052919",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+사회+1/1",
+     "country": "US",
+     "category": "사회",
+     "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n**1. Massive storm threatens Christmas travel across the eastern U.S.**\n_크리스마스 앞두고 美 동부에 대형 폭풍…연휴 이동 차질 우려_\n• A storm bringing snow or heavy rain and gusty winds is expected across most of the eastern U.S. before Christmas, and the National Weather Service warned travel on the 23rd could be quite difficult.\n  _성탄절 전 미국 동부 대부분에 눈이나 폭우·강풍을 동반한 폭풍이 예상되며, 국립기상청은 23일 이동이 특히 어려울 수 있다고 경고했다._\n• The Federal Aviation Administration expects more than 49,000 flights on each of the 22nd and 23rd.\n  _연방항공청(FAA)은 22일과 23일에 각각 4만9000편 이상이 운항할 것으로 예상했다._\n📝 `gusty winds` 돌풍 · `threatens` (threaten) 위협하다, 차질을 빚을 우려가 있다\n🔗 [NBC News](https://www.nbcnews.com/weather/winter-weather/massive-storm-threatens-travel-ahead-christmas-eastern-half-us-rcna615491)\n\n**2. Witness's 911 call reported threat in fatal San Francisco road rage shooting**\n_샌프란시스코 보복운전 총격 사망 사건, 목격자 911 신고서 위협 정황_\n• San Francisco police said that one minute after the first report of an off-duty CBP officer shooting teacher's aide Olivia Kim Quinn, 50, a witness called 911 saying a woman was following a car and threatening to kill its driver.\n  _샌프란시스코 경찰은 비번이던 세관국경보호국(CBP) 요원이 보조교사 올리비아 킴 퀸(50)에게 총을 쏜 사건과 관련해, 총격 신고 1분 뒤 한 목격자가 여성이 차를 쫓아가며 운전자를 죽이겠다고 위협했다고 911에 신고했다고 밝혔다._\n• The shooter has not been charged, and the district attorney has yet to decide whether the shooting was justified.\n  _총격범은 기소되지 않았으며 검찰은 정당방위 여부를 아직 판단하지 않았다._\n📝 `road rage` 보복운전 · `off-duty` 비번의 · `has yet to decide` (have yet to) 아직 ~하지 않았다\n🔗 [NBC News](https://www.nbcnews.com/news/us-news/witness-called-911-reported-threat-san-francisco-road-rage-shooting-rcna615470)",
+     "len": 1642,
+     "verified": true,
+     "ts": "1797801092.691169",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+부동산+1/1",
+     "country": "US",
+     "category": "부동산",
+     "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n**1. U.S. homebuilder confidence sinks to its lowest since 2012**\n_美 주택건설업체 체감경기 2012년 이후 최저_\n• The NAHB/Wells Fargo Housing Market Index fell 1 point to 24 in December, its lowest reading since 2012.\n  _전미주택건설업협회(NAHB)·웰스파고 주택시장지수가 12월 24로 1포인트 내려 2012년 이후 최저를 기록했다._\n• Some 42% of builders cut prices with the average discount rising to 7%, while November housing starts came in at an annualized 1.19 million.\n  _건설업체의 42%가 가격을 내렸고 평균 인하폭은 7%로 커졌으며, 11월 주택 착공은 연율 119만건이었다._\n📝 `homebuilder confidence` 주택건설업체 체감경기 · `housing starts` 주택 착공 건수 · `annualized` 연율 환산한\n🔗 [Yahoo Finance](https://finance.yahoo.com/real-estate/articles/homebuilder-confidence-just-plunged-15-165159587.html)",
+     "len": 722,
+     "verified": true,
+     "ts": "1797801096.020999",
+     "status": "posted"
+    },
+    {
+     "id": "english+US+모빌리티+1/1",
+     "country": "US",
+     "category": "모빌리티",
+     "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n**1. Kodiak AI hauls Ikea freight with no safety driver**\n_코디악 AI, 안전 운전자 없이 이케아 화물 무인 운송_\n• Self-driving truck company Kodiak AI pulled the human safety driver from the cab this month and completed driverless commercial freight deliveries for Ikea.\n  _자율주행 트럭 업체 코디악 AI가 이달 트럭 운전석에서 안전 운전자를 빼고 이케아의 상업 화물 무인 운송을 완료했다._\n📝 `hauls` (haul) 운송하다 · `safety driver` 안전 운전자 · `freight deliveries` 화물 배송\n🔗 [TechCrunch](https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/)",
+     "len": 548,
+     "verified": true,
+     "ts": "1797801098.692739",
+     "status": "posted"
+    }
+   ],
+   "parent_status": "posted"
+  }
+ },
+ "verified": true,
+ "result": "완료"
+}
