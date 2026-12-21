@@ -1,0 +1,361 @@
+{
+ "date": "2026-12-22",
+ "period": "12/19 06:00 ~ 12/22 06:00 KST",
+ "articles": [
+  {
+   "country": "KR",
+   "category": "경제",
+   "title": "정부, 한은 이익금 서민금융 활용 추진…독립성 논란",
+   "summary": [
+    "정부가 한국은행법을 개정해 한은 이익금 일부를 포용·서민금융 재원으로 의무 출연하게 하는 방안을 논의한 것으로 21일 알려졌다.",
+    "현행 30%인 법정적립률을 낮추는 방안도 거론됐으며, 정부는 협의 단계로 확정된 바 없다는 입장이다.",
+    "한은과 노조는 손실 완충장치가 약해져 중앙은행 독립성이 훼손될 수 있다고 반발했다."
+   ],
+   "url": "https://www.ajunews.com/view/20261221132337079",
+   "media": "아주경제",
+   "date_evidence": "URL·KST 2026-12-21 13:23 (아주경제 기사ID)",
+   "title_en": "Government pushes to tap BOK profits for low-income finance, fueling independence debate",
+   "summary_en": [
+    "The government discussed revising the Bank of Korea Act to require part of the BOK's profits to fund inclusive finance and support for low-income borrowers, it emerged on the 21st.",
+    "Lowering the current 30% statutory reserve ratio was also floated, though the government says talks are ongoing and nothing is final.",
+    "The BOK and its union pushed back, warning that weaker loss buffers could undermine central bank independence."
+   ],
+   "expressions": "`inclusive finance` 포용금융 · `statutory reserve ratio` 법정적립률 · `pushed back` (push back) 반발하다"
+  },
+  {
+   "country": "KR",
+   "category": "경제",
+   "title": "카드 발급 막힌 취약계층에 월 50만원 소액 신용카드",
+   "summary": [
+    "금융위원회는 21일 '2027년 복합지원 업무계획'에서 내년 상반기 우리카드와 월 한도 50만원 소액 신용카드를 추진한다고 밝혔다.",
+    "6개월간 정상 이용하면 한도를 단계적으로 올리고 일반 신용카드로 전환해 준다."
+   ],
+   "url": "https://www.ajunews.com/view/20261221131433059",
+   "media": "아주경제",
+   "date_evidence": "URL·KST 2026-12-21 13:14",
+   "title_en": "Small credit card with 500,000-won monthly limit for vulnerable groups denied cards",
+   "summary_en": [
+    "On the 21st, the Financial Services Commission said in its 2027 integrated support plan it will pursue a small credit card with a 500,000-won monthly limit with Woori Card in the first half of next year.",
+    "After six months of normal use, the limit will be raised in stages and the card converted to a regular credit card."
+   ],
+   "expressions": "`monthly limit` 월 한도 · `raised in stages` (raise in stages) 단계적으로 올리다"
+  },
+  {
+   "country": "KR",
+   "category": "정치",
+   "title": "국힘·개혁신당, 청와대 앞 공동회견…\"李, 대법원장 탄핵 찬반 밝혀야\"",
+   "summary": [
+    "정점식 국민의힘 원내대표와 이기인 개혁신당 비대위원장은 21일 청와대 앞 공동 기자회견에서 이재명 대통령에게 조희대 대법원장 탄핵 찬반 입장을 밝히라고 요구했다.",
+    "두 당은 탄핵 기각 서명부를 헌법재판소에 공동 제출하는 방안을 논의 중이다."
+   ],
+   "url": "https://www.fnnews.com/news/202612211454240287",
+   "media": "파이낸셜뉴스",
+   "date_evidence": "URL·KST 2026-12-21 14:54",
+   "title_en": "PPP and Reform Party hold joint press conference outside Cheong Wa Dae: \"Lee must state his stance on chief justice impeachment\"",
+   "summary_en": [
+    "PPP floor leader Jeong Jeom-sik and Reform Party emergency committee chief Lee Gi-in held a joint press conference outside Cheong Wa Dae on the 21st, demanding President Lee Jae-myung state whether he backs impeaching Chief Justice Jo Hee-de.",
+    "The two parties are discussing jointly submitting petitions calling for the impeachment's dismissal to the Constitutional Court."
+   ],
+   "expressions": "`floor leader` 원내대표 · `joint press conference` 공동 기자회견"
+  },
+  {
+   "country": "KR",
+   "category": "정치",
+   "title": "국민의힘, 22일 본회의서 필리버스터 진행키로",
+   "summary": [
+    "국민의힘은 21일 의원총회에서 22일 본회의 필리버스터를 결정했으며, 조희대 대법원장 탄핵에 반대 목소리를 내기 위한 것이라고 밝혔다.",
+    "상정 법안은 일몰 법안 9개 정도로 예상되며, 전체 또는 일부 대상 여부는 정점식 원내대표가 당일 결정한다."
+   ],
+   "url": "https://www.fnnews.com/news/202612211855021497",
+   "media": "파이낸셜뉴스",
+   "date_evidence": "URL·KST 2026-12-21 18:55",
+   "title_en": "PPP to stage filibuster at plenary session on the 22nd",
+   "summary_en": [
+    "At a caucus meeting on the 21st, the PPP decided to stage a filibuster at the plenary session on the 22nd, saying it aims to voice opposition to Chief Justice Jo's impeachment.",
+    "About nine sunset bills are expected to be put to a vote, and Jeong will decide on the day whether to target all or only some of them."
+   ],
+   "expressions": "`stage a filibuster` 필리버스터를 벌이다 · `plenary session` 본회의 · `sunset bills` (sunset bill) 일몰 법안"
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "title": "李대통령 모교 중앙대, '조희대 탄핵' 규탄안 89.9% 찬성 가결",
+   "summary": [
+    "중앙대 서울캠퍼스 학생총회가 21일 재석 2803명 중 2521명(89.9%) 찬성으로 대법원장 탄핵소추 가결 규탄안을 의결했다.",
+    "중앙대 학생총회 성사는 2013년 4월 이후 약 13년 만이며, 대법원장 탄핵 관련으로는 고려대에 이어 두 번째다."
+   ],
+   "url": "https://www.fnnews.com/news/202612212316515143",
+   "media": "파이낸셜뉴스",
+   "date_evidence": "URL·KST 2026-12-21 23:16",
+   "title_en": "Chung-Ang University, Lee's alma mater, passes resolution condemning chief justice impeachment with 89.9% support",
+   "summary_en": [
+    "Chung-Ang University's Seoul campus student general assembly passed a resolution on the 21st condemning the chief justice's impeachment, with 2,521 of 2,803 present (89.9%) in favor.",
+    "It was the school's first student assembly since April 2013, about 13 years, and the second over the chief justice impeachment after Korea University."
+   ],
+   "expressions": "`alma mater` 모교 · `general assembly` 총회 · `in favor` 찬성하는"
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "title": "대구서 고3 여학생, 우회전 레미콘에 치여 숨져",
+   "summary": [
+    "21일 오후 대구 망우당네거리에서 우회전하던 레미콘 트럭이 녹색 보행신호에 횡단보도를 건너던 고3 여학생을 치어 숨지게 했다.",
+    "경찰은 60대 운전자를 교통사고처리 특례법상 치사 혐의로 입건해 조사 중이다."
+   ],
+   "url": "https://www.seoul.co.kr/news/society/2026/12/21/20261221500306",
+   "media": "서울신문",
+   "date_evidence": "URL 2026/12/21, 기사 본문 21일 오후 사고",
+   "title_en": "High school senior killed by right-turning concrete mixer truck in Daegu",
+   "summary_en": [
+    "On the afternoon of the 21st, a right-turning concrete mixer truck struck and killed a high school senior crossing on a green pedestrian signal at Mangudang Intersection in Daegu.",
+    "Police booked the driver, in their 60s, for causing death under the Act on Special Cases Concerning the Settlement of Traffic Accidents and are investigating."
+   ],
+   "expressions": "`struck and killed` (strike and kill) 치어 숨지게 하다 · `pedestrian signal` 보행 신호 · `booked` (book) 입건하다"
+  },
+  {
+   "country": "KR",
+   "category": "부동산",
+   "title": "내년 1월 전국 아파트 입주물량 39% 감소…서울 465가구",
+   "summary": [
+    "직방에 따르면 2027년 1월 전국 아파트 입주예정물량은 19개 단지 1만426가구로 전월보다 38.7% 줄어든다.",
+    "서울 입주물량은 465가구에 그친다."
+   ],
+   "url": "https://www.fnnews.com/news/202612211304502381",
+   "media": "파이낸셜뉴스",
+   "date_evidence": "URL·KST 2026-12-21 13:04",
+   "title_en": "January apartment move-ins to drop 39% nationwide; Seoul at 465 units",
+   "summary_en": [
+    "According to Zigbang, apartment move-ins scheduled for January 2027 total 10,426 units across 19 complexes nationwide, down 38.7% from the previous month.",
+    "Seoul will see just 465 units."
+   ],
+   "expressions": "`move-ins` 입주 · `scheduled for` ~로 예정된"
+  },
+  {
+   "country": "US",
+   "category": "경제",
+   "title": "캐피털원, Cars.com 약 9억9300만달러에 인수",
+   "summary": [
+    "캐피털원은 21일 자동차 거래 플랫폼 Cars.com을 주당 17달러, 약 9억9300만달러에 전액 현금 인수한다고 발표했다.",
+    "거래는 2027년 1분기 마무리될 예정이며, Cars.com 주가는 이날 장 초반 30% 넘게 올랐다."
+   ],
+   "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+   "media": "CNBC",
+   "date_evidence": "URL 2026/12/21 ET, 월요일 장 초반 주가 반영 → 12/21 16:00 ET(12/22 06:00 KST) 이전",
+   "title_en": "Capital One to buy Cars.com for about $993 million",
+   "summary_en": [
+    "Capital One announced on the 21st it will acquire car-shopping platform Cars.com in an all-cash deal for $17 per share, or about $993 million.",
+    "The deal is expected to close in the first quarter of 2027, and Cars.com shares jumped more than 30% in early trading that day."
+   ],
+   "expressions": "`all-cash deal` 전액 현금 거래 · `expected to close` (expect to close) 마무리될 예정인 · `early trading` 장 초반 거래"
+  },
+  {
+   "country": "US",
+   "category": "정치",
+   "title": "트럼프 행정부, 소말리아 난민 4400여명 추방 절차 착수",
+   "summary": [
+    "마코 루비오 국무장관이 영주권이 없는 소말리아 난민 약 4400명에 대한 추방 절차를 승인했다.",
+    "국무부는 이들이 미국에 심각한 외교정책상 악영향을 준다고 밝혔지만, 개별 위협에 대한 증거는 공개하지 않았다."
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm",
+   "media": "Al Jazeera",
+   "date_evidence": "URL 2026/12/20 (수집 기간 중간일)",
+   "title_en": "Trump administration moves to deport about 4,400 Somali refugees",
+   "summary_en": [
+    "Secretary of State Marco Rubio authorized deportation proceedings for about 4,400 Somali refugees without green cards.",
+    "The State Department said they pose serious adverse foreign policy consequences for the U.S., but has not released evidence of individual threats."
+   ],
+   "expressions": "`deportation proceedings` 추방 절차 · `green cards` (green card) 영주권 · `foreign policy consequences` 외교정책상 영향"
+  },
+  {
+   "country": "US",
+   "category": "정치",
+   "title": "오클라호마, 엡스타인 파일 공개 요구하며 법무부 상대 첫 주 소송",
+   "summary": [
+    "오클라호마주가 현지시간 18일 엡스타인 관련 파일 공개를 요구하며 법무부를 상대로 연방법원에 소송을 냈다.",
+    "의회가 트럼프 대통령의 거부권을 무효화한 다음 날로, 새 법은 주 법무장관에게 법무부의 기록 비공개에 소송할 권한을 준다."
+   ],
+   "url": "https://gvwire.com/2026/12/19/republican-led-state-becomes-first-to-sue-doj-over-epstein-after-trump-veto-override/",
+   "media": "GV Wire",
+   "date_evidence": "URL 2026/12/19 미국 시간(=12/19 17:00 KST 이후), Reuters 전재",
+   "title_en": "Oklahoma becomes first state to sue the Justice Department over Epstein files",
+   "summary_en": [
+    "Oklahoma filed a lawsuit in federal court against the Justice Department on the 18th local time, seeking the release of Epstein-related files.",
+    "It came a day after Congress overrode President Trump's veto, and the new law gives state attorneys general the power to challenge the department's withholding of records."
+   ],
+   "expressions": "`filed a lawsuit` (file a lawsuit) 소송을 제기하다 · `overrode` (override) 무효화하다 · `attorneys general` (attorney general) 법무장관"
+  },
+  {
+   "country": "US",
+   "category": "사회",
+   "title": "'듄스데이' 북미 박스오피스 사상 최대 주말",
+   "summary": [
+    "'어벤져스: 둠스데이'와 '듄: 파트 3'가 함께 개봉한 주말 북미 박스오피스가 약 4억6020만달러(추정)로 사상 최고를 기록했다.",
+    "'어벤져스: 둠스데이'는 3억6500만달러로 역대 최고 북미 개봉 성적을 냈고, '듄: 파트 3'는 약 7800만달러로 예상에 못 미쳤다."
+   ],
+   "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+   "media": "CNBC",
+   "date_evidence": "URL 2026/12/20 ET (수집 기간 내)",
+   "title_en": "'Dunesday' delivers biggest weekend ever at North American box office",
+   "summary_en": [
+    "The weekend 'Avengers: Doomsday' and 'Dune: Part Three' opened together set a record for the North American box office at an estimated $460.2 million.",
+    "'Avengers: Doomsday' earned $365 million, the biggest domestic opening ever, while 'Dune: Part Three' fell short of expectations at about $78 million."
+   ],
+   "expressions": "`set a record` 기록을 세우다 · `domestic opening` 북미 개봉 성적 · `fell short of` (fall short of) ~에 못 미치다"
+  }
+ ],
+ "headlines": [
+  {
+   "ko": "정부가 한은 이익금 일부를 서민금융에 쓰는 한은법 개정을 검토해 독립성 논란이 일었다",
+   "en": "The government's review of a Bank of Korea Act revision to use part of BOK profits for low-income finance sparked an independence debate"
+  },
+  {
+   "ko": "내년 1월 전국 아파트 입주물량이 1만426가구로 38.7% 줄고 서울은 465가구에 그친다",
+   "en": "Nationwide apartment move-ins next January will fall 38.7% to 10,426 units, with Seoul at just 465"
+  },
+  {
+   "ko": "캐피털원이 자동차 거래 플랫폼 Cars.com을 약 9억9300만달러에 인수한다",
+   "en": "Capital One will acquire car-shopping platform Cars.com for about $993 million"
+  }
+ ],
+ "parents": {
+  "news": {
+   "text": "📰 **Daily News Brief** | 2026-12-22 (화)\n_수집 기간: 12/19 06:00 ~ 12/22 06:00 KST_\n\n**오늘의 핵심**\n• 정부가 한은 이익금 일부를 서민금융에 쓰는 한은법 개정을 검토해 독립성 논란이 일었다\n• 내년 1월 전국 아파트 입주물량이 1만426가구로 38.7% 줄고 서울은 465가구에 그친다\n• 캐피털원이 자동차 거래 플랫폼 Cars.com을 약 9억9300만달러에 인수한다\n\n🧵 상세 뉴스는 스레드에서 분야별로 확인: 🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+   "ts": "1797887391.441559",
+   "status": "posted",
+   "verified": true
+  },
+  "english": {
+   "text": "📚 **Daily News English Brief** | 2026-12-22 (화)\n_수집 기간: 12/19 06:00 ~ 12/22 06:00 KST_\n\n**Today's Headlines / 오늘의 핵심**\n• The government's review of a Bank of Korea Act revision to use part of BOK profits for low-income finance sparked an independence debate\n  _정부가 한은 이익금 일부를 서민금융에 쓰는 한은법 개정을 검토해 독립성 논란이 일었다_\n• Nationwide apartment move-ins next January will fall 38.7% to 10,426 units, with Seoul at just 465\n  _내년 1월 전국 아파트 입주물량이 1만426가구로 38.7% 줄고 서울은 465가구에 그친다_\n• Capital One will acquire car-shopping platform Cars.com for about $993 million\n  _캐피털원이 자동차 거래 플랫폼 Cars.com을 약 9억9300만달러에 인수한다_\n\n🧵 Category threads / 스레드에서 분야별 확인: 🇰🇷 Korea·🇺🇸 US (Economy · Politics · Society · Real Estate · Mobility)",
+   "ts": "1797887432.463109",
+   "status": "posted",
+   "verified": true
+  }
+ },
+ "replies": {
+  "news": [
+   {
+    "id": "news+KR+경제+1/1",
+    "text": "🇰🇷 **한국 · 💰 경제**\n**1. 정부, 한은 이익금 서민금융 활용 추진…독립성 논란**\n• 정부가 한국은행법을 개정해 한은 이익금 일부를 포용·서민금융 재원으로 의무 출연하게 하는 방안을 논의한 것으로 21일 알려졌다.\n• 현행 30%인 법정적립률을 낮추는 방안도 거론됐으며, 정부는 협의 단계로 확정된 바 없다는 입장이다.\n• 한은과 노조는 손실 완충장치가 약해져 중앙은행 독립성이 훼손될 수 있다고 반발했다.\n🔗 [아주경제](https://www.ajunews.com/view/20261221132337079)\n\n**2. 카드 발급 막힌 취약계층에 월 50만원 소액 신용카드**\n• 금융위원회는 21일 '2027년 복합지원 업무계획'에서 내년 상반기 우리카드와 월 한도 50만원 소액 신용카드를 추진한다고 밝혔다.\n• 6개월간 정상 이용하면 한도를 단계적으로 올리고 일반 신용카드로 전환해 준다.\n🔗 [아주경제](https://www.ajunews.com/view/20261221131433059)",
+    "ts": "1797887399.709709",
+    "status": "posted"
+   },
+   {
+    "id": "news+KR+정치+1/1",
+    "text": "🇰🇷 **한국 · 🏛️ 정치**\n**1. 국힘·개혁신당, 청와대 앞 공동회견…\"李, 대법원장 탄핵 찬반 밝혀야\"**\n• 정점식 국민의힘 원내대표와 이기인 개혁신당 비대위원장은 21일 청와대 앞 공동 기자회견에서 이재명 대통령에게 조희대 대법원장 탄핵 찬반 입장을 밝히라고 요구했다.\n• 두 당은 탄핵 기각 서명부를 헌법재판소에 공동 제출하는 방안을 논의 중이다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612211454240287)\n\n**2. 국민의힘, 22일 본회의서 필리버스터 진행키로**\n• 국민의힘은 21일 의원총회에서 22일 본회의 필리버스터를 결정했으며, 조희대 대법원장 탄핵에 반대 목소리를 내기 위한 것이라고 밝혔다.\n• 상정 법안은 일몰 법안 9개 정도로 예상되며, 전체 또는 일부 대상 여부는 정점식 원내대표가 당일 결정한다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612211855021497)",
+    "ts": "1797887403.463779",
+    "status": "posted"
+   },
+   {
+    "id": "news+KR+사회+1/1",
+    "text": "🇰🇷 **한국 · 👥 사회**\n**1. 李대통령 모교 중앙대, '조희대 탄핵' 규탄안 89.9% 찬성 가결**\n• 중앙대 서울캠퍼스 학생총회가 21일 재석 2803명 중 2521명(89.9%) 찬성으로 대법원장 탄핵소추 가결 규탄안을 의결했다.\n• 중앙대 학생총회 성사는 2013년 4월 이후 약 13년 만이며, 대법원장 탄핵 관련으로는 고려대에 이어 두 번째다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612212316515143)\n\n**2. 대구서 고3 여학생, 우회전 레미콘에 치여 숨져**\n• 21일 오후 대구 망우당네거리에서 우회전하던 레미콘 트럭이 녹색 보행신호에 횡단보도를 건너던 고3 여학생을 치어 숨지게 했다.\n• 경찰은 60대 운전자를 교통사고처리 특례법상 치사 혐의로 입건해 조사 중이다.\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/21/20261221500306)",
+    "ts": "1797887407.099579",
+    "status": "posted"
+   },
+   {
+    "id": "news+KR+부동산+1/1",
+    "text": "🇰🇷 **한국 · 🏠 부동산**\n**1. 내년 1월 전국 아파트 입주물량 39% 감소…서울 465가구**\n• 직방에 따르면 2027년 1월 전국 아파트 입주예정물량은 19개 단지 1만426가구로 전월보다 38.7% 줄어든다.\n• 서울 입주물량은 465가구에 그친다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612211304502381)",
+    "ts": "1797887408.933149",
+    "status": "posted"
+   },
+   {
+    "id": "news+KR+모빌리티+1/1",
+    "text": "🇰🇷 **한국 · 🚗 모빌리티**\n_해당 기간 새 기사 없음_",
+    "ts": "1797887409.828509",
+    "status": "posted"
+   },
+   {
+    "id": "news+US+경제+1/1",
+    "text": "🇺🇸 **미국 · 💰 경제**\n**1. 캐피털원, Cars.com 약 9억9300만달러에 인수**\n• 캐피털원은 21일 자동차 거래 플랫폼 Cars.com을 주당 17달러, 약 9억9300만달러에 전액 현금 인수한다고 발표했다.\n• 거래는 2027년 1분기 마무리될 예정이며, Cars.com 주가는 이날 장 초반 30% 넘게 올랐다.\n🔗 [CNBC](https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html)",
+    "ts": "1797887415.294509",
+    "status": "posted"
+   },
+   {
+    "id": "news+US+정치+1/1",
+    "text": "🇺🇸 **미국 · 🏛️ 정치**\n**1. 트럼프 행정부, 소말리아 난민 4400여명 추방 절차 착수**\n• 마코 루비오 국무장관이 영주권이 없는 소말리아 난민 약 4400명에 대한 추방 절차를 승인했다.\n• 국무부는 이들이 미국에 심각한 외교정책상 악영향을 준다고 밝혔지만, 개별 위협에 대한 증거는 공개하지 않았다.\n🔗 [Al Jazeera](https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm)\n\n**2. 오클라호마, 엡스타인 파일 공개 요구하며 법무부 상대 첫 주 소송**\n• 오클라호마주가 현지시간 18일 엡스타인 관련 파일 공개를 요구하며 법무부를 상대로 연방법원에 소송을 냈다.\n• 의회가 트럼프 대통령의 거부권을 무효화한 다음 날로, 새 법은 주 법무장관에게 법무부의 기록 비공개에 소송할 권한을 준다.\n🔗 [GV Wire](https://gvwire.com/2026/12/19/republican-led-state-becomes-first-to-sue-doj-over-epstein-after-trump-veto-override/)",
+    "ts": "1797887419.198439",
+    "status": "posted"
+   },
+   {
+    "id": "news+US+사회+1/1",
+    "text": "🇺🇸 **미국 · 👥 사회**\n**1. '듄스데이' 북미 박스오피스 사상 최대 주말**\n• '어벤져스: 둠스데이'와 '듄: 파트 3'가 함께 개봉한 주말 북미 박스오피스가 약 4억6020만달러(추정)로 사상 최고를 기록했다.\n• '어벤져스: 둠스데이'는 3억6500만달러로 역대 최고 북미 개봉 성적을 냈고, '듄: 파트 3'는 약 7800만달러로 예상에 못 미쳤다.\n🔗 [CNBC](https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html)",
+    "ts": "1797887421.638019",
+    "status": "posted"
+   },
+   {
+    "id": "news+US+부동산+1/1",
+    "text": "🇺🇸 **미국 · 🏠 부동산**\n_해당 기간 새 기사 없음_",
+    "ts": "1797887422.747079",
+    "status": "posted"
+   },
+   {
+    "id": "news+US+모빌리티+1/1",
+    "text": "🇺🇸 **미국 · 🚗 모빌리티**\n_해당 기간 새 기사 없음_",
+    "ts": "1797887423.638119",
+    "status": "posted"
+   }
+  ],
+  "english": [
+   {
+    "id": "english+KR+경제+1/1",
+    "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n**1. Government pushes to tap BOK profits for low-income finance, fueling independence debate**\n_정부, 한은 이익금 서민금융 활용 추진…독립성 논란_\n• The government discussed revising the Bank of Korea Act to require part of the BOK's profits to fund inclusive finance and support for low-income borrowers, it emerged on the 21st.\n  _정부가 한국은행법을 개정해 한은 이익금 일부를 포용·서민금융 재원으로 의무 출연하게 하는 방안을 논의한 것으로 21일 알려졌다._\n• Lowering the current 30% statutory reserve ratio was also floated, though the government says talks are ongoing and nothing is final.\n  _현행 30%인 법정적립률을 낮추는 방안도 거론됐으며, 정부는 협의 단계로 확정된 바 없다는 입장이다._\n• The BOK and its union pushed back, warning that weaker loss buffers could undermine central bank independence.\n  _한은과 노조는 손실 완충장치가 약해져 중앙은행 독립성이 훼손될 수 있다고 반발했다._\n📝 `inclusive finance` 포용금융 · `statutory reserve ratio` 법정적립률 · `pushed back` (push back) 반발하다\n🔗 [아주경제](https://www.ajunews.com/view/20261221132337079)\n\n**2. Small credit card with 500,000-won monthly limit for vulnerable groups denied cards**\n_카드 발급 막힌 취약계층에 월 50만원 소액 신용카드_\n• On the 21st, the Financial Services Commission said in its 2027 integrated support plan it will pursue a small credit card with a 500,000-won monthly limit with Woori Card in the first half of next year.\n  _금융위원회는 21일 '2027년 복합지원 업무계획'에서 내년 상반기 우리카드와 월 한도 50만원 소액 신용카드를 추진한다고 밝혔다._\n• After six months of normal use, the limit will be raised in stages and the card converted to a regular credit card.\n  _6개월간 정상 이용하면 한도를 단계적으로 올리고 일반 신용카드로 전환해 준다._\n📝 `monthly limit` 월 한도 · `raised in stages` (raise in stages) 단계적으로 올리다\n🔗 [아주경제](https://www.ajunews.com/view/20261221131433059)",
+    "ts": "1797887440.280739",
+    "status": "posted"
+   },
+   {
+    "id": "english+KR+정치+1/1",
+    "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n**1. PPP and Reform Party hold joint press conference outside Cheong Wa Dae: \"Lee must state his stance on chief justice impeachment\"**\n_국힘·개혁신당, 청와대 앞 공동회견…\"李, 대법원장 탄핵 찬반 밝혀야\"_\n• PPP floor leader Jeong Jeom-sik and Reform Party emergency committee chief Lee Gi-in held a joint press conference outside Cheong Wa Dae on the 21st, demanding President Lee Jae-myung state whether he backs impeaching Chief Justice Jo Hee-de.\n  _정점식 국민의힘 원내대표와 이기인 개혁신당 비대위원장은 21일 청와대 앞 공동 기자회견에서 이재명 대통령에게 조희대 대법원장 탄핵 찬반 입장을 밝히라고 요구했다._\n• The two parties are discussing jointly submitting petitions calling for the impeachment's dismissal to the Constitutional Court.\n  _두 당은 탄핵 기각 서명부를 헌법재판소에 공동 제출하는 방안을 논의 중이다._\n📝 `floor leader` 원내대표 · `joint press conference` 공동 기자회견\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612211454240287)\n\n**2. PPP to stage filibuster at plenary session on the 22nd**\n_국민의힘, 22일 본회의서 필리버스터 진행키로_\n• At a caucus meeting on the 21st, the PPP decided to stage a filibuster at the plenary session on the 22nd, saying it aims to voice opposition to Chief Justice Jo's impeachment.\n  _국민의힘은 21일 의원총회에서 22일 본회의 필리버스터를 결정했으며, 조희대 대법원장 탄핵에 반대 목소리를 내기 위한 것이라고 밝혔다._\n• About nine sunset bills are expected to be put to a vote, and Jeong will decide on the day whether to target all or only some of them.\n  _상정 법안은 일몰 법안 9개 정도로 예상되며, 전체 또는 일부 대상 여부는 정점식 원내대표가 당일 결정한다._\n📝 `stage a filibuster` 필리버스터를 벌이다 · `plenary session` 본회의 · `sunset bills` (sunset bill) 일몰 법안\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612211855021497)",
+    "ts": "1797887446.663029",
+    "status": "posted"
+   },
+   {
+    "id": "english+KR+사회+1/1",
+    "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n**1. Chung-Ang University, Lee's alma mater, passes resolution condemning chief justice impeachment with 89.9% support**\n_李대통령 모교 중앙대, '조희대 탄핵' 규탄안 89.9% 찬성 가결_\n• Chung-Ang University's Seoul campus student general assembly passed a resolution on the 21st condemning the chief justice's impeachment, with 2,521 of 2,803 present (89.9%) in favor.\n  _중앙대 서울캠퍼스 학생총회가 21일 재석 2803명 중 2521명(89.9%) 찬성으로 대법원장 탄핵소추 가결 규탄안을 의결했다._\n• It was the school's first student assembly since April 2013, about 13 years, and the second over the chief justice impeachment after Korea University.\n  _중앙대 학생총회 성사는 2013년 4월 이후 약 13년 만이며, 대법원장 탄핵 관련으로는 고려대에 이어 두 번째다._\n📝 `alma mater` 모교 · `general assembly` 총회 · `in favor` 찬성하는\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612212316515143)\n\n**2. High school senior killed by right-turning concrete mixer truck in Daegu**\n_대구서 고3 여학생, 우회전 레미콘에 치여 숨져_\n• On the afternoon of the 21st, a right-turning concrete mixer truck struck and killed a high school senior crossing on a green pedestrian signal at Mangudang Intersection in Daegu.\n  _21일 오후 대구 망우당네거리에서 우회전하던 레미콘 트럭이 녹색 보행신호에 횡단보도를 건너던 고3 여학생을 치어 숨지게 했다._\n• Police booked the driver, in their 60s, for causing death under the Act on Special Cases Concerning the Settlement of Traffic Accidents and are investigating.\n  _경찰은 60대 운전자를 교통사고처리 특례법상 치사 혐의로 입건해 조사 중이다._\n📝 `struck and killed` (strike and kill) 치어 숨지게 하다 · `pedestrian signal` 보행 신호 · `booked` (book) 입건하다\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/21/20261221500306)",
+    "ts": "1797887452.803469",
+    "status": "posted"
+   },
+   {
+    "id": "english+KR+부동산+1/1",
+    "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n**1. January apartment move-ins to drop 39% nationwide; Seoul at 465 units**\n_내년 1월 전국 아파트 입주물량 39% 감소…서울 465가구_\n• According to Zigbang, apartment move-ins scheduled for January 2027 total 10,426 units across 19 complexes nationwide, down 38.7% from the previous month.\n  _직방에 따르면 2027년 1월 전국 아파트 입주예정물량은 19개 단지 1만426가구로 전월보다 38.7% 줄어든다._\n• Seoul will see just 465 units.\n  _서울 입주물량은 465가구에 그친다._\n📝 `move-ins` 입주 · `scheduled for` ~로 예정된\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612211304502381)",
+    "ts": "1797887455.469609",
+    "status": "posted"
+   },
+   {
+    "id": "english+KR+모빌리티+1/1",
+    "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n_No new articles in this period / 해당 기간 새 기사 없음_",
+    "ts": "1797887456.451749",
+    "status": "posted"
+   },
+   {
+    "id": "english+US+경제+1/1",
+    "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n**1. Capital One to buy Cars.com for about $993 million**\n_캐피털원, Cars.com 약 9억9300만달러에 인수_\n• Capital One announced on the 21st it will acquire car-shopping platform Cars.com in an all-cash deal for $17 per share, or about $993 million.\n  _캐피털원은 21일 자동차 거래 플랫폼 Cars.com을 주당 17달러, 약 9억9300만달러에 전액 현금 인수한다고 발표했다._\n• The deal is expected to close in the first quarter of 2027, and Cars.com shares jumped more than 30% in early trading that day.\n  _거래는 2027년 1분기 마무리될 예정이며, Cars.com 주가는 이날 장 초반 30% 넘게 올랐다._\n📝 `all-cash deal` 전액 현금 거래 · `expected to close` (expect to close) 마무리될 예정인 · `early trading` 장 초반 거래\n🔗 [CNBC](https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html)",
+    "ts": "1797887461.614129",
+    "status": "posted"
+   },
+   {
+    "id": "english+US+정치+1/1",
+    "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n**1. Trump administration moves to deport about 4,400 Somali refugees**\n_트럼프 행정부, 소말리아 난민 4400여명 추방 절차 착수_\n• Secretary of State Marco Rubio authorized deportation proceedings for about 4,400 Somali refugees without green cards.\n  _마코 루비오 국무장관이 영주권이 없는 소말리아 난민 약 4400명에 대한 추방 절차를 승인했다._\n• The State Department said they pose serious adverse foreign policy consequences for the U.S., but has not released evidence of individual threats.\n  _국무부는 이들이 미국에 심각한 외교정책상 악영향을 준다고 밝혔지만, 개별 위협에 대한 증거는 공개하지 않았다._\n📝 `deportation proceedings` 추방 절차 · `green cards` (green card) 영주권 · `foreign policy consequences` 외교정책상 영향\n🔗 [Al Jazeera](https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm)\n\n**2. Oklahoma becomes first state to sue the Justice Department over Epstein files**\n_오클라호마, 엡스타인 파일 공개 요구하며 법무부 상대 첫 주 소송_\n• Oklahoma filed a lawsuit in federal court against the Justice Department on the 18th local time, seeking the release of Epstein-related files.\n  _오클라호마주가 현지시간 18일 엡스타인 관련 파일 공개를 요구하며 법무부를 상대로 연방법원에 소송을 냈다._\n• It came a day after Congress overrode President Trump's veto, and the new law gives state attorneys general the power to challenge the department's withholding of records.\n  _의회가 트럼프 대통령의 거부권을 무효화한 다음 날로, 새 법은 주 법무장관에게 법무부의 기록 비공개에 소송할 권한을 준다._\n📝 `filed a lawsuit` (file a lawsuit) 소송을 제기하다 · `overrode` (override) 무효화하다 · `attorneys general` (attorney general) 법무장관\n🔗 [GV Wire](https://gvwire.com/2026/12/19/republican-led-state-becomes-first-to-sue-doj-over-epstein-after-trump-veto-override/)",
+    "ts": "1797887467.749919",
+    "status": "posted"
+   },
+   {
+    "id": "english+US+사회+1/1",
+    "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n**1. 'Dunesday' delivers biggest weekend ever at North American box office**\n_'듄스데이' 북미 박스오피스 사상 최대 주말_\n• The weekend 'Avengers: Doomsday' and 'Dune: Part Three' opened together set a record for the North American box office at an estimated $460.2 million.\n  _'어벤져스: 둠스데이'와 '듄: 파트 3'가 함께 개봉한 주말 북미 박스오피스가 약 4억6020만달러(추정)로 사상 최고를 기록했다._\n• 'Avengers: Doomsday' earned $365 million, the biggest domestic opening ever, while 'Dune: Part Three' fell short of expectations at about $78 million.\n  _'어벤져스: 둠스데이'는 3억6500만달러로 역대 최고 북미 개봉 성적을 냈고, '듄: 파트 3'는 약 7800만달러로 예상에 못 미쳤다._\n📝 `set a record` 기록을 세우다 · `domestic opening` 북미 개봉 성적 · `fell short of` (fall short of) ~에 못 미치다\n🔗 [CNBC](https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html)",
+    "ts": "1797887471.505739",
+    "status": "posted"
+   },
+   {
+    "id": "english+US+부동산+1/1",
+    "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n_No new articles in this period / 해당 기간 새 기사 없음_",
+    "ts": "1797887472.599879",
+    "status": "posted"
+   },
+   {
+    "id": "english+US+모빌리티+1/1",
+    "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n_No new articles in this period / 해당 기간 새 기사 없음_",
+    "ts": "1797887473.555689",
+    "status": "posted"
+   }
+  ]
+ },
+ "verified": true
+}
