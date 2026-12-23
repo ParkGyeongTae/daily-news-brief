@@ -1,0 +1,877 @@
+{
+ "date": "2026-12-24",
+ "period": "12/21 06:00 ~ 12/24 06:00 KST",
+ "articles": [
+  {
+   "country": "KR",
+   "category": "econ",
+   "no": 1,
+   "title": "코스피, 원전·방산 강세에 0.97% 올라 5223.44 마감",
+   "title_en": "KOSPI rises 0.97% to close at 5,223.44 on strength in nuclear and defense stocks",
+   "summary": [
+    "코스피가 23일 전 거래일보다 50.03포인트(0.97%) 오른 5223.44에 마감하며 5200선을 회복했다.",
+    "EU가 체코 두코바니 원전 보조금 지원을 승인하면서 두산에너빌리티가 7.71% 올랐고, 반도체 대형주는 부진했다."
+   ],
+   "summary_en": [
+    "The KOSPI closed at 5,223.44 on the 23rd, up 50.03 points (0.97%), reclaiming the 5,200 level.",
+    "Doosan Enerbility jumped 7.71% after the EU approved state aid for the Czech Dukovany nuclear project, while large-cap chip stocks lagged."
+   ],
+   "expressions": [
+    [
+     "reclaiming",
+     "reclaim",
+     "되찾다"
+    ],
+    [
+     "state aid",
+     null,
+     "국가 보조금"
+    ],
+    [
+     "lagged",
+     "lag",
+     "뒤처지다"
+    ]
+   ],
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612231558336065",
+   "date_evidence": "검색 결과 URL 202612231558(12/23 15:58 KST) 및 본문 '23일' 마감시황"
+  },
+  {
+   "country": "KR",
+   "category": "econ",
+   "no": 2,
+   "title": "피치, 한국 신용등급 'AA-' 유지…\"내년 기준금리 3.75%까지 인상\"",
+   "title_en": "Fitch affirms South Korea at 'AA-,' sees policy rate rising to 3.75% next year",
+   "summary": [
+    "피치는 23일 한국 국가신용등급을 'AA-', 전망 '안정적'으로 유지했다.",
+    "성장률은 올해 3.8%, 내년 3.7%로 전망했고, 현재 3.25%인 기준금리가 내년 상반기 두 차례 인상돼 3.75%에 이를 것으로 내다봤다."
+   ],
+   "summary_en": [
+    "Fitch affirmed South Korea's sovereign credit rating at 'AA-' with a stable outlook on the 23rd.",
+    "It projected growth of 3.8% this year and 3.7% next year, and expects two hikes in the first half to lift the 3.25% policy rate to 3.75%."
+   ],
+   "expressions": [
+    [
+     "sovereign credit rating",
+     null,
+     "국가신용등급"
+    ],
+    [
+     "stable outlook",
+     null,
+     "안정적 전망"
+    ],
+    [
+     "policy rate",
+     null,
+     "기준금리"
+    ]
+   ],
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612232113037693",
+   "date_evidence": "URL 202612232113(12/23 21:13 KST), 본문 '23일' 발표"
+  },
+  {
+   "country": "KR",
+   "category": "pol",
+   "no": 1,
+   "title": "국힘, 남은 8개 법안 전건 필리버스터…본회의 자동 산회 수순",
+   "title_en": "PPP files filibusters on all eight remaining bills, plenary session heads for automatic adjournment",
+   "summary": [
+    "국민의힘이 23일 기촉법에만 하려던 필리버스터를 남은 8개 법안 전체로 확대하자 민주당은 합의 파기라고 반발했다.",
+    "기촉법 개정안은 국민의힘 불참 속에 통과돼 일몰이 2030년까지 연장됐지만, 정회된 본회의는 24일 0시 자동 산회 수순에 들어갔다."
+   ],
+   "summary_en": [
+    "The People Power Party on the 23rd widened its filibuster from the corporate restructuring bill to all eight remaining bills, and the Democratic Party called it a breach of their agreement.",
+    "The restructuring bill passed with the PPP boycotting the vote, extending its sunset to 2030, but the recessed plenary session was set to adjourn automatically at midnight on the 24th."
+   ],
+   "expressions": [
+    [
+     "breach of their agreement",
+     "breach of agreement",
+     "합의 파기"
+    ],
+    [
+     "boycotting the vote",
+     "boycott a vote",
+     "표결에 불참하다"
+    ],
+    [
+     "sunset",
+     null,
+     "일몰(법 효력 만료)"
+    ]
+   ],
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612232320188414",
+   "date_evidence": "URL 202612232320(12/23 23:20 KST), 본문 '23일' 본회의"
+  },
+  {
+   "country": "KR",
+   "category": "pol",
+   "no": 2,
+   "title": "국힘, 조희대 탄핵소추 취소 결의안 당론 제출",
+   "title_en": "PPP submits party-line resolution to cancel Chief Justice Jo Hee-de's impeachment",
+   "summary": [
+    "국민의힘은 23일 의원총회에서 조 대법원장 탄핵소추 취소 결의안을 당론으로 채택해 국회에 내고 즉시 본회의 상정을 요구했다.",
+    "결의안에는 헌재 탄핵심판 청구를 취하하는 내용이 담겼으나, 국회 의결 탄핵소추를 취소한 전례가 없고 현행법에 절차도 명시돼 있지 않다."
+   ],
+   "summary_en": [
+    "The PPP adopted a resolution to cancel Chief Justice Jo's impeachment as its party line on the 23rd, filed it with the National Assembly and demanded an immediate floor vote.",
+    "The resolution would withdraw the case from the Constitutional Court, but no impeachment passed by the Assembly has ever been canceled and current law sets out no procedure."
+   ],
+   "expressions": [
+    [
+     "party line",
+     null,
+     "당론"
+    ],
+    [
+     "floor vote",
+     null,
+     "본회의 표결"
+    ],
+    [
+     "sets out",
+     "set out",
+     "명시하다"
+    ]
+   ],
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612231752488518",
+   "date_evidence": "URL 202612231752(12/23 17:52 KST), 본문 '이날'(23일) 제출"
+  },
+  {
+   "country": "KR",
+   "category": "soc",
+   "no": 1,
+   "title": "중증장애 7살 딸 시신 3개월 방치…30대 친부 긴급체포",
+   "title_en": "Father in his 30s arrested for leaving body of severely disabled 7-year-old daughter for three months",
+   "summary": [
+    "광주 서부경찰서는 23일 뇌병변 중증장애가 있던 7살 딸의 시신을 약 3개월간 방치한 혐의로 A씨(36)를 긴급체포했다.",
+    "경찰은 딸이 9월 21일께 숨진 것으로 추정하며 아동학대치사·사체유기 혐의로 조사하고 구속영장 신청을 검토 중이다."
+   ],
+   "summary_en": [
+    "Police in western Gwangju on the 23rd made an emergency arrest of a 36-year-old man accused of leaving his severely disabled 7-year-old daughter's body for about three months.",
+    "Police believe she died around Sept. 21 and are investigating him for child abuse resulting in death and abandoning a body, while weighing an arrest warrant."
+   ],
+   "expressions": [
+    [
+     "emergency arrest",
+     null,
+     "긴급체포"
+    ],
+    [
+     "child abuse resulting in death",
+     null,
+     "아동학대치사"
+    ],
+    [
+     "arrest warrant",
+     null,
+     "구속영장"
+    ]
+   ],
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612232329492187",
+   "date_evidence": "URL 202612232329(12/23 23:29 KST), 본문 '23일' 체포"
+  },
+  {
+   "country": "KR",
+   "category": "soc",
+   "no": 2,
+   "title": "'조희대 탄핵 규탄' 대학생 총궐기…주최 측 \"8500명 참여\"",
+   "title_en": "Students rally against Chief Justice Jo's impeachment; organizers say 8,500 took part",
+   "summary": [
+    "전국 대학 총학생회 공동행동이 23일 신촌에 모여 서강대교를 건너 국회까지 행진한 뒤 여의도에서 본집회를 열었다.",
+    "주최 측은 오후 10시 기준 8500명이 참여했다고 밝혔다."
+   ],
+   "summary_en": [
+    "A coalition of university student councils gathered in Sinchon on the 23rd, marched across Sogang Bridge to the National Assembly and held a main rally in Yeouido.",
+    "Organizers said 8,500 people had joined as of 10 p.m."
+   ],
+   "expressions": [
+    [
+     "student councils",
+     "student council",
+     "총학생회"
+    ],
+    [
+     "main rally",
+     null,
+     "본집회"
+    ]
+   ],
+   "media": "서울신문",
+   "url": "https://www.seoul.co.kr/news/society/2026/12/23/20261223500297",
+   "date_evidence": "URL 날짜 2026/12/23(서울신문, KST 매체), 본문 '오후 10시 8500명' 23일 집회"
+  },
+  {
+   "country": "KR",
+   "category": "soc",
+   "no": 3,
+   "title": "연세대 논술시험서 'AI 안경' 쓴 20대 수험생…경찰 수사 착수",
+   "title_en": "Police probe test-taker in his 20s who wore 'AI glasses' during Yonsei essay exam",
+   "summary": [
+    "서울 서대문경찰서가 연세대 논술시험에서 AI 기능이 있는 스마트 안경을 쓴 20대 수험생에 대한 수사에 착수했다.",
+    "연세대는 지난 15일 이 수험생을 위계에 의한 업무방해 혐의로 경찰에 고소했다."
+   ],
+   "summary_en": [
+    "Seoul's Seodaemun Police Station has opened an investigation into a test-taker in his 20s who wore AI-enabled smart glasses during a Yonsei University essay exam.",
+    "Yonsei filed a complaint with police on the 15th, accusing him of obstructing business by deception."
+   ],
+   "expressions": [
+    [
+     "opened an investigation",
+     "open an investigation",
+     "수사에 착수하다"
+    ],
+    [
+     "filed a complaint",
+     "file a complaint",
+     "고소하다"
+    ]
+   ],
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612231124517009",
+   "date_evidence": "URL 202612231124(12/23 11:24 KST)"
+  },
+  {
+   "country": "KR",
+   "category": "re",
+   "no": 1,
+   "title": "한은 \"기준금리 0.75%p 인상 시 수도권 아파트값 최대 11.3% 하락\"",
+   "title_en": "BOK: a 0.75-point rate hike could cut Seoul-area apartment prices by up to 11.3%",
+   "summary": [
+    "한국은행은 23일 하반기 금융안정보고서에서 기준금리를 0.75%포인트 올리면 수도권 아파트 실거래가가 3개월 뒤부터 떨어질 것으로 추정했다.",
+    "하락폭은 1년 뒤 6.5%, 2년 뒤 9.6%이며 3년 차 초기에 11.3%로 가장 클 것으로 봤다."
+   ],
+   "summary_en": [
+    "In its second-half Financial Stability Report on the 23rd, the Bank of Korea estimated that a 0.75-point rate hike would push down actual transaction prices of Seoul-area apartments starting three months later.",
+    "It projected declines of 6.5% after one year and 9.6% after two, peaking at 11.3% early in the third year."
+   ],
+   "expressions": [
+    [
+     "Financial Stability Report",
+     null,
+     "금융안정보고서"
+    ],
+    [
+     "actual transaction prices",
+     "actual transaction price",
+     "실거래가"
+    ],
+    [
+     "push down",
+     null,
+     "끌어내리다"
+    ]
+   ],
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612230919185254",
+   "date_evidence": "URL 202612230919(12/23 09:19 KST), 한은 23일 보고서"
+  },
+  {
+   "country": "KR",
+   "category": "re",
+   "no": 2,
+   "title": "수도권 아파트도 월세가 전세 추월…서울 전월세 1년 새 8.7%↑",
+   "title_en": "Monthly rent overtakes jeonse for Seoul-area apartments; Seoul rents up 8.7% in a year",
+   "summary": [
+    "한은 금융안정보고서에 따르면 수도권 아파트 월세 거래 비중(12개월 이동평균)은 올해 9월 50.1%로 전세를 넘어섰다.",
+    "최근 1년간 서울 전세·월세 가격은 각각 8.7% 올랐고, 수도권 아파트 전월세 매물은 2023년 8월 이후 42.5% 줄었다."
+   ],
+   "summary_en": [
+    "According to the BOK report, monthly rent's share of Seoul-area apartment leases (12-month moving average) hit 50.1% in September, surpassing jeonse.",
+    "Seoul jeonse and monthly rent prices each rose 8.7% over the past year, while rental listings for Seoul-area apartments have fallen 42.5% since August 2023."
+   ],
+   "expressions": [
+    [
+     "moving average",
+     null,
+     "이동평균"
+    ],
+    [
+     "rental listings",
+     "rental listing",
+     "임대 매물"
+    ]
+   ],
+   "media": "아주경제",
+   "url": "https://www.ajunews.com/view/20261223103008726",
+   "date_evidence": "URL 20261223103008(12/23 10:30 KST)"
+  },
+  {
+   "country": "KR",
+   "category": "mob",
+   "no": 1,
+   "title": "현대차그룹, 아틀라스·모셔널 로보택시 티저 공개…CES 2027 겨냥",
+   "title_en": "Hyundai Motor Group unveils Atlas and Motional robotaxi teaser ahead of CES 2027",
+   "summary": [
+    "현대차그룹은 23일 보스턴다이내믹스 휴머노이드 아틀라스가 모셔널의 아이오닉5 기반 로보택시를 배웅하는 25초 티저 영상을 공개했다.",
+    "모셔널은 내년 1월 6~9일 라스베이거스에서 열리는 CES 2027 기간 로보택시 체험 프로그램 등을 준비하고 있다."
+   ],
+   "summary_en": [
+    "Hyundai Motor Group on the 23rd released a 25-second teaser in which Boston Dynamics' humanoid Atlas sees off a Motional robotaxi built on the Ioniq 5.",
+    "Motional is preparing robotaxi ride programs and other events for CES 2027, held Jan. 6-9 in Las Vegas."
+   ],
+   "expressions": [
+    [
+     "sees off",
+     "see off",
+     "배웅하다"
+    ],
+    [
+     "built on",
+     "be built on",
+     "~을 기반으로 하다"
+    ]
+   ],
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612230913549842",
+   "date_evidence": "URL 202612230913(12/23 09:13 KST), 본문 '23일 밝혔다'"
+  },
+  {
+   "country": "KR",
+   "category": "mob",
+   "no": 2,
+   "title": "정의경 국토2차관, 광주 자율주행 실증 점검…\"필요한 지원 아끼지 않겠다\"",
+   "title_en": "Vice Transport Minister Jung Eui-kyung inspects Gwangju autonomous driving pilot, pledges full support",
+   "summary": [
+    "정의경 국토교통부 2차관은 23일 광주미래차모빌리티진흥원을 찾아 현대차·라이드플럭스 실증차량으로 약 25분간 일반도로와 지하차도 등을 시승했다.",
+    "정 차관은 실증 규모가 커질수록 운행관리에서 안전을 최우선으로 해야 한다며 실증 여건 개선과 지원을 약속했다."
+   ],
+   "summary_en": [
+    "Jung Eui-kyung, second vice minister of land, infrastructure and transport, visited Gwangju's future car mobility agency on the 23rd and took a roughly 25-minute test ride in Hyundai and RideFlux pilot vehicles on regular roads and underpasses.",
+    "Jung said safety must come first in fleet operations as pilots scale up, and pledged to improve testing conditions and provide support."
+   ],
+   "expressions": [
+    [
+     "test ride",
+     null,
+     "시승"
+    ],
+    [
+     "come first",
+     null,
+     "최우선이 되다"
+    ],
+    [
+     "scale up",
+     null,
+     "규모가 커지다"
+    ]
+   ],
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612231603239909",
+   "date_evidence": "URL 202612231603(12/23 16:03 KST), 본문 '23일'"
+  },
+  {
+   "country": "KR",
+   "category": "mob",
+   "no": 3,
+   "title": "LG유플러스, 차량용 AI '익시 드라이빙' 출시",
+   "title_en": "LG Uplus launches in-car AI agent 'ixi Driving'",
+   "summary": [
+    "LG유플러스가 차량용 AI 에이전트 '익시 드라이빙'을 출시했으며, 내년 1월 출시 예정인 KG모빌리티 신형 렉스턴 PHEV에 처음 탑재된다."
+   ],
+   "summary_en": [
+    "LG Uplus launched its in-car AI agent 'ixi Driving,' which will debut in KG Mobility's new Rexton PHEV due out in January."
+   ],
+   "expressions": [
+    [
+     "in-car",
+     null,
+     "차량용"
+    ],
+    [
+     "due out",
+     null,
+     "출시 예정인"
+    ]
+   ],
+   "media": "ZDNet Korea",
+   "url": "https://zdnet.co.kr/view/?no=20261223092638",
+   "date_evidence": "URL no=20261223092638(12/23 09:26 KST), 본문 '23일 밝혔다'"
+  },
+  {
+   "country": "US",
+   "category": "econ",
+   "no": 1,
+   "title": "美 11월 근원 PCE 3.4%…3년 만에 최고",
+   "title_en": "Core inflation accelerates to a three-year high in November, Fed's preferred gauge shows",
+   "summary": [
+    "미국 11월 근원 PCE 물가가 전년 대비 3.4% 올라 2023년 11월 이후 가장 큰 폭으로 상승했고, 헤드라인 PCE는 예상치 3.7%를 웃돈 3.8%였다.",
+    "3분기 GDP 성장률 확정치는 연율 4.3%로 예상과 같았다."
+   ],
+   "summary_en": [
+    "U.S. core PCE prices rose 3.4% from a year earlier in November, the biggest jump since November 2023, while headline PCE hit 3.8%, above the 3.7% estimate.",
+    "The final estimate of third-quarter GDP showed a 4.3% annualized growth rate, in line with expectations."
+   ],
+   "expressions": [
+    [
+     "headline PCE",
+     null,
+     "헤드라인(전체) PCE"
+    ],
+    [
+     "annualized growth rate",
+     null,
+     "연율 성장률"
+    ],
+    [
+     "in line with expectations",
+     null,
+     "예상에 부합하는"
+    ]
+   ],
+   "media": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "date_evidence": "URL 2026/12/23(ET), 발표 08:30 ET=12/23 22:30 KST; 파이낸셜뉴스 12/23 23:15 KST 보도(202612232315127220)로 06:00 이전 확인"
+  },
+  {
+   "country": "US",
+   "category": "econ",
+   "no": 2,
+   "title": "트럼프 \"AI 칩 수출통제법, 대규모 무역전쟁 우려\"…서명 여부 유보",
+   "title_en": "Trump warns AI chip export curbs risk a large-scale trade war, holds off on signing",
+   "summary": [
+    "트럼프 대통령은 WSJ 인터뷰에서 의회가 통과시킨 AI 칩 수출통제 법안이 반도체 주가를 떨어뜨리고 \"대규모 무역전쟁\"을 일으킬 수 있다고 말했다.",
+    "서명·거부권 시한은 2027년 1월 2일로 예상되며, 중국 상무부는 법안이 시행되면 단호히 대응하겠다고 경고했다."
+   ],
+   "summary_en": [
+    "President Trump told the WSJ that the AI chip export control bill passed by Congress could drive down chip stocks and cause a \"large-scale trade war.\"",
+    "His deadline to sign or veto is expected to be Jan. 2, 2027, and China's Commerce Ministry warned it would resolutely take countermeasures if the bill is enacted."
+   ],
+   "expressions": [
+    [
+     "drive down",
+     null,
+     "끌어내리다"
+    ],
+    [
+     "take countermeasures",
+     null,
+     "대응 조치를 취하다"
+    ],
+    [
+     "enacted",
+     "enact",
+     "(법을) 시행·제정하다"
+    ]
+   ],
+   "media": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+   "date_evidence": "URL 2026/12/23(ET); 파이낸셜뉴스 12/24 00:03 KST 보도(202612240003426730)로 06:00 이전 확인. 과거(12/23) 법안 통과 이슈의 새 전개(트럼프 경고·중국 대응)"
+  },
+  {
+   "country": "US",
+   "category": "pol",
+   "no": 1,
+   "title": "트럼프 행정부, 적십자 DC 본부 도서관 재단 매각 추진…민주당 \"저지\"",
+   "title_en": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
+   "summary": [
+    "트럼프 행정부가 워싱턴DC 적십자 본부 건물을 트럼프 대통령 도서관 재단에 매각할 계획이다.",
+    "1월 3일 의회 주도권을 잡는 민주당은 저지를 공언했고, 감시단체들도 비판에 나섰다."
+   ],
+   "summary_en": [
+    "The Trump administration plans to sell the Red Cross headquarters in Washington, D.C., to Trump's presidential library foundation.",
+    "Democrats, who take control of Congress on Jan. 3, vowed to block the sale, and watchdog groups also criticized it."
+   ],
+   "expressions": [
+    [
+     "take control of",
+     null,
+     "~의 주도권을 잡다"
+    ],
+    [
+     "vowed to block",
+     "vow to block",
+     "저지를 공언하다"
+    ],
+    [
+     "watchdog groups",
+     "watchdog group",
+     "감시단체"
+    ]
+   ],
+   "media": "NPR",
+   "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+   "date_evidence": "URL 2026/12/22(ET) = 12/22 14:00~12/23 14:00 KST 범위로 기간 내"
+  },
+  {
+   "country": "US",
+   "category": "soc",
+   "no": 1,
+   "title": "대형 겨울폭풍, 연휴 이동 주간 강타",
+   "title_en": "Major winter storm collides with busy holiday travel week",
+   "summary": [
+    "겨울폭풍이 시애틀에 폭설을 뿌려 일요일과 월요일 항공편 수백 편이 취소됐고, 중서부와 평원 지역으로 이동하고 있다.",
+    "연방항공청(FAA)은 수십 년 만에 가장 바쁜 크리스마스 이동 주간을 예상했고, AAA는 1억800만명 이상이 자동차로 이동할 것으로 봤다."
+   ],
+   "summary_en": [
+    "A winter storm dumped snow on Seattle, canceling hundreds of flights on Sunday and Monday, and is now sweeping across the Midwest and the plains.",
+    "The FAA expects the busiest Christmas travel week in decades, and AAA projects more than 108 million people will take road trips."
+   ],
+   "expressions": [
+    [
+     "dumped snow",
+     "dump snow",
+     "폭설을 쏟아붓다"
+    ],
+    [
+     "sweeping across",
+     "sweep across",
+     "휩쓸고 지나가다"
+    ],
+    [
+     "road trips",
+     "road trip",
+     "자동차 여행"
+    ]
+   ],
+   "media": "NPR",
+   "url": "https://www.npr.org/2026/12/22/nx-s1-6088788/major-winter-storm-collides-with-busy-holiday-travel-week",
+   "date_evidence": "URL 2026/12/22(ET) = 12/22 14:00~12/23 14:00 KST 범위로 기간 내"
+  },
+  {
+   "country": "US",
+   "category": "re",
+   "no": 1,
+   "title": "美 11월 신규주택 판매 11.1% 감소…4년여 만에 최저",
+   "title_en": "U.S. new home sales drop to more than four-year low in November",
+   "summary": [
+    "미국 11월 신규주택 판매가 연율 56만2000채로 전월보다 11.1% 줄어 2022년 이후 최저를 기록했다.",
+    "전년 대비로는 25.8% 감소했고, 신규주택 중간가격은 2.3% 오른 41만1800달러였다."
+   ],
+   "summary_en": [
+    "U.S. new home sales fell 11.1% from October to a seasonally adjusted annual pace of 562,000 units in November, the lowest since 2022.",
+    "Sales were down 25.8% from a year earlier, and the median new home price rose 2.3% to $411,800."
+   ],
+   "expressions": [
+    [
+     "new home sales",
+     null,
+     "신규주택 판매"
+    ],
+    [
+     "seasonally adjusted",
+     null,
+     "계절 조정된"
+    ],
+    [
+     "median new home price",
+     null,
+     "신규주택 중간가격"
+    ]
+   ],
+   "media": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/us-new-home-sales-drop-to-more-than-four-year-low-in-november.html",
+   "date_evidence": "URL 2026/12/23(ET), 발표 10:00 ET=12/24 00:00 KST; 파이낸셜뉴스 12/24 02:18 KST 보도(202612240218327319)로 06:00 이전 확인"
+  },
+  {
+   "country": "US",
+   "category": "mob",
+   "no": 1,
+   "title": "우버·위라이드, 자율주행 협력 런던으로 확대",
+   "title_en": "Uber and WeRide expand self-driving vehicle partnership to London",
+   "summary": [
+    "우버는 22일 중국 위라이드가 런던에서 자율주행차 지도 구축과 시험 운행을 시작한다고 밝혔다.",
+    "위라이드는 수주 내 GXR 자율주행차를 런던에 투입할 예정이며, 런던에서는 웨이모·웨이브·바이두·포니닷에이아이도 시험 중이다."
+   ],
+   "summary_en": [
+    "Uber said on the 22nd that China's WeRide will start mapping and testing self-driving vehicles in London.",
+    "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks, joining Waymo, Wayve, Baidu and Pony.ai, which are also testing there."
+   ],
+   "expressions": [
+    [
+     "mapping and testing",
+     null,
+     "지도 구축과 시험 운행"
+    ],
+    [
+     "in the coming weeks",
+     null,
+     "수주 내에"
+    ]
+   ],
+   "media": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+   "date_evidence": "URL 2026/12/22(PT) = 12/22 17:00~12/23 17:00 KST 범위로 기간 내"
+  }
+ ],
+ "headlines": [
+  {
+   "ref": [
+    "KR",
+    "re",
+    0
+   ],
+   "ko": "한은이 기준금리 0.75%포인트 인상 시 수도권 아파트값이 최대 11.3% 떨어질 수 있다고 추정했다",
+   "en": "The BOK estimated that a 0.75-point rate hike could lower Seoul-area apartment prices by up to 11.3%"
+  },
+  {
+   "ref": [
+    "US",
+    "econ",
+    0
+   ],
+   "ko": "미국 11월 근원 PCE 물가가 3.4% 올라 3년 만에 최고를 기록했다",
+   "en": "U.S. core PCE prices rose 3.4% in November, the highest in three years"
+  },
+  {
+   "ref": [
+    "KR",
+    "mob",
+    0
+   ],
+   "ko": "현대차그룹이 CES 2027을 앞두고 아틀라스와 모셔널 로보택시가 등장하는 티저를 공개했다",
+   "en": "Hyundai Motor Group released a teaser featuring Atlas and a Motional robotaxi ahead of CES 2027"
+  }
+ ],
+ "channels": {
+  "news": {
+   "channel": "C0C6NRNGE81",
+   "parent": {
+    "text": "📰 **Daily News Brief** | 2026-12-24 (목)\n_수집 기간: 12/21 06:00 ~ 12/24 06:00 KST_\n\n**오늘의 핵심**\n• 한은이 기준금리 0.75%포인트 인상 시 수도권 아파트값이 최대 11.3% 떨어질 수 있다고 추정했다\n• 미국 11월 근원 PCE 물가가 3.4% 올라 3년 만에 최고를 기록했다\n• 현대차그룹이 CES 2027을 앞두고 아틀라스와 모셔널 로보택시가 등장하는 티저를 공개했다\n\n🧵 상세 뉴스는 스레드에서 분야별로 확인: 🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+    "verified": true,
+    "ts": "1798060045.036049",
+    "result": "posted"
+   },
+   "replies": [
+    {
+     "id": "news+KR+econ+1/1",
+     "verified": true,
+     "ts": "1798060053.962389",
+     "country": "KR",
+     "cat": "econ",
+     "part": 1,
+     "total": 1,
+     "text": "🇰🇷 **한국 · 💰 경제**\n**1. 코스피, 원전·방산 강세에 0.97% 올라 5223.44 마감**\n• 코스피가 23일 전 거래일보다 50.03포인트(0.97%) 오른 5223.44에 마감하며 5200선을 회복했다.\n• EU가 체코 두코바니 원전 보조금 지원을 승인하면서 두산에너빌리티가 7.71% 올랐고, 반도체 대형주는 부진했다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612231558336065)\n\n**2. 피치, 한국 신용등급 'AA-' 유지…\"내년 기준금리 3.75%까지 인상\"**\n• 피치는 23일 한국 국가신용등급을 'AA-', 전망 '안정적'으로 유지했다.\n• 성장률은 올해 3.8%, 내년 3.7%로 전망했고, 현재 3.25%인 기준금리가 내년 상반기 두 차례 인상돼 3.75%에 이를 것으로 내다봤다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612232113037693)",
+     "result": "posted"
+    },
+    {
+     "id": "news+KR+pol+1/1",
+     "verified": true,
+     "ts": "1798060057.810229",
+     "country": "KR",
+     "cat": "pol",
+     "part": 1,
+     "total": 1,
+     "text": "🇰🇷 **한국 · 🏛️ 정치**\n**1. 국힘, 남은 8개 법안 전건 필리버스터…본회의 자동 산회 수순**\n• 국민의힘이 23일 기촉법에만 하려던 필리버스터를 남은 8개 법안 전체로 확대하자 민주당은 합의 파기라고 반발했다.\n• 기촉법 개정안은 국민의힘 불참 속에 통과돼 일몰이 2030년까지 연장됐지만, 정회된 본회의는 24일 0시 자동 산회 수순에 들어갔다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612232320188414)\n\n**2. 국힘, 조희대 탄핵소추 취소 결의안 당론 제출**\n• 국민의힘은 23일 의원총회에서 조 대법원장 탄핵소추 취소 결의안을 당론으로 채택해 국회에 내고 즉시 본회의 상정을 요구했다.\n• 결의안에는 헌재 탄핵심판 청구를 취하하는 내용이 담겼으나, 국회 의결 탄핵소추를 취소한 전례가 없고 현행법에 절차도 명시돼 있지 않다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612231752488518)",
+     "result": "posted"
+    },
+    {
+     "id": "news+KR+soc+1/1",
+     "verified": true,
+     "ts": "1798060062.527639",
+     "country": "KR",
+     "cat": "soc",
+     "part": 1,
+     "total": 1,
+     "text": "🇰🇷 **한국 · 👥 사회**\n**1. 중증장애 7살 딸 시신 3개월 방치…30대 친부 긴급체포**\n• 광주 서부경찰서는 23일 뇌병변 중증장애가 있던 7살 딸의 시신을 약 3개월간 방치한 혐의로 A씨(36)를 긴급체포했다.\n• 경찰은 딸이 9월 21일께 숨진 것으로 추정하며 아동학대치사·사체유기 혐의로 조사하고 구속영장 신청을 검토 중이다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612232329492187)\n\n**2. '조희대 탄핵 규탄' 대학생 총궐기…주최 측 \"8500명 참여\"**\n• 전국 대학 총학생회 공동행동이 23일 신촌에 모여 서강대교를 건너 국회까지 행진한 뒤 여의도에서 본집회를 열었다.\n• 주최 측은 오후 10시 기준 8500명이 참여했다고 밝혔다.\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/23/20261223500297)\n\n**3. 연세대 논술시험서 'AI 안경' 쓴 20대 수험생…경찰 수사 착수**\n• 서울 서대문경찰서가 연세대 논술시험에서 AI 기능이 있는 스마트 안경을 쓴 20대 수험생에 대한 수사에 착수했다.\n• 연세대는 지난 15일 이 수험생을 위계에 의한 업무방해 혐의로 경찰에 고소했다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612231124517009)",
+     "result": "posted"
+    },
+    {
+     "id": "news+KR+re+1/1",
+     "verified": true,
+     "ts": "1798060066.226549",
+     "country": "KR",
+     "cat": "re",
+     "part": 1,
+     "total": 1,
+     "text": "🇰🇷 **한국 · 🏠 부동산**\n**1. 한은 \"기준금리 0.75%p 인상 시 수도권 아파트값 최대 11.3% 하락\"**\n• 한국은행은 23일 하반기 금융안정보고서에서 기준금리를 0.75%포인트 올리면 수도권 아파트 실거래가가 3개월 뒤부터 떨어질 것으로 추정했다.\n• 하락폭은 1년 뒤 6.5%, 2년 뒤 9.6%이며 3년 차 초기에 11.3%로 가장 클 것으로 봤다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612230919185254)\n\n**2. 수도권 아파트도 월세가 전세 추월…서울 전월세 1년 새 8.7%↑**\n• 한은 금융안정보고서에 따르면 수도권 아파트 월세 거래 비중(12개월 이동평균)은 올해 9월 50.1%로 전세를 넘어섰다.\n• 최근 1년간 서울 전세·월세 가격은 각각 8.7% 올랐고, 수도권 아파트 전월세 매물은 2023년 8월 이후 42.5% 줄었다.\n🔗 [아주경제](https://www.ajunews.com/view/20261223103008726)",
+     "result": "posted"
+    },
+    {
+     "id": "news+KR+mob+1/1",
+     "verified": true,
+     "ts": "1798060070.915609",
+     "country": "KR",
+     "cat": "mob",
+     "part": 1,
+     "total": 1,
+     "text": "🇰🇷 **한국 · 🚗 모빌리티**\n**1. 현대차그룹, 아틀라스·모셔널 로보택시 티저 공개…CES 2027 겨냥**\n• 현대차그룹은 23일 보스턴다이내믹스 휴머노이드 아틀라스가 모셔널의 아이오닉5 기반 로보택시를 배웅하는 25초 티저 영상을 공개했다.\n• 모셔널은 내년 1월 6~9일 라스베이거스에서 열리는 CES 2027 기간 로보택시 체험 프로그램 등을 준비하고 있다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612230913549842)\n\n**2. 정의경 국토2차관, 광주 자율주행 실증 점검…\"필요한 지원 아끼지 않겠다\"**\n• 정의경 국토교통부 2차관은 23일 광주미래차모빌리티진흥원을 찾아 현대차·라이드플럭스 실증차량으로 약 25분간 일반도로와 지하차도 등을 시승했다.\n• 정 차관은 실증 규모가 커질수록 운행관리에서 안전을 최우선으로 해야 한다며 실증 여건 개선과 지원을 약속했다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612231603239909)\n\n**3. LG유플러스, 차량용 AI '익시 드라이빙' 출시**\n• LG유플러스가 차량용 AI 에이전트 '익시 드라이빙'을 출시했으며, 내년 1월 출시 예정인 KG모빌리티 신형 렉스턴 PHEV에 처음 탑재된다.\n🔗 [ZDNet Korea](https://zdnet.co.kr/view/?no=20261223092638)",
+     "result": "posted"
+    },
+    {
+     "id": "news+US+econ+1/1",
+     "verified": true,
+     "ts": "1798060078.045159",
+     "country": "US",
+     "cat": "econ",
+     "part": 1,
+     "total": 1,
+     "text": "🇺🇸 **미국 · 💰 경제**\n**1. 美 11월 근원 PCE 3.4%…3년 만에 최고**\n• 미국 11월 근원 PCE 물가가 전년 대비 3.4% 올라 2023년 11월 이후 가장 큰 폭으로 상승했고, 헤드라인 PCE는 예상치 3.7%를 웃돈 3.8%였다.\n• 3분기 GDP 성장률 확정치는 연율 4.3%로 예상과 같았다.\n🔗 [CNBC](https://www.cnbc.com/2026/12/23/pce-inflation-november.html)\n\n**2. 트럼프 \"AI 칩 수출통제법, 대규모 무역전쟁 우려\"…서명 여부 유보**\n• 트럼프 대통령은 WSJ 인터뷰에서 의회가 통과시킨 AI 칩 수출통제 법안이 반도체 주가를 떨어뜨리고 \"대규모 무역전쟁\"을 일으킬 수 있다고 말했다.\n• 서명·거부권 시한은 2027년 1월 2일로 예상되며, 중국 상무부는 법안이 시행되면 단호히 대응하겠다고 경고했다.\n🔗 [CNBC](https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html)",
+     "result": "posted"
+    },
+    {
+     "id": "news+US+pol+1/1",
+     "verified": true,
+     "ts": "1798060080.278839",
+     "country": "US",
+     "cat": "pol",
+     "part": 1,
+     "total": 1,
+     "text": "🇺🇸 **미국 · 🏛️ 정치**\n**1. 트럼프 행정부, 적십자 DC 본부 도서관 재단 매각 추진…민주당 \"저지\"**\n• 트럼프 행정부가 워싱턴DC 적십자 본부 건물을 트럼프 대통령 도서관 재단에 매각할 계획이다.\n• 1월 3일 의회 주도권을 잡는 민주당은 저지를 공언했고, 감시단체들도 비판에 나섰다.\n🔗 [NPR](https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library)",
+     "result": "posted"
+    },
+    {
+     "id": "news+US+soc+1/1",
+     "verified": true,
+     "ts": "1798060082.857699",
+     "country": "US",
+     "cat": "soc",
+     "part": 1,
+     "total": 1,
+     "text": "🇺🇸 **미국 · 👥 사회**\n**1. 대형 겨울폭풍, 연휴 이동 주간 강타**\n• 겨울폭풍이 시애틀에 폭설을 뿌려 일요일과 월요일 항공편 수백 편이 취소됐고, 중서부와 평원 지역으로 이동하고 있다.\n• 연방항공청(FAA)은 수십 년 만에 가장 바쁜 크리스마스 이동 주간을 예상했고, AAA는 1억800만명 이상이 자동차로 이동할 것으로 봤다.\n🔗 [NPR](https://www.npr.org/2026/12/22/nx-s1-6088788/major-winter-storm-collides-with-busy-holiday-travel-week)",
+     "result": "posted"
+    },
+    {
+     "id": "news+US+re+1/1",
+     "verified": true,
+     "ts": "1798060084.918769",
+     "country": "US",
+     "cat": "re",
+     "part": 1,
+     "total": 1,
+     "text": "🇺🇸 **미국 · 🏠 부동산**\n**1. 美 11월 신규주택 판매 11.1% 감소…4년여 만에 최저**\n• 미국 11월 신규주택 판매가 연율 56만2000채로 전월보다 11.1% 줄어 2022년 이후 최저를 기록했다.\n• 전년 대비로는 25.8% 감소했고, 신규주택 중간가격은 2.3% 오른 41만1800달러였다.\n🔗 [CNBC](https://www.cnbc.com/2026/12/23/us-new-home-sales-drop-to-more-than-four-year-low-in-november.html)",
+     "result": "posted"
+    },
+    {
+     "id": "news+US+mob+1/1",
+     "verified": true,
+     "ts": "1798060087.257539",
+     "country": "US",
+     "cat": "mob",
+     "part": 1,
+     "total": 1,
+     "text": "🇺🇸 **미국 · 🚗 모빌리티**\n**1. 우버·위라이드, 자율주행 협력 런던으로 확대**\n• 우버는 22일 중국 위라이드가 런던에서 자율주행차 지도 구축과 시험 운행을 시작한다고 밝혔다.\n• 위라이드는 수주 내 GXR 자율주행차를 런던에 투입할 예정이며, 런던에서는 웨이모·웨이브·바이두·포니닷에이아이도 시험 중이다.\n🔗 [TechCrunch](https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/)",
+     "result": "posted"
+    }
+   ]
+  },
+  "english": {
+   "channel": "C0C6KR1MEEP",
+   "parent": {
+    "text": "📚 **Daily News English Brief** | 2026-12-24 (목)\n_수집 기간: 12/21 06:00 ~ 12/24 06:00 KST_\n\n**Today's Headlines / 오늘의 핵심**\n• The BOK estimated that a 0.75-point rate hike could lower Seoul-area apartment prices by up to 11.3%\n  _한은이 기준금리 0.75%포인트 인상 시 수도권 아파트값이 최대 11.3% 떨어질 수 있다고 추정했다_\n• U.S. core PCE prices rose 3.4% in November, the highest in three years\n  _미국 11월 근원 PCE 물가가 3.4% 올라 3년 만에 최고를 기록했다_\n• Hyundai Motor Group released a teaser featuring Atlas and a Motional robotaxi ahead of CES 2027\n  _현대차그룹이 CES 2027을 앞두고 아틀라스와 모셔널 로보택시가 등장하는 티저를 공개했다_\n\n🧵 Category threads / 스레드에서 분야별 확인: 🇰🇷 Korea·🇺🇸 US (Economy · Politics · Society · Real Estate · Mobility)",
+    "verified": true,
+    "ts": "1798060097.180059",
+    "result": "posted"
+   },
+   "replies": [
+    {
+     "id": "english+KR+econ+1/1",
+     "verified": true,
+     "ts": "1798060106.528099",
+     "country": "KR",
+     "cat": "econ",
+     "part": 1,
+     "total": 1,
+     "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n**1. KOSPI rises 0.97% to close at 5,223.44 on strength in nuclear and defense stocks**\n_코스피, 원전·방산 강세에 0.97% 올라 5223.44 마감_\n• The KOSPI closed at 5,223.44 on the 23rd, up 50.03 points (0.97%), reclaiming the 5,200 level.\n  _코스피가 23일 전 거래일보다 50.03포인트(0.97%) 오른 5223.44에 마감하며 5200선을 회복했다._\n• Doosan Enerbility jumped 7.71% after the EU approved state aid for the Czech Dukovany nuclear project, while large-cap chip stocks lagged.\n  _EU가 체코 두코바니 원전 보조금 지원을 승인하면서 두산에너빌리티가 7.71% 올랐고, 반도체 대형주는 부진했다._\n📝 `reclaiming` (reclaim) 되찾다 · `state aid` 국가 보조금 · `lagged` (lag) 뒤처지다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612231558336065)\n\n**2. Fitch affirms South Korea at 'AA-,' sees policy rate rising to 3.75% next year**\n_피치, 한국 신용등급 'AA-' 유지…\"내년 기준금리 3.75%까지 인상\"_\n• Fitch affirmed South Korea's sovereign credit rating at 'AA-' with a stable outlook on the 23rd.\n  _피치는 23일 한국 국가신용등급을 'AA-', 전망 '안정적'으로 유지했다._\n• It projected growth of 3.8% this year and 3.7% next year, and expects two hikes in the first half to lift the 3.25% policy rate to 3.75%.\n  _성장률은 올해 3.8%, 내년 3.7%로 전망했고, 현재 3.25%인 기준금리가 내년 상반기 두 차례 인상돼 3.75%에 이를 것으로 내다봤다._\n📝 `sovereign credit rating` 국가신용등급 · `stable outlook` 안정적 전망 · `policy rate` 기준금리\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612232113037693)",
+     "result": "posted"
+    },
+    {
+     "id": "english+KR+pol+1/1",
+     "verified": true,
+     "ts": "1798060113.144469",
+     "country": "KR",
+     "cat": "pol",
+     "part": 1,
+     "total": 1,
+     "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n**1. PPP files filibusters on all eight remaining bills, plenary session heads for automatic adjournment**\n_국힘, 남은 8개 법안 전건 필리버스터…본회의 자동 산회 수순_\n• The People Power Party on the 23rd widened its filibuster from the corporate restructuring bill to all eight remaining bills, and the Democratic Party called it a breach of their agreement.\n  _국민의힘이 23일 기촉법에만 하려던 필리버스터를 남은 8개 법안 전체로 확대하자 민주당은 합의 파기라고 반발했다._\n• The restructuring bill passed with the PPP boycotting the vote, extending its sunset to 2030, but the recessed plenary session was set to adjourn automatically at midnight on the 24th.\n  _기촉법 개정안은 국민의힘 불참 속에 통과돼 일몰이 2030년까지 연장됐지만, 정회된 본회의는 24일 0시 자동 산회 수순에 들어갔다._\n📝 `breach of their agreement` (breach of agreement) 합의 파기 · `boycotting the vote` (boycott a vote) 표결에 불참하다 · `sunset` 일몰(법 효력 만료)\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612232320188414)\n\n**2. PPP submits party-line resolution to cancel Chief Justice Jo Hee-de's impeachment**\n_국힘, 조희대 탄핵소추 취소 결의안 당론 제출_\n• The PPP adopted a resolution to cancel Chief Justice Jo's impeachment as its party line on the 23rd, filed it with the National Assembly and demanded an immediate floor vote.\n  _국민의힘은 23일 의원총회에서 조 대법원장 탄핵소추 취소 결의안을 당론으로 채택해 국회에 내고 즉시 본회의 상정을 요구했다._\n• The resolution would withdraw the case from the Constitutional Court, but no impeachment passed by the Assembly has ever been canceled and current law sets out no procedure.\n  _결의안에는 헌재 탄핵심판 청구를 취하하는 내용이 담겼으나, 국회 의결 탄핵소추를 취소한 전례가 없고 현행법에 절차도 명시돼 있지 않다._\n📝 `party line` 당론 · `floor vote` 본회의 표결 · `sets out` (set out) 명시하다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612231752488518)",
+     "result": "posted"
+    },
+    {
+     "id": "english+KR+soc+1/1",
+     "verified": true,
+     "ts": "1798060121.116889",
+     "country": "KR",
+     "cat": "soc",
+     "part": 1,
+     "total": 1,
+     "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n**1. Father in his 30s arrested for leaving body of severely disabled 7-year-old daughter for three months**\n_중증장애 7살 딸 시신 3개월 방치…30대 친부 긴급체포_\n• Police in western Gwangju on the 23rd made an emergency arrest of a 36-year-old man accused of leaving his severely disabled 7-year-old daughter's body for about three months.\n  _광주 서부경찰서는 23일 뇌병변 중증장애가 있던 7살 딸의 시신을 약 3개월간 방치한 혐의로 A씨(36)를 긴급체포했다._\n• Police believe she died around Sept. 21 and are investigating him for child abuse resulting in death and abandoning a body, while weighing an arrest warrant.\n  _경찰은 딸이 9월 21일께 숨진 것으로 추정하며 아동학대치사·사체유기 혐의로 조사하고 구속영장 신청을 검토 중이다._\n📝 `emergency arrest` 긴급체포 · `child abuse resulting in death` 아동학대치사 · `arrest warrant` 구속영장\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612232329492187)\n\n**2. Students rally against Chief Justice Jo's impeachment; organizers say 8,500 took part**\n_'조희대 탄핵 규탄' 대학생 총궐기…주최 측 \"8500명 참여\"_\n• A coalition of university student councils gathered in Sinchon on the 23rd, marched across Sogang Bridge to the National Assembly and held a main rally in Yeouido.\n  _전국 대학 총학생회 공동행동이 23일 신촌에 모여 서강대교를 건너 국회까지 행진한 뒤 여의도에서 본집회를 열었다._\n• Organizers said 8,500 people had joined as of 10 p.m.\n  _주최 측은 오후 10시 기준 8500명이 참여했다고 밝혔다._\n📝 `student councils` (student council) 총학생회 · `main rally` 본집회\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/23/20261223500297)\n\n**3. Police probe test-taker in his 20s who wore 'AI glasses' during Yonsei essay exam**\n_연세대 논술시험서 'AI 안경' 쓴 20대 수험생…경찰 수사 착수_\n• Seoul's Seodaemun Police Station has opened an investigation into a test-taker in his 20s who wore AI-enabled smart glasses during a Yonsei University essay exam.\n  _서울 서대문경찰서가 연세대 논술시험에서 AI 기능이 있는 스마트 안경을 쓴 20대 수험생에 대한 수사에 착수했다._\n• Yonsei filed a complaint with police on the 15th, accusing him of obstructing business by deception.\n  _연세대는 지난 15일 이 수험생을 위계에 의한 업무방해 혐의로 경찰에 고소했다._\n📝 `opened an investigation` (open an investigation) 수사에 착수하다 · `filed a complaint` (file a complaint) 고소하다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612231124517009)",
+     "result": "posted"
+    },
+    {
+     "id": "english+KR+re+1/1",
+     "verified": true,
+     "ts": "1798060127.383169",
+     "country": "KR",
+     "cat": "re",
+     "part": 1,
+     "total": 1,
+     "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n**1. BOK: a 0.75-point rate hike could cut Seoul-area apartment prices by up to 11.3%**\n_한은 \"기준금리 0.75%p 인상 시 수도권 아파트값 최대 11.3% 하락\"_\n• In its second-half Financial Stability Report on the 23rd, the Bank of Korea estimated that a 0.75-point rate hike would push down actual transaction prices of Seoul-area apartments starting three months later.\n  _한국은행은 23일 하반기 금융안정보고서에서 기준금리를 0.75%포인트 올리면 수도권 아파트 실거래가가 3개월 뒤부터 떨어질 것으로 추정했다._\n• It projected declines of 6.5% after one year and 9.6% after two, peaking at 11.3% early in the third year.\n  _하락폭은 1년 뒤 6.5%, 2년 뒤 9.6%이며 3년 차 초기에 11.3%로 가장 클 것으로 봤다._\n📝 `Financial Stability Report` 금융안정보고서 · `actual transaction prices` (actual transaction price) 실거래가 · `push down` 끌어내리다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612230919185254)\n\n**2. Monthly rent overtakes jeonse for Seoul-area apartments; Seoul rents up 8.7% in a year**\n_수도권 아파트도 월세가 전세 추월…서울 전월세 1년 새 8.7%↑_\n• According to the BOK report, monthly rent's share of Seoul-area apartment leases (12-month moving average) hit 50.1% in September, surpassing jeonse.\n  _한은 금융안정보고서에 따르면 수도권 아파트 월세 거래 비중(12개월 이동평균)은 올해 9월 50.1%로 전세를 넘어섰다._\n• Seoul jeonse and monthly rent prices each rose 8.7% over the past year, while rental listings for Seoul-area apartments have fallen 42.5% since August 2023.\n  _최근 1년간 서울 전세·월세 가격은 각각 8.7% 올랐고, 수도권 아파트 전월세 매물은 2023년 8월 이후 42.5% 줄었다._\n📝 `moving average` 이동평균 · `rental listings` (rental listing) 임대 매물\n🔗 [아주경제](https://www.ajunews.com/view/20261223103008726)",
+     "result": "posted"
+    },
+    {
+     "id": "english+KR+mob+1/1",
+     "verified": true,
+     "ts": "1798060135.546719",
+     "country": "KR",
+     "cat": "mob",
+     "part": 1,
+     "total": 1,
+     "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n**1. Hyundai Motor Group unveils Atlas and Motional robotaxi teaser ahead of CES 2027**\n_현대차그룹, 아틀라스·모셔널 로보택시 티저 공개…CES 2027 겨냥_\n• Hyundai Motor Group on the 23rd released a 25-second teaser in which Boston Dynamics' humanoid Atlas sees off a Motional robotaxi built on the Ioniq 5.\n  _현대차그룹은 23일 보스턴다이내믹스 휴머노이드 아틀라스가 모셔널의 아이오닉5 기반 로보택시를 배웅하는 25초 티저 영상을 공개했다._\n• Motional is preparing robotaxi ride programs and other events for CES 2027, held Jan. 6-9 in Las Vegas.\n  _모셔널은 내년 1월 6~9일 라스베이거스에서 열리는 CES 2027 기간 로보택시 체험 프로그램 등을 준비하고 있다._\n📝 `sees off` (see off) 배웅하다 · `built on` (be built on) ~을 기반으로 하다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612230913549842)\n\n**2. Vice Transport Minister Jung Eui-kyung inspects Gwangju autonomous driving pilot, pledges full support**\n_정의경 국토2차관, 광주 자율주행 실증 점검…\"필요한 지원 아끼지 않겠다\"_\n• Jung Eui-kyung, second vice minister of land, infrastructure and transport, visited Gwangju's future car mobility agency on the 23rd and took a roughly 25-minute test ride in Hyundai and RideFlux pilot vehicles on regular roads and underpasses.\n  _정의경 국토교통부 2차관은 23일 광주미래차모빌리티진흥원을 찾아 현대차·라이드플럭스 실증차량으로 약 25분간 일반도로와 지하차도 등을 시승했다._\n• Jung said safety must come first in fleet operations as pilots scale up, and pledged to improve testing conditions and provide support.\n  _정 차관은 실증 규모가 커질수록 운행관리에서 안전을 최우선으로 해야 한다며 실증 여건 개선과 지원을 약속했다._\n📝 `test ride` 시승 · `come first` 최우선이 되다 · `scale up` 규모가 커지다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612231603239909)\n\n**3. LG Uplus launches in-car AI agent 'ixi Driving'**\n_LG유플러스, 차량용 AI '익시 드라이빙' 출시_\n• LG Uplus launched its in-car AI agent 'ixi Driving,' which will debut in KG Mobility's new Rexton PHEV due out in January.\n  _LG유플러스가 차량용 AI 에이전트 '익시 드라이빙'을 출시했으며, 내년 1월 출시 예정인 KG모빌리티 신형 렉스턴 PHEV에 처음 탑재된다._\n📝 `in-car` 차량용 · `due out` 출시 예정인\n🔗 [ZDNet Korea](https://zdnet.co.kr/view/?no=20261223092638)",
+     "result": "posted"
+    },
+    {
+     "id": "english+US+econ+1/1",
+     "verified": true,
+     "ts": "1798060144.489059",
+     "country": "US",
+     "cat": "econ",
+     "part": 1,
+     "total": 1,
+     "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n**1. Core inflation accelerates to a three-year high in November, Fed's preferred gauge shows**\n_美 11월 근원 PCE 3.4%…3년 만에 최고_\n• U.S. core PCE prices rose 3.4% from a year earlier in November, the biggest jump since November 2023, while headline PCE hit 3.8%, above the 3.7% estimate.\n  _미국 11월 근원 PCE 물가가 전년 대비 3.4% 올라 2023년 11월 이후 가장 큰 폭으로 상승했고, 헤드라인 PCE는 예상치 3.7%를 웃돈 3.8%였다._\n• The final estimate of third-quarter GDP showed a 4.3% annualized growth rate, in line with expectations.\n  _3분기 GDP 성장률 확정치는 연율 4.3%로 예상과 같았다._\n📝 `headline PCE` 헤드라인(전체) PCE · `annualized growth rate` 연율 성장률 · `in line with expectations` 예상에 부합하는\n🔗 [CNBC](https://www.cnbc.com/2026/12/23/pce-inflation-november.html)\n\n**2. Trump warns AI chip export curbs risk a large-scale trade war, holds off on signing**\n_트럼프 \"AI 칩 수출통제법, 대규모 무역전쟁 우려\"…서명 여부 유보_\n• President Trump told the WSJ that the AI chip export control bill passed by Congress could drive down chip stocks and cause a \"large-scale trade war.\"\n  _트럼프 대통령은 WSJ 인터뷰에서 의회가 통과시킨 AI 칩 수출통제 법안이 반도체 주가를 떨어뜨리고 \"대규모 무역전쟁\"을 일으킬 수 있다고 말했다._\n• His deadline to sign or veto is expected to be Jan. 2, 2027, and China's Commerce Ministry warned it would resolutely take countermeasures if the bill is enacted.\n  _서명·거부권 시한은 2027년 1월 2일로 예상되며, 중국 상무부는 법안이 시행되면 단호히 대응하겠다고 경고했다._\n📝 `drive down` 끌어내리다 · `take countermeasures` 대응 조치를 취하다 · `enacted` (enact) (법을) 시행·제정하다\n🔗 [CNBC](https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html)",
+     "result": "posted"
+    },
+    {
+     "id": "english+US+pol+1/1",
+     "verified": true,
+     "ts": "1798060147.839179",
+     "country": "US",
+     "cat": "pol",
+     "part": 1,
+     "total": 1,
+     "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n**1. Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation**\n_트럼프 행정부, 적십자 DC 본부 도서관 재단 매각 추진…민주당 \"저지\"_\n• The Trump administration plans to sell the Red Cross headquarters in Washington, D.C., to Trump's presidential library foundation.\n  _트럼프 행정부가 워싱턴DC 적십자 본부 건물을 트럼프 대통령 도서관 재단에 매각할 계획이다._\n• Democrats, who take control of Congress on Jan. 3, vowed to block the sale, and watchdog groups also criticized it.\n  _1월 3일 의회 주도권을 잡는 민주당은 저지를 공언했고, 감시단체들도 비판에 나섰다._\n📝 `take control of` ~의 주도권을 잡다 · `vowed to block` (vow to block) 저지를 공언하다 · `watchdog groups` (watchdog group) 감시단체\n🔗 [NPR](https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library)",
+     "result": "posted"
+    },
+    {
+     "id": "english+US+soc+1/1",
+     "verified": true,
+     "ts": "1798060151.540769",
+     "country": "US",
+     "cat": "soc",
+     "part": 1,
+     "total": 1,
+     "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n**1. Major winter storm collides with busy holiday travel week**\n_대형 겨울폭풍, 연휴 이동 주간 강타_\n• A winter storm dumped snow on Seattle, canceling hundreds of flights on Sunday and Monday, and is now sweeping across the Midwest and the plains.\n  _겨울폭풍이 시애틀에 폭설을 뿌려 일요일과 월요일 항공편 수백 편이 취소됐고, 중서부와 평원 지역으로 이동하고 있다._\n• The FAA expects the busiest Christmas travel week in decades, and AAA projects more than 108 million people will take road trips.\n  _연방항공청(FAA)은 수십 년 만에 가장 바쁜 크리스마스 이동 주간을 예상했고, AAA는 1억800만명 이상이 자동차로 이동할 것으로 봤다._\n📝 `dumped snow` (dump snow) 폭설을 쏟아붓다 · `sweeping across` (sweep across) 휩쓸고 지나가다 · `road trips` (road trip) 자동차 여행\n🔗 [NPR](https://www.npr.org/2026/12/22/nx-s1-6088788/major-winter-storm-collides-with-busy-holiday-travel-week)",
+     "result": "posted"
+    },
+    {
+     "id": "english+US+re+1/1",
+     "verified": true,
+     "ts": "1798060154.740409",
+     "country": "US",
+     "cat": "re",
+     "part": 1,
+     "total": 1,
+     "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n**1. U.S. new home sales drop to more than four-year low in November**\n_美 11월 신규주택 판매 11.1% 감소…4년여 만에 최저_\n• U.S. new home sales fell 11.1% from October to a seasonally adjusted annual pace of 562,000 units in November, the lowest since 2022.\n  _미국 11월 신규주택 판매가 연율 56만2000채로 전월보다 11.1% 줄어 2022년 이후 최저를 기록했다._\n• Sales were down 25.8% from a year earlier, and the median new home price rose 2.3% to $411,800.\n  _전년 대비로는 25.8% 감소했고, 신규주택 중간가격은 2.3% 오른 41만1800달러였다._\n📝 `new home sales` 신규주택 판매 · `seasonally adjusted` 계절 조정된 · `median new home price` 신규주택 중간가격\n🔗 [CNBC](https://www.cnbc.com/2026/12/23/us-new-home-sales-drop-to-more-than-four-year-low-in-november.html)",
+     "result": "posted"
+    },
+    {
+     "id": "english+US+mob+1/1",
+     "verified": true,
+     "ts": "1798060158.049109",
+     "country": "US",
+     "cat": "mob",
+     "part": 1,
+     "total": 1,
+     "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n**1. Uber and WeRide expand self-driving vehicle partnership to London**\n_우버·위라이드, 자율주행 협력 런던으로 확대_\n• Uber said on the 22nd that China's WeRide will start mapping and testing self-driving vehicles in London.\n  _우버는 22일 중국 위라이드가 런던에서 자율주행차 지도 구축과 시험 운행을 시작한다고 밝혔다._\n• WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks, joining Waymo, Wayve, Baidu and Pony.ai, which are also testing there.\n  _위라이드는 수주 내 GXR 자율주행차를 런던에 투입할 예정이며, 런던에서는 웨이모·웨이브·바이두·포니닷에이아이도 시험 중이다._\n📝 `mapping and testing` 지도 구축과 시험 운행 · `in the coming weeks` 수주 내에\n🔗 [TechCrunch](https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/)",
+     "result": "posted"
+    }
+   ]
+  }
+ }
+}
