@@ -1,0 +1,519 @@
+{
+ "date": "2026-12-25",
+ "period": "12/22 06:00 ~ 12/25 06:00 KST",
+ "articles": [
+  {
+   "country": "KR",
+   "category": "경제",
+   "title_ko": "대출금리 오르자 소비심리 석 달째 내리막…주택가격전망 12p 급락",
+   "title_en": "Consumer sentiment falls for a third month as lending rates rise; housing price outlook plunges 12 points",
+   "summary": [
+    "한국은행 12월 소비자동향조사에서 소비자심리지수는 102.0으로 전월(103.1)보다 1.1포인트 하락했다.",
+    "석 달 연속 하락해 4월 이후 8개월 만에 최저를 기록했고, 주택가격전망지수는 12포인트 급락했다."
+   ],
+   "summary_en": [
+    "The consumer sentiment index fell 1.1 points from 103.1 to 102.0 in December, according to the Bank of Korea's consumer survey.",
+    "It was a third straight monthly decline and the lowest in eight months since April, while the housing price outlook index plunged 12 points."
+   ],
+   "expressions": [
+    "`consumer sentiment` 소비자 심리",
+    "`straight monthly decline` 연속 월간 하락",
+    "`housing price outlook` 주택가격 전망"
+   ],
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612231706098534",
+   "date_evidence": "URL 202612231706 = 2026-12-23 17:06 KST"
+  },
+  {
+   "country": "KR",
+   "category": "경제",
+   "title_ko": "코스피, 성탄 연휴 앞두고 0.44% 오른 5246.43 마감",
+   "title_en": "KOSPI closes up 0.44% at 5,246.43 ahead of the Christmas holiday",
+   "summary": [
+    "코스피가 24일 기관 순매수에 힘입어 22.99포인트(0.44%) 오른 5246.43에 마감하며 이틀째 강세를 보였다.",
+    "외국인 매도세에 장중 상승폭을 줄였고, 코스닥은 0.45% 내린 737.23으로 마감했다."
+   ],
+   "summary_en": [
+    "The KOSPI rose 22.99 points, or 0.44%, to 5,246.43 on the 24th, gaining for a second day on institutional buying.",
+    "Foreign selling trimmed its intraday gains, while the KOSDAQ slipped 0.45% to 737.23."
+   ],
+   "expressions": [
+    "`institutional buying` 기관 매수",
+    "`trimmed its intraday gains` (trim) 장중 상승폭을 줄이다",
+    "`slipped` (slip) 소폭 하락하다"
+   ],
+   "media": "서울신문",
+   "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/24/20261224500212",
+   "date_evidence": "URL 2026/12/24 장 마감 기사(KST 12/24, 기간 중간일)"
+  },
+  {
+   "country": "KR",
+   "category": "정치",
+   "title_ko": "李대통령 \"기득권 저항·부당압력에 주저 말라\"",
+   "title_en": "President Lee: \"Don't hesitate in the face of vested interests' resistance or undue pressure\"",
+   "summary": [
+    "이재명 대통령은 24일 수석보좌관회의에서 기득권 저항과 부당한 압력에 주저하지 말고 정책을 과감히 추진하라고 주문했다.",
+    "한국은행 등 공공기관 지방 이전 반발에 대해서는 \"독립성은 소재지에 따라 결정되는 것이 아니다\"라고 말했다."
+   ],
+   "summary_en": [
+    "At a senior secretaries' meeting on the 24th, President Lee Jae-myung told aides to push policies boldly without hesitating over vested interests' resistance or undue pressure.",
+    "Responding to pushback against relocating public institutions such as the Bank of Korea, he said \"independence is not determined by location.\""
+   ],
+   "expressions": [
+    "`vested interests` 기득권",
+    "`undue pressure` 부당한 압력",
+    "`pushback` 반발"
+   ],
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612241441441675",
+   "date_evidence": "URL 202612241441 = 2026-12-24 14:41 KST"
+  },
+  {
+   "country": "KR",
+   "category": "정치",
+   "title_ko": "본회의 자동 산회…여야, 29일 본회의 놓고 신경전",
+   "title_en": "Plenary session automatically adjourned; parties spar over a Dec. 29 session",
+   "summary": [
+    "24일 0시 국회 본회의가 자동 산회하면서 일몰법안의 연내 처리 여부가 불투명해졌다.",
+    "민주당은 29일 본회의를 열어 민생법안과 파병동의안 등을 처리한다는 방침이다.",
+    "정점식 국민의힘 원내대표는 29일 전에 본회의를 열자며 파병동의안에는 필리버스터를 하지 않겠다고 밝혔다."
+   ],
+   "summary_en": [
+    "The National Assembly plenary session was automatically adjourned at midnight on the 24th, leaving year-end passage of sunset bills uncertain.",
+    "The Democratic Party plans to pass livelihood bills and troop dispatch motions at a plenary session on the 29th.",
+    "People Power Party floor leader Jeong Jeom-sig called for a session before the 29th, pledging not to filibuster the troop dispatch motions."
+   ],
+   "expressions": [
+    "`automatically adjourned` 자동 산회된",
+    "`sunset bills` 일몰 법안",
+    "`floor leader` 원내대표"
+   ],
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612241103432078",
+   "date_evidence": "URL 202612241103 = 2026-12-24 11:03 KST"
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "title_ko": "청주 야산서 여고생 숨진 채 발견…경찰 수사",
+   "title_en": "High school girl found dead on a Cheongju hillside; police investigating",
+   "summary": [
+    "24일 새벽 치매 노인 실종 신고로 수색하던 경찰이 청주시 서원구 야산에서 숨진 A양(17)을 발견했다.",
+    "경찰은 국과수에 부검을 의뢰하고 범죄 관련성 등 모든 가능성을 열어두고 조사 중이다."
+   ],
+   "summary_en": [
+    "Police searching for a missing elderly person with dementia found a 17-year-old girl dead on a hillside in Seowon-gu, Cheongju, early on the 24th.",
+    "Police requested an autopsy from the National Forensic Service and are looking into all possibilities, including foul play."
+   ],
+   "expressions": [
+    "`found dead` 숨진 채 발견된",
+    "`requested an autopsy` (request) 부검을 의뢰하다",
+    "`foul play` 범죄 행위"
+   ],
+   "media": "서울신문",
+   "url": "https://www.seoul.co.kr/news/society/2026/12/24/20261224500119",
+   "date_evidence": "URL 2026/12/24, 24일 새벽 사건 보도"
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "title_ko": "치매母 121회 폭행해 숨지게 한 아들, 항소심도 징역 6년",
+   "title_en": "Appeals court upholds six-year sentence for son who beat his mother with dementia to death",
+   "summary": [
+    "수원고법은 24일 치매를 앓던 80대 어머니를 121차례 폭행해 숨지게 하고 강제추행한 혐의로 기소된 50대 아들에게 1심과 같은 징역 6년을 선고했다.",
+    "범행은 2025년 9~12월 용인 자택에서 이뤄졌고 집 안 홈캠에 폭행·추행 장면이 담겼다."
+   ],
+   "summary_en": [
+    "On the 24th, the Suwon High Court upheld a six-year prison term for a man in his 50s who beat his mother in her 80s with dementia 121 times, causing her death, and sexually assaulted her.",
+    "The abuse took place from September to December 2025 at their home in Yongin and was captured on an in-home camera."
+   ],
+   "expressions": [
+    "`upheld` (uphold) 유지하다",
+    "`prison term` 징역형",
+    "`in-home camera` 홈캠"
+   ],
+   "media": "서울신문",
+   "url": "https://www.seoul.co.kr/news/society/law/2026/12/24/20261224500227",
+   "date_evidence": "URL 2026/12/24, 24일 선고 보도"
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "title_ko": "'차박'하던 연인 숨진 채 발견…내부엔 캠핑용 가스난로",
+   "title_en": "Couple found dead in a van while car camping, with a camping gas heater inside",
+   "summary": [
+    "충북 괴산 쌍곡계곡 공터에 세워진 승합차 안에서 40대·50대 연인이 숨진 채 발견됐다.",
+    "경찰은 두 사람이 난로를 켜고 잠을 자다 변을 당한 것으로 보고 정확한 경위를 조사하고 있다."
+   ],
+   "summary_en": [
+    "A couple in their 40s and 50s were found dead in a van parked on a lot near Ssanggok Valley in Goesan, North Chungcheong Province.",
+    "Police believe they died after falling asleep with the heater on and are investigating the exact circumstances."
+   ],
+   "expressions": [
+    "`car camping` 차박",
+    "`falling asleep` (fall asleep) 잠들다",
+    "`exact circumstances` 정확한 경위"
+   ],
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612241055455887",
+   "date_evidence": "URL 202612241055 = 2026-12-24 10:55 KST"
+  },
+  {
+   "country": "KR",
+   "category": "부동산",
+   "title_ko": "서울 아파트값 0.11% 내려 4주째 하락…송파 0.73%↓",
+   "title_en": "Seoul apartment prices drop 0.11% for a fourth week; Songpa down 0.73%",
+   "summary": [
+    "한국부동산원에 따르면 12월 셋째 주 서울 아파트 매매가격은 0.11% 내려 4주째 낙폭을 키웠다.",
+    "송파구가 0.73% 내려 25개 자치구 중 낙폭이 가장 컸고, 하락 자치구는 10곳에서 12곳으로 늘었다.",
+    "서울 전셋값은 0.03% 올라 전주(0.06%)의 절반 수준으로 상승폭이 줄었다."
+   ],
+   "summary_en": [
+    "Seoul apartment prices fell 0.11% in the third week of December, widening their decline for a fourth week, according to the Korea Real Estate Board.",
+    "Songpa-gu fell 0.73%, the steepest drop among 25 districts, and the number of declining districts rose from 10 to 12.",
+    "Seoul jeonse prices rose 0.03%, about half the previous week's 0.06% gain."
+   ],
+   "expressions": [
+    "`widening their decline` (widen) 낙폭을 키우다",
+    "`steepest drop` 가장 큰 낙폭"
+   ],
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612241044553439",
+   "date_evidence": "URL 202612241044 = 2026-12-24 10:44 KST"
+  },
+  {
+   "country": "KR",
+   "category": "모빌리티",
+   "title_ko": "골드만삭스, 티맵모빌리티 경영권 인수…약 6000억원",
+   "title_en": "Goldman Sachs to take control of TMAP Mobility for about 600 billion won",
+   "summary": [
+    "골드만삭스가 국내 내비게이션 1위 사업자 티맵모빌리티 경영권을 약 6000억원에 인수한다.",
+    "SK스퀘어가 어펄마캐피탈·이스트브릿지파트너스 보유 지분 21.7%를 사들여 91.5%로 높인 뒤 81.5%포인트를 골드만삭스에 넘긴다.",
+    "거래 후 지분은 골드만삭스 81.5%, SK스퀘어 10%, KB국민은행 7.1%로 바뀌고 SK스퀘어는 2대 주주로 남는다."
+   ],
+   "summary_en": [
+    "Goldman Sachs will acquire control of TMAP Mobility, Korea's top navigation operator, for about 600 billion won.",
+    "SK Square will first buy the 21.7% stake held by Affirma Capital and Eastbridge Partners, raising its holding to 91.5%, then sell 81.5 percentage points to Goldman.",
+    "After the deal, Goldman will own 81.5%, SK Square 10% and KB Kookmin Bank 7.1%, with SK Square remaining the second-largest shareholder."
+   ],
+   "expressions": [
+    "`acquire control` 경영권을 인수하다",
+    "`percentage points` 퍼센트포인트",
+    "`second-largest shareholder` 2대 주주"
+   ],
+   "media": "ZDNet Korea",
+   "url": "https://zdnet.co.kr/view/?no=20261224170634",
+   "date_evidence": "URL no=20261224170634 = 2026-12-24 17:06 KST"
+  },
+  {
+   "country": "US",
+   "category": "경제",
+   "title_ko": "미·중, 무역 휴전 6개월 연장",
+   "title_en": "U.S. and China extend trade truce by six months",
+   "summary": [
+    "스콧 베선트 재무장관과 제이미슨 그리어 무역대표부(USTR) 대표는 23일(현지시간) 1월 10일 만료 예정이던 무역 휴전을 2027년 7월 10일까지 연장한다고 발표했다.",
+    "2025년 10월 부산 합의에 따라 미국은 무역 제한을 완화했고, 중국은 핵심 광물 수출 통제를 풀고 미국 농산물 구매 확대를 약속했다."
+   ],
+   "summary_en": [
+    "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on the 23rd that the trade truce set to expire Jan. 10 will be extended to July 10, 2027.",
+    "Under the October 2025 Busan deal, Washington eased trade curbs while Beijing relaxed critical mineral export controls and pledged more U.S. farm purchases."
+   ],
+   "expressions": [
+    "`trade truce` 무역 휴전",
+    "`set to expire` 만료 예정인",
+    "`critical mineral` 핵심 광물"
+   ],
+   "media": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+   "date_evidence": "URL 2026/12/23 ET(=12/23 14:00~12/24 14:00 KST), 발표 수요일 12/23"
+  },
+  {
+   "country": "US",
+   "category": "정치",
+   "title_ko": "트럼프 \"이스라엘 에이젠코트 총리와 이란 추가 군사행동 즉각 계획 없어\"",
+   "title_en": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+   "summary": [
+    "트럼프 대통령은 22일(현지시간) 마러라고에서 가디 에이젠코트 이스라엘 신임 총리와 회담한 뒤 이란에 대한 새 공격 계획은 당장 없다고 말했다.",
+    "그는 이란이 \"사실상 항복\"하지 않으면 결정을 내리겠다며 여지를 남겼고, 양국은 이란 전략 공동팀을 꾸리기로 했다."
+   ],
+   "summary_en": [
+    "After meeting new Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago on the 22nd, Trump said there was no immediate plan for new strikes on Iran.",
+    "He left the door open, saying a decision would come if Iran does not \"virtually surrender,\" and the two sides agreed to form a joint team on Iran strategy."
+   ],
+   "expressions": [
+    "`left the door open` (leave the door open) 여지를 남기다",
+    "`virtually surrender` 사실상 항복하다",
+    "`joint team` 공동팀"
+   ],
+   "media": "NPR",
+   "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+   "date_evidence": "URL 2026/12/23 ET, 회담 화요일 12/22 ET(=12/23 KST)"
+  },
+  {
+   "country": "US",
+   "category": "사회",
+   "title_ko": "크리스마스이브 여행객, 항공편 지연·도로 침수 겪어",
+   "title_en": "Christmas Eve travelers face delayed flights and flooded roads",
+   "summary": [
+    "폭설과 폭우가 크리스마스 연휴 이동을 엉망으로 만들어 여행객들이 항공편 지연과 도로 침수를 겪었다."
+   ],
+   "summary_en": [
+    "Snow and heavy rain made a mess of Christmas holiday travel, leaving travelers facing delayed flights and flooded roads."
+   ],
+   "expressions": [
+    "`made a mess of` (make a mess of) 엉망으로 만들다",
+    "`flooded roads` 침수된 도로"
+   ],
+   "media": "NPR",
+   "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+   "date_evidence": "URL 2026/12/23 ET. 12/24 브리핑의 서부·중서부 폭풍 기사 이후 크리스마스이브 이동 차질로 새 전개"
+  },
+  {
+   "country": "US",
+   "category": "부동산",
+   "title_ko": "美 30년 고정 모기지 금리 7.21%로 상승",
+   "title_en": "30-year fixed mortgage rate rises to 7.21%",
+   "summary": [
+    "프레디맥에 따르면 24일 30년 고정 모기지 평균 금리는 7.21%로 전주(7.15%)보다 오르고 1년 전(6.18%)보다 높았다.",
+    "15년 고정 금리는 평균 6.59%였고, 샘 카터 수석이코노미스트는 금리가 크리스마스를 앞두고 좁은 범위에 머물러 있다고 말했다."
+   ],
+   "summary_en": [
+    "Freddie Mac said on the 24th the average 30-year fixed mortgage rate rose to 7.21% from 7.15% a week earlier, above 6.18% a year ago.",
+    "The 15-year fixed rate averaged 6.59%, and chief economist Sam Khater said rates remain within a narrow range ahead of Christmas."
+   ],
+   "expressions": [
+    "`fixed mortgage rate` 고정 모기지 금리",
+    "`narrow range` 좁은 범위"
+   ],
+   "media": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/real-estate/articles/mortgage-rates-average-7-21-170000445.html",
+   "date_evidence": "프레디맥 12/24(목) 발표, 기사 ID 170000 = 17:00 UTC(12/24 12:00 ET = 12/25 02:00 KST, 기간 내)"
+  },
+  {
+   "country": "US",
+   "category": "모빌리티",
+   "title_ko": "테슬라, 첫 사이버캡 개인 고객에 인도",
+   "title_en": "Tesla delivers its first Cybercab to a private customer",
+   "summary": [
+    "테슬라가 첫 사이버캡을 오스틴 테슬라 오너스 클럽 창립자 매트 홈에게 인도했다.",
+    "테슬라는 일부 개인 구매자에게 2만9990달러에 월 299달러 구독료를 받고 판매하며, 연방 규제당국은 차량 안전기준 충족 여부를 조사하고 있다."
+   ],
+   "summary_en": [
+    "Tesla delivered its first Cybercab to Matt Holm, founder of the Tesla Owners Club of Austin.",
+    "Tesla is selling it to select private buyers for $29,990 plus a $299 monthly subscription, while federal regulators probe whether it meets vehicle safety standards."
+   ],
+   "expressions": [
+    "`private customer` 개인 고객",
+    "`monthly subscription` 월 구독료",
+    "`safety standards` 안전기준"
+   ],
+   "media": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
+   "date_evidence": "URL 2026/12/23 (PT/ET 12/23 = 12/23~12/24 KST)"
+  },
+  {
+   "country": "US",
+   "category": "모빌리티",
+   "title_ko": "루시드, 우버용 상용 로보택시 첫 출하",
+   "title_en": "Lucid ships its first commercial-ready robotaxis for Uber",
+   "summary": [
+    "루시드가 우버가 운영할 상용 로보택시 첫 물량을 캘리포니아로 출하했으며, 누로의 자율주행 기술을 얹은 그래비티 양산형이다."
+   ],
+   "summary_en": [
+    "Lucid shipped its first batch of commercial-ready robotaxis to California, production versions of the Gravity that Uber will operate with Nuro's autonomous tech."
+   ],
+   "expressions": [
+    "`first batch` 첫 물량",
+    "`commercial-ready` 상용화 준비가 된",
+    "`production versions` 양산형"
+   ],
+   "media": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber",
+   "date_evidence": "URL 2026/12/23 (12/23~12/24 KST)"
+  }
+ ],
+ "headlines": [
+  [
+   "골드만삭스가 티맵모빌리티 지분 81.5%를 약 6000억원에 인수해 경영권을 확보한다",
+   "Goldman Sachs will take control of TMAP Mobility by acquiring an 81.5% stake for about 600 billion won"
+  ],
+  [
+   "서울 아파트값이 0.11% 내려 4주째 하락했고 송파구는 0.73% 떨어졌다",
+   "Seoul apartment prices fell 0.11% for a fourth week, with Songpa-gu down 0.73%"
+  ],
+  [
+   "미국과 중국이 무역 휴전을 6개월 연장해 2027년 7월 10일까지 이어간다",
+   "The U.S. and China extended their trade truce by six months to July 10, 2027"
+  ]
+ ],
+ "channels": {
+  "news": {
+   "channel": "C0C6NRNGE81",
+   "parent": {
+    "text": "📰 **Daily News Brief** | 2026-12-25 (금)\n_수집 기간: 12/22 06:00 ~ 12/25 06:00 KST_\n\n**오늘의 핵심**\n• 골드만삭스가 티맵모빌리티 지분 81.5%를 약 6000억원에 인수해 경영권을 확보한다\n• 서울 아파트값이 0.11% 내려 4주째 하락했고 송파구는 0.73% 떨어졌다\n• 미국과 중국이 무역 휴전을 6개월 연장해 2027년 7월 10일까지 이어간다\n\n🧵 상세 뉴스는 스레드에서 분야별로 확인: 🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+    "length": 295,
+    "verified": true,
+    "posted": true,
+    "ts": "1798146498.656839"
+   },
+   "replies": [
+    {
+     "id": "news+KR+경제+1/1",
+     "text": "🇰🇷 **한국 · 💰 경제**\n**1. 대출금리 오르자 소비심리 석 달째 내리막…주택가격전망 12p 급락**\n• 한국은행 12월 소비자동향조사에서 소비자심리지수는 102.0으로 전월(103.1)보다 1.1포인트 하락했다.\n• 석 달 연속 하락해 4월 이후 8개월 만에 최저를 기록했고, 주택가격전망지수는 12포인트 급락했다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612231706098534)\n\n**2. 코스피, 성탄 연휴 앞두고 0.44% 오른 5246.43 마감**\n• 코스피가 24일 기관 순매수에 힘입어 22.99포인트(0.44%) 오른 5246.43에 마감하며 이틀째 강세를 보였다.\n• 외국인 매도세에 장중 상승폭을 줄였고, 코스닥은 0.45% 내린 737.23으로 마감했다.\n🔗 [서울신문](https://www.seoul.co.kr/news/economy/securities/2026/12/24/20261224500212)",
+     "length": 489,
+     "posted": true,
+     "ts": "1798146509.092599"
+    },
+    {
+     "id": "news+KR+정치+1/1",
+     "text": "🇰🇷 **한국 · 🏛️ 정치**\n**1. 李대통령 \"기득권 저항·부당압력에 주저 말라\"**\n• 이재명 대통령은 24일 수석보좌관회의에서 기득권 저항과 부당한 압력에 주저하지 말고 정책을 과감히 추진하라고 주문했다.\n• 한국은행 등 공공기관 지방 이전 반발에 대해서는 \"독립성은 소재지에 따라 결정되는 것이 아니다\"라고 말했다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612241441441675)\n\n**2. 본회의 자동 산회…여야, 29일 본회의 놓고 신경전**\n• 24일 0시 국회 본회의가 자동 산회하면서 일몰법안의 연내 처리 여부가 불투명해졌다.\n• 민주당은 29일 본회의를 열어 민생법안과 파병동의안 등을 처리한다는 방침이다.\n• 정점식 국민의힘 원내대표는 29일 전에 본회의를 열자며 파병동의안에는 필리버스터를 하지 않겠다고 밝혔다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612241103432078)",
+     "length": 494,
+     "posted": true,
+     "ts": "1798146512.587319"
+    },
+    {
+     "id": "news+KR+사회+1/1",
+     "text": "🇰🇷 **한국 · 👥 사회**\n**1. 청주 야산서 여고생 숨진 채 발견…경찰 수사**\n• 24일 새벽 치매 노인 실종 신고로 수색하던 경찰이 청주시 서원구 야산에서 숨진 A양(17)을 발견했다.\n• 경찰은 국과수에 부검을 의뢰하고 범죄 관련성 등 모든 가능성을 열어두고 조사 중이다.\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/24/20261224500119)\n\n**2. 치매母 121회 폭행해 숨지게 한 아들, 항소심도 징역 6년**\n• 수원고법은 24일 치매를 앓던 80대 어머니를 121차례 폭행해 숨지게 하고 강제추행한 혐의로 기소된 50대 아들에게 1심과 같은 징역 6년을 선고했다.\n• 범행은 2025년 9~12월 용인 자택에서 이뤄졌고 집 안 홈캠에 폭행·추행 장면이 담겼다.\n🔗 [서울신문](https://www.seoul.co.kr/news/society/law/2026/12/24/20261224500227)\n\n**3. '차박'하던 연인 숨진 채 발견…내부엔 캠핑용 가스난로**\n• 충북 괴산 쌍곡계곡 공터에 세워진 승합차 안에서 40대·50대 연인이 숨진 채 발견됐다.\n• 경찰은 두 사람이 난로를 켜고 잠을 자다 변을 당한 것으로 보고 정확한 경위를 조사하고 있다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612241055455887)",
+     "length": 698,
+     "posted": true,
+     "ts": "1798146517.300619"
+    },
+    {
+     "id": "news+KR+부동산+1/1",
+     "text": "🇰🇷 **한국 · 🏠 부동산**\n**1. 서울 아파트값 0.11% 내려 4주째 하락…송파 0.73%↓**\n• 한국부동산원에 따르면 12월 셋째 주 서울 아파트 매매가격은 0.11% 내려 4주째 낙폭을 키웠다.\n• 송파구가 0.73% 내려 25개 자치구 중 낙폭이 가장 컸고, 하락 자치구는 10곳에서 12곳으로 늘었다.\n• 서울 전셋값은 0.03% 올라 전주(0.06%)의 절반 수준으로 상승폭이 줄었다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612241044553439)",
+     "length": 285,
+     "posted": true,
+     "ts": "1798146519.736999"
+    },
+    {
+     "id": "news+KR+모빌리티+1/1",
+     "text": "🇰🇷 **한국 · 🚗 모빌리티**\n**1. 골드만삭스, 티맵모빌리티 경영권 인수…약 6000억원**\n• 골드만삭스가 국내 내비게이션 1위 사업자 티맵모빌리티 경영권을 약 6000억원에 인수한다.\n• SK스퀘어가 어펄마캐피탈·이스트브릿지파트너스 보유 지분 21.7%를 사들여 91.5%로 높인 뒤 81.5%포인트를 골드만삭스에 넘긴다.\n• 거래 후 지분은 골드만삭스 81.5%, SK스퀘어 10%, KB국민은행 7.1%로 바뀌고 SK스퀘어는 2대 주주로 남는다.\n🔗 [ZDNet Korea](https://zdnet.co.kr/view/?no=20261224170634)",
+     "length": 318,
+     "posted": true,
+     "ts": "1798146522.339229"
+    },
+    {
+     "id": "news+US+경제+1/1",
+     "text": "🇺🇸 **미국 · 💰 경제**\n**1. 미·중, 무역 휴전 6개월 연장**\n• 스콧 베선트 재무장관과 제이미슨 그리어 무역대표부(USTR) 대표는 23일(현지시간) 1월 10일 만료 예정이던 무역 휴전을 2027년 7월 10일까지 연장한다고 발표했다.\n• 2025년 10월 부산 합의에 따라 미국은 무역 제한을 완화했고, 중국은 핵심 광물 수출 통제를 풀고 미국 농산물 구매 확대를 약속했다.\n🔗 [CNBC](https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html)",
+     "length": 314,
+     "posted": true,
+     "ts": "1798146527.640389"
+    },
+    {
+     "id": "news+US+정치+1/1",
+     "text": "🇺🇸 **미국 · 🏛️ 정치**\n**1. 트럼프 \"이스라엘 에이젠코트 총리와 이란 추가 군사행동 즉각 계획 없어\"**\n• 트럼프 대통령은 22일(현지시간) 마러라고에서 가디 에이젠코트 이스라엘 신임 총리와 회담한 뒤 이란에 대한 새 공격 계획은 당장 없다고 말했다.\n• 그는 이란이 \"사실상 항복\"하지 않으면 결정을 내리겠다며 여지를 남겼고, 양국은 이란 전략 공동팀을 꾸리기로 했다.\n🔗 [NPR](https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot)",
+     "length": 284,
+     "posted": true,
+     "ts": "1798146530.202049"
+    },
+    {
+     "id": "news+US+사회+1/1",
+     "text": "🇺🇸 **미국 · 👥 사회**\n**1. 크리스마스이브 여행객, 항공편 지연·도로 침수 겪어**\n• 폭설과 폭우가 크리스마스 연휴 이동을 엉망으로 만들어 여행객들이 항공편 지연과 도로 침수를 겪었다.\n🔗 [NPR](https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel)",
+     "length": 231,
+     "posted": true,
+     "ts": "1798146532.083869"
+    },
+    {
+     "id": "news+US+부동산+1/1",
+     "text": "🇺🇸 **미국 · 🏠 부동산**\n**1. 美 30년 고정 모기지 금리 7.21%로 상승**\n• 프레디맥에 따르면 24일 30년 고정 모기지 평균 금리는 7.21%로 전주(7.15%)보다 오르고 1년 전(6.18%)보다 높았다.\n• 15년 고정 금리는 평균 6.59%였고, 샘 카터 수석이코노미스트는 금리가 크리스마스를 앞두고 좁은 범위에 머물러 있다고 말했다.\n🔗 [Yahoo Finance](https://finance.yahoo.com/real-estate/articles/mortgage-rates-average-7-21-170000445.html)",
+     "length": 310,
+     "posted": true,
+     "ts": "1798146534.484789"
+    },
+    {
+     "id": "news+US+모빌리티+1/1",
+     "text": "🇺🇸 **미국 · 🚗 모빌리티**\n**1. 테슬라, 첫 사이버캡 개인 고객에 인도**\n• 테슬라가 첫 사이버캡을 오스틴 테슬라 오너스 클럽 창립자 매트 홈에게 인도했다.\n• 테슬라는 일부 개인 구매자에게 2만9990달러에 월 299달러 구독료를 받고 판매하며, 연방 규제당국은 차량 안전기준 충족 여부를 조사하고 있다.\n🔗 [TechCrunch](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer)\n\n**2. 루시드, 우버용 상용 로보택시 첫 출하**\n• 루시드가 우버가 운영할 상용 로보택시 첫 물량을 캘리포니아로 출하했으며, 누로의 자율주행 기술을 얹은 그래비티 양산형이다.\n🔗 [TechCrunch](https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber)",
+     "length": 489,
+     "posted": true,
+     "ts": "1798146537.683529"
+    }
+   ]
+  },
+  "english": {
+   "channel": "C0C6KR1MEEP",
+   "parent": {
+    "text": "📚 **Daily News English Brief** | 2026-12-25 (금)\n_수집 기간: 12/22 06:00 ~ 12/25 06:00 KST_\n\n**Today's Headlines / 오늘의 핵심**\n• Goldman Sachs will take control of TMAP Mobility by acquiring an 81.5% stake for about 600 billion won\n  _골드만삭스가 티맵모빌리티 지분 81.5%를 약 6000억원에 인수해 경영권을 확보한다_\n• Seoul apartment prices fell 0.11% for a fourth week, with Songpa-gu down 0.73%\n  _서울 아파트값이 0.11% 내려 4주째 하락했고 송파구는 0.73% 떨어졌다_\n• The U.S. and China extended their trade truce by six months to July 10, 2027\n  _미국과 중국이 무역 휴전을 6개월 연장해 2027년 7월 10일까지 이어간다_\n\n🧵 Category threads / 스레드에서 분야별 확인: 🇰🇷 Korea·🇺🇸 US (Economy · Politics · Society · Real Estate · Mobility)",
+    "length": 636,
+    "verified": true,
+    "posted": true,
+    "ts": "1798146547.591929"
+   },
+   "replies": [
+    {
+     "id": "english+KR+경제+1/1",
+     "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n**1. Consumer sentiment falls for a third month as lending rates rise; housing price outlook plunges 12 points**\n_대출금리 오르자 소비심리 석 달째 내리막…주택가격전망 12p 급락_\n• The consumer sentiment index fell 1.1 points from 103.1 to 102.0 in December, according to the Bank of Korea's consumer survey.\n  _한국은행 12월 소비자동향조사에서 소비자심리지수는 102.0으로 전월(103.1)보다 1.1포인트 하락했다._\n• It was a third straight monthly decline and the lowest in eight months since April, while the housing price outlook index plunged 12 points.\n  _석 달 연속 하락해 4월 이후 8개월 만에 최저를 기록했고, 주택가격전망지수는 12포인트 급락했다._\n📝 `consumer sentiment` 소비자 심리 · `straight monthly decline` 연속 월간 하락 · `housing price outlook` 주택가격 전망\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612231706098534)\n\n**2. KOSPI closes up 0.44% at 5,246.43 ahead of the Christmas holiday**\n_코스피, 성탄 연휴 앞두고 0.44% 오른 5246.43 마감_\n• The KOSPI rose 22.99 points, or 0.44%, to 5,246.43 on the 24th, gaining for a second day on institutional buying.\n  _코스피가 24일 기관 순매수에 힘입어 22.99포인트(0.44%) 오른 5246.43에 마감하며 이틀째 강세를 보였다._\n• Foreign selling trimmed its intraday gains, while the KOSDAQ slipped 0.45% to 737.23.\n  _외국인 매도세에 장중 상승폭을 줄였고, 코스닥은 0.45% 내린 737.23으로 마감했다._\n📝 `institutional buying` 기관 매수 · `trimmed its intraday gains` (trim) 장중 상승폭을 줄이다 · `slipped` (slip) 소폭 하락하다\n🔗 [서울신문](https://www.seoul.co.kr/news/economy/securities/2026/12/24/20261224500212)",
+     "length": 1377,
+     "posted": true,
+     "ts": "1798146560.259169"
+    },
+    {
+     "id": "english+KR+정치+1/1",
+     "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n**1. President Lee: \"Don't hesitate in the face of vested interests' resistance or undue pressure\"**\n_李대통령 \"기득권 저항·부당압력에 주저 말라\"_\n• At a senior secretaries' meeting on the 24th, President Lee Jae-myung told aides to push policies boldly without hesitating over vested interests' resistance or undue pressure.\n  _이재명 대통령은 24일 수석보좌관회의에서 기득권 저항과 부당한 압력에 주저하지 말고 정책을 과감히 추진하라고 주문했다._\n• Responding to pushback against relocating public institutions such as the Bank of Korea, he said \"independence is not determined by location.\"\n  _한국은행 등 공공기관 지방 이전 반발에 대해서는 \"독립성은 소재지에 따라 결정되는 것이 아니다\"라고 말했다._\n📝 `vested interests` 기득권 · `undue pressure` 부당한 압력 · `pushback` 반발\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612241441441675)\n\n**2. Plenary session automatically adjourned; parties spar over a Dec. 29 session**\n_본회의 자동 산회…여야, 29일 본회의 놓고 신경전_\n• The National Assembly plenary session was automatically adjourned at midnight on the 24th, leaving year-end passage of sunset bills uncertain.\n  _24일 0시 국회 본회의가 자동 산회하면서 일몰법안의 연내 처리 여부가 불투명해졌다._\n• The Democratic Party plans to pass livelihood bills and troop dispatch motions at a plenary session on the 29th.\n  _민주당은 29일 본회의를 열어 민생법안과 파병동의안 등을 처리한다는 방침이다._\n• People Power Party floor leader Jeong Jeom-sig called for a session before the 29th, pledging not to filibuster the troop dispatch motions.\n  _정점식 국민의힘 원내대표는 29일 전에 본회의를 열자며 파병동의안에는 필리버스터를 하지 않겠다고 밝혔다._\n📝 `automatically adjourned` 자동 산회된 · `sunset bills` 일몰 법안 · `floor leader` 원내대표\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612241103432078)",
+     "length": 1571,
+     "posted": true,
+     "ts": "1798146566.326289"
+    },
+    {
+     "id": "english+KR+사회+1/1",
+     "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n**1. High school girl found dead on a Cheongju hillside; police investigating**\n_청주 야산서 여고생 숨진 채 발견…경찰 수사_\n• Police searching for a missing elderly person with dementia found a 17-year-old girl dead on a hillside in Seowon-gu, Cheongju, early on the 24th.\n  _24일 새벽 치매 노인 실종 신고로 수색하던 경찰이 청주시 서원구 야산에서 숨진 A양(17)을 발견했다._\n• Police requested an autopsy from the National Forensic Service and are looking into all possibilities, including foul play.\n  _경찰은 국과수에 부검을 의뢰하고 범죄 관련성 등 모든 가능성을 열어두고 조사 중이다._\n📝 `found dead` 숨진 채 발견된 · `requested an autopsy` (request) 부검을 의뢰하다 · `foul play` 범죄 행위\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/24/20261224500119)\n\n**2. Appeals court upholds six-year sentence for son who beat his mother with dementia to death**\n_치매母 121회 폭행해 숨지게 한 아들, 항소심도 징역 6년_\n• On the 24th, the Suwon High Court upheld a six-year prison term for a man in his 50s who beat his mother in her 80s with dementia 121 times, causing her death, and sexually assaulted her.\n  _수원고법은 24일 치매를 앓던 80대 어머니를 121차례 폭행해 숨지게 하고 강제추행한 혐의로 기소된 50대 아들에게 1심과 같은 징역 6년을 선고했다._\n• The abuse took place from September to December 2025 at their home in Yongin and was captured on an in-home camera.\n  _범행은 2025년 9~12월 용인 자택에서 이뤄졌고 집 안 홈캠에 폭행·추행 장면이 담겼다._\n📝 `upheld` (uphold) 유지하다 · `prison term` 징역형 · `in-home camera` 홈캠\n🔗 [서울신문](https://www.seoul.co.kr/news/society/law/2026/12/24/20261224500227)\n\n**3. Couple found dead in a van while car camping, with a camping gas heater inside**\n_'차박'하던 연인 숨진 채 발견…내부엔 캠핑용 가스난로_\n• A couple in their 40s and 50s were found dead in a van parked on a lot near Ssanggok Valley in Goesan, North Chungcheong Province.\n  _충북 괴산 쌍곡계곡 공터에 세워진 승합차 안에서 40대·50대 연인이 숨진 채 발견됐다._\n• Police believe they died after falling asleep with the heater on and are investigating the exact circumstances.\n  _경찰은 두 사람이 난로를 켜고 잠을 자다 변을 당한 것으로 보고 정확한 경위를 조사하고 있다._\n📝 `car camping` 차박 · `falling asleep` (fall asleep) 잠들다 · `exact circumstances` 정확한 경위\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612241055455887)",
+     "length": 2049,
+     "posted": true,
+     "ts": "1798146574.218209"
+    },
+    {
+     "id": "english+KR+부동산+1/1",
+     "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n**1. Seoul apartment prices drop 0.11% for a fourth week; Songpa down 0.73%**\n_서울 아파트값 0.11% 내려 4주째 하락…송파 0.73%↓_\n• Seoul apartment prices fell 0.11% in the third week of December, widening their decline for a fourth week, according to the Korea Real Estate Board.\n  _한국부동산원에 따르면 12월 셋째 주 서울 아파트 매매가격은 0.11% 내려 4주째 낙폭을 키웠다._\n• Songpa-gu fell 0.73%, the steepest drop among 25 districts, and the number of declining districts rose from 10 to 12.\n  _송파구가 0.73% 내려 25개 자치구 중 낙폭이 가장 컸고, 하락 자치구는 10곳에서 12곳으로 늘었다._\n• Seoul jeonse prices rose 0.03%, about half the previous week's 0.06% gain.\n  _서울 전셋값은 0.03% 올라 전주(0.06%)의 절반 수준으로 상승폭이 줄었다._\n📝 `widening their decline` (widen) 낙폭을 키우다 · `steepest drop` 가장 큰 낙폭\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612241044553439)",
+     "length": 803,
+     "posted": true,
+     "ts": "1798146578.072159"
+    },
+    {
+     "id": "english+KR+모빌리티+1/1",
+     "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n**1. Goldman Sachs to take control of TMAP Mobility for about 600 billion won**\n_골드만삭스, 티맵모빌리티 경영권 인수…약 6000억원_\n• Goldman Sachs will acquire control of TMAP Mobility, Korea's top navigation operator, for about 600 billion won.\n  _골드만삭스가 국내 내비게이션 1위 사업자 티맵모빌리티 경영권을 약 6000억원에 인수한다._\n• SK Square will first buy the 21.7% stake held by Affirma Capital and Eastbridge Partners, raising its holding to 91.5%, then sell 81.5 percentage points to Goldman.\n  _SK스퀘어가 어펄마캐피탈·이스트브릿지파트너스 보유 지분 21.7%를 사들여 91.5%로 높인 뒤 81.5%포인트를 골드만삭스에 넘긴다._\n• After the deal, Goldman will own 81.5%, SK Square 10% and KB Kookmin Bank 7.1%, with SK Square remaining the second-largest shareholder.\n  _거래 후 지분은 골드만삭스 81.5%, SK스퀘어 10%, KB국민은행 7.1%로 바뀌고 SK스퀘어는 2대 주주로 남는다._\n📝 `acquire control` 경영권을 인수하다 · `percentage points` 퍼센트포인트 · `second-largest shareholder` 2대 주주\n🔗 [ZDNet Korea](https://zdnet.co.kr/view/?no=20261224170634)",
+     "length": 935,
+     "posted": true,
+     "ts": "1798146582.317889"
+    },
+    {
+     "id": "english+US+경제+1/1",
+     "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n**1. U.S. and China extend trade truce by six months**\n_미·중, 무역 휴전 6개월 연장_\n• Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on the 23rd that the trade truce set to expire Jan. 10 will be extended to July 10, 2027.\n  _스콧 베선트 재무장관과 제이미슨 그리어 무역대표부(USTR) 대표는 23일(현지시간) 1월 10일 만료 예정이던 무역 휴전을 2027년 7월 10일까지 연장한다고 발표했다._\n• Under the October 2025 Busan deal, Washington eased trade curbs while Beijing relaxed critical mineral export controls and pledged more U.S. farm purchases.\n  _2025년 10월 부산 합의에 따라 미국은 무역 제한을 완화했고, 중국은 핵심 광물 수출 통제를 풀고 미국 농산물 구매 확대를 약속했다._\n📝 `trade truce` 무역 휴전 · `set to expire` 만료 예정인 · `critical mineral` 핵심 광물\n🔗 [CNBC](https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html)",
+     "length": 791,
+     "posted": true,
+     "ts": "1798146588.267379"
+    },
+    {
+     "id": "english+US+정치+1/1",
+     "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n**1. Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran**\n_트럼프 \"이스라엘 에이젠코트 총리와 이란 추가 군사행동 즉각 계획 없어\"_\n• After meeting new Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago on the 22nd, Trump said there was no immediate plan for new strikes on Iran.\n  _트럼프 대통령은 22일(현지시간) 마러라고에서 가디 에이젠코트 이스라엘 신임 총리와 회담한 뒤 이란에 대한 새 공격 계획은 당장 없다고 말했다._\n• He left the door open, saying a decision would come if Iran does not \"virtually surrender,\" and the two sides agreed to form a joint team on Iran strategy.\n  _그는 이란이 \"사실상 항복\"하지 않으면 결정을 내리겠다며 여지를 남겼고, 양국은 이란 전략 공동팀을 꾸리기로 했다._\n📝 `left the door open` (leave the door open) 여지를 남기다 · `virtually surrender` 사실상 항복하다 · `joint team` 공동팀\n🔗 [NPR](https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot)",
+     "length": 815,
+     "posted": true,
+     "ts": "1798146592.140339"
+    },
+    {
+     "id": "english+US+사회+1/1",
+     "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n**1. Christmas Eve travelers face delayed flights and flooded roads**\n_크리스마스이브 여행객, 항공편 지연·도로 침수 겪어_\n• Snow and heavy rain made a mess of Christmas holiday travel, leaving travelers facing delayed flights and flooded roads.\n  _폭설과 폭우가 크리스마스 연휴 이동을 엉망으로 만들어 여행객들이 항공편 지연과 도로 침수를 겪었다._\n📝 `made a mess of` (make a mess of) 엉망으로 만들다 · `flooded roads` 침수된 도로\n🔗 [NPR](https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel)",
+     "length": 506,
+     "posted": true,
+     "ts": "1798146594.821429"
+    },
+    {
+     "id": "english+US+부동산+1/1",
+     "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n**1. 30-year fixed mortgage rate rises to 7.21%**\n_美 30년 고정 모기지 금리 7.21%로 상승_\n• Freddie Mac said on the 24th the average 30-year fixed mortgage rate rose to 7.21% from 7.15% a week earlier, above 6.18% a year ago.\n  _프레디맥에 따르면 24일 30년 고정 모기지 평균 금리는 7.21%로 전주(7.15%)보다 오르고 1년 전(6.18%)보다 높았다._\n• The 15-year fixed rate averaged 6.59%, and chief economist Sam Khater said rates remain within a narrow range ahead of Christmas.\n  _15년 고정 금리는 평균 6.59%였고, 샘 카터 수석이코노미스트는 금리가 크리스마스를 앞두고 좁은 범위에 머물러 있다고 말했다._\n📝 `fixed mortgage rate` 고정 모기지 금리 · `narrow range` 좁은 범위\n🔗 [Yahoo Finance](https://finance.yahoo.com/real-estate/articles/mortgage-rates-average-7-21-170000445.html)",
+     "length": 703,
+     "posted": true,
+     "ts": "1798146598.255149"
+    },
+    {
+     "id": "english+US+모빌리티+1/1",
+     "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n**1. Tesla delivers its first Cybercab to a private customer**\n_테슬라, 첫 사이버캡 개인 고객에 인도_\n• Tesla delivered its first Cybercab to Matt Holm, founder of the Tesla Owners Club of Austin.\n  _테슬라가 첫 사이버캡을 오스틴 테슬라 오너스 클럽 창립자 매트 홈에게 인도했다._\n• Tesla is selling it to select private buyers for $29,990 plus a $299 monthly subscription, while federal regulators probe whether it meets vehicle safety standards.\n  _테슬라는 일부 개인 구매자에게 2만9990달러에 월 299달러 구독료를 받고 판매하며, 연방 규제당국은 차량 안전기준 충족 여부를 조사하고 있다._\n📝 `private customer` 개인 고객 · `monthly subscription` 월 구독료 · `safety standards` 안전기준\n🔗 [TechCrunch](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer)\n\n**2. Lucid ships its first commercial-ready robotaxis for Uber**\n_루시드, 우버용 상용 로보택시 첫 출하_\n• Lucid shipped its first batch of commercial-ready robotaxis to California, production versions of the Gravity that Uber will operate with Nuro's autonomous tech.\n  _루시드가 우버가 운영할 상용 로보택시 첫 물량을 캘리포니아로 출하했으며, 누로의 자율주행 기술을 얹은 그래비티 양산형이다._\n📝 `first batch` 첫 물량 · `commercial-ready` 상용화 준비가 된 · `production versions` 양산형\n🔗 [TechCrunch](https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber)",
+     "length": 1219,
+     "posted": true,
+     "ts": "1798146603.330109"
+    }
+   ]
+  }
+ },
+ "verification": {
+  "all_categories_verified": true
+ },
+ "result": "완료"
+}
