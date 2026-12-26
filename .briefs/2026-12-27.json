@@ -1,0 +1,420 @@
+{
+ "date": "2026-12-27",
+ "period": "12/24 06:00 ~ 12/27 06:00 KST",
+ "articles": [
+  {
+   "country": "KR",
+   "category": "경제",
+   "title_ko": "5300선 문턱서 뒷걸음…산타랠리 실종된 답답한 증시",
+   "title_en": "KOSPI retreats from the 5,300 threshold as the Santa rally fails to show",
+   "summary": [
+    "코스피는 21일 5290.34에서 24일 5246.43으로 한 주간 0.83% 하락했고, 코스닥은 2.89% 떨어진 737.23을 기록했다.",
+    "이번 주 평균 거래대금은 12조7000억원으로 주간 기준 연중 최저였다.",
+    "신한투자증권은 연말에 제한적 등락과 업종별 차별화가 이어질 가능성이 있다고 봤다."
+   ],
+   "summary_en": [
+    "The KOSPI fell 0.83% for the week, from 5,290.34 on the 21st to 5,246.43 on the 24th, while the KOSDAQ dropped 2.89% to 737.23.",
+    "Average daily trading value this week was 12.7 trillion won, the lowest weekly level of the year.",
+    "Shinhan Investment Corp. said limited swings and sector-by-sector divergence are likely to continue through year-end."
+   ],
+   "expressions": [
+    "`Santa rally` 산타랠리(연말 상승장)",
+    "`trading value` 거래대금",
+    "`sector-by-sector divergence` 업종별 차별화"
+   ],
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612251502439136",
+   "date_evidence": "URL 202612251502 = 2026-12-25 15:02 KST (기간 중간일)"
+  },
+  {
+   "country": "KR",
+   "category": "정치",
+   "title_ko": "李대통령, 국힘에 \"청년고용촉진법 등 일몰법안 필버 철회\" 요청",
+   "title_en": "President Lee urges the PPP to drop filibusters on expiring bills, including the youth employment act",
+   "summary": [
+    "이재명 대통령은 26일 X에 국민의힘 지도부를 상대로 청년고용촉진법 등 연내 일몰법안에 대한 필리버스터를 철회해 달라고 요청했다.",
+    "정점식 국민의힘 원내대표는 대통령이 대법원장 탄핵에는 침묵한다며, 탄핵소추 취소를 여야 합의로 결의하면 필리버스터는 자연스럽게 중단될 것이라고 맞섰다.",
+    "민주당은 국민의힘이 청년 일자리를 볼모로 정쟁을 벌인다고 비판했다."
+   ],
+   "summary_en": [
+    "On the 26th, President Lee Jae-myung posted on X asking People Power Party leaders to withdraw filibusters on bills expiring this year, including the Youth Employment Promotion Act.",
+    "PPP floor leader Jeong Jeom-sig countered that the president is silent on the chief justice's impeachment, saying filibusters would naturally stop if both parties jointly resolve to cancel it.",
+    "The Democratic Party accused the PPP of holding youth jobs hostage for partisan fighting."
+   ],
+   "expressions": [
+    "`withdraw filibusters` 필리버스터를 철회하다",
+    "`floor leader` 원내대표",
+    "`holding youth jobs hostage` (hold ~ hostage) 청년 일자리를 볼모로 잡다"
+   ],
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612261103076754",
+   "date_evidence": "URL 202612261103 = 2026-12-26 11:03 KST (기간 중간일)"
+  },
+  {
+   "country": "KR",
+   "category": "정치",
+   "title_ko": "동국대도 10년 만에 학생총회 열고 '曺탄핵 규탄' 가결",
+   "title_en": "Dongguk University holds its first student general assembly in 10 years, condemning Cho's impeachment",
+   "summary": [
+    "동국대 전체학생총회가 26일 밤 조희대 대법원장 탄핵소추 규탄 결의안을 재석 1746명 중 1703명(97.5%) 찬성으로 가결했다.",
+    "동국대에서 전체학생총회가 정식으로 열린 것은 2016년 이후 10년 만이며, 규탄 결의를 채택한 대학은 전국 20여 곳으로 집계됐다."
+   ],
+   "summary_en": [
+    "Dongguk University's student general assembly passed a resolution on the night of the 26th condemning Chief Justice Cho Hee-dae's impeachment, with 1,703 of 1,746 present (97.5%) in favor.",
+    "It was Dongguk's first formal general assembly since 2016, 10 years ago, and about 20 universities nationwide have now adopted condemnation resolutions."
+   ],
+   "expressions": [
+    "`general assembly` 총회",
+    "`passed a resolution` (pass a resolution) 결의안을 가결하다",
+    "`in favor` 찬성하는"
+   ],
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612270030012726",
+   "date_evidence": "URL 202612270030 = 2026-12-27 00:30 KST (종료일, 06:00 이전), 표결 26일 밤 11시 33분"
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "title_ko": "경기 시흥 15층 아파트 6층서 불…홀로 있던 여고생 1명 사망",
+   "title_en": "Fire on the sixth floor of a 15-story Siheung apartment kills a high school girl home alone",
+   "summary": [
+    "26일 저녁 7시 2분쯤 시흥시 신천동 15층 아파트 6층에서 불이 나 집 안에 혼자 있던 여고생 1명이 숨졌다.",
+    "주민 50여 명이 스스로 대피했고, 불은 약 40분 만에 꺼졌으며 경찰과 소방이 화재 원인을 조사하고 있다."
+   ],
+   "summary_en": [
+    "A fire broke out around 7:02 p.m. on the 26th on the sixth floor of a 15-story apartment in Sincheon-dong, Siheung, killing a high school girl who was home alone.",
+    "About 50 residents evacuated on their own, the blaze was put out in about 40 minutes, and police and firefighters are investigating the cause."
+   ],
+   "expressions": [
+    "`broke out` (break out) 발생하다",
+    "`put out` 불을 끄다",
+    "`home alone` 집에 혼자 있는"
+   ],
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612262333509177",
+   "date_evidence": "URL 202612262333 = 2026-12-26 23:33 KST (기간 중간일)"
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "title_ko": "송파구 공동주택 화재로 영유아 3명 등 7명 부상…2시간 만에 완진",
+   "title_en": "Songpa-gu multi-family house fire injures 7, including 3 young children; fully extinguished in two hours",
+   "summary": [
+    "25일 오후 4시 26분께 서울 송파구 삼전동 7층 다세대주택에서 불이 나 영유아 3명 등 7명이 연기 흡입 등으로 병원에 이송됐다.",
+    "1층 필로티 주차장에서 불이 시작된 것으로 추정되며, 차량 8대가 탔고 신고 1시간 56분 만에 완전히 꺼졌다."
+   ],
+   "summary_en": [
+    "Around 4:26 p.m. on the 25th, a fire at a seven-story multi-family house in Samjeon-dong, Songpa-gu, Seoul, sent seven people, including three infants and toddlers, to the hospital for smoke inhalation and other injuries.",
+    "The fire is believed to have started in a first-floor piloti parking area, burning eight cars, and was fully extinguished 1 hour 56 minutes after the report."
+   ],
+   "expressions": [
+    "`smoke inhalation` 연기 흡입",
+    "`is believed to` ~로 추정되다",
+    "`fully extinguished` 완전히 진화된"
+   ],
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612251957103655",
+   "date_evidence": "URL 202612251957 = 2026-12-25 19:57 KST (기간 중간일)"
+  },
+  {
+   "country": "KR",
+   "category": "부동산",
+   "title_ko": "서울 아파트 매매 수요·공급 동등 수준… 전세는 수요가 많아",
+   "title_en": "Seoul apartment sales near supply-demand parity, while jeonse demand stays high",
+   "summary": [
+    "한국부동산원 기준 12월 셋째 주 서울 아파트 매매수급지수는 100.8로 기준선(100)에 근접했다.",
+    "강남3구와 강동구를 묶은 동남권 지수는 매물이 늘고 매수 심리가 위축되며 86.3까지 내려왔다.",
+    "서울 전세수급지수는 110.6으로 여전히 수요 우위를 보였다."
+   ],
+   "summary_en": [
+    "Seoul's apartment sales supply-demand index was 100.8 in the third week of December, near the 100 baseline, according to the Korea Real Estate Board.",
+    "The southeast index, covering the three Gangnam districts and Gangdong-gu, fell to 86.3 as listings piled up and buyer sentiment weakened.",
+    "Seoul's jeonse supply-demand index stood at 110.6, still showing demand outstripping supply."
+   ],
+   "expressions": [
+    "`supply-demand index` 수급지수",
+    "`listings piled up` (pile up) 매물이 쌓이다",
+    "`demand outstripping supply` (outstrip) 수요가 공급을 웃돌다"
+   ],
+   "media": "서울신문",
+   "url": "https://www.seoul.co.kr/news/economy/2026/12/25/20261225500054",
+   "date_evidence": "URL 2026/12/25 (KST 12/25, 기간 중간일)"
+  },
+  {
+   "country": "US",
+   "category": "경제",
+   "title_ko": "美 10년물 국채금리 5.03%로 보합…고물가·추가 금리 인상 우려",
+   "title_en": "10-year Treasury yield little changed at 5.03% amid high inflation and rate hike worries",
+   "summary": [
+    "24일 미 10년물 국채금리는 1bp 미만 오른 5.032%, 30년물은 약 5.436%를 기록했다.",
+    "11월 근원 PCE가 2023년 11월 이후 가장 빠른 3.4%로 나온 가운데, 투자자들은 고물가와 연준 추가 금리 인상에 따른 경기 둔화를 함께 우려하고 있다."
+   ],
+   "summary_en": [
+    "On the 24th, the 10-year Treasury yield rose less than 1 basis point to 5.032%, and the 30-year yield was about 5.436%.",
+    "With November core PCE at 3.4%, the fastest since November 2023, investors worry about both high inflation and an economic slowdown from more Fed rate hikes."
+   ],
+   "expressions": [
+    "`little changed` 보합인",
+    "`basis point` 베이시스포인트(0.01%p)",
+    "`economic slowdown` 경기 둔화"
+   ],
+   "media": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
+   "date_evidence": "URL 2026/12/24 ET 성탄 전야 단축 거래일 기사 = KST 12/24 14:00 이후 (기간 내)"
+  },
+  {
+   "country": "US",
+   "category": "정치",
+   "title_ko": "트럼프 \"향후 몇 주 안에\" 쿠바 군사행동 여부 결정",
+   "title_en": "Trump says he'll decide 'over the next few weeks' whether to take military action against Cuba",
+   "summary": [
+    "트럼프 대통령은 크리스마스이브 NBC와의 전화 인터뷰에서 쿠바에 대한 군사행동 여부를 \"앞으로 몇 주 안에 알아낼 것\"이라고 말했다.",
+    "그는 \"그들이 무기를 만드는지 모른다\"며 쿠바가 무기를 갖지 않기를 원한다고 했지만, 행동 시점이나 정권 교체 추구 여부는 밝히지 않았다.",
+    "국방부는 관타나모 기지 훈련을 준비 중이며, 관계자들은 군사작전 명령은 내려지지 않았다고 밝혔다."
+   ],
+   "summary_en": [
+    "In a Christmas Eve phone interview with NBC News, President Trump said \"over the next couple of weeks we'll figure it out\" on whether to take military action against Cuba.",
+    "He said \"we don't know if they are making weapons\" and that he doesn't want Cuba to have weapons, but did not say when action might come or whether he seeks regime change.",
+    "The Pentagon is preparing exercises at Guantanamo Bay, and officials said no military operation has been ordered."
+   ],
+   "expressions": [
+    "`figure it out` 알아내다",
+    "`regime change` 정권 교체",
+    "`military operation` 군사작전"
+   ],
+   "media": "NBC News",
+   "url": "https://www.nbcnews.com/politics/donald-trump/trump-decide-military-action-cuba-weapons-rcna616313",
+   "date_evidence": "기사 내용상 12/24(ET) 크리스마스이브 전화 인터뷰 보도 → 발행 KST 12/25 이후, 실행 시각(12/26 16:02 ET) 이전 검색 노출"
+  },
+  {
+   "country": "US",
+   "category": "사회",
+   "title_ko": "성탄 연휴에도 폭풍으로 여행 차질…메인주 13만여 가구 정전",
+   "title_en": "Storms keep disrupting holiday travel as more than 130,000 lose power in Maine",
+   "summary": [
+    "폭풍에 따른 항공편 지연·결항이 연휴 주말까지 이어져, 플라이트어웨어 집계로 25일 정오까지 4시간 동안 약 500편이 지연되고 약 80편이 결항됐다.",
+    "성탄절 아침 메인주에서는 13만 가구 이상이 정전을 겪었다."
+   ],
+   "summary_en": [
+    "Storm-driven flight delays and cancellations continued into the long weekend, with FlightAware counting nearly 500 delays and about 80 cancellations in a four-hour stretch by midday on the 25th.",
+    "More than 130,000 customers in Maine were without power on Christmas morning."
+   ],
+   "expressions": [
+    "`long weekend` 연휴 주말",
+    "`four-hour stretch` 4시간 동안",
+    "`without power` 정전된"
+   ],
+   "media": "NPR",
+   "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+   "date_evidence": "URL 2026/12/25 (ET 12/25 = KST 12/25 14:00~12/26 14:00, 기간 내). 12/25 브리핑 연휴 폭풍 이슈의 새 전개(정전·연휴 주말 결항)"
+  }
+ ],
+ "headlines": [
+  [
+   "서울 아파트 매매수급지수가 100.8로 기준선에 근접했고 강남권 동남권 지수는 86.3까지 내려왔다",
+   "Seoul's apartment sales supply-demand index neared the baseline at 100.8, with the Gangnam-area southeast index falling to 86.3"
+  ],
+  [
+   "코스피가 한 주간 0.83% 내리며 산타랠리가 실종됐고 거래대금은 연중 최저를 기록했다",
+   "The KOSPI fell 0.83% for the week with no Santa rally, and trading value hit its lowest weekly level of the year"
+  ],
+  [
+   "미 10년물 국채금리가 5.03%에 머물며 고물가와 추가 금리 인상 우려가 이어지고 있다",
+   "The U.S. 10-year Treasury yield held at 5.03% as worries over high inflation and further rate hikes persist"
+  ]
+ ],
+ "channels": {
+  "news": {
+   "channel": "C0C6NRNGE81",
+   "parent": {
+    "text": "📰 **Daily News Brief** | 2026-12-27 (일)\n_수집 기간: 12/24 06:00 ~ 12/27 06:00 KST_\n\n**오늘의 핵심**\n• 서울 아파트 매매수급지수가 100.8로 기준선에 근접했고 강남권 동남권 지수는 86.3까지 내려왔다\n• 코스피가 한 주간 0.83% 내리며 산타랠리가 실종됐고 거래대금은 연중 최저를 기록했다\n• 미 10년물 국채금리가 5.03%에 머물며 고물가와 추가 금리 인상 우려가 이어지고 있다\n\n🧵 상세 뉴스는 스레드에서 분야별로 확인: 🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+    "length": 316,
+    "verified": true,
+    "posted": true,
+    "ts": "1798319277.229609"
+   },
+   "replies": [
+    {
+     "id": "news+KR+경제+1/1",
+     "text": "🇰🇷 **한국 · 💰 경제**\n**1. 5300선 문턱서 뒷걸음…산타랠리 실종된 답답한 증시**\n• 코스피는 21일 5290.34에서 24일 5246.43으로 한 주간 0.83% 하락했고, 코스닥은 2.89% 떨어진 737.23을 기록했다.\n• 이번 주 평균 거래대금은 12조7000억원으로 주간 기준 연중 최저였다.\n• 신한투자증권은 연말에 제한적 등락과 업종별 차별화가 이어질 가능성이 있다고 봤다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612251502439136)",
+     "length": 284,
+     "verified": true,
+     "posted": true,
+     "ts": "1798319285.251099"
+    },
+    {
+     "id": "news+KR+정치+1/1",
+     "text": "🇰🇷 **한국 · 🏛️ 정치**\n**1. 李대통령, 국힘에 \"청년고용촉진법 등 일몰법안 필버 철회\" 요청**\n• 이재명 대통령은 26일 X에 국민의힘 지도부를 상대로 청년고용촉진법 등 연내 일몰법안에 대한 필리버스터를 철회해 달라고 요청했다.\n• 정점식 국민의힘 원내대표는 대통령이 대법원장 탄핵에는 침묵한다며, 탄핵소추 취소를 여야 합의로 결의하면 필리버스터는 자연스럽게 중단될 것이라고 맞섰다.\n• 민주당은 국민의힘이 청년 일자리를 볼모로 정쟁을 벌인다고 비판했다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612261103076754)\n\n**2. 동국대도 10년 만에 학생총회 열고 '曺탄핵 규탄' 가결**\n• 동국대 전체학생총회가 26일 밤 조희대 대법원장 탄핵소추 규탄 결의안을 재석 1746명 중 1703명(97.5%) 찬성으로 가결했다.\n• 동국대에서 전체학생총회가 정식으로 열린 것은 2016년 이후 10년 만이며, 규탄 결의를 채택한 대학은 전국 20여 곳으로 집계됐다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612270030012726)",
+     "length": 574,
+     "verified": true,
+     "posted": true,
+     "ts": "1798319292.282229"
+    },
+    {
+     "id": "news+KR+사회+1/1",
+     "text": "🇰🇷 **한국 · 👥 사회**\n**1. 경기 시흥 15층 아파트 6층서 불…홀로 있던 여고생 1명 사망**\n• 26일 저녁 7시 2분쯤 시흥시 신천동 15층 아파트 6층에서 불이 나 집 안에 혼자 있던 여고생 1명이 숨졌다.\n• 주민 50여 명이 스스로 대피했고, 불은 약 40분 만에 꺼졌으며 경찰과 소방이 화재 원인을 조사하고 있다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612262333509177)\n\n**2. 송파구 공동주택 화재로 영유아 3명 등 7명 부상…2시간 만에 완진**\n• 25일 오후 4시 26분께 서울 송파구 삼전동 7층 다세대주택에서 불이 나 영유아 3명 등 7명이 연기 흡입 등으로 병원에 이송됐다.\n• 1층 필로티 주차장에서 불이 시작된 것으로 추정되며, 차량 8대가 탔고 신고 1시간 56분 만에 완전히 꺼졌다.\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612251957103655)",
+     "length": 494,
+     "verified": true,
+     "posted": true,
+     "ts": "1798319298.678969"
+    },
+    {
+     "id": "news+KR+부동산+1/1",
+     "text": "🇰🇷 **한국 · 🏠 부동산**\n**1. 서울 아파트 매매 수요·공급 동등 수준… 전세는 수요가 많아**\n• 한국부동산원 기준 12월 셋째 주 서울 아파트 매매수급지수는 100.8로 기준선(100)에 근접했다.\n• 강남3구와 강동구를 묶은 동남권 지수는 매물이 늘고 매수 심리가 위축되며 86.3까지 내려왔다.\n• 서울 전세수급지수는 110.6으로 여전히 수요 우위를 보였다.\n🔗 [서울신문](https://www.seoul.co.kr/news/economy/2026/12/25/20261225500054)",
+     "length": 283,
+     "verified": true,
+     "posted": true,
+     "ts": "1798319304.362939"
+    },
+    {
+     "id": "news+KR+모빌리티+1/1",
+     "text": "🇰🇷 **한국 · 🚗 모빌리티**\n_해당 기간 새 기사 없음_",
+     "length": 34,
+     "verified": true,
+     "posted": true,
+     "ts": "1798319305.274979"
+    },
+    {
+     "id": "news+US+경제+1/1",
+     "text": "🇺🇸 **미국 · 💰 경제**\n**1. 美 10년물 국채금리 5.03%로 보합…고물가·추가 금리 인상 우려**\n• 24일 미 10년물 국채금리는 1bp 미만 오른 5.032%, 30년물은 약 5.436%를 기록했다.\n• 11월 근원 PCE가 2023년 11월 이후 가장 빠른 3.4%로 나온 가운데, 투자자들은 고물가와 연준 추가 금리 인상에 따른 경기 둔화를 함께 우려하고 있다.\n🔗 [CNBC](https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html)",
+     "length": 292,
+     "verified": true,
+     "posted": true,
+     "ts": "1798319310.102549"
+    },
+    {
+     "id": "news+US+정치+1/1",
+     "text": "🇺🇸 **미국 · 🏛️ 정치**\n**1. 트럼프 \"향후 몇 주 안에\" 쿠바 군사행동 여부 결정**\n• 트럼프 대통령은 크리스마스이브 NBC와의 전화 인터뷰에서 쿠바에 대한 군사행동 여부를 \"앞으로 몇 주 안에 알아낼 것\"이라고 말했다.\n• 그는 \"그들이 무기를 만드는지 모른다\"며 쿠바가 무기를 갖지 않기를 원한다고 했지만, 행동 시점이나 정권 교체 추구 여부는 밝히지 않았다.\n• 국방부는 관타나모 기지 훈련을 준비 중이며, 관계자들은 군사작전 명령은 내려지지 않았다고 밝혔다.\n🔗 [NBC News](https://www.nbcnews.com/politics/donald-trump/trump-decide-military-action-cuba-weapons-rcna616313)",
+     "length": 381,
+     "verified": true,
+     "posted": true,
+     "ts": "1798319316.117229"
+    },
+    {
+     "id": "news+US+사회+1/1",
+     "text": "🇺🇸 **미국 · 👥 사회**\n**1. 성탄 연휴에도 폭풍으로 여행 차질…메인주 13만여 가구 정전**\n• 폭풍에 따른 항공편 지연·결항이 연휴 주말까지 이어져, 플라이트어웨어 집계로 25일 정오까지 4시간 동안 약 500편이 지연되고 약 80편이 결항됐다.\n• 성탄절 아침 메인주에서는 13만 가구 이상이 정전을 겪었다.\n🔗 [NPR](https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp)",
+     "length": 320,
+     "verified": true,
+     "posted": true,
+     "ts": "1798319321.763279"
+    },
+    {
+     "id": "news+US+부동산+1/1",
+     "text": "🇺🇸 **미국 · 🏠 부동산**\n_해당 기간 새 기사 없음_",
+     "length": 33,
+     "verified": true,
+     "posted": true,
+     "ts": "1798319325.318279"
+    },
+    {
+     "id": "news+US+모빌리티+1/1",
+     "text": "🇺🇸 **미국 · 🚗 모빌리티**\n_해당 기간 새 기사 없음_",
+     "length": 34,
+     "verified": true,
+     "posted": true,
+     "ts": "1798319332.001289"
+    }
+   ]
+  },
+  "english": {
+   "channel": "C0C6KR1MEEP",
+   "parent": {
+    "text": "📚 **Daily News English Brief** | 2026-12-27 (일)\n_수집 기간: 12/24 06:00 ~ 12/27 06:00 KST_\n\n**Today's Headlines / 오늘의 핵심**\n• Seoul's apartment sales supply-demand index neared the baseline at 100.8, with the Gangnam-area southeast index falling to 86.3\n  _서울 아파트 매매수급지수가 100.8로 기준선에 근접했고 강남권 동남권 지수는 86.3까지 내려왔다_\n• The KOSPI fell 0.83% for the week with no Santa rally, and trading value hit its lowest weekly level of the year\n  _코스피가 한 주간 0.83% 내리며 산타랠리가 실종됐고 거래대금은 연중 최저를 기록했다_\n• The U.S. 10-year Treasury yield held at 5.03% as worries over high inflation and further rate hikes persist\n  _미 10년물 국채금리가 5.03%에 머물며 고물가와 추가 금리 인상 우려가 이어지고 있다_\n\n🧵 Category threads / 스레드에서 분야별 확인: 🇰🇷 Korea·🇺🇸 US (Economy · Politics · Society · Real Estate · Mobility)",
+    "length": 747,
+    "verified": true,
+    "posted": true,
+    "ts": "1798319341.109329"
+   },
+   "replies": [
+    {
+     "id": "english+KR+경제+1/1",
+     "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n**1. KOSPI retreats from the 5,300 threshold as the Santa rally fails to show**\n_5300선 문턱서 뒷걸음…산타랠리 실종된 답답한 증시_\n• The KOSPI fell 0.83% for the week, from 5,290.34 on the 21st to 5,246.43 on the 24th, while the KOSDAQ dropped 2.89% to 737.23.\n  _코스피는 21일 5290.34에서 24일 5246.43으로 한 주간 0.83% 하락했고, 코스닥은 2.89% 떨어진 737.23을 기록했다._\n• Average daily trading value this week was 12.7 trillion won, the lowest weekly level of the year.\n  _이번 주 평균 거래대금은 12조7000억원으로 주간 기준 연중 최저였다._\n• Shinhan Investment Corp. said limited swings and sector-by-sector divergence are likely to continue through year-end.\n  _신한투자증권은 연말에 제한적 등락과 업종별 차별화가 이어질 가능성이 있다고 봤다._\n📝 `Santa rally` 산타랠리(연말 상승장) · `trading value` 거래대금 · `sector-by-sector divergence` 업종별 차별화\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612251502439136)",
+     "length": 825,
+     "verified": true,
+     "posted": true,
+     "ts": "1798319347.941039"
+    },
+    {
+     "id": "english+KR+정치+1/1",
+     "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n**1. President Lee urges the PPP to drop filibusters on expiring bills, including the youth employment act**\n_李대통령, 국힘에 \"청년고용촉진법 등 일몰법안 필버 철회\" 요청_\n• On the 26th, President Lee Jae-myung posted on X asking People Power Party leaders to withdraw filibusters on bills expiring this year, including the Youth Employment Promotion Act.\n  _이재명 대통령은 26일 X에 국민의힘 지도부를 상대로 청년고용촉진법 등 연내 일몰법안에 대한 필리버스터를 철회해 달라고 요청했다._\n• PPP floor leader Jeong Jeom-sig countered that the president is silent on the chief justice's impeachment, saying filibusters would naturally stop if both parties jointly resolve to cancel it.\n  _정점식 국민의힘 원내대표는 대통령이 대법원장 탄핵에는 침묵한다며, 탄핵소추 취소를 여야 합의로 결의하면 필리버스터는 자연스럽게 중단될 것이라고 맞섰다._\n• The Democratic Party accused the PPP of holding youth jobs hostage for partisan fighting.\n  _민주당은 국민의힘이 청년 일자리를 볼모로 정쟁을 벌인다고 비판했다._\n📝 `withdraw filibusters` 필리버스터를 철회하다 · `floor leader` 원내대표 · `holding youth jobs hostage` (hold ~ hostage) 청년 일자리를 볼모로 잡다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612261103076754)\n\n**2. Dongguk University holds its first student general assembly in 10 years, condemning Cho's impeachment**\n_동국대도 10년 만에 학생총회 열고 '曺탄핵 규탄' 가결_\n• Dongguk University's student general assembly passed a resolution on the night of the 26th condemning Chief Justice Cho Hee-dae's impeachment, with 1,703 of 1,746 present (97.5%) in favor.\n  _동국대 전체학생총회가 26일 밤 조희대 대법원장 탄핵소추 규탄 결의안을 재석 1746명 중 1703명(97.5%) 찬성으로 가결했다._\n• It was Dongguk's first formal general assembly since 2016, 10 years ago, and about 20 universities nationwide have now adopted condemnation resolutions.\n  _동국대에서 전체학생총회가 정식으로 열린 것은 2016년 이후 10년 만이며, 규탄 결의를 채택한 대학은 전국 20여 곳으로 집계됐다._\n📝 `general assembly` 총회 · `passed a resolution` (pass a resolution) 결의안을 가결하다 · `in favor` 찬성하는\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612270030012726)",
+     "length": 1846,
+     "verified": true,
+     "posted": true,
+     "ts": "1798319356.424379"
+    },
+    {
+     "id": "english+KR+사회+1/1",
+     "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n**1. Fire on the sixth floor of a 15-story Siheung apartment kills a high school girl home alone**\n_경기 시흥 15층 아파트 6층서 불…홀로 있던 여고생 1명 사망_\n• A fire broke out around 7:02 p.m. on the 26th on the sixth floor of a 15-story apartment in Sincheon-dong, Siheung, killing a high school girl who was home alone.\n  _26일 저녁 7시 2분쯤 시흥시 신천동 15층 아파트 6층에서 불이 나 집 안에 혼자 있던 여고생 1명이 숨졌다._\n• About 50 residents evacuated on their own, the blaze was put out in about 40 minutes, and police and firefighters are investigating the cause.\n  _주민 50여 명이 스스로 대피했고, 불은 약 40분 만에 꺼졌으며 경찰과 소방이 화재 원인을 조사하고 있다._\n📝 `broke out` (break out) 발생하다 · `put out` 불을 끄다 · `home alone` 집에 혼자 있는\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612262333509177)\n\n**2. Songpa-gu multi-family house fire injures 7, including 3 young children; fully extinguished in two hours**\n_송파구 공동주택 화재로 영유아 3명 등 7명 부상…2시간 만에 완진_\n• Around 4:26 p.m. on the 25th, a fire at a seven-story multi-family house in Samjeon-dong, Songpa-gu, Seoul, sent seven people, including three infants and toddlers, to the hospital for smoke inhalation and other injuries.\n  _25일 오후 4시 26분께 서울 송파구 삼전동 7층 다세대주택에서 불이 나 영유아 3명 등 7명이 연기 흡입 등으로 병원에 이송됐다._\n• The fire is believed to have started in a first-floor piloti parking area, burning eight cars, and was fully extinguished 1 hour 56 minutes after the report.\n  _1층 필로티 주차장에서 불이 시작된 것으로 추정되며, 차량 8대가 탔고 신고 1시간 56분 만에 완전히 꺼졌다._\n📝 `smoke inhalation` 연기 흡입 · `is believed to` ~로 추정되다 · `fully extinguished` 완전히 진화된\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612251957103655)",
+     "length": 1573,
+     "verified": true,
+     "posted": true,
+     "ts": "1798319365.688889"
+    },
+    {
+     "id": "english+KR+부동산+1/1",
+     "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n**1. Seoul apartment sales near supply-demand parity, while jeonse demand stays high**\n_서울 아파트 매매 수요·공급 동등 수준… 전세는 수요가 많아_\n• Seoul's apartment sales supply-demand index was 100.8 in the third week of December, near the 100 baseline, according to the Korea Real Estate Board.\n  _한국부동산원 기준 12월 셋째 주 서울 아파트 매매수급지수는 100.8로 기준선(100)에 근접했다._\n• The southeast index, covering the three Gangnam districts and Gangdong-gu, fell to 86.3 as listings piled up and buyer sentiment weakened.\n  _강남3구와 강동구를 묶은 동남권 지수는 매물이 늘고 매수 심리가 위축되며 86.3까지 내려왔다._\n• Seoul's jeonse supply-demand index stood at 110.6, still showing demand outstripping supply.\n  _서울 전세수급지수는 110.6으로 여전히 수요 우위를 보였다._\n📝 `supply-demand index` 수급지수 · `listings piled up` (pile up) 매물이 쌓이다 · `demand outstripping supply` (outstrip) 수요가 공급을 웃돌다\n🔗 [서울신문](https://www.seoul.co.kr/news/economy/2026/12/25/20261225500054)",
+     "length": 904,
+     "verified": true,
+     "posted": true,
+     "ts": "1798319373.838979"
+    },
+    {
+     "id": "english+KR+모빌리티+1/1",
+     "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n_No new articles in this period / 해당 기간 새 기사 없음_",
+     "length": 86,
+     "verified": true,
+     "posted": true,
+     "ts": "1798319377.637979"
+    },
+    {
+     "id": "english+US+경제+1/1",
+     "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n**1. 10-year Treasury yield little changed at 5.03% amid high inflation and rate hike worries**\n_美 10년물 국채금리 5.03%로 보합…고물가·추가 금리 인상 우려_\n• On the 24th, the 10-year Treasury yield rose less than 1 basis point to 5.032%, and the 30-year yield was about 5.436%.\n  _24일 미 10년물 국채금리는 1bp 미만 오른 5.032%, 30년물은 약 5.436%를 기록했다._\n• With November core PCE at 3.4%, the fastest since November 2023, investors worry about both high inflation and an economic slowdown from more Fed rate hikes.\n  _11월 근원 PCE가 2023년 11월 이후 가장 빠른 3.4%로 나온 가운데, 투자자들은 고물가와 연준 추가 금리 인상에 따른 경기 둔화를 함께 우려하고 있다._\n📝 `little changed` 보합인 · `basis point` 베이시스포인트(0.01%p) · `economic slowdown` 경기 둔화\n🔗 [CNBC](https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html)",
+     "length": 767,
+     "verified": true,
+     "posted": true,
+     "ts": "1798319382.801999"
+    },
+    {
+     "id": "english+US+정치+1/1",
+     "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n**1. Trump says he'll decide 'over the next few weeks' whether to take military action against Cuba**\n_트럼프 \"향후 몇 주 안에\" 쿠바 군사행동 여부 결정_\n• In a Christmas Eve phone interview with NBC News, President Trump said \"over the next couple of weeks we'll figure it out\" on whether to take military action against Cuba.\n  _트럼프 대통령은 크리스마스이브 NBC와의 전화 인터뷰에서 쿠바에 대한 군사행동 여부를 \"앞으로 몇 주 안에 알아낼 것\"이라고 말했다._\n• He said \"we don't know if they are making weapons\" and that he doesn't want Cuba to have weapons, but did not say when action might come or whether he seeks regime change.\n  _그는 \"그들이 무기를 만드는지 모른다\"며 쿠바가 무기를 갖지 않기를 원한다고 했지만, 행동 시점이나 정권 교체 추구 여부는 밝히지 않았다._\n• The Pentagon is preparing exercises at Guantanamo Bay, and officials said no military operation has been ordered.\n  _국방부는 관타나모 기지 훈련을 준비 중이며, 관계자들은 군사작전 명령은 내려지지 않았다고 밝혔다._\n📝 `figure it out` 알아내다 · `regime change` 정권 교체 · `military operation` 군사작전\n🔗 [NBC News](https://www.nbcnews.com/politics/donald-trump/trump-decide-military-action-cuba-weapons-rcna616313)",
+     "length": 1039,
+     "verified": true,
+     "posted": true,
+     "ts": "1798319388.978509"
+    },
+    {
+     "id": "english+US+사회+1/1",
+     "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n**1. Storms keep disrupting holiday travel as more than 130,000 lose power in Maine**\n_성탄 연휴에도 폭풍으로 여행 차질…메인주 13만여 가구 정전_\n• Storm-driven flight delays and cancellations continued into the long weekend, with FlightAware counting nearly 500 delays and about 80 cancellations in a four-hour stretch by midday on the 25th.\n  _폭풍에 따른 항공편 지연·결항이 연휴 주말까지 이어져, 플라이트어웨어 집계로 25일 정오까지 4시간 동안 약 500편이 지연되고 약 80편이 결항됐다._\n• More than 130,000 customers in Maine were without power on Christmas morning.\n  _성탄절 아침 메인주에서는 13만 가구 이상이 정전을 겪었다._\n📝 `long weekend` 연휴 주말 · `four-hour stretch` 4시간 동안 · `without power` 정전된\n🔗 [NPR](https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp)",
+     "length": 771,
+     "verified": true,
+     "posted": true,
+     "ts": "1798319393.671739"
+    },
+    {
+     "id": "english+US+부동산+1/1",
+     "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n_No new articles in this period / 해당 기간 새 기사 없음_",
+     "length": 85,
+     "verified": true,
+     "posted": true,
+     "ts": "1798319395.945529"
+    },
+    {
+     "id": "english+US+모빌리티+1/1",
+     "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n_No new articles in this period / 해당 기간 새 기사 없음_",
+     "length": 83,
+     "verified": true,
+     "posted": true,
+     "ts": "1798319399.497929"
+    }
+   ]
+  }
+ },
+ "verification": {
+  "all_categories_verified": true,
+  "history_checked": [
+   "2026-12-25",
+   "2026-12-26"
+  ]
+ },
+ "result": "완료"
+}
