@@ -1,0 +1,552 @@
+{
+  "date": "2026-12-28",
+  "period": "12/25 06:00 ~ 12/28 06:00 KST",
+  "articles": [
+    {
+      "country": "KR",
+      "category": "경제",
+      "media": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612271056483652",
+      "date_evidence": "URL 202612271056 = 2026-12-27 10:56 KST (기간 중간일)",
+      "title_ko": "반도체·선박이 끄는 수출…내년 1분기도 개선세 이어간다",
+      "title_en": "Chips and ships drive exports, with improvement expected to continue in Q1 next year",
+      "summary": [
+        "한국무역협회는 내년 1분기 수출전망지수가 101.7로 기준선 100을 넘었다고 발표했다.",
+        "품목별로는 반도체가 가장 높았고, 자동차·자동차부품은 올해 4분기 93.9에서 62.8로 31.1p 급락했다."
+      ],
+      "summary_en": [
+        "The Korea International Trade Association said its export outlook index for the first quarter of next year stood at 101.7, above the 100 baseline.",
+        "By item, semiconductors scored highest, while autos and auto parts plunged 31.1 points from 93.9 in the fourth quarter to 62.8."
+      ],
+      "expressions": [
+        [
+          "export outlook index",
+          "수출전망지수"
+        ],
+        [
+          "above the 100 baseline",
+          "기준선 100을 웃도는"
+        ],
+        [
+          "plunged",
+          "(plunge) 급락하다"
+        ]
+      ],
+      "published": "기간 내",
+      "search_time": "검색 시각 2026-12-28 06:05~06:25 KST"
+    },
+    {
+      "country": "KR",
+      "category": "경제",
+      "media": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612272156107159",
+      "date_evidence": "URL 202612272156 = 2026-12-27 21:56 KST (기간 중간일)",
+      "title_ko": "이형일 부총리, 경제현안간담회 주재…'양극화 대응·내년 재정집행' 추진 방향 조율",
+      "title_en": "Deputy Prime Minister Lee Hyung-il chairs economic affairs meeting on polarization and next year's spending",
+      "summary": [
+        "이형일 경제부총리 주재로 열린 경제현안간담회에서 양극화 대응과 2027년 재정집행 관리계획이 논의됐다.",
+        "재정집행 관리계획은 내년 1월 발표될 예정이다."
+      ],
+      "summary_en": [
+        "An economic affairs meeting chaired by Deputy Prime Minister and Finance Minister Lee Hyung-il discussed responses to polarization and a 2027 fiscal spending management plan.",
+        "The spending management plan is set to be announced in January next year."
+      ],
+      "expressions": [
+        [
+          "chaired by",
+          "(chair) 주재하다"
+        ],
+        [
+          "fiscal spending",
+          "재정집행"
+        ],
+        [
+          "set to be announced",
+          "발표될 예정인"
+        ]
+      ],
+      "published": "기간 내",
+      "search_time": "검색 시각 2026-12-28 06:05~06:25 KST"
+    },
+    {
+      "country": "KR",
+      "category": "경제",
+      "media": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612271814505186",
+      "date_evidence": "URL 202612271814 = 2026-12-27 18:14 KST (기간 중간일)",
+      "title_ko": "12차 전기본 내년 1월로… 원전·석탄·송전망 계획 차질",
+      "title_en": "12th electricity plan pushed to January, disrupting nuclear, coal and grid plans",
+      "summary": [
+        "12차 전력수급기본계획 정부안은 내년 1월 중순 공개될 예정이다."
+      ],
+      "summary_en": [
+        "The government draft of the 12th Basic Plan for Electricity Supply and Demand is expected to be released in mid-January next year."
+      ],
+      "expressions": [
+        [
+          "Basic Plan for Electricity Supply and Demand",
+          "전력수급기본계획"
+        ],
+        [
+          "government draft",
+          "정부안"
+        ],
+        [
+          "pushed to",
+          "(push to) ~로 미루다"
+        ]
+      ],
+      "published": "기간 내",
+      "search_time": "검색 시각 2026-12-28 06:05~06:25 KST"
+    },
+    {
+      "country": "KR",
+      "category": "정치",
+      "media": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612270818371556",
+      "date_evidence": "URL 202612270818 = 2026-12-27 08:18 KST (기간 중간일). 12-27 브리핑의 필버 철회 요청 이후 새 전개: 29일 본회의 일정·파병 연장 동의안·31일 만료",
+      "title_ko": "여야, 29일 필리버스터 대치…일몰법 8건 처리 불투명",
+      "title_en": "Rival parties brace for a filibuster standoff on the 29th, leaving eight expiring bills in doubt",
+      "summary": [
+        "민주당은 29일 본회의에서 일몰법안 8건과 해외 파병부대 파견 연장 동의안 4건을 처리할 방침이다.",
+        "국민의힘은 대법원장 탄핵소추 취소를 필리버스터 중단의 선결 조건으로 보고 있어 처리가 불투명하다.",
+        "파병부대 파견 기간은 31일 만료된다."
+      ],
+      "summary_en": [
+        "The Democratic Party plans to pass eight expiring bills and four motions to extend overseas troop deployments at the plenary session on the 29th.",
+        "The People Power Party sees withdrawing the chief justice's impeachment as a precondition for ending filibusters, leaving passage uncertain.",
+        "The troops' deployment periods expire on the 31st."
+      ],
+      "expressions": [
+        [
+          "plenary session",
+          "본회의"
+        ],
+        [
+          "precondition",
+          "선결 조건"
+        ],
+        [
+          "expiring bills",
+          "일몰법안"
+        ]
+      ],
+      "published": "기간 내",
+      "search_time": "검색 시각 2026-12-28 06:05~06:25 KST"
+    },
+    {
+      "country": "KR",
+      "category": "정치",
+      "media": "서울신문",
+      "url": "https://seoul.co.kr/news/politics/2026/12/27/20261227500029",
+      "date_evidence": "URL 2026/12/27 (기간 중간일)",
+      "title_ko": "李대통령 “변화엔 기득권 반발 따르기 마련…국민께 약속드린 일 꼭 해내야”",
+      "title_en": "President Lee: 'Change always meets resistance from vested interests; we must deliver on our promises'",
+      "summary": [
+        "이재명 대통령은 X에 올린 글에서 정책 변화에는 기득권의 반발이 따르기 마련이라며 비판이 있어도 국민께 약속한 일을 해내겠다고 밝혔다."
+      ],
+      "summary_en": [
+        "In a post on X, President Lee Jae-myung said policy change inevitably meets resistance from vested interests, vowing to deliver on his promises to the people despite criticism."
+      ],
+      "expressions": [
+        [
+          "vested interests",
+          "기득권"
+        ],
+        [
+          "deliver on",
+          "~을 이행하다"
+        ],
+        [
+          "despite criticism",
+          "비판에도 불구하고"
+        ]
+      ],
+      "published": "기간 내",
+      "search_time": "검색 시각 2026-12-28 06:05~06:25 KST"
+    },
+    {
+      "country": "KR",
+      "category": "사회",
+      "media": "서울신문",
+      "url": "https://www.seoul.co.kr/news/society/accident/2026/12/27/20261227500060",
+      "date_evidence": "URL 2026/12/27 (기간 중간일)",
+      "title_ko": "천안 반도체공장 신축 공사장서 노동자 2명 추락해 사망",
+      "title_en": "Two workers die in a fall at a Cheonan chip plant construction site",
+      "summary": [
+        "충남 천안의 반도체공장 신축 공사장에서 노동자 2명이 약 4층 높이에서 추락해 숨졌다.",
+        "경찰은 설치 작업 중 계단이 알 수 없는 이유로 빠진 것으로 보고 안전수칙 위반 여부를 조사할 방침이다."
+      ],
+      "summary_en": [
+        "Two workers died after falling about four stories at a semiconductor plant construction site in Cheonan, South Chungcheong Province.",
+        "Police believe a staircase came loose for unknown reasons during installation and plan to investigate possible safety violations."
+      ],
+      "expressions": [
+        [
+          "came loose",
+          "(come loose) 빠지다·풀리다"
+        ],
+        [
+          "safety violations",
+          "안전수칙 위반"
+        ],
+        [
+          "construction site",
+          "공사장"
+        ]
+      ],
+      "published": "기간 내",
+      "search_time": "검색 시각 2026-12-28 06:05~06:25 KST"
+    },
+    {
+      "country": "KR",
+      "category": "사회",
+      "media": "서울신문",
+      "url": "https://www.seoul.co.kr/news/society/accident/2026/12/27/20261227500015",
+      "date_evidence": "URL 2026/12/27 (기간 중간일)",
+      "title_ko": "“술 그만 마셔” 말했다고 아내 살해한 60대男 체포",
+      "title_en": "Man in his 60s arrested for killing his wife after she told him to stop drinking",
+      "summary": [
+        "경찰은 경기 구리시 교문동 주택에서 아내를 흉기로 찔러 살해한 혐의로 60대 남성을 체포했다.",
+        "남성은 아내가 술을 그만 마시라고 하자 범행한 것으로 알려졌으며, 가족에게 제압된 뒤 체포됐다."
+      ],
+      "summary_en": [
+        "Police arrested a man in his 60s on suspicion of fatally stabbing his wife at a home in Gyomun-dong, Guri, Gyeonggi Province.",
+        "He reportedly attacked her after she told him to stop drinking, and was restrained by family members before his arrest."
+      ],
+      "expressions": [
+        [
+          "on suspicion of",
+          "~ 혐의로"
+        ],
+        [
+          "fatally stabbing",
+          "(fatally stab) 흉기로 찔러 숨지게 하다"
+        ],
+        [
+          "restrained by",
+          "(restrain) ~에게 제압되다"
+        ]
+      ],
+      "published": "기간 내",
+      "search_time": "검색 시각 2026-12-28 06:05~06:25 KST"
+    },
+    {
+      "country": "KR",
+      "category": "부동산",
+      "media": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612271808084786",
+      "date_evidence": "URL 202612271808 = 2026-12-27 18:08 KST (기간 중간일)",
+      "title_ko": "李대통령 \"집값 경착륙해도 실질가치 이하까진 개입 안 해\"",
+      "title_en": "President Lee: no intervention even in a hard landing until home prices fall below real value",
+      "summary": [
+        "이재명 대통령은 SNS 글에서 집값이 연착륙하길 바라지만, 경착륙하더라도 실질가치 이하로 떨어질 때까지는 정부가 시장에 개입하지 않겠다고 밝혔다.",
+        "같은 글에서 공공임대 공급 확대 방침도 함께 언급했다."
+      ],
+      "summary_en": [
+        "In a social media post, President Lee said he hopes for a soft landing in home prices, but the government will not intervene even in a hard landing until prices fall below real value.",
+        "In the same post, he also mentioned plans to expand the supply of public rental housing."
+      ],
+      "expressions": [
+        [
+          "soft landing",
+          "연착륙"
+        ],
+        [
+          "hard landing",
+          "경착륙"
+        ],
+        [
+          "public rental housing",
+          "공공임대주택"
+        ]
+      ],
+      "published": "기간 내",
+      "search_time": "검색 시각 2026-12-28 06:05~06:25 KST"
+    },
+    {
+      "country": "KR",
+      "category": "부동산",
+      "media": "서울신문",
+      "url": "https://www.seoul.co.kr/news/economy/estate/2026/12/27/20261227500070",
+      "date_evidence": "URL 2026/12/27 (기간 중간일)",
+      "title_ko": "서울 아파트 상승폭 4개월 연속 줄었다…집값 하락 전망 커져",
+      "title_en": "Seoul apartment price gains shrink for a fourth straight month as expectations of declines grow",
+      "summary": [
+        "KB부동산이 27일 발표한 12월 14일 기준 주택가격 동향에서 서울 아파트값은 전월 대비 0.22% 올랐지만 상승폭은 4개월 연속 줄었다.",
+        "송파·강남·서초 등은 하락했다."
+      ],
+      "summary_en": [
+        "In KB Real Estate's housing price data as of Dec. 14, released on the 27th, Seoul apartment prices rose 0.22% from the previous month, but gains narrowed for a fourth straight month.",
+        "Prices fell in districts including Songpa, Gangnam and Seocho."
+      ],
+      "expressions": [
+        [
+          "fourth straight month",
+          "4개월 연속"
+        ],
+        [
+          "gains narrowed",
+          "(gains narrow) 상승폭이 줄다"
+        ],
+        [
+          "from the previous month",
+          "전월 대비"
+        ]
+      ],
+      "published": "기간 내",
+      "search_time": "검색 시각 2026-12-28 06:05~06:25 KST"
+    },
+    {
+      "country": "US",
+      "category": "경제",
+      "media": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+      "date_evidence": "URL 2026/12/26 (ET, KST 12/26~27; 기간 중간)",
+      "title_ko": "버핏 자녀들, 버크셔 지배력 당분간 유지",
+      "title_en": "Buffett's children remain in control at Berkshire... for now",
+      "summary": [
+        "버핏 유산이 의결권의 30% 가까이를 보유해 버핏의 자녀들이 버크셔 해서웨이에 대한 실질적 지배력을 당분간 유지한다.",
+        "유산이 보유한 주식 가치는 24일 종가 기준 1606억 달러다."
+      ],
+      "summary_en": [
+        "The Buffett estate holds shares with nearly 30% of voting power, so Buffett's children keep effective control of Berkshire Hathaway for now.",
+        "As of the close on the 24th, the estate's shares are valued at $160.6 billion."
+      ],
+      "expressions": [
+        [
+          "voting power",
+          "의결권"
+        ],
+        [
+          "effective control",
+          "실질적 지배력"
+        ],
+        [
+          "As of the close",
+          "종가 기준"
+        ]
+      ],
+      "published": "기간 내",
+      "search_time": "검색 시각 2026-12-28 06:05~06:25 KST"
+    },
+    {
+      "country": "US",
+      "category": "정치",
+      "media": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+      "date_evidence": "URL 2026/12/26, 검색 결과 'Published Sat, Dec 26 2026' (ET; 기간 중간). 12-27 브리핑(트럼프 '몇 주 안에 결정') 이후 새 전개: 군함 포착·의회 반발",
+      "title_ko": "쿠바 앞바다서 미 해군 군함 포착…공습 우려 커져",
+      "title_en": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+      "summary": [
+        "트럼프 행정부가 군사 옵션을 검토하는 가운데 크리스마스이브에 크루즈 승객들이 쿠바 앞바다에서 미 해군 군함을 목격했다.",
+        "빌 캐시디 상원의원은 선제공격은 의회 승인을 받아야 한다며 반발했다."
+      ],
+      "summary_en": [
+        "Cruise passengers reported a U.S. Navy warship off Cuba on Christmas Eve as the Trump administration weighs possible military options.",
+        "Sen. Bill Cassidy pushed back, saying Congress should approve any preemptive strike."
+      ],
+      "expressions": [
+        [
+          "military options",
+          "군사 옵션"
+        ],
+        [
+          "pushed back",
+          "(push back) 반발하다"
+        ],
+        [
+          "preemptive strike",
+          "선제공격"
+        ]
+      ],
+      "published": "기간 내",
+      "search_time": "검색 시각 2026-12-28 06:05~06:25 KST"
+    },
+    {
+      "country": "US",
+      "category": "사회",
+      "media": "CBS News",
+      "url": "https://www.cbsnews.com/miami/news/florida-apartment-stabbing-st-petersburg-12-26-2026/",
+      "date_evidence": "URL 12-26-2026, 사건 12/26(토) 오전 6시경 ET 발생 후 보도 = KST 12/26 20:00 이후 (기간 중간)",
+      "title_ko": "플로리다 아파트 흉기 난동으로 어린이 3명 등 4명 사망",
+      "title_en": "Three children are among 4 killed in a stabbing at an apartment in Florida",
+      "summary": [
+        "26일 아침 플로리다주 세인트피터즈버그의 한 아파트에서 남성이 여성 1명과 어린이 3명을 흉기로 살해한 뒤 극단적 선택을 시도했다.",
+        "다른 어린이 2명도 중상을 입어 병원에서 치료받고 있다."
+      ],
+      "summary_en": [
+        "A man stabbed a woman and three children to death at an apartment in St. Petersburg, Florida, on the morning of the 26th, then tried to kill himself.",
+        "Two other children suffered serious injuries and are being treated at a hospital."
+      ],
+      "expressions": [
+        [
+          "stabbed",
+          "(stab) 흉기로 찌르다"
+        ],
+        [
+          "tried to kill himself",
+          "(try to kill oneself) 극단적 선택을 시도하다"
+        ],
+        [
+          "suffered serious injuries",
+          "(suffer serious injuries) 중상을 입다"
+        ]
+      ],
+      "published": "기간 내",
+      "search_time": "검색 시각 2026-12-28 06:05~06:25 KST"
+    }
+  ],
+  "headlines": [
+    [
+      "이재명 대통령이 집값이 경착륙해도 실질가치 이하로 떨어질 때까지는 시장에 개입하지 않겠다고 밝혔다",
+      "President Lee said the government will not intervene even if home prices make a hard landing, until they fall below real value"
+    ],
+    [
+      "내년 1분기 수출전망지수가 101.7로 기준선을 넘었지만 자동차·부품은 62.8로 31.1p 급락했다",
+      "Korea's Q1 export outlook index topped the baseline at 101.7, but autos and parts plunged 31.1 points to 62.8"
+    ],
+    [
+      "KB부동산 기준 서울 아파트값 상승폭이 4개월 연속 줄었고 송파·강남·서초는 하락했다",
+      "Seoul apartment price gains narrowed for a fourth straight month per KB Real Estate, with Songpa, Gangnam and Seocho falling"
+    ]
+  ],
+  "channels": {
+    "news": {
+      "channel": "C0C6NRNGE81",
+      "parent": {
+        "text": "📰 **Daily News Brief** | 2026-12-28 (월)\n_수집 기간: 12/25 06:00 ~ 12/28 06:00 KST_\n\n**Today's Headlines**\n1. President Lee said the government will not intervene even if home prices make a hard landing, until they fall below real value\n2. Korea's Q1 export outlook index topped the baseline at 101.7, but autos and parts plunged 31.1 points to 62.8\n3. Seoul apartment price gains narrowed for a fourth straight month per KB Real Estate, with Songpa, Gangnam and Seocho falling\n\n**오늘의 핵심**\n1. 이재명 대통령이 집값이 경착륙해도 실질가치 이하로 떨어질 때까지는 시장에 개입하지 않겠다고 밝혔다\n2. 내년 1분기 수출전망지수가 101.7로 기준선을 넘었지만 자동차·부품은 62.8로 31.1p 급락했다\n3. KB부동산 기준 서울 아파트값 상승폭이 4개월 연속 줄었고 송파·강남·서초는 하락했다\n\n🧵 분야별 기사와 핵심 영어 표현은 스레드에서 확인하세요.\n🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+        "length": 727,
+        "verified": true,
+        "posted": true,
+        "ts": "1798405625.744989"
+      },
+      "replies": [
+        {
+          "id": "C0C6NRNGE81+KR+경제+1/1",
+          "country": "KR",
+          "category": "경제",
+          "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n\n**1. Chips and ships drive exports, with improvement expected to continue in Q1 next year**\n\n• The Korea International Trade Association said its export outlook index for the first quarter of next year stood at 101.7, above the 100 baseline.\n• By item, semiconductors scored highest, while autos and auto parts plunged 31.1 points from 93.9 in the fourth quarter to 62.8.\n\n**반도체·선박이 끄는 수출…내년 1분기도 개선세 이어간다**\n\n• 한국무역협회는 내년 1분기 수출전망지수가 101.7로 기준선 100을 넘었다고 발표했다.\n• 품목별로는 반도체가 가장 높았고, 자동차·자동차부품은 올해 4분기 93.9에서 62.8로 31.1p 급락했다.\n\n📝 `export outlook index` 수출전망지수 · `above the 100 baseline` 기준선 100을 웃도는 · `plunged` (plunge) 급락하다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612271056483652)\n\n**2. Deputy Prime Minister Lee Hyung-il chairs economic affairs meeting on polarization and next year's spending**\n\n• An economic affairs meeting chaired by Deputy Prime Minister and Finance Minister Lee Hyung-il discussed responses to polarization and a 2027 fiscal spending management plan.\n• The spending management plan is set to be announced in January next year.\n\n**이형일 부총리, 경제현안간담회 주재…'양극화 대응·내년 재정집행' 추진 방향 조율**\n\n• 이형일 경제부총리 주재로 열린 경제현안간담회에서 양극화 대응과 2027년 재정집행 관리계획이 논의됐다.\n• 재정집행 관리계획은 내년 1월 발표될 예정이다.\n\n📝 `chaired by` (chair) 주재하다 · `fiscal spending` 재정집행 · `set to be announced` 발표될 예정인\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612272156107159)\n\n**3. 12th electricity plan pushed to January, disrupting nuclear, coal and grid plans**\n\n• The government draft of the 12th Basic Plan for Electricity Supply and Demand is expected to be released in mid-January next year.\n\n**12차 전기본 내년 1월로… 원전·석탄·송전망 계획 차질**\n\n• 12차 전력수급기본계획 정부안은 내년 1월 중순 공개될 예정이다.\n\n📝 `Basic Plan for Electricity Supply and Demand` 전력수급기본계획 · `government draft` 정부안 · `pushed to` (push to) ~로 미루다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612271814505186)",
+          "length": 1848,
+          "verified": true,
+          "posted": true,
+          "ts": "1798405640.486379",
+          "status": "articles"
+        },
+        {
+          "id": "C0C6NRNGE81+KR+정치+1/1",
+          "country": "KR",
+          "category": "정치",
+          "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n\n**1. Rival parties brace for a filibuster standoff on the 29th, leaving eight expiring bills in doubt**\n\n• The Democratic Party plans to pass eight expiring bills and four motions to extend overseas troop deployments at the plenary session on the 29th.\n• The People Power Party sees withdrawing the chief justice's impeachment as a precondition for ending filibusters, leaving passage uncertain.\n• The troops' deployment periods expire on the 31st.\n\n**여야, 29일 필리버스터 대치…일몰법 8건 처리 불투명**\n\n• 민주당은 29일 본회의에서 일몰법안 8건과 해외 파병부대 파견 연장 동의안 4건을 처리할 방침이다.\n• 국민의힘은 대법원장 탄핵소추 취소를 필리버스터 중단의 선결 조건으로 보고 있어 처리가 불투명하다.\n• 파병부대 파견 기간은 31일 만료된다.\n\n📝 `plenary session` 본회의 · `precondition` 선결 조건 · `expiring bills` 일몰법안\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612270818371556)\n\n**2. President Lee: 'Change always meets resistance from vested interests; we must deliver on our promises'**\n\n• In a post on X, President Lee Jae-myung said policy change inevitably meets resistance from vested interests, vowing to deliver on his promises to the people despite criticism.\n\n**李대통령 “변화엔 기득권 반발 따르기 마련…국민께 약속드린 일 꼭 해내야”**\n\n• 이재명 대통령은 X에 올린 글에서 정책 변화에는 기득권의 반발이 따르기 마련이라며 비판이 있어도 국민께 약속한 일을 해내겠다고 밝혔다.\n\n📝 `vested interests` 기득권 · `deliver on` ~을 이행하다 · `despite criticism` 비판에도 불구하고\n🔗 [서울신문](https://seoul.co.kr/news/politics/2026/12/27/20261227500029)",
+          "length": 1361,
+          "verified": true,
+          "posted": true,
+          "ts": "1798405648.146509",
+          "status": "articles"
+        },
+        {
+          "id": "C0C6NRNGE81+KR+사회+1/1",
+          "country": "KR",
+          "category": "사회",
+          "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n\n**1. Two workers die in a fall at a Cheonan chip plant construction site**\n\n• Two workers died after falling about four stories at a semiconductor plant construction site in Cheonan, South Chungcheong Province.\n• Police believe a staircase came loose for unknown reasons during installation and plan to investigate possible safety violations.\n\n**천안 반도체공장 신축 공사장서 노동자 2명 추락해 사망**\n\n• 충남 천안의 반도체공장 신축 공사장에서 노동자 2명이 약 4층 높이에서 추락해 숨졌다.\n• 경찰은 설치 작업 중 계단이 알 수 없는 이유로 빠진 것으로 보고 안전수칙 위반 여부를 조사할 방침이다.\n\n📝 `came loose` (come loose) 빠지다·풀리다 · `safety violations` 안전수칙 위반 · `construction site` 공사장\n🔗 [서울신문](https://www.seoul.co.kr/news/society/accident/2026/12/27/20261227500060)\n\n**2. Man in his 60s arrested for killing his wife after she told him to stop drinking**\n\n• Police arrested a man in his 60s on suspicion of fatally stabbing his wife at a home in Gyomun-dong, Guri, Gyeonggi Province.\n• He reportedly attacked her after she told him to stop drinking, and was restrained by family members before his arrest.\n\n**“술 그만 마셔” 말했다고 아내 살해한 60대男 체포**\n\n• 경찰은 경기 구리시 교문동 주택에서 아내를 흉기로 찔러 살해한 혐의로 60대 남성을 체포했다.\n• 남성은 아내가 술을 그만 마시라고 하자 범행한 것으로 알려졌으며, 가족에게 제압된 뒤 체포됐다.\n\n📝 `on suspicion of` ~ 혐의로 · `fatally stabbing` (fatally stab) 흉기로 찔러 숨지게 하다 · `restrained by` (restrain) ~에게 제압되다\n🔗 [서울신문](https://www.seoul.co.kr/news/society/accident/2026/12/27/20261227500015)",
+          "length": 1386,
+          "verified": true,
+          "posted": true,
+          "ts": "1798405657.460589",
+          "status": "articles"
+        },
+        {
+          "id": "C0C6NRNGE81+KR+부동산+1/1",
+          "country": "KR",
+          "category": "부동산",
+          "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n\n**1. President Lee: no intervention even in a hard landing until home prices fall below real value**\n\n• In a social media post, President Lee said he hopes for a soft landing in home prices, but the government will not intervene even in a hard landing until prices fall below real value.\n• In the same post, he also mentioned plans to expand the supply of public rental housing.\n\n**李대통령 \"집값 경착륙해도 실질가치 이하까진 개입 안 해\"**\n\n• 이재명 대통령은 SNS 글에서 집값이 연착륙하길 바라지만, 경착륙하더라도 실질가치 이하로 떨어질 때까지는 정부가 시장에 개입하지 않겠다고 밝혔다.\n• 같은 글에서 공공임대 공급 확대 방침도 함께 언급했다.\n\n📝 `soft landing` 연착륙 · `hard landing` 경착륙 · `public rental housing` 공공임대주택\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612271808084786)\n\n**2. Seoul apartment price gains shrink for a fourth straight month as expectations of declines grow**\n\n• In KB Real Estate's housing price data as of Dec. 14, released on the 27th, Seoul apartment prices rose 0.22% from the previous month, but gains narrowed for a fourth straight month.\n• Prices fell in districts including Songpa, Gangnam and Seocho.\n\n**서울 아파트 상승폭 4개월 연속 줄었다…집값 하락 전망 커져**\n\n• KB부동산이 27일 발표한 12월 14일 기준 주택가격 동향에서 서울 아파트값은 전월 대비 0.22% 올랐지만 상승폭은 4개월 연속 줄었다.\n• 송파·강남·서초 등은 하락했다.\n\n📝 `fourth straight month` 4개월 연속 · `gains narrowed` (gains narrow) 상승폭이 줄다 · `from the previous month` 전월 대비\n🔗 [서울신문](https://www.seoul.co.kr/news/economy/estate/2026/12/27/20261227500070)",
+          "length": 1396,
+          "verified": true,
+          "posted": true,
+          "ts": "1798405666.864949",
+          "status": "articles"
+        },
+        {
+          "id": "C0C6NRNGE81+KR+모빌리티+1/1",
+          "country": "KR",
+          "category": "모빌리티",
+          "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n\n_No new articles in this period / 해당 기간 새 기사 없음_",
+          "length": 87,
+          "verified": true,
+          "posted": true,
+          "ts": "1798405671.853189",
+          "status": "no_articles"
+        },
+        {
+          "id": "C0C6NRNGE81+US+경제+1/1",
+          "country": "US",
+          "category": "경제",
+          "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n\n**1. Buffett's children remain in control at Berkshire... for now**\n\n• The Buffett estate holds shares with nearly 30% of voting power, so Buffett's children keep effective control of Berkshire Hathaway for now.\n• As of the close on the 24th, the estate's shares are valued at $160.6 billion.\n\n**버핏 자녀들, 버크셔 지배력 당분간 유지**\n\n• 버핏 유산이 의결권의 30% 가까이를 보유해 버핏의 자녀들이 버크셔 해서웨이에 대한 실질적 지배력을 당분간 유지한다.\n• 유산이 보유한 주식 가치는 24일 종가 기준 1606억 달러다.\n\n📝 `voting power` 의결권 · `effective control` 실질적 지배력 · `As of the close` 종가 기준\n🔗 [CNBC](https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html)",
+          "length": 642,
+          "verified": true,
+          "posted": true,
+          "ts": "1798405674.814019",
+          "status": "articles"
+        },
+        {
+          "id": "C0C6NRNGE81+US+정치+1/1",
+          "country": "US",
+          "category": "정치",
+          "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n\n**1. U.S. Navy warship spotted off Cuba as fears of a strike grow**\n\n• Cruise passengers reported a U.S. Navy warship off Cuba on Christmas Eve as the Trump administration weighs possible military options.\n• Sen. Bill Cassidy pushed back, saying Congress should approve any preemptive strike.\n\n**쿠바 앞바다서 미 해군 군함 포착…공습 우려 커져**\n\n• 트럼프 행정부가 군사 옵션을 검토하는 가운데 크리스마스이브에 크루즈 승객들이 쿠바 앞바다에서 미 해군 군함을 목격했다.\n• 빌 캐시디 상원의원은 선제공격은 의회 승인을 받아야 한다며 반발했다.\n\n📝 `military options` 군사 옵션 · `pushed back` (push back) 반발하다 · `preemptive strike` 선제공격\n🔗 [CNBC](https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html)",
+          "length": 627,
+          "verified": true,
+          "posted": true,
+          "ts": "1798405681.828389",
+          "status": "articles"
+        },
+        {
+          "id": "C0C6NRNGE81+US+사회+1/1",
+          "country": "US",
+          "category": "사회",
+          "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n\n**1. Three children are among 4 killed in a stabbing at an apartment in Florida**\n\n• A man stabbed a woman and three children to death at an apartment in St. Petersburg, Florida, on the morning of the 26th, then tried to kill himself.\n• Two other children suffered serious injuries and are being treated at a hospital.\n\n**플로리다 아파트 흉기 난동으로 어린이 3명 등 4명 사망**\n\n• 26일 아침 플로리다주 세인트피터즈버그의 한 아파트에서 남성이 여성 1명과 어린이 3명을 흉기로 살해한 뒤 극단적 선택을 시도했다.\n• 다른 어린이 2명도 중상을 입어 병원에서 치료받고 있다.\n\n📝 `stabbed` (stab) 흉기로 찌르다 · `tried to kill himself` (try to kill oneself) 극단적 선택을 시도하다 · `suffered serious injuries` (suffer serious injuries) 중상을 입다\n🔗 [CBS News](https://www.cbsnews.com/miami/news/florida-apartment-stabbing-st-petersburg-12-26-2026/)",
+          "length": 753,
+          "verified": true,
+          "posted": true,
+          "ts": "1798405690.002839",
+          "status": "articles"
+        },
+        {
+          "id": "C0C6NRNGE81+US+부동산+1/1",
+          "country": "US",
+          "category": "부동산",
+          "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n\n_No new articles in this period / 해당 기간 새 기사 없음_",
+          "length": 86,
+          "verified": true,
+          "posted": true,
+          "ts": "1798405695.557419",
+          "status": "no_articles"
+        },
+        {
+          "id": "C0C6NRNGE81+US+모빌리티+1/1",
+          "country": "US",
+          "category": "모빌리티",
+          "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n\n_No new articles in this period / 해당 기간 새 기사 없음_",
+          "length": 84,
+          "verified": true,
+          "posted": true,
+          "ts": "1798405698.813609",
+          "status": "no_articles"
+        }
+      ]
+    }
+  },
+  "verification": {
+    "all_categories_verified": true,
+    "history_checked": [
+      "2026-12-26",
+      "2026-12-27"
+    ],
+    "no_article_categories": {
+      "KR 모빌리티": "검색 6회(도메인 지정·미지정 포함), 기간 내 해당 기사 없음",
+      "US 부동산": "검색 5회(도메인 미지정 포함), 12/24 Freddie Mac 기사는 KST 12/25 06:00 이전",
+      "US 모빌리티": "검색 5회(도메인 미지정 포함), 테슬라 사이버캡 첫 인도(12/23)는 기간 밖"
+    },
+    "search_time": "검색 시각 2026-12-28 06:05~06:25 KST"
+  },
+  "result": "완료"
+}
