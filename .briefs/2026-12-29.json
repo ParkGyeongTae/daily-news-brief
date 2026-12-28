@@ -1,0 +1,515 @@
+{
+ "date": "2026-12-29",
+ "period": "12/26 06:00 ~ 12/29 06:00 KST",
+ "articles": [
+  {
+   "country": "KR",
+   "category": "경제",
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612281553229969",
+   "date_evidence": "URL 202612281553 = 2026-12-28 15:53 KST (기간 중간일)",
+   "title_ko": "코스피, 반도체 하락에 5140선 아래로…2%대 하락 마감",
+   "title_en": "KOSPI slides below 5,140 on a chip sell-off, closing down more than 2%",
+   "summary": [
+    "28일 코스피는 전 거래일보다 107.34포인트(2.05%) 내린 5139.09에 거래를 마쳤다.",
+    "삼성전자는 2.72%, SK하이닉스는 3.74% 하락했다.",
+    "미국의 대중국 반도체 수출통제 법안을 둘러싼 불확실성이 반도체주 투자심리를 위축시켰다는 분석이 나왔다."
+   ],
+   "summary_en": [
+    "On the 28th, the KOSPI closed at 5,139.09, down 107.34 points, or 2.05%, from the previous trading day.",
+    "Samsung Electronics fell 2.72% and SK hynix dropped 3.74%.",
+    "Analysts said uncertainty over a U.S. bill tightening chip export controls on China dampened investor sentiment toward chip stocks."
+   ],
+   "expressions": [
+    [
+     "previous trading day",
+     "전 거래일"
+    ],
+    [
+     "export controls",
+     "수출통제"
+    ],
+    [
+     "dampened investor sentiment",
+     "(dampen investor sentiment) 투자심리를 위축시키다"
+    ]
+   ],
+   "search_time": "검색 시각 2026-12-29 06:02~06:06 KST (06:30 이전)"
+  },
+  {
+   "country": "KR",
+   "category": "경제",
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612281529378128",
+   "date_evidence": "URL 202612281529 = 2026-12-28 15:29 KST (기간 중간일)",
+   "title_ko": "삼전·닉스가 끌어올릴까…현대차증권, 내년 코스피 7500 전망",
+   "title_en": "Can Samsung and SK hynix lift the market? Hyundai Motor Securities sees the KOSPI at 7,500 next year",
+   "summary": [
+    "현대차증권은 내년 말 코스피 목표치를 기존 9000에서 7500으로 낮췄다.",
+    "다만 삼성전자와 SK하이닉스의 주주환원에 힘입어 내년 상반기 코스피가 6000선을 회복할 것이라는 전망은 유지했다."
+   ],
+   "summary_en": [
+    "Hyundai Motor Securities lowered its KOSPI target for the end of next year from 9,000 to 7,500.",
+    "It still expects the KOSPI to reclaim the 6,000 level in the first half of next year, backed by shareholder returns at Samsung Electronics and SK hynix."
+   ],
+   "expressions": [
+    [
+     "reclaim the 6,000 level",
+     "(reclaim) 6000선을 회복하다"
+    ],
+    [
+     "shareholder returns",
+     "주주환원"
+    ],
+    [
+     "backed by",
+     "~에 힘입어"
+    ]
+   ],
+   "search_time": "검색 시각 2026-12-29 06:02~06:06 KST (06:30 이전)"
+  },
+  {
+   "country": "KR",
+   "category": "정치",
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612281137584611",
+   "date_evidence": "URL 202612281137 = 2026-12-28 11:37 KST (기간 중간일)",
+   "title_ko": "범여권4당 \"파병안 우선 처리하면 필리버스터 종결 협조 않겠다\"",
+   "title_en": "Four pro-government parties: no help ending filibusters if troop deployment motions go first",
+   "summary": [
+    "조국혁신당·진보당·기본소득당·사회민주당 등 범여권 4당은 일몰법안보다 파병연장 동의안을 먼저 처리하면 필리버스터 종결에 협조하지 않겠다고 밝혔다.",
+    "필리버스터 종결에는 재적의원 5분의 3(180명) 이상 찬성이 필요해 161석인 민주당은 이들 정당의 협조가 필요하다."
+   ],
+   "summary_en": [
+    "Four pro-government parties, the Rebuilding Korea Party, the Progressive Party, the Basic Income Party and the Social Democratic Party, said they would not help end filibusters if troop deployment extension motions are handled before the sunset bills.",
+    "Ending a filibuster requires the votes of at least three-fifths of all lawmakers, or 180, so the Democratic Party, with 161 seats, needs their cooperation."
+   ],
+   "expressions": [
+    [
+     "troop deployment extension motions",
+     "파병연장 동의안"
+    ],
+    [
+     "sunset bills",
+     "일몰법안"
+    ],
+    [
+     "three-fifths",
+     "5분의 3"
+    ]
+   ],
+   "search_time": "검색 시각 2026-12-29 06:02~06:06 KST (06:30 이전)"
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "media": "서울신문",
+   "url": "https://www.seoul.co.kr/news/society/2026/12/28/20261228500110",
+   "date_evidence": "URL 2026/12/28 = 2026-12-28 (기간 중간일)",
+   "title_ko": "성탄절 화재로 숨진 세 남매···눈물 속 마지막 배웅",
+   "title_en": "Three siblings killed in a Christmas Day fire are laid to rest amid tears",
+   "summary": [
+    "성탄절 전남 장흥 주택 화재로 숨진 세 남매의 발인이 28일 엄수됐다.",
+    "경찰은 국과수로부터 세 남매 모두 일산화탄소 등 유독가스 흡입에 따른 질식사로 추정된다는 1차 소견을 받았으며, 최초 발화 지점은 아직 특정하지 못했다."
+   ],
+   "summary_en": [
+    "The funeral for three siblings killed in a house fire in Jangheung, South Jeolla Province, on Christmas Day was held on the 28th.",
+    "Police received a preliminary finding from the National Forensic Service that all three likely died of asphyxiation from inhaling toxic gases such as carbon monoxide, but have yet to pinpoint where the fire started."
+   ],
+   "expressions": [
+    [
+     "preliminary finding",
+     "1차 소견"
+    ],
+    [
+     "asphyxiation",
+     "질식사"
+    ],
+    [
+     "pinpoint",
+     "특정하다"
+    ]
+   ],
+   "search_time": "검색 시각 2026-12-29 06:02~06:06 KST (06:30 이전)"
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "media": "경향신문",
+   "url": "https://www.khan.co.kr/article/202612281046001/",
+   "date_evidence": "URL 202612281046 = 2026-12-28 10:46 KST (기간 중간일)",
+   "title_ko": "‘2명 사망’ 평택 위험물 창고 붕괴 사고 강제수사···경찰, 업체 본사 등 압수수색",
+   "title_en": "Police raid company headquarters over a deadly hazardous materials warehouse collapse in Pyeongtaek",
+   "summary": [
+    "경찰은 2명이 숨진 평택 위험물 창고 붕괴 사고와 관련해 업체 본사 등을 압수수색했다.",
+    "앞서 창고 운영업체와 인력 파견업체의 관리 책임자 2명을 업무상 과실치사 혐의로 입건했다."
+   ],
+   "summary_en": [
+    "Police raided the company's headquarters and other sites over the collapse of a hazardous materials warehouse in Pyeongtaek that killed two people.",
+    "Earlier, police booked two managers from the warehouse operator and a staffing agency on charges of involuntary manslaughter in the course of business."
+   ],
+   "expressions": [
+    [
+     "raided",
+     "(raid) 압수수색하다"
+    ],
+    [
+     "booked",
+     "(book) 입건하다"
+    ],
+    [
+     "involuntary manslaughter",
+     "과실치사"
+    ]
+   ],
+   "search_time": "검색 시각 2026-12-29 06:02~06:06 KST (06:30 이전)"
+  },
+  {
+   "country": "KR",
+   "category": "부동산",
+   "media": "아주경제",
+   "url": "https://www.ajunews.com/view/20261228093020863",
+   "date_evidence": "URL 20261228093020 = 2026-12-28 09:30 KST (기간 중간일)",
+   "title_ko": "연내 밀린 분양 내년 초 몰린다…1월 전국 1만5878가구 공급",
+   "title_en": "Delayed launches pile into early next year, with 15,878 units set for January",
+   "summary": [
+    "직방에 따르면 내년 1월 전국 아파트 분양 예정 물량은 23개 단지, 1만5878가구다.",
+    "올해 1월 초 조사된 분양 예정 물량은 1만1635가구였지만 실제 분양은 9152가구로 계획의 78.7%에 그쳤다."
+   ],
+   "summary_en": [
+    "According to Zigbang, 15,878 apartment units in 23 complexes are scheduled to go on sale nationwide in January next year.",
+    "In early January this year, planned supply was 11,635 units, but actual sales reached only 9,152, or 78.7% of the plan."
+   ],
+   "expressions": [
+    [
+     "go on sale",
+     "분양되다"
+    ],
+    [
+     "planned supply",
+     "분양 예정 물량"
+    ],
+    [
+     "pile into",
+     "~로 몰리다"
+    ]
+   ],
+   "search_time": "검색 시각 2026-12-29 06:02~06:06 KST (06:30 이전)"
+  },
+  {
+   "country": "KR",
+   "category": "모빌리티",
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612271312011360",
+   "date_evidence": "URL 202612271312 = 2026-12-27 13:12 KST (기간 중간일)",
+   "title_ko": "서울서 카카오T·티머니GO로 심야 자율주행택시 부른다",
+   "title_en": "Seoul riders can now hail late-night self-driving taxis via Kakao T and Tmoney GO",
+   "summary": [
+    "서울시는 28일부터 강남 자율주행 시범운행지구의 심야 자율주행택시 호출 플랫폼을 현대차 '셔클', 카카오모빌리티 '카카오T', 티머니모빌리티 '티머니GO' 3곳으로 확대한다."
+   ],
+   "summary_en": [
+    "Starting the 28th, Seoul will expand ride-hailing platforms for late-night self-driving taxis in the Gangnam pilot zone to three: Hyundai Motor's Shucle, Kakao Mobility's Kakao T and Tmoney Mobility's Tmoney GO."
+   ],
+   "expressions": [
+    [
+     "ride-hailing platforms",
+     "호출 플랫폼"
+    ],
+    [
+     "pilot zone",
+     "시범운행지구"
+    ],
+    [
+     "self-driving taxis",
+     "자율주행택시"
+    ]
+   ],
+   "search_time": "검색 시각 2026-12-29 06:02~06:06 KST (06:30 이전)"
+  },
+  {
+   "country": "US",
+   "category": "경제",
+   "media": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html",
+   "date_evidence": "검색 결과 내용: 12/28(월, ET) 개장 시점 보도(\"At market open Monday\") = KST 12/28 밤~12/29 새벽, 종료일 예외 적용(확인된 발행 시각 없음)",
+   "title_ko": "트럼프, 대중국 AI 칩 수출제한 법안 서명 없이 발효 허용…반도체주 하락",
+   "title_en": "Chip stocks fall as Trump lets AI chip export limits on China become law",
+   "summary": [
+    "트럼프 대통령은 2026년 수출통제현대화법에 서명하지 않겠지만 거부권도 행사하지 않겠다며, 법안이 서명 없이 발효되도록 하겠다고 밝혔다.",
+    "법은 1월 1일 시행되며, 상무부가 엔비디아의 블랙웰급 첨단 칩 대중국 수출 허가를 내주지 못하게 한다.",
+    "28일 개장 직후 엔비디아와 AMD 주가는 2% 가까이 하락했다."
+   ],
+   "summary_en": [
+    "President Trump said he would not sign the Export Controls Modernization Act of 2026 but would not veto it, letting it become law without his signature.",
+    "The law takes effect Jan. 1 and bars the Commerce Department from issuing export licenses for Nvidia's advanced Blackwell-class chips to China.",
+    "At the market open on the 28th, Nvidia and AMD shares were down nearly 2%."
+   ],
+   "expressions": [
+    [
+     "become law",
+     "법으로 발효되다"
+    ],
+    [
+     "takes effect",
+     "(take effect) 시행되다"
+    ],
+    [
+     "export licenses",
+     "수출 허가"
+    ]
+   ],
+   "search_time": "검색 시각 2026-12-29 06:02~06:06 KST (06:30 이전)"
+  },
+  {
+   "country": "US",
+   "category": "정치",
+   "media": "NPR",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+   "date_evidence": "URL 2026/12/28 (ET) = KST 12/28 14:00~12/29 14:00, 종료일 예외 적용(확인된 발행 시각 없음). 과거 12/28 '군함 포착' 이슈의 새 전개(실제 공습·단교)",
+   "title_ko": "트럼프 \"미국, 쿠바에 '정밀 타격' 감행\"",
+   "title_en": "Trump says the U.S. launched a 'precision strike' against Cuba",
+   "summary": [
+    "트럼프 대통령은 미군이 쿠바의 드론·미사일 프로그램을 제거하기 위해 아바나의 군사시설과 해군 조선소를 타격했다고 밝혔다.",
+    "미겔 디아스카넬 쿠바 대통령은 불법 공격이라며 1명이 다쳤다고 했고, 쿠바는 미국 외교관들에게 출국을 명령하고 외교관계를 단절했다."
+   ],
+   "summary_en": [
+    "President Trump said the U.S. military struck a military facility and a naval shipyard in Havana to eliminate Cuba's drone and missile program.",
+    "Cuban President Miguel Díaz-Canel called it an illegal attack and said one person was injured, and Cuba ordered American diplomats to leave and severed diplomatic relations."
+   ],
+   "expressions": [
+    [
+     "precision strike",
+     "정밀 타격"
+    ],
+    [
+     "naval shipyard",
+     "해군 조선소"
+    ],
+    [
+     "severed diplomatic relations",
+     "(sever diplomatic relations) 외교관계를 단절하다"
+    ]
+   ],
+   "search_time": "검색 시각 2026-12-29 06:02~06:06 KST (06:30 이전)"
+  },
+  {
+   "country": "US",
+   "category": "사회",
+   "media": "NPR",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6093312/noreaster-delays-travel-as-millions-head-home-after-christmas",
+   "date_evidence": "URL 2026/12/28 (ET) = KST 12/28 14:00~12/29 14:00, 종료일 예외 적용(확인된 발행 시각 없음)",
+   "title_ko": "성탄절 뒤 수백만 명 귀갓길, 노이스터에 이동 차질",
+   "title_en": "Nor'easter delays travel as millions head home after Christmas",
+   "summary": [
+    "크리스마스 이후 수백만 명이 귀가하는 가운데 미 북동부 폭풍 노이스터로 항공편 등 이동이 지연됐다.",
+    "마이키 셰릴 뉴저지 주지사는 자정부터 주 내 21개 카운티 전체에 비상사태를 선포한다고 밝혔다."
+   ],
+   "summary_en": [
+    "A nor'easter delayed flights and other travel as millions headed home after Christmas.",
+    "New Jersey Gov. Mikie Sherrill said she was declaring a state of emergency for all 21 counties in the state starting at midnight."
+   ],
+   "expressions": [
+    [
+     "headed home",
+     "(head home) 귀가하다"
+    ],
+    [
+     "state of emergency",
+     "비상사태"
+    ],
+    [
+     "nor'easter",
+     "노이스터(미 북동부 폭풍)"
+    ]
+   ],
+   "search_time": "검색 시각 2026-12-29 06:02~06:06 KST (06:30 이전)"
+  },
+  {
+   "country": "US",
+   "category": "부동산",
+   "media": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+   "date_evidence": "URL 2026/12/28 (ET) = KST 12/28 14:00~12/29 14:00, 종료일 예외 적용(확인된 발행 시각 없음)",
+   "title_ko": "미국 주택시장 여전히 부진해도 집값은 오른다…그 이유는",
+   "title_en": "The housing market is still struggling, but prices keep rising. Here's why",
+   "summary": [
+    "11월 신규주택 판매는 1년 전보다 26% 가까이 줄어 4년 만에 최저였지만, 신규주택 중위가격은 2%를 조금 넘게 올랐다.",
+    "전미부동산중개인협회(NAR)에 따르면 11월 기존주택 판매는 2010년 7월 이후 가장 느린 속도였고, 중위가격은 1년 전과 같았다.",
+    "30년 고정 모기지 금리는 9월 초부터 7%를 웃돌고 있다."
+   ],
+   "summary_en": [
+    "New-home sales in November fell nearly 26% from a year earlier to a four-year low, but the median new-home price rose a bit over 2%.",
+    "Previously owned home sales in November fell to the slowest pace since July 2010, according to the National Association of Realtors, while the median price was flat from a year earlier.",
+    "The 30-year fixed mortgage rate has stayed above 7% since early September."
+   ],
+   "expressions": [
+    [
+     "New-home sales",
+     "신규주택 판매"
+    ],
+    [
+     "slowest pace",
+     "가장 느린 속도"
+    ],
+    [
+     "30-year fixed mortgage rate",
+     "30년 고정 모기지 금리"
+    ]
+   ],
+   "search_time": "검색 시각 2026-12-29 06:02~06:06 KST (06:30 이전)"
+  }
+ ],
+ "headlines": [
+  [
+   "미국의 대중국 반도체 수출통제 불확실성에 삼성전자·SK하이닉스가 내리며 코스피가 2.05% 하락한 5139.09로 마감했다",
+   "The KOSPI fell 2.05% to 5,139.09 as uncertainty over U.S. chip export controls on China hit Samsung Electronics and SK hynix"
+  ],
+  [
+   "서울시가 강남 심야 자율주행택시 호출 플랫폼을 현대차 셔클·카카오T·티머니GO 3곳으로 확대했다",
+   "Seoul expanded hailing for late-night self-driving taxis in Gangnam to three platforms: Hyundai's Shucle, Kakao T and Tmoney GO"
+  ],
+  [
+   "미국이 아바나의 군사시설과 해군 조선소를 타격했고 쿠바는 미국과의 외교관계를 단절했다",
+   "The U.S. struck a military facility and naval shipyard in Havana, and Cuba cut diplomatic ties with Washington"
+  ]
+ ],
+ "channels": {
+  "news": {
+   "channel": "C0C6NRNGE81",
+   "parent": {
+    "text": "📰 **Daily News Brief** | 2026-12-29 (화)\n_수집 기간: 12/26 06:00 ~ 12/29 06:00 KST_\n\n**Today's Headlines**\n1. The KOSPI fell 2.05% to 5,139.09 as uncertainty over U.S. chip export controls on China hit Samsung Electronics and SK hynix\n2. Seoul expanded hailing for late-night self-driving taxis in Gangnam to three platforms: Hyundai's Shucle, Kakao T and Tmoney GO\n3. The U.S. struck a military facility and naval shipyard in Havana, and Cuba cut diplomatic ties with Washington\n\n**오늘의 핵심**\n1. 미국의 대중국 반도체 수출통제 불확실성에 삼성전자·SK하이닉스가 내리며 코스피가 2.05% 하락한 5139.09로 마감했다\n2. 서울시가 강남 심야 자율주행택시 호출 플랫폼을 현대차 셔클·카카오T·티머니GO 3곳으로 확대했다\n3. 미국이 아바나의 군사시설과 해군 조선소를 타격했고 쿠바는 미국과의 외교관계를 단절했다\n\n🧵 분야별 기사와 핵심 영어 표현은 스레드에서 확인하세요.\n🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+    "length": 740,
+    "verified": true,
+    "posted": true,
+    "ts": "1798492049.648469"
+   },
+   "replies": [
+    {
+     "id": "C0C6NRNGE81+KR+경제+1/1",
+     "country": "KR",
+     "category": "경제",
+     "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n\n**1. KOSPI slides below 5,140 on a chip sell-off, closing down more than 2%**\n\n• On the 28th, the KOSPI closed at 5,139.09, down 107.34 points, or 2.05%, from the previous trading day.\n• Samsung Electronics fell 2.72% and SK hynix dropped 3.74%.\n• Analysts said uncertainty over a U.S. bill tightening chip export controls on China dampened investor sentiment toward chip stocks.\n\n**코스피, 반도체 하락에 5140선 아래로…2%대 하락 마감**\n\n• 28일 코스피는 전 거래일보다 107.34포인트(2.05%) 내린 5139.09에 거래를 마쳤다.\n• 삼성전자는 2.72%, SK하이닉스는 3.74% 하락했다.\n• 미국의 대중국 반도체 수출통제 법안을 둘러싼 불확실성이 반도체주 투자심리를 위축시켰다는 분석이 나왔다.\n\n📝 `previous trading day` 전 거래일 · `export controls` 수출통제 · `dampened investor sentiment` (dampen investor sentiment) 투자심리를 위축시키다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612281553229969)\n\n**2. Can Samsung and SK hynix lift the market? Hyundai Motor Securities sees the KOSPI at 7,500 next year**\n\n• Hyundai Motor Securities lowered its KOSPI target for the end of next year from 9,000 to 7,500.\n• It still expects the KOSPI to reclaim the 6,000 level in the first half of next year, backed by shareholder returns at Samsung Electronics and SK hynix.\n\n**삼전·닉스가 끌어올릴까…현대차증권, 내년 코스피 7500 전망**\n\n• 현대차증권은 내년 말 코스피 목표치를 기존 9000에서 7500으로 낮췄다.\n• 다만 삼성전자와 SK하이닉스의 주주환원에 힘입어 내년 상반기 코스피가 6000선을 회복할 것이라는 전망은 유지했다.\n\n📝 `reclaim the 6,000 level` (reclaim) 6000선을 회복하다 · `shareholder returns` 주주환원 · `backed by` ~에 힘입어\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612281529378128)",
+     "length": 1470,
+     "verified": true,
+     "posted": true,
+     "ts": "1798492060.948649",
+     "status": "articles"
+    },
+    {
+     "id": "C0C6NRNGE81+KR+정치+1/1",
+     "country": "KR",
+     "category": "정치",
+     "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n\n**1. Four pro-government parties: no help ending filibusters if troop deployment motions go first**\n\n• Four pro-government parties, the Rebuilding Korea Party, the Progressive Party, the Basic Income Party and the Social Democratic Party, said they would not help end filibusters if troop deployment extension motions are handled before the sunset bills.\n• Ending a filibuster requires the votes of at least three-fifths of all lawmakers, or 180, so the Democratic Party, with 161 seats, needs their cooperation.\n\n**범여권4당 \"파병안 우선 처리하면 필리버스터 종결 협조 않겠다\"**\n\n• 조국혁신당·진보당·기본소득당·사회민주당 등 범여권 4당은 일몰법안보다 파병연장 동의안을 먼저 처리하면 필리버스터 종결에 협조하지 않겠다고 밝혔다.\n• 필리버스터 종결에는 재적의원 5분의 3(180명) 이상 찬성이 필요해 161석인 민주당은 이들 정당의 협조가 필요하다.\n\n📝 `troop deployment extension motions` 파병연장 동의안 · `sunset bills` 일몰법안 · `three-fifths` 5분의 3\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612281137584611)",
+     "length": 898,
+     "verified": true,
+     "posted": true,
+     "ts": "1798492066.980029",
+     "status": "articles"
+    },
+    {
+     "id": "C0C6NRNGE81+KR+사회+1/1",
+     "country": "KR",
+     "category": "사회",
+     "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n\n**1. Three siblings killed in a Christmas Day fire are laid to rest amid tears**\n\n• The funeral for three siblings killed in a house fire in Jangheung, South Jeolla Province, on Christmas Day was held on the 28th.\n• Police received a preliminary finding from the National Forensic Service that all three likely died of asphyxiation from inhaling toxic gases such as carbon monoxide, but have yet to pinpoint where the fire started.\n\n**성탄절 화재로 숨진 세 남매···눈물 속 마지막 배웅**\n\n• 성탄절 전남 장흥 주택 화재로 숨진 세 남매의 발인이 28일 엄수됐다.\n• 경찰은 국과수로부터 세 남매 모두 일산화탄소 등 유독가스 흡입에 따른 질식사로 추정된다는 1차 소견을 받았으며, 최초 발화 지점은 아직 특정하지 못했다.\n\n📝 `preliminary finding` 1차 소견 · `asphyxiation` 질식사 · `pinpoint` 특정하다\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/28/20261228500110)\n\n**2. Police raid company headquarters over a deadly hazardous materials warehouse collapse in Pyeongtaek**\n\n• Police raided the company's headquarters and other sites over the collapse of a hazardous materials warehouse in Pyeongtaek that killed two people.\n• Earlier, police booked two managers from the warehouse operator and a staffing agency on charges of involuntary manslaughter in the course of business.\n\n**‘2명 사망’ 평택 위험물 창고 붕괴 사고 강제수사···경찰, 업체 본사 등 압수수색**\n\n• 경찰은 2명이 숨진 평택 위험물 창고 붕괴 사고와 관련해 업체 본사 등을 압수수색했다.\n• 앞서 창고 운영업체와 인력 파견업체의 관리 책임자 2명을 업무상 과실치사 혐의로 입건했다.\n\n📝 `raided` (raid) 압수수색하다 · `booked` (book) 입건하다 · `involuntary manslaughter` 과실치사\n🔗 [경향신문](https://www.khan.co.kr/article/202612281046001/)",
+     "length": 1488,
+     "verified": true,
+     "posted": true,
+     "ts": "1798492075.291389",
+     "status": "articles"
+    },
+    {
+     "id": "C0C6NRNGE81+KR+부동산+1/1",
+     "country": "KR",
+     "category": "부동산",
+     "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n\n**1. Delayed launches pile into early next year, with 15,878 units set for January**\n\n• According to Zigbang, 15,878 apartment units in 23 complexes are scheduled to go on sale nationwide in January next year.\n• In early January this year, planned supply was 11,635 units, but actual sales reached only 9,152, or 78.7% of the plan.\n\n**연내 밀린 분양 내년 초 몰린다…1월 전국 1만5878가구 공급**\n\n• 직방에 따르면 내년 1월 전국 아파트 분양 예정 물량은 23개 단지, 1만5878가구다.\n• 올해 1월 초 조사된 분양 예정 물량은 1만1635가구였지만 실제 분양은 9152가구로 계획의 78.7%에 그쳤다.\n\n📝 `go on sale` 분양되다 · `planned supply` 분양 예정 물량 · `pile into` ~로 몰리다\n🔗 [아주경제](https://www.ajunews.com/view/20261228093020863)",
+     "length": 660,
+     "verified": true,
+     "posted": true,
+     "ts": "1798492080.561039",
+     "status": "articles"
+    },
+    {
+     "id": "C0C6NRNGE81+KR+모빌리티+1/1",
+     "country": "KR",
+     "category": "모빌리티",
+     "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n\n**1. Seoul riders can now hail late-night self-driving taxis via Kakao T and Tmoney GO**\n\n• Starting the 28th, Seoul will expand ride-hailing platforms for late-night self-driving taxis in the Gangnam pilot zone to three: Hyundai Motor's Shucle, Kakao Mobility's Kakao T and Tmoney Mobility's Tmoney GO.\n\n**서울서 카카오T·티머니GO로 심야 자율주행택시 부른다**\n\n• 서울시는 28일부터 강남 자율주행 시범운행지구의 심야 자율주행택시 호출 플랫폼을 현대차 '셔클', 카카오모빌리티 '카카오T', 티머니모빌리티 '티머니GO' 3곳으로 확대한다.\n\n📝 `ride-hailing platforms` 호출 플랫폼 · `pilot zone` 시범운행지구 · `self-driving taxis` 자율주행택시\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612271312011360)",
+     "length": 624,
+     "verified": true,
+     "posted": true,
+     "ts": "1798492086.684589",
+     "status": "articles"
+    },
+    {
+     "id": "C0C6NRNGE81+US+경제+1/1",
+     "country": "US",
+     "category": "경제",
+     "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n\n**1. Chip stocks fall as Trump lets AI chip export limits on China become law**\n\n• President Trump said he would not sign the Export Controls Modernization Act of 2026 but would not veto it, letting it become law without his signature.\n• The law takes effect Jan. 1 and bars the Commerce Department from issuing export licenses for Nvidia's advanced Blackwell-class chips to China.\n• At the market open on the 28th, Nvidia and AMD shares were down nearly 2%.\n\n**트럼프, 대중국 AI 칩 수출제한 법안 서명 없이 발효 허용…반도체주 하락**\n\n• 트럼프 대통령은 2026년 수출통제현대화법에 서명하지 않겠지만 거부권도 행사하지 않겠다며, 법안이 서명 없이 발효되도록 하겠다고 밝혔다.\n• 법은 1월 1일 시행되며, 상무부가 엔비디아의 블랙웰급 첨단 칩 대중국 수출 허가를 내주지 못하게 한다.\n• 28일 개장 직후 엔비디아와 AMD 주가는 2% 가까이 하락했다.\n\n📝 `become law` 법으로 발효되다 · `takes effect` (take effect) 시행되다 · `export licenses` 수출 허가\n🔗 [Yahoo Finance](https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html)",
+     "length": 961,
+     "verified": true,
+     "posted": true,
+     "ts": "1798492092.688739",
+     "status": "articles"
+    },
+    {
+     "id": "C0C6NRNGE81+US+정치+1/1",
+     "country": "US",
+     "category": "정치",
+     "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n\n**1. Trump says the U.S. launched a 'precision strike' against Cuba**\n\n• President Trump said the U.S. military struck a military facility and a naval shipyard in Havana to eliminate Cuba's drone and missile program.\n• Cuban President Miguel Díaz-Canel called it an illegal attack and said one person was injured, and Cuba ordered American diplomats to leave and severed diplomatic relations.\n\n**트럼프 \"미국, 쿠바에 '정밀 타격' 감행\"**\n\n• 트럼프 대통령은 미군이 쿠바의 드론·미사일 프로그램을 제거하기 위해 아바나의 군사시설과 해군 조선소를 타격했다고 밝혔다.\n• 미겔 디아스카넬 쿠바 대통령은 불법 공격이라며 1명이 다쳤다고 했고, 쿠바는 미국 외교관들에게 출국을 명령하고 외교관계를 단절했다.\n\n📝 `precision strike` 정밀 타격 · `naval shipyard` 해군 조선소 · `severed diplomatic relations` (sever diplomatic relations) 외교관계를 단절하다\n🔗 [NPR](https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike)",
+     "length": 806,
+     "verified": true,
+     "posted": true,
+     "ts": "1798492098.119789",
+     "status": "articles"
+    },
+    {
+     "id": "C0C6NRNGE81+US+사회+1/1",
+     "country": "US",
+     "category": "사회",
+     "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n\n**1. Nor'easter delays travel as millions head home after Christmas**\n\n• A nor'easter delayed flights and other travel as millions headed home after Christmas.\n• New Jersey Gov. Mikie Sherrill said she was declaring a state of emergency for all 21 counties in the state starting at midnight.\n\n**성탄절 뒤 수백만 명 귀갓길, 노이스터에 이동 차질**\n\n• 크리스마스 이후 수백만 명이 귀가하는 가운데 미 북동부 폭풍 노이스터로 항공편 등 이동이 지연됐다.\n• 마이키 셰릴 뉴저지 주지사는 자정부터 주 내 21개 카운티 전체에 비상사태를 선포한다고 밝혔다.\n\n📝 `headed home` (head home) 귀가하다 · `state of emergency` 비상사태 · `nor'easter` 노이스터(미 북동부 폭풍)\n🔗 [NPR](https://www.npr.org/2026/12/28/nx-s1-6093312/noreaster-delays-travel-as-millions-head-home-after-christmas)",
+     "length": 681,
+     "verified": true,
+     "posted": true,
+     "ts": "1798492103.403749",
+     "status": "articles"
+    },
+    {
+     "id": "C0C6NRNGE81+US+부동산+1/1",
+     "country": "US",
+     "category": "부동산",
+     "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n\n**1. The housing market is still struggling, but prices keep rising. Here's why**\n\n• New-home sales in November fell nearly 26% from a year earlier to a four-year low, but the median new-home price rose a bit over 2%.\n• Previously owned home sales in November fell to the slowest pace since July 2010, according to the National Association of Realtors, while the median price was flat from a year earlier.\n• The 30-year fixed mortgage rate has stayed above 7% since early September.\n\n**미국 주택시장 여전히 부진해도 집값은 오른다…그 이유는**\n\n• 11월 신규주택 판매는 1년 전보다 26% 가까이 줄어 4년 만에 최저였지만, 신규주택 중위가격은 2%를 조금 넘게 올랐다.\n• 전미부동산중개인협회(NAR)에 따르면 11월 기존주택 판매는 2010년 7월 이후 가장 느린 속도였고, 중위가격은 1년 전과 같았다.\n• 30년 고정 모기지 금리는 9월 초부터 7%를 웃돌고 있다.\n\n📝 `New-home sales` 신규주택 판매 · `slowest pace` 가장 느린 속도 · `30-year fixed mortgage rate` 30년 고정 모기지 금리\n🔗 [CNBC](https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html)",
+     "length": 961,
+     "verified": true,
+     "posted": true,
+     "ts": "1798492109.225369",
+     "status": "articles"
+    },
+    {
+     "id": "C0C6NRNGE81+US+모빌리티+1/1",
+     "country": "US",
+     "category": "모빌리티",
+     "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n\n_No new articles in this period / 해당 기간 새 기사 없음_",
+     "length": 84,
+     "verified": true,
+     "posted": true,
+     "ts": "1798492111.529189",
+     "status": "no_articles"
+    }
+   ]
+  }
+ },
+ "verification": {
+  "all_categories_verified": true,
+  "history_checked": [
+   "2026-12-27",
+   "2026-12-28"
+  ],
+  "no_article_categories": {
+   "US 모빌리티": "검색 7회(도메인 지정 3회·미지정 4회, extended 1회 포함). Uber·Pony.ai·Verne 베를린(12/23)·테슬라 사이버캡 첫 인도(12/23)는 기간 밖, 그 외 발행일 확인 불가"
+  },
+  "new_development": {
+   "US 정치 쿠바": "12/28 브리핑의 '군함 포착·공습 우려' 이후 실제 공습과 쿠바의 단교라는 새 사실"
+  },
+  "search_time": "검색 시각 2026-12-29 06:02~06:06 KST (06:30 이전)"
+ },
+ "result": "완료"
+}
