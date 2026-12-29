@@ -1,0 +1,514 @@
+{
+ "date": "2026-12-30",
+ "period": "12/27 06:00 ~ 12/30 06:00 KST",
+ "articles": [
+  {
+   "country": "KR",
+   "category": "경제",
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612291557119483",
+   "date_evidence": "URL 202612291557 = 2026-12-29 15:57 KST (기간 중간)",
+   "title_ko": "쿠바 침공·칩통법·배당락 다 이겼다...코스피, 2% 가까이 상승",
+   "title_en": "KOSPI shrugs off Cuba strikes, a chip law and the ex-dividend date to rise nearly 2%",
+   "summary": [
+    "29일 코스피는 전 거래일보다 1.93% 오른 5238.44에 마감하며 하루 만에 반등했다.",
+    "개인이 5248억원을 순매수했고, 외국인과 기관은 각각 4196억원, 917억원을 순매도했다."
+   ],
+   "summary_en": [
+    "On the 29th, the KOSPI closed at 5,238.44, up 1.93% from the previous session, rebounding in just one day.",
+    "Individual investors were net buyers of 524.8 billion won, while foreigners and institutions were net sellers of 419.6 billion won and 91.7 billion won, respectively."
+   ],
+   "expressions": [
+    [
+     "shrugs off",
+     "(shrug off) 아랑곳하지 않다"
+    ],
+    [
+     "ex-dividend date",
+     "배당락일"
+    ],
+    [
+     "net buyers",
+     "순매수 주체"
+    ]
+   ],
+   "search_time": "검색 시각 2026-12-30 06:03~06:15 KST (06:30 이전)"
+  },
+  {
+   "country": "KR",
+   "category": "정치",
+   "media": "경향신문",
+   "url": "https://www.khan.co.kr/article/202612292059025/",
+   "date_evidence": "URL 202612292059 = 2026-12-29 20:59 KST (기간 중간)",
+   "title_ko": "파병연장안·청년고용법 등 일몰법안 3건 본회의 통과…남는 5건 연내 처리 난항",
+   "title_en": "Troop extensions and three sunset bills, including a youth jobs law, pass; the remaining five face a year-end struggle",
+   "summary": [
+    "29일 본회의에서 파병부대 파견 연장 동의안 4건과 청년고용촉진특별법·예금자보호법·지방세특례제한법 개정안 등 일몰법안 3건이 통과됐다.",
+    "국민의힘은 지방세기본법 개정안이 상정되자 필리버스터에 돌입했다.",
+    "연내 처리 가능한 법안은 30일과 31일 각 1건씩 최대 2건으로 전망된다."
+   ],
+   "summary_en": [
+    "On the 29th, the National Assembly passed four motions to extend overseas troop deployments and three sunset bills, including the youth employment promotion act and amendments to the Depositor Protection Act and a local tax special cases act.",
+    "The People Power Party launched a filibuster as soon as an amendment to the Framework Act on Local Taxes was put on the floor.",
+    "At most two more bills, one each on the 30th and 31st, are expected to pass before the year ends."
+   ],
+   "expressions": [
+    [
+     "launched a filibuster",
+     "(launch a filibuster) 필리버스터에 돌입하다"
+    ],
+    [
+     "put on the floor",
+     "(put ~ on the floor) 상정하다"
+    ],
+    [
+     "At most",
+     "최대"
+    ]
+   ],
+   "search_time": "검색 시각 2026-12-30 06:03~06:15 KST (06:30 이전)"
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "media": "서울신문",
+   "url": "https://www.seoul.co.kr/news/society/2026/12/29/20261229500074",
+   "date_evidence": "URL 2026/12/29 (기간 중간일, KST 매체)",
+   "title_ko": "예산 화학물질 제조공장 폭발·화재… 1명 사망·2명 중상",
+   "title_en": "Explosion and fire at a Yesan chemical plant leave 1 dead and 2 seriously injured",
+   "summary": [
+    "예산의 화학물질 제조공장에서 폭발과 화재가 발생해 1명이 숨지고 2명이 중상을 입었다."
+   ],
+   "summary_en": [
+    "An explosion and fire at a chemical manufacturing plant in Yesan killed one person and seriously injured two others."
+   ],
+   "expressions": [
+    [
+     "chemical manufacturing plant",
+     "화학물질 제조공장"
+    ],
+    [
+     "seriously injured",
+     "중상을 입은"
+    ]
+   ],
+   "search_time": "검색 시각 2026-12-30 06:03~06:15 KST (06:30 이전)"
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "media": "서울신문",
+   "url": "https://www.seoul.co.kr/news/society/2026/12/29/20261229500182",
+   "date_evidence": "URL 2026/12/29 (기간 중간일, KST 매체)",
+   "title_ko": "“책임자 처벌·조사 결과 모두 ‘0건’”…12·29 참사 유가족, 둔덕 앞 울분",
+   "title_en": "'Zero punishments, zero findings': Families of the Dec. 29 disaster victims vent their anger at the embankment",
+   "summary": [
+    "12·29 참사 유가족들이 둔덕 앞에서 책임자 처벌과 조사 결과가 모두 '0건'이라며 울분을 토했다."
+   ],
+   "summary_en": [
+    "Bereaved families of the Dec. 29 disaster vented their anger in front of the embankment, saying there have been zero punishments of those responsible and zero investigation findings."
+   ],
+   "expressions": [
+    [
+     "Bereaved families",
+     "유가족"
+    ],
+    [
+     "vented their anger",
+     "(vent one's anger) 울분을 토하다"
+    ],
+    [
+     "those responsible",
+     "책임자"
+    ]
+   ],
+   "search_time": "검색 시각 2026-12-30 06:03~06:15 KST (06:30 이전)"
+  },
+  {
+   "country": "KR",
+   "category": "부동산",
+   "media": "세계일보",
+   "url": "https://www.segye.com/newsView/20261228513587",
+   "date_evidence": "URL 20261228 = 2026-12-28 (기간 중간일, KST 매체)",
+   "title_ko": "서울 월세 매물 증가 속도 ‘전세의 2배’",
+   "title_en": "Seoul monthly rent listings are growing twice as fast as jeonse listings",
+   "summary": [
+    "부동산 플랫폼 아실에 따르면 8월 3일 이후 늘어난 서울 아파트 전월세 매물 가운데 65.5%(3237건)를 월세가 차지했다."
+   ],
+   "summary_en": [
+    "According to real estate platform Asil, monthly rentals accounted for 65.5%, or 3,237 listings, of the increase in Seoul apartment rental listings since Aug. 3."
+   ],
+   "expressions": [
+    [
+     "monthly rentals",
+     "월세"
+    ],
+    [
+     "accounted for",
+     "(account for) 차지하다"
+    ],
+    [
+     "rental listings",
+     "전월세 매물"
+    ]
+   ],
+   "search_time": "검색 시각 2026-12-30 06:03~06:15 KST (06:30 이전)"
+  },
+  {
+   "country": "KR",
+   "category": "부동산",
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612271839009392",
+   "date_evidence": "URL 202612271839 = 2026-12-27 18:39 KST (수집 시작일, 06:00 이후 확인)",
+   "title_ko": "\"당근 등록때 동·층수도 밝혀라\" 미끼 매물에 칼 빼든 국토부",
+   "title_en": "'Disclose the building and floor on Karrot': Land ministry cracks down on bait listings",
+   "summary": [
+    "국토교통부는 아파트를 당근 같은 온라인 플랫폼에 직거래 매물로 올릴 때 동과 층수까지 밝히도록 했다.",
+    "허위 매물 광고에 대한 과태료 기준도 정리했다."
+   ],
+   "summary_en": [
+    "The Ministry of Land, Infrastructure and Transport required sellers posting apartments for direct sale on online platforms such as Karrot to disclose the building and floor number.",
+    "It also set out fine standards for false listing advertisements."
+   ],
+   "expressions": [
+    [
+     "cracks down on",
+     "(crack down on) ~을 단속하다"
+    ],
+    [
+     "bait listings",
+     "미끼 매물"
+    ],
+    [
+     "false listing advertisements",
+     "허위 매물 광고"
+    ]
+   ],
+   "search_time": "검색 시각 2026-12-30 06:03~06:15 KST (06:30 이전)"
+  },
+  {
+   "country": "KR",
+   "category": "모빌리티",
+   "media": "ZDNet Korea",
+   "url": "https://zdnet.co.kr/view/?no=20261228095959",
+   "date_evidence": "URL no=20261228095959 = 2026-12-28 09:59 KST (기간 중간)",
+   "title_ko": "카카오모빌리티, 서울시 자율주행 사업자 재선정…레벨4 무인 운행 준비",
+   "title_en": "Kakao Mobility is reselected as a Seoul autonomous driving operator and prepares for Level 4 driverless service",
+   "summary": [
+    "카카오모빌리티는 28일 서울시 자율주행 운송플랫폼 민간사업자로 재선정됐다고 밝혔다.",
+    "레벨4 무인 운행에 대비해 긴급 하차 기능 추가와 자체 통합 관제시스템 고도화 등을 계획하고 있다."
+   ],
+   "summary_en": [
+    "Kakao Mobility said on the 28th that it had been reselected as a private operator of Seoul's autonomous transport platform.",
+    "To prepare for Level 4 driverless operation, it plans to add an emergency drop-off function and upgrade its in-house integrated control system."
+   ],
+   "expressions": [
+    [
+     "private operator",
+     "민간사업자"
+    ],
+    [
+     "emergency drop-off",
+     "긴급 하차"
+    ],
+    [
+     "integrated control system",
+     "통합 관제시스템"
+    ]
+   ],
+   "search_time": "검색 시각 2026-12-30 06:03~06:15 KST (06:30 이전)"
+  },
+  {
+   "country": "KR",
+   "category": "모빌리티",
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612281735171104",
+   "date_evidence": "URL 202612281735 = 2026-12-28 17:35 KST (기간 중간)",
+   "title_ko": "현대차 아트리아 AI vs 엔비디아… 자율주행 겨룬다",
+   "title_en": "Hyundai's Atria AI takes on Nvidia in autonomous driving",
+   "summary": [
+    "포티투닷 박민우 대표는 28일 연말 메시지에서 현대차 아트리아 AI와 엔비디아 솔루션을 같은 도심 경로에서 레벨2++로 테스트할 예정이라고 밝혔다.",
+    "현대차그룹은 2028년 자율주행 차량 양산을 목표로 하고 있다."
+   ],
+   "summary_en": [
+    "42dot CEO Park Min-woo said in a year-end message on the 28th that Hyundai's Atria AI and Nvidia's solution will be tested on the same urban routes at Level 2++.",
+    "Hyundai Motor Group aims to mass-produce autonomous vehicles in 2028."
+   ],
+   "expressions": [
+    [
+     "year-end message",
+     "연말 메시지"
+    ],
+    [
+     "urban routes",
+     "도심 경로"
+    ],
+    [
+     "mass-produce",
+     "양산하다"
+    ]
+   ],
+   "search_time": "검색 시각 2026-12-30 06:03~06:15 KST (06:30 이전)"
+  },
+  {
+   "country": "US",
+   "category": "경제",
+   "media": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html",
+   "date_evidence": "검색 결과: Reuters 기사 2026-12-28(월) 장 마감 기사 = KST 12/29 06:00 전후, 기간 중간",
+   "title_ko": "쿠바 공격에 위험선호 위축…뉴욕증시 하락 마감",
+   "title_en": "Wall Street ends lower as Cuba attack dampens risk appetite",
+   "summary": [
+    "28일 다우지수는 57.23포인트(0.11%) 내린 50,481.92, S&P 500은 0.16% 내린 7,418.97, 나스닥은 0.38% 내린 25,090.63에 마감했다.",
+    "쿠바 소식에 크루즈주가 가장 큰 타격을 받아 카니발은 2.2%, 로열캐리비안은 2.3%, 노르웨이지안크루즈라인은 4% 하락했다.",
+    "대중국 AI 칩 수출제한 시행을 앞두고 기술주가 약세를 보이며 나스닥 하락폭이 가장 컸다."
+   ],
+   "summary_en": [
+    "On the 28th, the Dow fell 57.23 points, or 0.11%, to 50,481.92, the S&P 500 lost 0.16% to 7,418.97 and the Nasdaq dropped 0.38% to 25,090.63.",
+    "Cruise lines were hit hardest by the Cuba news, with Carnival down 2.2%, Royal Caribbean down 2.3% and Norwegian Cruise Line Holdings down 4%.",
+    "Tech stocks weighed on the market ahead of impending AI chip restrictions on China, dragging the Nasdaq down the most."
+   ],
+   "expressions": [
+    [
+     "risk appetite",
+     "위험선호"
+    ],
+    [
+     "hit hardest",
+     "(hit hard) 가장 큰 타격을 받다"
+    ],
+    [
+     "weighed on",
+     "(weigh on) ~을 압박하다"
+    ]
+   ],
+   "search_time": "검색 시각 2026-12-30 06:03~06:15 KST (06:30 이전)"
+  },
+  {
+   "country": "US",
+   "category": "정치",
+   "media": "CBS News",
+   "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+   "date_evidence": "검색 결과: 유엔 안보리 긴급회의 2026-12-29(화, 미국 동부) 개최 보도. KST 12/29~12/30 → 종료일 예외 적용(검색 시각 2026-12-30 06:03~06:15 KST (06:30 이전))",
+   "title_ko": "유엔 사무총장·미 동맹국, 긴급회의서 트럼프의 쿠바 공습 규탄",
+   "title_en": "U.N. chief, U.S. allies condemn Trump strikes on Cuba at emergency meeting",
+   "summary": [
+    "유엔 안전보장이사회가 미국의 쿠바 공습과 관련해 긴급회의를 열었다.",
+    "안토니우 구테흐스 유엔 사무총장은 공습이 국제법 위반이라고 규탄했고, 마이크 왈츠 주유엔 미국대사는 공습을 옹호했다."
+   ],
+   "summary_en": [
+    "The U.N. Security Council held an emergency meeting on the U.S. strikes on Cuba.",
+    "U.N. Secretary-General António Guterres condemned the strikes as a violation of international law, while U.S. Ambassador to the U.N. Mike Waltz defended them."
+   ],
+   "expressions": [
+    [
+     "emergency meeting",
+     "긴급회의"
+    ],
+    [
+     "violation of international law",
+     "국제법 위반"
+    ],
+    [
+     "condemned",
+     "(condemn) 규탄하다"
+    ]
+   ],
+   "new_development": "12/29 브리핑의 공습·단교 이후 유엔 안보리 긴급회의와 사무총장 규탄이라는 새 사실",
+   "search_time": "검색 시각 2026-12-30 06:03~06:15 KST (06:30 이전)"
+  },
+  {
+   "country": "US",
+   "category": "사회",
+   "media": "NPR",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast",
+   "date_evidence": "URL 2026/12/29 (미국 동부) → KST 12/29~12/30, 종료일 예외 적용(검색 시각 2026-12-30 06:03~06:15 KST (06:30 이전))",
+   "title_ko": "강력한 폭풍 미 동부 강타…비·눈에 여러 명 사망",
+   "title_en": "Several dead as powerful storm hits East Coast with rain and snow",
+   "summary": [
+    "강력한 폭풍이 미 동부를 강타해 월요일 최소 3명이 숨졌고, 대부분 쓰러진 나무 때문이었다.",
+    "버지니아주 서부와 웨스트버지니아주 일부 지역에는 18~20인치의 눈이 내렸다."
+   ],
+   "summary_en": [
+    "A powerful storm hit the East Coast, killing at least three people on Monday, mostly from falling trees.",
+    "Some areas of western Virginia and West Virginia received 18 to 20 inches of snow."
+   ],
+   "expressions": [
+    [
+     "falling trees",
+     "쓰러진 나무"
+    ],
+    [
+     "inches of snow",
+     "~인치의 눈"
+    ]
+   ],
+   "new_development": "12/29 브리핑의 노이스터 이동 차질 이후 사망자 발생과 폭설이라는 새 사실",
+   "search_time": "검색 시각 2026-12-30 06:03~06:15 KST (06:30 이전)"
+  },
+  {
+   "country": "US",
+   "category": "부동산",
+   "media": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/personal-finance/mortgages/article/mortgage-and-refinance-rates-today-monday-december-28-2026-short-term-purchase-mortgage-rates-lower-than-refinance-rates-110000685.html",
+   "date_evidence": "제목·URL에 Monday, December 28, 2026 (미국 동부) = KST 12/28~12/29, 기간 중간",
+   "title_ko": "12월 28일 모기지·리파이낸싱 금리: 단기 주택구입 금리, 리파이낸싱보다 낮아",
+   "title_en": "Mortgage and refinance rates on Dec. 28: Short-term purchase mortgage rates lower than refinance rates",
+   "summary": [
+    "질로 자료에 따르면 28일 30년 고정 주택구입 모기지 평균 금리는 7.22%, 15년 고정은 6.54%였다."
+   ],
+   "summary_en": [
+    "According to Zillow data, the average 30-year fixed purchase mortgage rate was 7.22% on the 28th, and the 15-year fixed rate was 6.54%."
+   ],
+   "expressions": [
+    [
+     "refinance rates",
+     "리파이낸싱 금리"
+    ],
+    [
+     "purchase mortgage rate",
+     "주택구입 모기지 금리"
+    ]
+   ],
+   "search_time": "검색 시각 2026-12-30 06:03~06:15 KST (06:30 이전)"
+  }
+ ],
+ "headlines": {
+  "en": [
+   "Kakao Mobility was reselected as a private operator of Seoul's autonomous transport platform and is preparing for Level 4 driverless service",
+   "The KOSPI rebounded 1.93% to 5,238.44, led by 524.8 billion won in net buying by individual investors",
+   "42dot will test Hyundai's Atria AI against Nvidia's solution on the same urban routes at Level 2++"
+  ],
+  "ko": [
+   "카카오모빌리티가 서울시 자율주행 운송플랫폼 민간사업자로 재선정돼 레벨4 무인 운행을 준비한다",
+   "코스피가 개인의 5248억원 순매수에 힘입어 1.93% 오른 5238.44로 반등했다",
+   "포티투닷이 현대차 아트리아 AI와 엔비디아 솔루션을 같은 도심 경로에서 레벨2++로 테스트한다"
+  ]
+ },
+ "channels": {
+  "news": {
+   "channel": "C0C6NRNGE81",
+   "parent": {
+    "text": "📰 **Daily News Brief** | 2026-12-30 (수)\n_수집 기간: 12/27 06:00 ~ 12/30 06:00 KST_\n\n**Today's Headlines**\n1. Kakao Mobility was reselected as a private operator of Seoul's autonomous transport platform and is preparing for Level 4 driverless service\n2. The KOSPI rebounded 1.93% to 5,238.44, led by 524.8 billion won in net buying by individual investors\n3. 42dot will test Hyundai's Atria AI against Nvidia's solution on the same urban routes at Level 2++\n\n**오늘의 핵심**\n1. 카카오모빌리티가 서울시 자율주행 운송플랫폼 민간사업자로 재선정돼 레벨4 무인 운행을 준비한다\n2. 코스피가 개인의 5248억원 순매수에 힘입어 1.93% 오른 5238.44로 반등했다\n3. 포티투닷이 현대차 아트리아 AI와 엔비디아 솔루션을 같은 도심 경로에서 레벨2++로 테스트한다\n\n🧵 분야별 기사와 핵심 영어 표현은 스레드에서 확인하세요.\n🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+    "length": 700,
+    "verified": true,
+    "posted": true,
+    "ts": "1798578438.294309"
+   },
+   "replies": [
+    {
+     "id": "C0C6NRNGE81+KR+경제+1/1",
+     "country": "KR",
+     "category": "경제",
+     "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n\n**1. KOSPI shrugs off Cuba strikes, a chip law and the ex-dividend date to rise nearly 2%**\n\n• On the 29th, the KOSPI closed at 5,238.44, up 1.93% from the previous session, rebounding in just one day.\n• Individual investors were net buyers of 524.8 billion won, while foreigners and institutions were net sellers of 419.6 billion won and 91.7 billion won, respectively.\n\n**쿠바 침공·칩통법·배당락 다 이겼다...코스피, 2% 가까이 상승**\n\n• 29일 코스피는 전 거래일보다 1.93% 오른 5238.44에 마감하며 하루 만에 반등했다.\n• 개인이 5248억원을 순매수했고, 외국인과 기관은 각각 4196억원, 917억원을 순매도했다.\n\n📝 `shrugs off` (shrug off) 아랑곳하지 않다 · `ex-dividend date` 배당락일 · `net buyers` 순매수 주체\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612291557119483)",
+     "length": 702,
+     "verified": true,
+     "posted": true,
+     "ts": "1798578447.664149"
+    },
+    {
+     "id": "C0C6NRNGE81+KR+정치+1/1",
+     "country": "KR",
+     "category": "정치",
+     "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n\n**1. Troop extensions and three sunset bills, including a youth jobs law, pass; the remaining five face a year-end struggle**\n\n• On the 29th, the National Assembly passed four motions to extend overseas troop deployments and three sunset bills, including the youth employment promotion act and amendments to the Depositor Protection Act and a local tax special cases act.\n• The People Power Party launched a filibuster as soon as an amendment to the Framework Act on Local Taxes was put on the floor.\n• At most two more bills, one each on the 30th and 31st, are expected to pass before the year ends.\n\n**파병연장안·청년고용법 등 일몰법안 3건 본회의 통과…남는 5건 연내 처리 난항**\n\n• 29일 본회의에서 파병부대 파견 연장 동의안 4건과 청년고용촉진특별법·예금자보호법·지방세특례제한법 개정안 등 일몰법안 3건이 통과됐다.\n• 국민의힘은 지방세기본법 개정안이 상정되자 필리버스터에 돌입했다.\n• 연내 처리 가능한 법안은 30일과 31일 각 1건씩 최대 2건으로 전망된다.\n\n📝 `launched a filibuster` (launch a filibuster) 필리버스터에 돌입하다 · `put on the floor` (put ~ on the floor) 상정하다 · `At most` 최대\n🔗 [경향신문](https://www.khan.co.kr/article/202612292059025/)",
+     "length": 1030,
+     "verified": true,
+     "posted": true,
+     "ts": "1798578451.830619"
+    },
+    {
+     "id": "C0C6NRNGE81+KR+사회+1/1",
+     "country": "KR",
+     "category": "사회",
+     "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n\n**1. Explosion and fire at a Yesan chemical plant leave 1 dead and 2 seriously injured**\n\n• An explosion and fire at a chemical manufacturing plant in Yesan killed one person and seriously injured two others.\n\n**예산 화학물질 제조공장 폭발·화재… 1명 사망·2명 중상**\n\n• 예산의 화학물질 제조공장에서 폭발과 화재가 발생해 1명이 숨지고 2명이 중상을 입었다.\n\n📝 `chemical manufacturing plant` 화학물질 제조공장 · `seriously injured` 중상을 입은\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/29/20261229500074)\n\n**2. 'Zero punishments, zero findings': Families of the Dec. 29 disaster victims vent their anger at the embankment**\n\n• Bereaved families of the Dec. 29 disaster vented their anger in front of the embankment, saying there have been zero punishments of those responsible and zero investigation findings.\n\n**“책임자 처벌·조사 결과 모두 ‘0건’”…12·29 참사 유가족, 둔덕 앞 울분**\n\n• 12·29 참사 유가족들이 둔덕 앞에서 책임자 처벌과 조사 결과가 모두 '0건'이라며 울분을 토했다.\n\n📝 `Bereaved families` 유가족 · `vented their anger` (vent one's anger) 울분을 토하다 · `those responsible` 책임자\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/29/20261229500182)",
+     "length": 1070,
+     "verified": true,
+     "posted": true,
+     "ts": "1798578456.135069"
+    },
+    {
+     "id": "C0C6NRNGE81+KR+부동산+1/1",
+     "country": "KR",
+     "category": "부동산",
+     "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n\n**1. Seoul monthly rent listings are growing twice as fast as jeonse listings**\n\n• According to real estate platform Asil, monthly rentals accounted for 65.5%, or 3,237 listings, of the increase in Seoul apartment rental listings since Aug. 3.\n\n**서울 월세 매물 증가 속도 ‘전세의 2배’**\n\n• 부동산 플랫폼 아실에 따르면 8월 3일 이후 늘어난 서울 아파트 전월세 매물 가운데 65.5%(3237건)를 월세가 차지했다.\n\n📝 `monthly rentals` 월세 · `accounted for` (account for) 차지하다 · `rental listings` 전월세 매물\n🔗 [세계일보](https://www.segye.com/newsView/20261228513587)\n\n**2. 'Disclose the building and floor on Karrot': Land ministry cracks down on bait listings**\n\n• The Ministry of Land, Infrastructure and Transport required sellers posting apartments for direct sale on online platforms such as Karrot to disclose the building and floor number.\n• It also set out fine standards for false listing advertisements.\n\n**\"당근 등록때 동·층수도 밝혀라\" 미끼 매물에 칼 빼든 국토부**\n\n• 국토교통부는 아파트를 당근 같은 온라인 플랫폼에 직거래 매물로 올릴 때 동과 층수까지 밝히도록 했다.\n• 허위 매물 광고에 대한 과태료 기준도 정리했다.\n\n📝 `cracks down on` (crack down on) ~을 단속하다 · `bait listings` 미끼 매물 · `false listing advertisements` 허위 매물 광고\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612271839009392)",
+     "length": 1176,
+     "verified": true,
+     "posted": true,
+     "ts": "1798578460.934719"
+    },
+    {
+     "id": "C0C6NRNGE81+KR+모빌리티+1/1",
+     "country": "KR",
+     "category": "모빌리티",
+     "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n\n**1. Kakao Mobility is reselected as a Seoul autonomous driving operator and prepares for Level 4 driverless service**\n\n• Kakao Mobility said on the 28th that it had been reselected as a private operator of Seoul's autonomous transport platform.\n• To prepare for Level 4 driverless operation, it plans to add an emergency drop-off function and upgrade its in-house integrated control system.\n\n**카카오모빌리티, 서울시 자율주행 사업자 재선정…레벨4 무인 운행 준비**\n\n• 카카오모빌리티는 28일 서울시 자율주행 운송플랫폼 민간사업자로 재선정됐다고 밝혔다.\n• 레벨4 무인 운행에 대비해 긴급 하차 기능 추가와 자체 통합 관제시스템 고도화 등을 계획하고 있다.\n\n📝 `private operator` 민간사업자 · `emergency drop-off` 긴급 하차 · `integrated control system` 통합 관제시스템\n🔗 [ZDNet Korea](https://zdnet.co.kr/view/?no=20261228095959)\n\n**2. Hyundai's Atria AI takes on Nvidia in autonomous driving**\n\n• 42dot CEO Park Min-woo said in a year-end message on the 28th that Hyundai's Atria AI and Nvidia's solution will be tested on the same urban routes at Level 2++.\n• Hyundai Motor Group aims to mass-produce autonomous vehicles in 2028.\n\n**현대차 아트리아 AI vs 엔비디아… 자율주행 겨룬다**\n\n• 포티투닷 박민우 대표는 28일 연말 메시지에서 현대차 아트리아 AI와 엔비디아 솔루션을 같은 도심 경로에서 레벨2++로 테스트할 예정이라고 밝혔다.\n• 현대차그룹은 2028년 자율주행 차량 양산을 목표로 하고 있다.\n\n📝 `year-end message` 연말 메시지 · `urban routes` 도심 경로 · `mass-produce` 양산하다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612281735171104)",
+     "length": 1333,
+     "verified": true,
+     "posted": true,
+     "ts": "1798578466.441809"
+    },
+    {
+     "id": "C0C6NRNGE81+US+경제+1/1",
+     "country": "US",
+     "category": "경제",
+     "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n\n**1. Wall Street ends lower as Cuba attack dampens risk appetite**\n\n• On the 28th, the Dow fell 57.23 points, or 0.11%, to 50,481.92, the S&P 500 lost 0.16% to 7,418.97 and the Nasdaq dropped 0.38% to 25,090.63.\n• Cruise lines were hit hardest by the Cuba news, with Carnival down 2.2%, Royal Caribbean down 2.3% and Norwegian Cruise Line Holdings down 4%.\n• Tech stocks weighed on the market ahead of impending AI chip restrictions on China, dragging the Nasdaq down the most.\n\n**쿠바 공격에 위험선호 위축…뉴욕증시 하락 마감**\n\n• 28일 다우지수는 57.23포인트(0.11%) 내린 50,481.92, S&P 500은 0.16% 내린 7,418.97, 나스닥은 0.38% 내린 25,090.63에 마감했다.\n• 쿠바 소식에 크루즈주가 가장 큰 타격을 받아 카니발은 2.2%, 로열캐리비안은 2.3%, 노르웨이지안크루즈라인은 4% 하락했다.\n• 대중국 AI 칩 수출제한 시행을 앞두고 기술주가 약세를 보이며 나스닥 하락폭이 가장 컸다.\n\n📝 `risk appetite` 위험선호 · `hit hardest` (hit hard) 가장 큰 타격을 받다 · `weighed on` (weigh on) ~을 압박하다\n🔗 [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html)",
+     "length": 978,
+     "verified": true,
+     "posted": true,
+     "ts": "1798578473.642489"
+    },
+    {
+     "id": "C0C6NRNGE81+US+정치+1/1",
+     "country": "US",
+     "category": "정치",
+     "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n\n**1. U.N. chief, U.S. allies condemn Trump strikes on Cuba at emergency meeting**\n\n• The U.N. Security Council held an emergency meeting on the U.S. strikes on Cuba.\n• U.N. Secretary-General António Guterres condemned the strikes as a violation of international law, while U.S. Ambassador to the U.N. Mike Waltz defended them.\n\n**유엔 사무총장·미 동맹국, 긴급회의서 트럼프의 쿠바 공습 규탄**\n\n• 유엔 안전보장이사회가 미국의 쿠바 공습과 관련해 긴급회의를 열었다.\n• 안토니우 구테흐스 유엔 사무총장은 공습이 국제법 위반이라고 규탄했고, 마이크 왈츠 주유엔 미국대사는 공습을 옹호했다.\n\n📝 `emergency meeting` 긴급회의 · `violation of international law` 국제법 위반 · `condemned` (condemn) 규탄하다\n🔗 [CBS News](https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/)",
+     "length": 701,
+     "verified": true,
+     "posted": true,
+     "ts": "1798578477.025339"
+    },
+    {
+     "id": "C0C6NRNGE81+US+사회+1/1",
+     "country": "US",
+     "category": "사회",
+     "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n\n**1. Several dead as powerful storm hits East Coast with rain and snow**\n\n• A powerful storm hit the East Coast, killing at least three people on Monday, mostly from falling trees.\n• Some areas of western Virginia and West Virginia received 18 to 20 inches of snow.\n\n**강력한 폭풍 미 동부 강타…비·눈에 여러 명 사망**\n\n• 강력한 폭풍이 미 동부를 강타해 월요일 최소 3명이 숨졌고, 대부분 쓰러진 나무 때문이었다.\n• 버지니아주 서부와 웨스트버지니아주 일부 지역에는 18~20인치의 눈이 내렸다.\n\n📝 `falling trees` 쓰러진 나무 · `inches of snow` ~인치의 눈\n🔗 [NPR](https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast)",
+     "length": 564,
+     "verified": true,
+     "posted": true,
+     "ts": "1798578479.934039"
+    },
+    {
+     "id": "C0C6NRNGE81+US+부동산+1/1",
+     "country": "US",
+     "category": "부동산",
+     "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n\n**1. Mortgage and refinance rates on Dec. 28: Short-term purchase mortgage rates lower than refinance rates**\n\n• According to Zillow data, the average 30-year fixed purchase mortgage rate was 7.22% on the 28th, and the 15-year fixed rate was 6.54%.\n\n**12월 28일 모기지·리파이낸싱 금리: 단기 주택구입 금리, 리파이낸싱보다 낮아**\n\n• 질로 자료에 따르면 28일 30년 고정 주택구입 모기지 평균 금리는 7.22%, 15년 고정은 6.54%였다.\n\n📝 `refinance rates` 리파이낸싱 금리 · `purchase mortgage rate` 주택구입 모기지 금리\n🔗 [Yahoo Finance](https://finance.yahoo.com/personal-finance/mortgages/article/mortgage-and-refinance-rates-today-monday-december-28-2026-short-term-purchase-mortgage-rates-lower-than-refinance-rates-110000685.html)",
+     "length": 686,
+     "verified": true,
+     "posted": true,
+     "ts": "1798578483.122379"
+    },
+    {
+     "id": "C0C6NRNGE81+US+모빌리티+1/1",
+     "country": "US",
+     "category": "모빌리티",
+     "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n\n_No new articles in this period / 해당 기간 새 기사 없음_",
+     "length": 84,
+     "verified": true,
+     "posted": true,
+     "ts": "1798578484.024129"
+    }
+   ]
+  }
+ },
+ "verification": {
+  "all_categories_verified": true,
+  "history_checked": [
+   "2026-12-28",
+   "2026-12-29"
+  ],
+  "no_article_categories": {
+   "US 모빌리티": "검색 8회(도메인 지정 4회·미지정 4회, extended 2회 포함). Waymo 펜실베이니아 승인·런던 시험·Tesla Cybercab 관련 기사는 발행일 확인 불가 또는 기간 밖(12/23 등)"
+  },
+  "search_time": "검색 시각 2026-12-30 06:03~06:15 KST (06:30 이전)"
+ },
+ "result": "완료"
+}
