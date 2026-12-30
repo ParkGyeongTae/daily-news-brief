@@ -1,0 +1,405 @@
+{
+ "date": "2026-12-31",
+ "period": "12/28 06:00 ~ 12/31 06:00 KST",
+ "articles": [
+  {
+   "country": "KR",
+   "category": "경제",
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612301607582735",
+   "date_evidence": "URL 202612301607 = 2026-12-30 16:07 KST (기간 중간)",
+   "title_ko": "'9천' 찍었던 코스피, 5,177로 올해 마감…연간 상승률 22.9%(종합)",
+   "title_en": "KOSPI, which once topped 9,000, ends the year at 5,177 with a 22.9% annual gain",
+   "summary": [
+    "30일 코스피는 전날보다 1.16% 내린 5177.80으로 올해 마지막 거래를 마쳤다.",
+    "연간으로는 지난해 말(4214.17)보다 22.87% 올라 2년 연속 두 자릿수 상승률을 기록했다.",
+    "6월 22일 9114.55로 사상 최고치를 찍은 뒤 연말까지 고점 대비 약 43% 하락했다."
+   ],
+   "summary_en": [
+    "On the 30th, the KOSPI fell 1.16% from the previous day to close the year's final session at 5,177.80.",
+    "For the full year, it rose 22.87% from last year's close of 4,214.17, posting double-digit gains for a second straight year.",
+    "After hitting a record high of 9,114.55 on June 22, it ended the year about 43% below its peak."
+   ],
+   "expressions": [
+    [
+     "final session",
+     "마지막 거래일"
+    ],
+    [
+     "double-digit gains",
+     "두 자릿수 상승률"
+    ],
+    [
+     "record high",
+     "사상 최고치"
+    ]
+   ],
+   "search_time": "검색 시각 2026-12-31 06:03~06:20 KST (06:30 이전)"
+  },
+  {
+   "country": "KR",
+   "category": "정치",
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612301620430209",
+   "date_evidence": "URL 202612301620 = 2026-12-30 16:20 KST (기간 중간)",
+   "title_ko": "멈추지 않는 필버, 출구 없는 국회..일몰법 5건 해 넘기나",
+   "title_en": "Filibuster rolls on with no way out for the Assembly as five sunset bills may slip into next year",
+   "summary": [
+    "국민의힘은 조희대 대법원장 탄핵소추에 반발해 지방세기본법 등 남은 일몰법안 5건에 대한 필리버스터를 31일 자정까지 이어가기로 했다.",
+    "필리버스터 종결에는 180명 찬성이 필요하지만 민주당(161석)이 진보 4당 협조를 모두 얻어도 최소 1명이 더 필요하다."
+   ],
+   "summary_en": [
+    "The People Power Party decided to continue its filibuster on the five remaining sunset bills, including the Framework Act on Local Taxes, until midnight on the 31st in protest of the impeachment of Chief Justice Jo Hee-de.",
+    "Ending the filibuster requires 180 votes, but the Democratic Party, with 161 seats, would still be at least one vote short even with the support of all four progressive parties."
+   ],
+   "expressions": [
+    [
+     "rolls on",
+     "(roll on) 계속되다"
+    ],
+    [
+     "in protest of",
+     "~에 반발해"
+    ],
+    [
+     "one vote short",
+     "(be ~ short) 1표 부족하다"
+    ]
+   ],
+   "dup_note": "12/30 브리핑(29일 3건 통과·필버 돌입)의 새 전개: 남은 5건 31일 자정까지 필버 결정, 진보 4당 협조로도 1표 부족",
+   "search_time": "검색 시각 2026-12-31 06:03~06:20 KST (06:30 이전)"
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "media": "서울신문",
+   "url": "https://www.seoul.co.kr/news/society/2026/12/31/20261231010002",
+   "date_evidence": "URL 2026/12/31(종료일) + 검색 결과상 입력 2026-12-30 18:04 KST. 종료일 예외도 충족(검색 시각 2026-12-31 06:03~06:20 KST (06:30 이전))",
+   "title_ko": "굳게 닫힌 고립의 삶…하루 11명 홀로 죽다",
+   "title_en": "Lives shut away in isolation: 11 people a day die alone",
+   "summary": [
+    "보건복지부 통계에 따르면 지난해 고독사 사망자는 4011명으로 전년보다 2.2% 늘어 처음 4000명을 넘었다.",
+    "하루 평균 11명꼴이며, 70대 이상 고독사는 699명에서 820명으로 17.3% 급증했다.",
+    "임대인·경비원 등이 처음 발견하거나 신고한 사례(1708건)가 가족·이웃의 발견 사례(1546건)보다 많았다."
+   ],
+   "summary_en": [
+    "Lonely deaths rose 2.2% last year to 4,011, topping 4,000 for the first time, according to Ministry of Health and Welfare statistics.",
+    "That is about 11 a day, and lonely deaths among people in their 70s and older jumped 17.3%, from 699 to 820.",
+    "Cases first discovered or reported by landlords and security guards (1,708) outnumbered those found by family and neighbors (1,546)."
+   ],
+   "expressions": [
+    [
+     "Lonely deaths",
+     "고독사"
+    ],
+    [
+     "topping",
+     "(top) ~을 넘다"
+    ],
+    [
+     "outnumbered",
+     "(outnumber) ~보다 많다"
+    ]
+   ],
+   "search_time": "검색 시각 2026-12-31 06:03~06:20 KST (06:30 이전)"
+  },
+  {
+   "country": "KR",
+   "category": "부동산",
+   "media": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612300833228164",
+   "date_evidence": "URL 202612300833 = 2026-12-30 08:33 KST (기간 중간)",
+   "title_ko": "든든전세 내년 4500가구로 확대…수도권 미분양 아파트도 사들인다",
+   "title_en": "Dundeun Jeonse supply expands to 4,500 homes next year as the government buys unsold apartments in the capital area",
+   "summary": [
+    "국토교통부는 준공 후 미분양 아파트 매입을 수도권 비규제지역까지 넓혀 전국에서 최대 3000가구를 사들인다.",
+    "전용 50~85㎡ 미분양 아파트가 대상이며, LH가 내년 1월 4일부터 2월 26일까지 신청을 받는다.",
+    "HUG의 든든전세주택 공급 목표는 4500가구로 올해보다 25% 늘렸다."
+   ],
+   "summary_en": [
+    "The Ministry of Land, Infrastructure and Transport will expand purchases of completed but unsold apartments to unregulated areas of the capital region, buying up to 3,000 units nationwide.",
+    "Unsold apartments of 50 to 85 square meters are eligible, and LH will take applications from Jan. 4 to Feb. 26 next year.",
+    "HUG raised its supply target for Dundeun Jeonse homes to 4,500 units, up 25% from this year."
+   ],
+   "expressions": [
+    [
+     "completed but unsold",
+     "준공 후 미분양"
+    ],
+    [
+     "unregulated areas",
+     "비규제지역"
+    ],
+    [
+     "supply target",
+     "공급 목표"
+    ]
+   ],
+   "search_time": "검색 시각 2026-12-31 06:03~06:20 KST (06:30 이전)"
+  },
+  {
+   "country": "KR",
+   "category": "모빌리티",
+   "media": "ZDNet Korea",
+   "url": "https://zdnet.co.kr/view/?no=20261229160341",
+   "date_evidence": "URL no=20261229160341 = 2026-12-29 16:03 KST (기간 중간)",
+   "title_ko": "운전대 놓는 시대 성큼…자율주행 경쟁 새해 분수령",
+   "title_en": "The hands-off era draws closer as the new year becomes a turning point in the self-driving race",
+   "summary": [
+    "테슬라는 국내 등록 테슬라 약 24만대 중 약 18만대인 중국산 차량에도 감독형 FSD를 적용하기 위해 국토교통부에 기술 특례를 신청했다.",
+    "정부는 새해 실증도시 4~5곳을 추가 지정해 실증차량 2000대를 투입할 계획이며, 광주에는 1000대를 투입한다."
+   ],
+   "summary_en": [
+    "Tesla has applied to the Ministry of Land, Infrastructure and Transport for a technical exemption to bring supervised FSD to its China-made cars, about 180,000 of the roughly 240,000 Teslas registered in Korea.",
+    "The government plans to designate four to five more pilot cities next year and deploy 2,000 test vehicles, with 1,000 going to Gwangju."
+   ],
+   "expressions": [
+    [
+     "technical exemption",
+     "기술 특례"
+    ],
+    [
+     "supervised FSD",
+     "감독형 FSD"
+    ],
+    [
+     "pilot cities",
+     "실증도시"
+    ]
+   ],
+   "search_time": "검색 시각 2026-12-31 06:03~06:20 KST (06:30 이전)"
+  },
+  {
+   "country": "US",
+   "category": "경제",
+   "media": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/policy/articles/fed-minutes-signal-more-rate-195000910.html",
+   "date_evidence": "12월 8~9일 FOMC 의사록은 12/30(수) 14:00 ET(=12/31 04:00 KST) 공개. 검색 결과 '오늘 공개', 같은 날 Yahoo 라이브 'Wednesday December 30 ... fall with Fed minutes'로 확인. 종료일 예외 충족(검색 시각 2026-12-31 06:03~06:20 KST (06:30 이전))",
+   "title_ko": "연준 의사록, 2027년 추가 금리 인상 신호",
+   "title_en": "Fed minutes signal more rate hikes ahead in 2027",
+   "summary": [
+    "연준의 12월 8~9일 회의 의사록에서 거의 모든 위원이 추가 금리 인상이 필요할 가능성이 크다고 본 것으로 나타났다.",
+    "대부분 위원은 인플레이션 둔화의 진전이 '정체됐다'고 평가했다.",
+    "기준금리를 4~4.25%로 0.25%포인트 올린 결정은 만장일치였지만, 위원 2명은 0.5%포인트 인상이 적절했다고 봤다."
+   ],
+   "summary_en": [
+    "Minutes from the Fed's Dec. 8-9 meeting showed that almost all policymakers believe further rate increases are likely to be necessary.",
+    "Most officials said progress on bringing down inflation had \"stalled.\"",
+    "The quarter-point hike to a range of 4%-4.25% was unanimous, but two officials believed a larger half-point increase would have been warranted."
+   ],
+   "expressions": [
+    [
+     "rate hikes",
+     "금리 인상"
+    ],
+    [
+     "quarter-point hike",
+     "0.25%포인트 인상"
+    ],
+    [
+     "would have been warranted",
+     "(be warranted) 적절했을 것이다"
+    ]
+   ],
+   "search_time": "검색 시각 2026-12-31 06:03~06:20 KST (06:30 이전)"
+  },
+  {
+   "country": "US",
+   "category": "정치",
+   "media": "CNN",
+   "url": "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout",
+   "date_evidence": "URL 2026/12/30 (미국 동부) = KST 12/30 14:00 이후. 기간 끝(12/30 16:00 ET) 경계는 종료일 예외로 허용(검색 시각 2026-12-31 06:03~06:20 KST (06:30 이전))",
+   "title_ko": "트럼프 \"미국 조건 전달했다\"…쿠바는 공습 뒤 합의에 소극적",
+   "title_en": "Cuba 'less willing' to make a deal following strikes, as Trump says US has delivered 'our terms'",
+   "summary": [
+    "트럼프 대통령은 마코 루비오 국무장관이 미국의 조건을 전달하기 위해 파견됐으며 쿠바 측과 매일 대화하고 있다고 말했다.",
+    "그러나 CNN은 쿠바 관리들이 공습 이후 미국과의 어떤 합의에도 덜 적극적이 됐다고 보도했다."
+   ],
+   "summary_en": [
+    "President Trump said Secretary of State Marco Rubio had been dispatched to deliver U.S. terms and was speaking with Cuban officials on a daily basis.",
+    "Cuban officials, however, have become less willing to take any kind of deal with the U.S. following the strikes, CNN reported."
+   ],
+   "expressions": [
+    [
+     "deliver U.S. terms",
+     "(deliver terms) 조건을 전달하다"
+    ],
+    [
+     "on a daily basis",
+     "매일"
+    ],
+    [
+     "less willing",
+     "덜 적극적인"
+    ]
+   ],
+   "dup_note": "12/29(공습)·12/30(유엔 긴급회의) 브리핑의 새 전개: 루비오 조건 전달, 쿠바의 합의 소극화",
+   "search_time": "검색 시각 2026-12-31 06:03~06:20 KST (06:30 이전)"
+  },
+  {
+   "country": "US",
+   "category": "사회",
+   "media": "The Washington Times",
+   "url": "https://www.washingtontimes.com/news/2026/dec/28/mass-shooting-kills-1-injures-5-sikh-temple-california/",
+   "date_evidence": "URL·검색 결과 Monday, December 28, 2026 (미국 동부) = KST 12/28 14:00 이후, 기간 시작(12/28 06:00 KST) 이후",
+   "title_ko": "캘리포니아 시크교 사원 총격…1명 사망·5명 부상",
+   "title_en": "Mass shooting kills 1, injures 5 at Sikh temple in California",
+   "summary": [
+    "일요일 밤 캘리포니아주 스톡턴 인근 프렌치캠프의 시크교 사원에서 총격이 발생해 1명이 숨지고 5명이 다쳤다."
+   ],
+   "summary_en": [
+    "A shooting at a Sikh temple in French Camp, near Stockton, California, on Sunday night left one person dead and five others wounded."
+   ],
+   "expressions": [
+    [
+     "Sikh temple",
+     "시크교 사원"
+    ],
+    [
+     "left one person dead",
+     "(leave ~ dead) ~를 숨지게 하다"
+    ]
+   ],
+   "search_time": "검색 시각 2026-12-31 06:03~06:20 KST (06:30 이전)"
+  }
+ ],
+ "headlines": {
+  "en": [
+   "The KOSPI ended 2026 at 5,177.80, up 22.87% for the year, after falling about 43% from its June record high",
+   "Fed minutes showed almost all policymakers see further rate hikes as likely necessary as progress on inflation stalls",
+   "Tesla applied for a Korean technical exemption to bring supervised FSD to about 180,000 China-made cars"
+  ],
+  "ko": [
+   "코스피가 6월 사상 최고치에서 약 43% 밀린 끝에 연간 22.87% 오른 5177.80으로 올해를 마감했다",
+   "연준 의사록에서 인플레이션 둔화 진전이 정체된 가운데 거의 모든 위원이 추가 금리 인상이 필요할 것으로 봤다",
+   "테슬라가 중국산 차량 약 18만대에 감독형 FSD를 적용하기 위해 국내 기술 특례를 신청했다"
+  ]
+ },
+ "channels": {
+  "news": {
+   "channel": "C0C6NRNGE81",
+   "parent": {
+    "text": "📰 **Daily News Brief** | 2026-12-31 (목)\n_수집 기간: 12/28 06:00 ~ 12/31 06:00 KST_\n\n**Today's Headlines**\n1. The KOSPI ended 2026 at 5,177.80, up 22.87% for the year, after falling about 43% from its June record high\n2. Fed minutes showed almost all policymakers see further rate hikes as likely necessary as progress on inflation stalls\n3. Tesla applied for a Korean technical exemption to bring supervised FSD to about 180,000 China-made cars\n\n**오늘의 핵심**\n1. 코스피가 6월 사상 최고치에서 약 43% 밀린 끝에 연간 22.87% 오른 5177.80으로 올해를 마감했다\n2. 연준 의사록에서 인플레이션 둔화 진전이 정체된 가운데 거의 모든 위원이 추가 금리 인상이 필요할 것으로 봤다\n3. 테슬라가 중국산 차량 약 18만대에 감독형 FSD를 적용하기 위해 국내 기술 특례를 신청했다\n\n🧵 분야별 기사와 핵심 영어 표현은 스레드에서 확인하세요.\n🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+    "length": 709,
+    "verified": true,
+    "posted": true,
+    "ts": "1798664877.070199"
+   },
+   "replies": [
+    {
+     "id": "C0C6NRNGE81+KR+경제+1/1",
+     "country": "KR",
+     "category": "경제",
+     "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n\n**1. KOSPI, which once topped 9,000, ends the year at 5,177 with a 22.9% annual gain**\n\n• On the 30th, the KOSPI fell 1.16% from the previous day to close the year's final session at 5,177.80.\n• For the full year, it rose 22.87% from last year's close of 4,214.17, posting double-digit gains for a second straight year.\n• After hitting a record high of 9,114.55 on June 22, it ended the year about 43% below its peak.\n\n**'9천' 찍었던 코스피, 5,177로 올해 마감…연간 상승률 22.9%(종합)**\n\n• 30일 코스피는 전날보다 1.16% 내린 5177.80으로 올해 마지막 거래를 마쳤다.\n• 연간으로는 지난해 말(4214.17)보다 22.87% 올라 2년 연속 두 자릿수 상승률을 기록했다.\n• 6월 22일 9114.55로 사상 최고치를 찍은 뒤 연말까지 고점 대비 약 43% 하락했다.\n\n📝 `final session` 마지막 거래일 · `double-digit gains` 두 자릿수 상승률 · `record high` 사상 최고치\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612301607582735)",
+     "length": 808,
+     "verified": true,
+     "posted": true,
+     "ts": "1798664886.155309"
+    },
+    {
+     "id": "C0C6NRNGE81+KR+정치+1/1",
+     "country": "KR",
+     "category": "정치",
+     "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n\n**1. Filibuster rolls on with no way out for the Assembly as five sunset bills may slip into next year**\n\n• The People Power Party decided to continue its filibuster on the five remaining sunset bills, including the Framework Act on Local Taxes, until midnight on the 31st in protest of the impeachment of Chief Justice Jo Hee-de.\n• Ending the filibuster requires 180 votes, but the Democratic Party, with 161 seats, would still be at least one vote short even with the support of all four progressive parties.\n\n**멈추지 않는 필버, 출구 없는 국회..일몰법 5건 해 넘기나**\n\n• 국민의힘은 조희대 대법원장 탄핵소추에 반발해 지방세기본법 등 남은 일몰법안 5건에 대한 필리버스터를 31일 자정까지 이어가기로 했다.\n• 필리버스터 종결에는 180명 찬성이 필요하지만 민주당(161석)이 진보 4당 협조를 모두 얻어도 최소 1명이 더 필요하다.\n\n📝 `rolls on` (roll on) 계속되다 · `in protest of` ~에 반발해 · `one vote short` (be ~ short) 1표 부족하다\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612301620430209)",
+     "length": 889,
+     "verified": true,
+     "posted": true,
+     "ts": "1798664892.138919"
+    },
+    {
+     "id": "C0C6NRNGE81+KR+사회+1/1",
+     "country": "KR",
+     "category": "사회",
+     "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n\n**1. Lives shut away in isolation: 11 people a day die alone**\n\n• Lonely deaths rose 2.2% last year to 4,011, topping 4,000 for the first time, according to Ministry of Health and Welfare statistics.\n• That is about 11 a day, and lonely deaths among people in their 70s and older jumped 17.3%, from 699 to 820.\n• Cases first discovered or reported by landlords and security guards (1,708) outnumbered those found by family and neighbors (1,546).\n\n**굳게 닫힌 고립의 삶…하루 11명 홀로 죽다**\n\n• 보건복지부 통계에 따르면 지난해 고독사 사망자는 4011명으로 전년보다 2.2% 늘어 처음 4000명을 넘었다.\n• 하루 평균 11명꼴이며, 70대 이상 고독사는 699명에서 820명으로 17.3% 급증했다.\n• 임대인·경비원 등이 처음 발견하거나 신고한 사례(1708건)가 가족·이웃의 발견 사례(1546건)보다 많았다.\n\n📝 `Lonely deaths` 고독사 · `topping` (top) ~을 넘다 · `outnumbered` (outnumber) ~보다 많다\n🔗 [서울신문](https://www.seoul.co.kr/news/society/2026/12/31/20261231010002)",
+     "length": 850,
+     "verified": true,
+     "posted": true,
+     "ts": "1798664896.003029"
+    },
+    {
+     "id": "C0C6NRNGE81+KR+부동산+1/1",
+     "country": "KR",
+     "category": "부동산",
+     "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n\n**1. Dundeun Jeonse supply expands to 4,500 homes next year as the government buys unsold apartments in the capital area**\n\n• The Ministry of Land, Infrastructure and Transport will expand purchases of completed but unsold apartments to unregulated areas of the capital region, buying up to 3,000 units nationwide.\n• Unsold apartments of 50 to 85 square meters are eligible, and LH will take applications from Jan. 4 to Feb. 26 next year.\n• HUG raised its supply target for Dundeun Jeonse homes to 4,500 units, up 25% from this year.\n\n**든든전세 내년 4500가구로 확대…수도권 미분양 아파트도 사들인다**\n\n• 국토교통부는 준공 후 미분양 아파트 매입을 수도권 비규제지역까지 넓혀 전국에서 최대 3000가구를 사들인다.\n• 전용 50~85㎡ 미분양 아파트가 대상이며, LH가 내년 1월 4일부터 2월 26일까지 신청을 받는다.\n• HUG의 든든전세주택 공급 목표는 4500가구로 올해보다 25% 늘렸다.\n\n📝 `completed but unsold` 준공 후 미분양 · `unregulated areas` 비규제지역 · `supply target` 공급 목표\n🔗 [파이낸셜뉴스](https://www.fnnews.com/news/202612300833228164)",
+     "length": 929,
+     "verified": true,
+     "posted": true,
+     "ts": "1798664899.934479"
+    },
+    {
+     "id": "C0C6NRNGE81+KR+모빌리티+1/1",
+     "country": "KR",
+     "category": "모빌리티",
+     "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n\n**1. The hands-off era draws closer as the new year becomes a turning point in the self-driving race**\n\n• Tesla has applied to the Ministry of Land, Infrastructure and Transport for a technical exemption to bring supervised FSD to its China-made cars, about 180,000 of the roughly 240,000 Teslas registered in Korea.\n• The government plans to designate four to five more pilot cities next year and deploy 2,000 test vehicles, with 1,000 going to Gwangju.\n\n**운전대 놓는 시대 성큼…자율주행 경쟁 새해 분수령**\n\n• 테슬라는 국내 등록 테슬라 약 24만대 중 약 18만대인 중국산 차량에도 감독형 FSD를 적용하기 위해 국토교통부에 기술 특례를 신청했다.\n• 정부는 새해 실증도시 4~5곳을 추가 지정해 실증차량 2000대를 투입할 계획이며, 광주에는 1000대를 투입한다.\n\n📝 `technical exemption` 기술 특례 · `supervised FSD` 감독형 FSD · `pilot cities` 실증도시\n🔗 [ZDNet Korea](https://zdnet.co.kr/view/?no=20261229160341)",
+     "length": 815,
+     "verified": true,
+     "posted": true,
+     "ts": "1798664905.044749"
+    },
+    {
+     "id": "C0C6NRNGE81+US+경제+1/1",
+     "country": "US",
+     "category": "경제",
+     "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n\n**1. Fed minutes signal more rate hikes ahead in 2027**\n\n• Minutes from the Fed's Dec. 8-9 meeting showed that almost all policymakers believe further rate increases are likely to be necessary.\n• Most officials said progress on bringing down inflation had \"stalled.\"\n• The quarter-point hike to a range of 4%-4.25% was unanimous, but two officials believed a larger half-point increase would have been warranted.\n\n**연준 의사록, 2027년 추가 금리 인상 신호**\n\n• 연준의 12월 8~9일 회의 의사록에서 거의 모든 위원이 추가 금리 인상이 필요할 가능성이 크다고 본 것으로 나타났다.\n• 대부분 위원은 인플레이션 둔화의 진전이 '정체됐다'고 평가했다.\n• 기준금리를 4~4.25%로 0.25%포인트 올린 결정은 만장일치였지만, 위원 2명은 0.5%포인트 인상이 적절했다고 봤다.\n\n📝 `rate hikes` 금리 인상 · `quarter-point hike` 0.25%포인트 인상 · `would have been warranted` (be warranted) 적절했을 것이다\n🔗 [Yahoo Finance](https://finance.yahoo.com/economy/policy/articles/fed-minutes-signal-more-rate-195000910.html)",
+     "length": 879,
+     "verified": true,
+     "posted": true,
+     "ts": "1798664908.851109"
+    },
+    {
+     "id": "C0C6NRNGE81+US+정치+1/1",
+     "country": "US",
+     "category": "정치",
+     "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n\n**1. Cuba 'less willing' to make a deal following strikes, as Trump says US has delivered 'our terms'**\n\n• President Trump said Secretary of State Marco Rubio had been dispatched to deliver U.S. terms and was speaking with Cuban officials on a daily basis.\n• Cuban officials, however, have become less willing to take any kind of deal with the U.S. following the strikes, CNN reported.\n\n**트럼프 \"미국 조건 전달했다\"…쿠바는 공습 뒤 합의에 소극적**\n\n• 트럼프 대통령은 마코 루비오 국무장관이 미국의 조건을 전달하기 위해 파견됐으며 쿠바 측과 매일 대화하고 있다고 말했다.\n• 그러나 CNN은 쿠바 관리들이 공습 이후 미국과의 어떤 합의에도 덜 적극적이 됐다고 보도했다.\n\n📝 `deliver U.S. terms` (deliver terms) 조건을 전달하다 · `on a daily basis` 매일 · `less willing` 덜 적극적인\n🔗 [CNN](https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout)",
+     "length": 764,
+     "verified": true,
+     "posted": true,
+     "ts": "1798664912.385939"
+    },
+    {
+     "id": "C0C6NRNGE81+US+사회+1/1",
+     "country": "US",
+     "category": "사회",
+     "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n\n**1. Mass shooting kills 1, injures 5 at Sikh temple in California**\n\n• A shooting at a Sikh temple in French Camp, near Stockton, California, on Sunday night left one person dead and five others wounded.\n\n**캘리포니아 시크교 사원 총격…1명 사망·5명 부상**\n\n• 일요일 밤 캘리포니아주 스톡턴 인근 프렌치캠프의 시크교 사원에서 총격이 발생해 1명이 숨지고 5명이 다쳤다.\n\n📝 `Sikh temple` 시크교 사원 · `left one person dead` (leave ~ dead) ~를 숨지게 하다\n🔗 [The Washington Times](https://www.washingtontimes.com/news/2026/dec/28/mass-shooting-kills-1-injures-5-sikh-temple-california/)",
+     "length": 539,
+     "verified": true,
+     "posted": true,
+     "ts": "1798664915.112649"
+    },
+    {
+     "id": "C0C6NRNGE81+US+부동산+1/1",
+     "country": "US",
+     "category": "부동산",
+     "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n\n_No new articles in this period / 해당 기간 새 기사 없음_",
+     "length": 86,
+     "verified": true,
+     "posted": true,
+     "ts": "1798664916.180709"
+    },
+    {
+     "id": "C0C6NRNGE81+US+모빌리티+1/1",
+     "country": "US",
+     "category": "모빌리티",
+     "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n\n_No new articles in this period / 해당 기간 새 기사 없음_",
+     "length": 84,
+     "verified": true,
+     "posted": true,
+     "ts": "1798664917.133109"
+    }
+   ]
+  }
+ },
+ "verification": {
+  "all_categories_verified": true,
+  "history_checked": [
+   "2026-12-29",
+   "2026-12-30"
+  ],
+  "search_time": "검색 시각 2026-12-31 06:03~06:20 KST (06:30 이전)",
+  "no_article_categories": {
+   "US 부동산": "검색 6회(도메인 지정 3회·미지정 3회, extended 1회 포함). 11월 잠정주택판매(발표일 12/17·12/29 충돌), 10월 케이스-실러(미발견), 12/30 모기지 금리(출처 귀속·발행일 확인 불가)로 제외",
+   "US 모빌리티": "검색 6회(도메인 지정 4회·미지정 2회, extended 3회 포함). Waymo 펜실베이니아 승인·Tesla Cybercab 인도(12/23)·Uber 로비(7월) 등 기간 밖 또는 발행일 불명, Forbes 연말 칼럼은 의견 기사로 제외"
+  }
+ },
+ "result": "완료"
+}
