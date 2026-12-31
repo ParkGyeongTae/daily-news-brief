@@ -1,0 +1,434 @@
+{
+ "date": "2027-01-01",
+ "period": "12/29 06:00 ~ 01/01 06:00 KST",
+ "articles": [
+  {
+   "country": "KR",
+   "category": "경제",
+   "media": "뉴데일리",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150015.html",
+   "date_evidence": "URL 2026/12/31 = 2026-12-31 KST (기간 중간), 국가데이터처 12월·연간 소비자물가동향 31일 발표",
+   "title_ko": "물가 안정 목표 또 멀어졌다 … 연간 물가 2.7%, 3년 만에 최고",
+   "title_en": "Price stability target slips further away as annual inflation hits a three-year high of 2.7%",
+   "summary": [
+    "12월 소비자물가는 1년 전보다 2.9% 올라 11월(2.8%)보다 상승폭이 커졌다.",
+    "올해 연간 소비자물가 상승률은 2.7%로 3년 만에 가장 높았다."
+   ],
+   "summary_en": [
+    "Consumer prices rose 2.9% from a year earlier in December, accelerating from 2.8% in November.",
+    "Annual consumer inflation this year came in at 2.7%, the highest in three years."
+   ],
+   "expressions": [
+    [
+     "Price stability target",
+     "물가 안정 목표"
+    ],
+    [
+     "from a year earlier",
+     "전년 동월 대비"
+    ],
+    [
+     "came in at",
+     "(come in at) ~로 집계되다"
+    ]
+   ],
+   "search_time": "검색 시각 2027-01-01 06:03~06:25 KST (06:30 이전)"
+  },
+  {
+   "country": "KR",
+   "category": "정치",
+   "media": "경향신문",
+   "url": "https://www.khan.co.kr/article/202612312200001/",
+   "date_evidence": "URL 202612312200 = 2026-12-31 22:00 KST (기간 중간)",
+   "title_ko": "지방세기본법·지방세법 일몰 4시간 앞두고 본회의 통과",
+   "title_en": "Local tax bills pass the plenary session four hours before their sunset deadline",
+   "summary": [
+    "국회는 31일 오후 7시59분께 필리버스터를 종결하고 국민의힘 불참 속에 지방세기본법·지방세법 개정안을 의결했다.",
+    "지방세법 개정안에는 1세대 1주택자 재산세율 특례 적용 기한을 3년 연장하는 내용이 담겼다.",
+    "여야는 처리가 불발된 나머지 일몰법안 3건을 재발의해 내년 1월 중 처리하기로 잠정 합의했다."
+   ],
+   "summary_en": [
+    "The National Assembly ended the filibuster at about 7:59 p.m. on the 31st and passed amendments to the Framework Act on Local Taxes and the Local Tax Act, with the People Power Party not voting.",
+    "The Local Tax Act amendment extends the special property tax rate for one-home households by three years.",
+    "The rival parties tentatively agreed to reintroduce the three remaining sunset bills and pass them in January next year."
+   ],
+   "expressions": [
+    [
+     "sunset deadline",
+     "일몰 시한"
+    ],
+    [
+     "tentatively agreed",
+     "(tentatively agree) 잠정 합의하다"
+    ],
+    [
+     "reintroduce",
+     "재발의하다"
+    ]
+   ],
+   "dup_note": "12/31 브리핑(남은 5건 31일 자정까지 필버 예정)의 새 전개: 2건 통과, 나머지 3건 1월 처리 잠정 합의",
+   "search_time": "검색 시각 2027-01-01 06:03~06:25 KST (06:30 이전)"
+  },
+  {
+   "country": "KR",
+   "category": "사회",
+   "media": "서울신문",
+   "url": "https://seoul.co.kr/news/society/accident/2026/12/31/20261231500189",
+   "date_evidence": "URL 2026/12/31 = 2026-12-31 KST (기간 중간)",
+   "title_ko": "[속보] 술 취해 벤츠 몰던 20대 여성, SUV 들이받아…50대 운전자 사망",
+   "title_en": "[Breaking] Drunk woman in her 20s driving a Mercedes-Benz hits an SUV, killing a driver in their 50s",
+   "summary": [
+    "술에 취한 채 벤츠를 몰던 20대 여성이 SUV를 들이받아 SUV를 운전하던 50대가 숨졌다."
+   ],
+   "summary_en": [
+    "A woman in her 20s driving a Mercedes-Benz while drunk crashed into an SUV, killing its driver, who was in their 50s."
+   ],
+   "expressions": [
+    [
+     "while drunk",
+     "음주 상태로"
+    ],
+    [
+     "crashed into",
+     "(crash into) ~을 들이받다"
+    ]
+   ],
+   "search_time": "검색 시각 2027-01-01 06:03~06:25 KST (06:30 이전)"
+  },
+  {
+   "country": "KR",
+   "category": "부동산",
+   "media": "주간한국",
+   "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7201505",
+   "date_evidence": "검색 결과 내용: 한국부동산원이 31일 발표한 12월 넷째 주(28일 기준) 주간 동향 = 2026-12-31 KST (기간 중간)",
+   "title_ko": "서울 아파트값 5주 연속 하락…낙폭은 축소",
+   "title_en": "Seoul apartment prices fall for a fifth straight week, but the decline narrows",
+   "summary": [
+    "한국부동산원에 따르면 12월 넷째 주(28일 기준) 서울 아파트값은 0.08% 내려 5주 연속 하락했지만 낙폭은 전주(-0.11%)보다 줄었다.",
+    "강북 14개 구는 0.02% 올랐고 강남 11개 구는 0.16% 내렸다.",
+    "서울 전셋값은 보합(0.00%)으로 99주 만에 상승을 멈췄다."
+   ],
+   "summary_en": [
+    "According to the Korea Real Estate Board, Seoul apartment prices fell 0.08% in the fourth week of December (as of the 28th), a fifth straight weekly decline, though smaller than the previous week's 0.11% drop.",
+    "Prices in the 14 districts north of the Han River rose 0.02%, while the 11 districts to the south fell 0.16%.",
+    "Seoul jeonse prices were flat at 0.00%, halting their rise for the first time in 99 weeks."
+   ],
+   "expressions": [
+    [
+     "fifth straight weekly decline",
+     "5주 연속 하락"
+    ],
+    [
+     "north of the Han River",
+     "강북"
+    ],
+    [
+     "were flat",
+     "(be flat) 보합이다"
+    ]
+   ],
+   "search_time": "검색 시각 2027-01-01 06:03~06:25 KST (06:30 이전)"
+  },
+  {
+   "country": "KR",
+   "category": "모빌리티",
+   "media": "뉴스웨이",
+   "url": "https://www.newsway.co.kr/news/view?ud=2026122915444485547",
+   "date_evidence": "URL 202612291544 = 2026-12-29 15:44 KST (수집 시작일, 06:00 이후)",
+   "title_ko": "쏘카, 자율주행 사업 키운다···서비스 상용화에 데이터 판매도",
+   "title_en": "Socar grows its autonomous driving business with commercial services and data sales",
+   "summary": [
+    "쏘카는 기업가치 제고계획에서 올해 자율주행·데이터 사업 기반 확보, 내년 데이터 판매 확대, 2028년 이후 서비스 상용화로 이어지는 로드맵을 제시했다.",
+    "쏘카는 서울시 자율주행 운송플랫폼 사업자 선정에서는 탈락했다."
+   ],
+   "summary_en": [
+    "In its corporate value-up plan, Socar laid out a roadmap to build its autonomous driving and data business this year, expand data sales next year and commercialize services after 2028.",
+    "Socar was not selected as an operator of Seoul's autonomous transport platform."
+   ],
+   "expressions": [
+    [
+     "value-up plan",
+     "기업가치 제고계획"
+    ],
+    [
+     "laid out a roadmap",
+     "(lay out a roadmap) 로드맵을 제시하다"
+    ],
+    [
+     "commercialize",
+     "상용화하다"
+    ]
+   ],
+   "search_time": "검색 시각 2027-01-01 06:03~06:25 KST (06:30 이전)"
+  },
+  {
+   "country": "US",
+   "category": "경제",
+   "media": "BNN Bloomberg (AP)",
+   "url": "https://www.bnnbloomberg.ca/business/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/",
+   "date_evidence": "URL 2026/12/31 (미 동부, 31일 장중 기사) — KST 종료일 경계 가능, 종료일 예외 적용",
+   "title_ko": "증시 하락·유가 급등·미 국채금리 상승으로 격동의 2026년 마무리",
+   "title_en": "Markets dip, oil prices soar and U.S. Treasury yields rise to close out a turbulent 2026",
+   "summary": [
+    "2026년 마지막 거래일인 31일 뉴욕증시는 하락했고 유가와 미 국채금리는 올랐다.",
+    "트럼프 행정부 당국자들이 이란에 대한 군사 옵션을 논의했다는 보도에 유가가 급등했다."
+   ],
+   "summary_en": [
+    "On the 31st, the last trading day of 2026, U.S. stocks fell while oil prices and Treasury yields rose.",
+    "Oil prices jumped on a report that Trump administration officials had discussed military options against Iran."
+   ],
+   "expressions": [
+    [
+     "close out",
+     "마무리하다"
+    ],
+    [
+     "Treasury yields",
+     "미 국채금리"
+    ],
+    [
+     "military options",
+     "군사 옵션"
+    ]
+   ],
+   "search_time": "검색 시각 2027-01-01 06:03~06:25 KST (06:30 이전)"
+  },
+  {
+   "country": "US",
+   "category": "정치",
+   "media": "CNN",
+   "url": "https://www.cnn.com/2026/12/30/politics/iran-strikes-meeting-trump",
+   "date_evidence": "URL 2026/12/30 (미 동부) = 2026-12-30 14:00 KST 이후 (기간 중간)",
+   "title_ko": "트럼프 추가 공습 검토에 이란 \"고통스러운 중동 전쟁\" 경고",
+   "title_en": "Iran threatens 'painful' Middle East war as Trump mulls new strikes",
+   "summary": [
+    "트럼프 대통령이 이란에 대한 추가 공습을 검토하는 가운데 이란은 '고통스러운' 중동 전쟁을 경고했다.",
+    "트럼프 대통령은 이란에서 대규모 전투를 재개할지 결정하지 않았으며 국가안보팀과 회의를 열었다."
+   ],
+   "summary_en": [
+    "As President Trump mulls new strikes on Iran, Iran threatened a \"painful\" war in the Middle East.",
+    "Trump has not decided whether to resume major combat operations in Iran and met with his national security team."
+   ],
+   "expressions": [
+    [
+     "mulls",
+     "(mull) 검토하다"
+    ],
+    [
+     "major combat operations",
+     "대규모 전투"
+    ],
+    [
+     "national security team",
+     "국가안보팀"
+    ]
+   ],
+   "search_time": "검색 시각 2027-01-01 06:03~06:25 KST (06:30 이전)"
+  },
+  {
+   "country": "US",
+   "category": "부동산",
+   "media": "S&P Dow Jones Indices",
+   "url": "https://www.spglobal.com/spdji/en/index-announcements/article/sp-cotality-case-shiller-index-reports-annual-gains-in-october-2026/",
+   "date_evidence": "검색 결과 내용: 2026-12-29(미 동부) 발표, 관련 분석 URL 2026/12/29 = 2026-12-29 14:00 KST 이후 (기간 내)",
+   "title_ko": "S&P 코탈리티 케이스-실러 지수, 2026년 10월 연간 상승 기록",
+   "title_en": "S&P Cotality Case-Shiller Index Reports Annual Gains in October 2026",
+   "summary": [
+    "10월 미국 전국 주택가격지수는 1년 전보다 1.9% 올라 9월(2.1%)보다 상승폭이 줄었다.",
+    "10대 도시 지수는 3.4% 올랐다.",
+    "물가 상승률이 집값 상승률을 웃돌며 실질 주택가격은 17개월 연속 하락했다."
+   ],
+   "summary_en": [
+    "The U.S. National Home Price Index rose 1.9% year over year in October, down from 2.1% in September.",
+    "The 10-City Composite rose 3.4%.",
+    "Real home prices fell for a 17th consecutive month as inflation outpaced home price appreciation."
+   ],
+   "expressions": [
+    [
+     "year over year",
+     "전년 대비"
+    ],
+    [
+     "outpaced",
+     "(outpace) ~을 웃돌다"
+    ],
+    [
+     "home price appreciation",
+     "집값 상승"
+    ]
+   ],
+   "search_time": "검색 시각 2027-01-01 06:03~06:25 KST (06:30 이전)"
+  },
+  {
+   "country": "US",
+   "category": "모빌리티",
+   "media": "Billy Penn",
+   "url": "https://billypenn.com/2026/12/29/waymo-philadelphia-driverless-cars-approval/",
+   "date_evidence": "URL 2026/12/29 (미 동부) = 2026-12-29 14:00 KST 이후 (기간 내)",
+   "title_ko": "웨이모, 필라델피아 무인 자율주행차 운행 승인 받아",
+   "title_en": "Waymo gets approval to run driverless cars in Philadelphia",
+   "summary": [
+    "펜실베이니아주 교통부는 웨이모가 필라델피아·델라웨어·몽고메리·앨러게니 카운티 일부에서 완전 무인 자율주행차를 운행하도록 승인했다.",
+    "유료 승차 서비스에는 필라델피아 주차청 면허와 주 공공요금위원회 승인이 더 필요하며, 고속도로는 이번 승인에서 빠졌다."
+   ],
+   "summary_en": [
+    "The Pennsylvania Department of Transportation approved Waymo to operate fully driverless vehicles in parts of Philadelphia, Delaware, Montgomery and Allegheny counties.",
+    "Paid rides still require a Philadelphia Parking Authority license and Public Utility Commission approval, and freeways are excluded from the approval."
+   ],
+   "expressions": [
+    [
+     "fully driverless",
+     "완전 무인"
+    ],
+    [
+     "Paid rides",
+     "유료 승차"
+    ],
+    [
+     "are excluded from",
+     "(be excluded from) ~에서 제외되다"
+    ]
+   ],
+   "search_time": "검색 시각 2027-01-01 06:03~06:25 KST (06:30 이전)"
+  }
+ ],
+ "headlines": {
+  "en": [
+   "Seoul apartment prices fell 0.08% for a fifth straight week, and jeonse prices stopped rising for the first time in 99 weeks",
+   "Korea's annual consumer inflation hit a three-year high of 2.7%, with December prices up 2.9%",
+   "Socar set out a roadmap to expand data sales next year and commercialize autonomous driving services after 2028"
+  ],
+  "ko": [
+   "서울 아파트값이 0.08% 내려 5주 연속 하락했고 전셋값은 99주 만에 상승을 멈췄다",
+   "올해 소비자물가 상승률이 2.7%로 3년 만에 최고를 기록했고 12월은 2.9% 올랐다",
+   "쏘카가 내년 데이터 판매 확대와 2028년 이후 자율주행 서비스 상용화 로드맵을 제시했다"
+  ]
+ },
+ "channels": {
+  "news": {
+   "channel": "C0C6NRNGE81",
+   "parent": {
+    "text": "📰 **Daily News Brief** | 2027-01-01 (금)\n_수집 기간: 12/29 06:00 ~ 01/01 06:00 KST_\n\n**Today's Headlines**\n1. Seoul apartment prices fell 0.08% for a fifth straight week, and jeonse prices stopped rising for the first time in 99 weeks\n2. Korea's annual consumer inflation hit a three-year high of 2.7%, with December prices up 2.9%\n3. Socar set out a roadmap to expand data sales next year and commercialize autonomous driving services after 2028\n\n**오늘의 핵심**\n1. 서울 아파트값이 0.08% 내려 5주 연속 하락했고 전셋값은 99주 만에 상승을 멈췄다\n2. 올해 소비자물가 상승률이 2.7%로 3년 만에 최고를 기록했고 12월은 2.9% 올랐다\n3. 쏘카가 내년 데이터 판매 확대와 2028년 이후 자율주행 서비스 상용화 로드맵을 제시했다\n\n🧵 분야별 기사와 핵심 영어 표현은 스레드에서 확인하세요.\n🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+    "length": 684,
+    "verified": true,
+    "posted": true,
+    "ts": "1798751252.920919"
+   },
+   "replies": [
+    {
+     "id": "C0C6NRNGE81+KR+경제+1/1",
+     "country": "KR",
+     "category": "경제",
+     "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n\n**1. Price stability target slips further away as annual inflation hits a three-year high of 2.7%**\n\n• Consumer prices rose 2.9% from a year earlier in December, accelerating from 2.8% in November.\n• Annual consumer inflation this year came in at 2.7%, the highest in three years.\n\n**물가 안정 목표 또 멀어졌다 … 연간 물가 2.7%, 3년 만에 최고**\n\n• 12월 소비자물가는 1년 전보다 2.9% 올라 11월(2.8%)보다 상승폭이 커졌다.\n• 올해 연간 소비자물가 상승률은 2.7%로 3년 만에 가장 높았다.\n\n📝 `Price stability target` 물가 안정 목표 · `from a year earlier` 전년 동월 대비 · `came in at` (come in at) ~로 집계되다\n🔗 [뉴데일리](https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150015.html)",
+     "length": 638,
+     "verified": true,
+     "posted": true,
+     "ts": "1798751261.301829"
+    },
+    {
+     "id": "C0C6NRNGE81+KR+정치+1/1",
+     "country": "KR",
+     "category": "정치",
+     "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n\n**1. Local tax bills pass the plenary session four hours before their sunset deadline**\n\n• The National Assembly ended the filibuster at about 7:59 p.m. on the 31st and passed amendments to the Framework Act on Local Taxes and the Local Tax Act, with the People Power Party not voting.\n• The Local Tax Act amendment extends the special property tax rate for one-home households by three years.\n• The rival parties tentatively agreed to reintroduce the three remaining sunset bills and pass them in January next year.\n\n**지방세기본법·지방세법 일몰 4시간 앞두고 본회의 통과**\n\n• 국회는 31일 오후 7시59분께 필리버스터를 종결하고 국민의힘 불참 속에 지방세기본법·지방세법 개정안을 의결했다.\n• 지방세법 개정안에는 1세대 1주택자 재산세율 특례 적용 기한을 3년 연장하는 내용이 담겼다.\n• 여야는 처리가 불발된 나머지 일몰법안 3건을 재발의해 내년 1월 중 처리하기로 잠정 합의했다.\n\n📝 `sunset deadline` 일몰 시한 · `tentatively agreed` (tentatively agree) 잠정 합의하다 · `reintroduce` 재발의하다\n🔗 [경향신문](https://www.khan.co.kr/article/202612312200001/)",
+     "length": 923,
+     "verified": true,
+     "posted": true,
+     "ts": "1798751265.374499"
+    },
+    {
+     "id": "C0C6NRNGE81+KR+사회+1/1",
+     "country": "KR",
+     "category": "사회",
+     "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n\n**1. [Breaking] Drunk woman in her 20s driving a Mercedes-Benz hits an SUV, killing a driver in their 50s**\n\n• A woman in her 20s driving a Mercedes-Benz while drunk crashed into an SUV, killing its driver, who was in their 50s.\n\n**[속보] 술 취해 벤츠 몰던 20대 여성, SUV 들이받아…50대 운전자 사망**\n\n• 술에 취한 채 벤츠를 몰던 20대 여성이 SUV를 들이받아 SUV를 운전하던 50대가 숨졌다.\n\n📝 `while drunk` 음주 상태로 · `crashed into` (crash into) ~을 들이받다\n🔗 [서울신문](https://seoul.co.kr/news/society/accident/2026/12/31/20261231500189)",
+     "length": 509,
+     "verified": true,
+     "posted": true,
+     "ts": "1798751268.122669"
+    },
+    {
+     "id": "C0C6NRNGE81+KR+부동산+1/1",
+     "country": "KR",
+     "category": "부동산",
+     "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n\n**1. Seoul apartment prices fall for a fifth straight week, but the decline narrows**\n\n• According to the Korea Real Estate Board, Seoul apartment prices fell 0.08% in the fourth week of December (as of the 28th), a fifth straight weekly decline, though smaller than the previous week's 0.11% drop.\n• Prices in the 14 districts north of the Han River rose 0.02%, while the 11 districts to the south fell 0.16%.\n• Seoul jeonse prices were flat at 0.00%, halting their rise for the first time in 99 weeks.\n\n**서울 아파트값 5주 연속 하락…낙폭은 축소**\n\n• 한국부동산원에 따르면 12월 넷째 주(28일 기준) 서울 아파트값은 0.08% 내려 5주 연속 하락했지만 낙폭은 전주(-0.11%)보다 줄었다.\n• 강북 14개 구는 0.02% 올랐고 강남 11개 구는 0.16% 내렸다.\n• 서울 전셋값은 보합(0.00%)으로 99주 만에 상승을 멈췄다.\n\n📝 `fifth straight weekly decline` 5주 연속 하락 · `north of the Han River` 강북 · `were flat` (be flat) 보합이다\n🔗 [주간한국](https://weekly.hankooki.com/news/articleView.html?idxno=7201505)",
+     "length": 915,
+     "verified": true,
+     "posted": true,
+     "ts": "1798751272.242899"
+    },
+    {
+     "id": "C0C6NRNGE81+KR+모빌리티+1/1",
+     "country": "KR",
+     "category": "모빌리티",
+     "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n\n**1. Socar grows its autonomous driving business with commercial services and data sales**\n\n• In its corporate value-up plan, Socar laid out a roadmap to build its autonomous driving and data business this year, expand data sales next year and commercialize services after 2028.\n• Socar was not selected as an operator of Seoul's autonomous transport platform.\n\n**쏘카, 자율주행 사업 키운다···서비스 상용화에 데이터 판매도**\n\n• 쏘카는 기업가치 제고계획에서 올해 자율주행·데이터 사업 기반 확보, 내년 데이터 판매 확대, 2028년 이후 서비스 상용화로 이어지는 로드맵을 제시했다.\n• 쏘카는 서울시 자율주행 운송플랫폼 사업자 선정에서는 탈락했다.\n\n📝 `value-up plan` 기업가치 제고계획 · `laid out a roadmap` (lay out a roadmap) 로드맵을 제시하다 · `commercialize` 상용화하다\n🔗 [뉴스웨이](https://www.newsway.co.kr/news/view?ud=2026122915444485547)",
+     "length": 740,
+     "verified": true,
+     "posted": true,
+     "ts": "1798751275.421209"
+    },
+    {
+     "id": "C0C6NRNGE81+US+경제+1/1",
+     "country": "US",
+     "category": "경제",
+     "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n\n**1. Markets dip, oil prices soar and U.S. Treasury yields rise to close out a turbulent 2026**\n\n• On the 31st, the last trading day of 2026, U.S. stocks fell while oil prices and Treasury yields rose.\n• Oil prices jumped on a report that Trump administration officials had discussed military options against Iran.\n\n**증시 하락·유가 급등·미 국채금리 상승으로 격동의 2026년 마무리**\n\n• 2026년 마지막 거래일인 31일 뉴욕증시는 하락했고 유가와 미 국채금리는 올랐다.\n• 트럼프 행정부 당국자들이 이란에 대한 군사 옵션을 논의했다는 보도에 유가가 급등했다.\n\n📝 `close out` 마무리하다 · `Treasury yields` 미 국채금리 · `military options` 군사 옵션\n🔗 [BNN Bloomberg (AP)](https://www.bnnbloomberg.ca/business/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/)",
+     "length": 724,
+     "verified": true,
+     "posted": true,
+     "ts": "1798751280.366739"
+    },
+    {
+     "id": "C0C6NRNGE81+US+정치+1/1",
+     "country": "US",
+     "category": "정치",
+     "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n\n**1. Iran threatens 'painful' Middle East war as Trump mulls new strikes**\n\n• As President Trump mulls new strikes on Iran, Iran threatened a \"painful\" war in the Middle East.\n• Trump has not decided whether to resume major combat operations in Iran and met with his national security team.\n\n**트럼프 추가 공습 검토에 이란 \"고통스러운 중동 전쟁\" 경고**\n\n• 트럼프 대통령이 이란에 대한 추가 공습을 검토하는 가운데 이란은 '고통스러운' 중동 전쟁을 경고했다.\n• 트럼프 대통령은 이란에서 대규모 전투를 재개할지 결정하지 않았으며 국가안보팀과 회의를 열었다.\n\n📝 `mulls` (mull) 검토하다 · `major combat operations` 대규모 전투 · `national security team` 국가안보팀\n🔗 [CNN](https://www.cnn.com/2026/12/30/politics/iran-strikes-meeting-trump)",
+     "length": 646,
+     "verified": true,
+     "posted": true,
+     "ts": "1798751283.556849"
+    },
+    {
+     "id": "C0C6NRNGE81+US+사회+1/1",
+     "country": "US",
+     "category": "사회",
+     "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n\n_No new articles in this period / 해당 기간 새 기사 없음_",
+     "length": 81,
+     "verified": true,
+     "posted": true,
+     "ts": "1798751284.604789"
+    },
+    {
+     "id": "C0C6NRNGE81+US+부동산+1/1",
+     "country": "US",
+     "category": "부동산",
+     "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n\n**1. S&P Cotality Case-Shiller Index Reports Annual Gains in October 2026**\n\n• The U.S. National Home Price Index rose 1.9% year over year in October, down from 2.1% in September.\n• The 10-City Composite rose 3.4%.\n• Real home prices fell for a 17th consecutive month as inflation outpaced home price appreciation.\n\n**S&P 코탈리티 케이스-실러 지수, 2026년 10월 연간 상승 기록**\n\n• 10월 미국 전국 주택가격지수는 1년 전보다 1.9% 올라 9월(2.1%)보다 상승폭이 줄었다.\n• 10대 도시 지수는 3.4% 올랐다.\n• 물가 상승률이 집값 상승률을 웃돌며 실질 주택가격은 17개월 연속 하락했다.\n\n📝 `year over year` 전년 대비 · `outpaced` (outpace) ~을 웃돌다 · `home price appreciation` 집값 상승\n🔗 [S&P Dow Jones Indices](https://www.spglobal.com/spdji/en/index-announcements/article/sp-cotality-case-shiller-index-reports-annual-gains-in-october-2026/)",
+     "length": 769,
+     "verified": true,
+     "posted": true,
+     "ts": "1798751288.212249"
+    },
+    {
+     "id": "C0C6NRNGE81+US+모빌리티+1/1",
+     "country": "US",
+     "category": "모빌리티",
+     "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n\n**1. Waymo gets approval to run driverless cars in Philadelphia**\n\n• The Pennsylvania Department of Transportation approved Waymo to operate fully driverless vehicles in parts of Philadelphia, Delaware, Montgomery and Allegheny counties.\n• Paid rides still require a Philadelphia Parking Authority license and Public Utility Commission approval, and freeways are excluded from the approval.\n\n**웨이모, 필라델피아 무인 자율주행차 운행 승인 받아**\n\n• 펜실베이니아주 교통부는 웨이모가 필라델피아·델라웨어·몽고메리·앨러게니 카운티 일부에서 완전 무인 자율주행차를 운행하도록 승인했다.\n• 유료 승차 서비스에는 필라델피아 주차청 면허와 주 공공요금위원회 승인이 더 필요하며, 고속도로는 이번 승인에서 빠졌다.\n\n📝 `fully driverless` 완전 무인 · `Paid rides` 유료 승차 · `are excluded from` (be excluded from) ~에서 제외되다\n🔗 [Billy Penn](https://billypenn.com/2026/12/29/waymo-philadelphia-driverless-cars-approval/)",
+     "length": 798,
+     "verified": true,
+     "posted": true,
+     "ts": "1798751291.803159"
+    }
+   ]
+  }
+ },
+ "verification": {
+  "passed": true,
+  "notes": [
+   "US 사회: 'New Year's Eve shooting', 'NPR NBC storm/flu/measles', 'measles CDC', 'Dec 30 2026 crash fire AP' 등 도메인 미지정 포함 4회 이상 검색, 조건(주요 매체·발행일 확인)에 맞는 기사 없음",
+   "과거 news 2건(12/30, 12/31) 스레드 확인, 중복 없음 (KR 정치는 새 전개)"
+  ]
+ },
+ "result": {
+  "status": "완료",
+  "parent_link": "https://w1791107191-jny771144.slack.com/archives/C0C6NRNGE81/p1798751252920919",
+  "posted_replies": 10,
+  "errors": []
+ }
+}
