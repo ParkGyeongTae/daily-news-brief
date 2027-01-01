@@ -1,0 +1,469 @@
+{
+  "date": "2027-01-02",
+  "period": "12/30 06:00 ~ 01/02 06:00 KST",
+  "articles": [
+    {
+      "country": "KR",
+      "category": "경제",
+      "media": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20270101_0003932140",
+      "date_evidence": "URL NISX20270101 = 2027-01-01 KST (기간 중간), 산업통상부 2026년 연간·12월 수출입동향 1일 발표",
+      "title_ko": "반도체 208% 폭증에 작년 수출 1조1931억弗…세계 4강 눈앞",
+      "title_en": "Chip exports soar 208%, lifting Korea's exports last year to $1.1931 trillion as it nears the world's top four",
+      "summary": [
+        "지난해 수출액은 전년보다 68.2% 늘어난 1조1931억 달러로 역대 최대를 기록했다.",
+        "반도체 수출은 208% 급증한 5342억 달러로 전체 수출의 44.8%를 차지했다.",
+        "12월 수출은 103.3% 늘어난 1413억 달러로 월간 역대 최대였고, 무역수지는 615억8000만 달러 흑자였다."
+      ],
+      "summary_en": [
+        "Exports rose 68.2% last year to a record $1.1931 trillion.",
+        "Chip exports surged 208% to $534.2 billion, accounting for 44.8% of total exports.",
+        "December exports jumped 103.3% to $141.3 billion, a monthly record, with a trade surplus of $61.58 billion."
+      ],
+      "expressions": [
+        [
+          "surged",
+          "(surge) 급증하다"
+        ],
+        [
+          "accounting for",
+          "(account for) ~을 차지하다"
+        ],
+        [
+          "trade surplus",
+          "무역수지 흑자"
+        ]
+      ],
+      "search_time": "검색 시각 2027-01-02 06:03~06:06 KST (06:30 이전)"
+    },
+    {
+      "country": "KR",
+      "category": "정치",
+      "media": "경향신문",
+      "url": "https://www.khan.co.kr/article/202701010500001/",
+      "date_evidence": "URL 202701010500001 = 2027-01-01 KST (기간 중간), 1일 신년사 [속보]",
+      "title_ko": "이 대통령 신년사 \"생각이 다른 국민 목소리에 겸허히 귀 기울이겠다···통합·포용 정치 실천\"",
+      "title_en": "President Lee's New Year address: \"I will humbly listen to citizens who think differently and practice politics of unity and inclusion\"",
+      "summary": [
+        "이재명 대통령은 1일 신년사에서 생각이 다른 국민의 목소리에 겸허히 귀 기울이고 통합과 포용의 정치를 실천하겠다고 밝혔다.",
+        "주거·일자리·서민금융을 3대 민생 프로젝트로 제시했다."
+      ],
+      "summary_en": [
+        "In his New Year address on the 1st, President Lee Jae-myung said he would humbly listen to citizens with differing views and practice a politics of unity and inclusion.",
+        "He named housing, jobs and financial support for low-income households as his three key livelihood projects."
+      ],
+      "expressions": [
+        [
+          "New Year address",
+          "신년사"
+        ],
+        [
+          "differing views",
+          "다른 생각"
+        ],
+        [
+          "livelihood projects",
+          "민생 프로젝트"
+        ]
+      ],
+      "search_time": "검색 시각 2027-01-02 06:03~06:06 KST (06:30 이전)"
+    },
+    {
+      "country": "KR",
+      "category": "사회",
+      "media": "경향신문",
+      "url": "https://www.khan.co.kr/article/202701011145001/",
+      "date_evidence": "URL 202701011145001 = 2027-01-01 KST (기간 중간), 1일 오전 화재",
+      "title_ko": "제주 한림항 정박 어선 2척서 불···소방 대응 1단계 발령",
+      "title_en": "Fire breaks out on two fishing boats moored at Jeju's Hallim Port, triggering a level-1 response",
+      "summary": [
+        "1일 오전 9시54분쯤 제주시 한림항에 정박한 32t급 근해연승어선에서 불이 나 옆 어선으로 옮겨붙었다.",
+        "소방당국은 대응 1단계를 발령했고, 배에 사람이 없어 인명 피해는 없는 것으로 파악됐다."
+      ],
+      "summary_en": [
+        "At about 9:54 a.m. on the 1st, a fire broke out on a 32-ton offshore longline fishing boat moored at Hallim Port in Jeju City and spread to a neighboring boat.",
+        "Fire authorities issued a level-1 response, and no casualties were reported as no one was on board."
+      ],
+      "expressions": [
+        [
+          "moored at",
+          "(be moored at) ~에 정박하다"
+        ],
+        [
+          "spread to",
+          "~로 옮겨붙다"
+        ],
+        [
+          "on board",
+          "배에 탄"
+        ]
+      ],
+      "search_time": "검색 시각 2027-01-02 06:03~06:06 KST (06:30 이전)"
+    },
+    {
+      "country": "KR",
+      "category": "부동산",
+      "media": "세계일보",
+      "url": "https://www.segye.com/newsView/20270101506196",
+      "date_evidence": "URL 20270101 = 2027-01-01 KST (기간 중간), 1일 시행 기사",
+      "title_ko": "1일부터 ‘갭투자’ 1주택자 전세대출 막힌다…기존 대출도 연장 제한",
+      "title_en": "Jeonse loans blocked for 'gap investment' one-home owners from the 1st, with extensions of existing loans also restricted",
+      "summary": [
+        "1일부터 수도권·규제지역 아파트를 보유하고 실거주한 적 없는 1주택자는 전세대출 신규 취급과 만기 연장이 원칙적으로 제한된다.",
+        "1주택자의 전세대출 보증비율은 수도권·규제지역 80%→70%, 그 외 지역 90%→80%로 낮아진다.",
+        "금융당국은 대상 규모를 약 6만건, 9조3000억원으로 추산했다."
+      ],
+      "summary_en": [
+        "From the 1st, one-home owners who hold an apartment in the capital area or regulated zones but have never lived in it are in principle barred from new jeonse loans and maturity extensions.",
+        "The guarantee ratio on jeonse loans for one-home owners falls from 80% to 70% in the capital area and regulated zones, and from 90% to 80% elsewhere.",
+        "Financial authorities estimate about 60,000 loans worth 9.3 trillion won are affected."
+      ],
+      "expressions": [
+        [
+          "maturity extensions",
+          "만기 연장"
+        ],
+        [
+          "guarantee ratio",
+          "보증비율"
+        ],
+        [
+          "regulated zones",
+          "규제지역"
+        ]
+      ],
+      "search_time": "검색 시각 2027-01-02 06:03~06:06 KST (06:30 이전)"
+    },
+    {
+      "country": "KR",
+      "category": "모빌리티",
+      "media": "아주경제",
+      "url": "https://www.ajunews.com/view/20261231101227186",
+      "date_evidence": "URL 20261231101227 = 2026-12-31 10:12 KST (기간 중간), 국토교통부 대광위 발표",
+      "title_ko": "2027년 모두의카드 혜택 확대…청소년 환급률 30%, 시외·고속버스도 적용",
+      "title_en": "Modu Card benefits expand in 2027, with a 30% refund rate for teens and coverage of intercity and express buses",
+      "summary": [
+        "1월 1일부터 모두의카드 추가 환급 아침 시간대가 오전 5시30분~6시30분에서 오전 4~7시로 확대된다.",
+        "이 시간대 환급률은 일반 50%, 청년·청소년·2자녀·어르신 60%, 3자녀 이상 80%, 저소득층 83.3%다.",
+        "청소년 기본 환급률은 20%에서 30%로 오르고, 7월부터 비수도권 시외·고속버스도 환급 대상에 포함될 예정이다."
+      ],
+      "summary_en": [
+        "From Jan. 1, the morning window for extra Modu Card refunds widens from 5:30-6:30 a.m. to 4-7 a.m.",
+        "Refund rates in these windows are 50% for the general public, 60% for youth, teens, two-child households and seniors, 80% for families with three or more children and 83.3% for low-income households.",
+        "The basic refund rate for teens rises from 20% to 30%, and intercity and express buses outside the capital area are set to be covered from July."
+      ],
+      "expressions": [
+        [
+          "morning window",
+          "아침 시간대"
+        ],
+        [
+          "refund rate",
+          "환급률"
+        ],
+        [
+          "express buses",
+          "고속버스"
+        ]
+      ],
+      "search_time": "검색 시각 2027-01-02 06:03~06:06 KST (06:30 이전)"
+    },
+    {
+      "country": "US",
+      "category": "경제",
+      "media": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html",
+      "date_evidence": "URL 2027/01/01 (미 동부) = 2027-01-01 14:00 KST 이후 ~ 검색 시각 이전; 종료일(01/02 KST)에 걸칠 수 있어 종료일 예외 적용: 검색 시각 2027-01-02 06:03~06:06 KST (06:30 이전)",
+      "title_ko": "2026년 최악의 한 해 보낸 금값…월가의 2027년 전망은",
+      "title_en": "Gold had a terrible year in 2026. What the Street expects in 2027",
+      "summary": [
+        "금값은 2026년 16% 급락해 2013년 이후 최악의 한 해를 보냈다.",
+        "애널리스트들은 연준의 매파적 기조와 달러 강세가 단기적으로 금값에 계속 부담을 줄 것으로 본다."
+      ],
+      "summary_en": [
+        "Gold slumped 16% in 2026, its worst year since 2013.",
+        "Analysts expect a hawkish Fed and a stronger dollar to keep pressure on gold in the near term."
+      ],
+      "expressions": [
+        [
+          "slumped",
+          "(slump) 급락하다"
+        ],
+        [
+          "hawkish Fed",
+          "매파적 연준"
+        ],
+        [
+          "keep pressure on",
+          "~에 계속 부담을 주다"
+        ]
+      ],
+      "search_time": "검색 시각 2027-01-02 06:03~06:06 KST (06:30 이전)"
+    },
+    {
+      "country": "US",
+      "category": "정치",
+      "media": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/trump-says-nothing-imminent-iran-worries-new-strikes-middle-east",
+      "date_evidence": "URL 2027-01-01 (미국) = 2027-01-01 14:00 KST 이후 ~ 검색 시각 이전; 종료일 예외 적용: 검색 시각 2027-01-02 06:03~06:06 KST (06:30 이전). 01/01 브리핑 '추가 공습 검토'에 대한 새 전개(임박한 조치 없다는 발언)",
+      "title_ko": "트럼프 \"이란 관련 임박한 것 없어\"…추가 공습 우려 속 발언",
+      "title_en": "Trump says nothing imminent on Iran amid worries of new strikes",
+      "summary": [
+        "트럼프 대통령은 마러라고에서 열린 새해 전야 행사에서 기자들에게 이란과 관련해 임박한 조치는 없다고 말했다.",
+        "다만 그는 \"이란이 잘못 행동하고 있다\"고 덧붙였으며, 이란은 역내 국가들과의 대화를 모색하고 있다."
+      ],
+      "summary_en": [
+        "At a New Year's Eve event at Mar-a-Lago, President Trump told reporters there was no imminent action on Iran.",
+        "He added, however, that \"Iran is misbehaving,\" as Tehran seeks talks with regional powers."
+      ],
+      "expressions": [
+        [
+          "imminent action",
+          "임박한 조치"
+        ],
+        [
+          "misbehaving",
+          "(misbehave) 잘못 행동하다"
+        ],
+        [
+          "regional powers",
+          "역내 국가들"
+        ]
+      ],
+      "search_time": "검색 시각 2027-01-02 06:03~06:06 KST (06:30 이전)"
+    },
+    {
+      "country": "US",
+      "category": "사회",
+      "media": "WAFB",
+      "url": "https://www.wafb.com/2027/01/01/two-shot-fireworks-canceled-new-years-eve-baton-rouge/",
+      "date_evidence": "URL 2027/01/01 (미 중부) = 2027-01-01 15:00 KST 이후 ~ 검색 시각 이전; 종료일 예외 적용: 검색 시각 2027-01-02 06:03~06:06 KST (06:30 이전). 사건은 12/31 밤(현지)",
+      "title_ko": "배턴루지 새해 전야 총격으로 2명 피격…불꽃놀이 취소",
+      "title_en": "Two shot, fireworks canceled on New Year's Eve in Baton Rouge",
+      "summary": [
+        "새해 전야 루이지애나주 배턴루지 도심에서 총격이 발생해 1명이 숨지고 1명이 다쳤다.",
+        "시드 에드워즈 시장은 예정 약 20분 전 자정 불꽃놀이를 취소했으며, 관련 인물 2명이 구금됐다."
+      ],
+      "summary_en": [
+        "A shooting in downtown Baton Rouge, Louisiana, on New Year's Eve left one person dead and another injured.",
+        "Mayor-President Sid Edwards canceled the midnight fireworks about 20 minutes before they were set to begin, and two people of interest were taken into custody."
+      ],
+      "expressions": [
+        [
+          "people of interest",
+          "관련 인물(참고인)"
+        ],
+        [
+          "taken into custody",
+          "(be taken into custody) 구금되다"
+        ]
+      ],
+      "search_time": "검색 시각 2027-01-02 06:03~06:06 KST (06:30 이전)"
+    },
+    {
+      "country": "US",
+      "category": "부동산",
+      "media": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-mortgage-rates-climb-to-7-25-capping-tough-year-for-home-buyers",
+      "date_evidence": "URL 2026-12-31 (미국) = 2026-12-31 14:00 KST ~ 2027-01-01 14:00 KST, 기간 내 (Freddie Mac 목요일 발표)",
+      "title_ko": "미국 모기지 금리 7.25%로 상승…주택 구매자 부담 가중",
+      "title_en": "US mortgage rates rise to 7.25%, extending strain on homebuyers",
+      "summary": [
+        "프레디맥에 따르면 30년 고정 모기지 평균 금리는 전주 7.21%에서 7.25%로 올랐다.",
+        "금리는 15주 연속 7%를 웃돌아 3년 만에 최장 기간을 기록했으며, 1년 전에는 6.15%였다."
+      ],
+      "summary_en": [
+        "The average 30-year fixed mortgage rate rose to 7.25% from 7.21% the previous week, Freddie Mac said.",
+        "Rates have stayed above 7% for 15 straight weeks, the longest stretch in three years, up from 6.15% a year earlier."
+      ],
+      "expressions": [
+        [
+          "fixed mortgage rate",
+          "고정 모기지 금리"
+        ],
+        [
+          "15 straight weeks",
+          "15주 연속"
+        ],
+        [
+          "longest stretch",
+          "최장 기간"
+        ]
+      ],
+      "search_time": "검색 시각 2027-01-02 06:03~06:06 KST (06:30 이전)"
+    },
+    {
+      "country": "US",
+      "category": "모빌리티",
+      "media": "Yahoo News (IBTimes)",
+      "url": "https://www.yahoo.com/news/us/articles/teslas-robotaxis-were-supposed-future-204140131.html",
+      "date_evidence": "12/31 밤(미국) 새해 전야 사건, 본문 'As of early Friday'(2027-01-01 금) → 2027-01-01 미국 발행 = 01-01 14:00 KST 이후 ~ 검색 시각 이전; 동일 보도 EVXL URL 2027/01/01; 종료일 예외 적용: 검색 시각 2027-01-02 06:03~06:06 KST (06:30 이전)",
+      "title_ko": "미래라던 테슬라 로보택시, 새해 전야엔 움직이지도 못했다",
+      "title_en": "Tesla's robotaxis were supposed to be the future. But on New Year's Eve, they couldn't even move.",
+      "summary": [
+        "새해 전야에 오스틴·포트워스·마이애미에서 테슬라 로보택시 여러 대가 멈춰 서 교통을 막았다고 승객과 목격자들이 전했다.",
+        "원인은 확인되지 않았으며, 테슬라는 금요일 오전까지 공식 입장을 내지 않았다."
+      ],
+      "summary_en": [
+        "On New Year's Eve, several Tesla robotaxis stopped moving and blocked traffic in Austin, Fort Worth and Miami, riders and bystanders reported.",
+        "The cause has not been confirmed, and Tesla had not publicly commented as of early Friday."
+      ],
+      "expressions": [
+        [
+          "stopped moving",
+          "(stop moving) 멈춰 서다"
+        ],
+        [
+          "blocked traffic",
+          "(block traffic) 교통을 막다"
+        ],
+        [
+          "publicly commented",
+          "(publicly comment) 공식 입장을 내다"
+        ]
+      ],
+      "search_time": "검색 시각 2027-01-02 06:03~06:06 KST (06:30 이전)"
+    }
+  ],
+  "headlines": {
+    "en": [
+      "Korea's exports hit a record $1.1931 trillion last year, up 68.2%, as chip exports surged 208%",
+      "From Jan. 1, one-home owners who have never lived in their capital-area or regulated-zone apartment are barred from new jeonse loans and extensions",
+      "Tesla robotaxis stopped and blocked traffic in Austin, Fort Worth and Miami on New Year's Eve"
+    ],
+    "ko": [
+      "지난해 수출이 68.2% 늘어난 1조1931억 달러로 역대 최대를 기록했고 반도체 수출은 208% 급증했다",
+      "1일부터 수도권·규제지역 아파트에 실거주한 적 없는 1주택자의 전세대출 신규 취급과 만기 연장이 제한된다",
+      "새해 전야 오스틴·포트워스·마이애미에서 테슬라 로보택시가 멈춰 서 교통을 막았다"
+    ]
+  },
+  "channels": {
+    "news": {
+      "channel": "C0C6NRNGE81",
+      "parent": {
+        "text": "📰 **Daily News Brief** | 2027-01-02 (토)\n_수집 기간: 12/30 06:00 ~ 01/02 06:00 KST_\n\n**Today's Headlines**\n1. Korea's exports hit a record $1.1931 trillion last year, up 68.2%, as chip exports surged 208%\n2. From Jan. 1, one-home owners who have never lived in their capital-area or regulated-zone apartment are barred from new jeonse loans and extensions\n3. Tesla robotaxis stopped and blocked traffic in Austin, Fort Worth and Miami on New Year's Eve\n\n**오늘의 핵심**\n1. 지난해 수출이 68.2% 늘어난 1조1931억 달러로 역대 최대를 기록했고 반도체 수출은 208% 급증했다\n2. 1일부터 수도권·규제지역 아파트에 실거주한 적 없는 1주택자의 전세대출 신규 취급과 만기 연장이 제한된다\n3. 새해 전야 오스틴·포트워스·마이애미에서 테슬라 로보택시가 멈춰 서 교통을 막았다\n\n🧵 분야별 기사와 핵심 영어 표현은 스레드에서 확인하세요.\n🇰🇷 한국·🇺🇸 미국 (경제 · 정치 · 사회 · 부동산 · 모빌리티)",
+        "length": 706,
+        "verified": true,
+        "posted": true,
+        "ts": "1798837677.142869"
+      },
+      "replies": [
+        {
+          "id": "C0C6NRNGE81+KR+경제+1/1",
+          "country": "KR",
+          "category": "경제",
+          "text": "🇰🇷 **Korea · 💰 Economy / 한국 · 경제**\n\n**1. Chip exports soar 208%, lifting Korea's exports last year to $1.1931 trillion as it nears the world's top four**\n\n• Exports rose 68.2% last year to a record $1.1931 trillion.\n• Chip exports surged 208% to $534.2 billion, accounting for 44.8% of total exports.\n• December exports jumped 103.3% to $141.3 billion, a monthly record, with a trade surplus of $61.58 billion.\n\n**반도체 208% 폭증에 작년 수출 1조1931억弗…세계 4강 눈앞**\n\n• 지난해 수출액은 전년보다 68.2% 늘어난 1조1931억 달러로 역대 최대를 기록했다.\n• 반도체 수출은 208% 급증한 5342억 달러로 전체 수출의 44.8%를 차지했다.\n• 12월 수출은 103.3% 늘어난 1413억 달러로 월간 역대 최대였고, 무역수지는 615억8000만 달러 흑자였다.\n\n📝 `surged` (surge) 급증하다 · `accounting for` (account for) ~을 차지하다 · `trade surplus` 무역수지 흑자\n🔗 [뉴시스](https://www.newsis.com/view/NISX20270101_0003932140)",
+          "length": 774,
+          "verified": true,
+          "posted": true,
+          "ts": "1798837689.658689"
+        },
+        {
+          "id": "C0C6NRNGE81+KR+정치+1/1",
+          "country": "KR",
+          "category": "정치",
+          "text": "🇰🇷 **Korea · 🏛️ Politics / 한국 · 정치**\n\n**1. President Lee's New Year address: \"I will humbly listen to citizens who think differently and practice politics of unity and inclusion\"**\n\n• In his New Year address on the 1st, President Lee Jae-myung said he would humbly listen to citizens with differing views and practice a politics of unity and inclusion.\n• He named housing, jobs and financial support for low-income households as his three key livelihood projects.\n\n**이 대통령 신년사 \"생각이 다른 국민 목소리에 겸허히 귀 기울이겠다···통합·포용 정치 실천\"**\n\n• 이재명 대통령은 1일 신년사에서 생각이 다른 국민의 목소리에 겸허히 귀 기울이고 통합과 포용의 정치를 실천하겠다고 밝혔다.\n• 주거·일자리·서민금융을 3대 민생 프로젝트로 제시했다.\n\n📝 `New Year address` 신년사 · `differing views` 다른 생각 · `livelihood projects` 민생 프로젝트\n🔗 [경향신문](https://www.khan.co.kr/article/202701010500001/)",
+          "length": 768,
+          "verified": true,
+          "posted": true,
+          "ts": "1798837693.021959"
+        },
+        {
+          "id": "C0C6NRNGE81+KR+사회+1/1",
+          "country": "KR",
+          "category": "사회",
+          "text": "🇰🇷 **Korea · 👥 Society / 한국 · 사회**\n\n**1. Fire breaks out on two fishing boats moored at Jeju's Hallim Port, triggering a level-1 response**\n\n• At about 9:54 a.m. on the 1st, a fire broke out on a 32-ton offshore longline fishing boat moored at Hallim Port in Jeju City and spread to a neighboring boat.\n• Fire authorities issued a level-1 response, and no casualties were reported as no one was on board.\n\n**제주 한림항 정박 어선 2척서 불···소방 대응 1단계 발령**\n\n• 1일 오전 9시54분쯤 제주시 한림항에 정박한 32t급 근해연승어선에서 불이 나 옆 어선으로 옮겨붙었다.\n• 소방당국은 대응 1단계를 발령했고, 배에 사람이 없어 인명 피해는 없는 것으로 파악됐다.\n\n📝 `moored at` (be moored at) ~에 정박하다 · `spread to` ~로 옮겨붙다 · `on board` 배에 탄\n🔗 [경향신문](https://www.khan.co.kr/article/202701011145001/)",
+          "length": 693,
+          "verified": true,
+          "posted": true,
+          "ts": "1798837696.308159"
+        },
+        {
+          "id": "C0C6NRNGE81+KR+부동산+1/1",
+          "country": "KR",
+          "category": "부동산",
+          "text": "🇰🇷 **Korea · 🏠 Real Estate / 한국 · 부동산**\n\n**1. Jeonse loans blocked for 'gap investment' one-home owners from the 1st, with extensions of existing loans also restricted**\n\n• From the 1st, one-home owners who hold an apartment in the capital area or regulated zones but have never lived in it are in principle barred from new jeonse loans and maturity extensions.\n• The guarantee ratio on jeonse loans for one-home owners falls from 80% to 70% in the capital area and regulated zones, and from 90% to 80% elsewhere.\n• Financial authorities estimate about 60,000 loans worth 9.3 trillion won are affected.\n\n**1일부터 ‘갭투자’ 1주택자 전세대출 막힌다…기존 대출도 연장 제한**\n\n• 1일부터 수도권·규제지역 아파트를 보유하고 실거주한 적 없는 1주택자는 전세대출 신규 취급과 만기 연장이 원칙적으로 제한된다.\n• 1주택자의 전세대출 보증비율은 수도권·규제지역 80%→70%, 그 외 지역 90%→80%로 낮아진다.\n• 금융당국은 대상 규모를 약 6만건, 9조3000억원으로 추산했다.\n\n📝 `maturity extensions` 만기 연장 · `guarantee ratio` 보증비율 · `regulated zones` 규제지역\n🔗 [세계일보](https://www.segye.com/newsView/20270101506196)",
+          "length": 954,
+          "verified": true,
+          "posted": true,
+          "ts": "1798837700.399339"
+        },
+        {
+          "id": "C0C6NRNGE81+KR+모빌리티+1/1",
+          "country": "KR",
+          "category": "모빌리티",
+          "text": "🇰🇷 **Korea · 🚗 Mobility / 한국 · 모빌리티**\n\n**1. Modu Card benefits expand in 2027, with a 30% refund rate for teens and coverage of intercity and express buses**\n\n• From Jan. 1, the morning window for extra Modu Card refunds widens from 5:30-6:30 a.m. to 4-7 a.m.\n• Refund rates in these windows are 50% for the general public, 60% for youth, teens, two-child households and seniors, 80% for families with three or more children and 83.3% for low-income households.\n• The basic refund rate for teens rises from 20% to 30%, and intercity and express buses outside the capital area are set to be covered from July.\n\n**2027년 모두의카드 혜택 확대…청소년 환급률 30%, 시외·고속버스도 적용**\n\n• 1월 1일부터 모두의카드 추가 환급 아침 시간대가 오전 5시30분~6시30분에서 오전 4~7시로 확대된다.\n• 이 시간대 환급률은 일반 50%, 청년·청소년·2자녀·어르신 60%, 3자녀 이상 80%, 저소득층 83.3%다.\n• 청소년 기본 환급률은 20%에서 30%로 오르고, 7월부터 비수도권 시외·고속버스도 환급 대상에 포함될 예정이다.\n\n📝 `morning window` 아침 시간대 · `refund rate` 환급률 · `express buses` 고속버스\n🔗 [아주경제](https://www.ajunews.com/view/20261231101227186)",
+          "length": 978,
+          "verified": true,
+          "posted": true,
+          "ts": "1798837704.346959"
+        },
+        {
+          "id": "C0C6NRNGE81+US+경제+1/1",
+          "country": "US",
+          "category": "경제",
+          "text": "🇺🇸 **US · 💰 Economy / 미국 · 경제**\n\n**1. Gold had a terrible year in 2026. What the Street expects in 2027**\n\n• Gold slumped 16% in 2026, its worst year since 2013.\n• Analysts expect a hawkish Fed and a stronger dollar to keep pressure on gold in the near term.\n\n**2026년 최악의 한 해 보낸 금값…월가의 2027년 전망은**\n\n• 금값은 2026년 16% 급락해 2013년 이후 최악의 한 해를 보냈다.\n• 애널리스트들은 연준의 매파적 기조와 달러 강세가 단기적으로 금값에 계속 부담을 줄 것으로 본다.\n\n📝 `slumped` (slump) 급락하다 · `hawkish Fed` 매파적 연준 · `keep pressure on` ~에 계속 부담을 주다\n🔗 [CNBC](https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html)",
+          "length": 592,
+          "verified": true,
+          "posted": true,
+          "ts": "1798837712.387599"
+        },
+        {
+          "id": "C0C6NRNGE81+US+정치+1/1",
+          "country": "US",
+          "category": "정치",
+          "text": "🇺🇸 **US · 🏛️ Politics / 미국 · 정치**\n\n**1. Trump says nothing imminent on Iran amid worries of new strikes**\n\n• At a New Year's Eve event at Mar-a-Lago, President Trump told reporters there was no imminent action on Iran.\n• He added, however, that \"Iran is misbehaving,\" as Tehran seeks talks with regional powers.\n\n**트럼프 \"이란 관련 임박한 것 없어\"…추가 공습 우려 속 발언**\n\n• 트럼프 대통령은 마러라고에서 열린 새해 전야 행사에서 기자들에게 이란과 관련해 임박한 조치는 없다고 말했다.\n• 다만 그는 \"이란이 잘못 행동하고 있다\"고 덧붙였으며, 이란은 역내 국가들과의 대화를 모색하고 있다.\n\n📝 `imminent action` 임박한 조치 · `misbehaving` (misbehave) 잘못 행동하다 · `regional powers` 역내 국가들\n🔗 [Bloomberg](https://www.bloomberg.com/news/articles/2027-01-01/trump-says-nothing-imminent-iran-worries-new-strikes-middle-east)",
+          "length": 696,
+          "verified": true,
+          "posted": true,
+          "ts": "1798837715.767499"
+        },
+        {
+          "id": "C0C6NRNGE81+US+사회+1/1",
+          "country": "US",
+          "category": "사회",
+          "text": "🇺🇸 **US · 👥 Society / 미국 · 사회**\n\n**1. Two shot, fireworks canceled on New Year's Eve in Baton Rouge**\n\n• A shooting in downtown Baton Rouge, Louisiana, on New Year's Eve left one person dead and another injured.\n• Mayor-President Sid Edwards canceled the midnight fireworks about 20 minutes before they were set to begin, and two people of interest were taken into custody.\n\n**배턴루지 새해 전야 총격으로 2명 피격…불꽃놀이 취소**\n\n• 새해 전야 루이지애나주 배턴루지 도심에서 총격이 발생해 1명이 숨지고 1명이 다쳤다.\n• 시드 에드워즈 시장은 예정 약 20분 전 자정 불꽃놀이를 취소했으며, 관련 인물 2명이 구금됐다.\n\n📝 `people of interest` 관련 인물(참고인) · `taken into custody` (be taken into custody) 구금되다\n🔗 [WAFB](https://www.wafb.com/2027/01/01/two-shot-fireworks-canceled-new-years-eve-baton-rouge/)",
+          "length": 700,
+          "verified": true,
+          "posted": true,
+          "ts": "1798837719.138479"
+        },
+        {
+          "id": "C0C6NRNGE81+US+부동산+1/1",
+          "country": "US",
+          "category": "부동산",
+          "text": "🇺🇸 **US · 🏠 Real Estate / 미국 · 부동산**\n\n**1. US mortgage rates rise to 7.25%, extending strain on homebuyers**\n\n• The average 30-year fixed mortgage rate rose to 7.25% from 7.21% the previous week, Freddie Mac said.\n• Rates have stayed above 7% for 15 straight weeks, the longest stretch in three years, up from 6.15% a year earlier.\n\n**미국 모기지 금리 7.25%로 상승…주택 구매자 부담 가중**\n\n• 프레디맥에 따르면 30년 고정 모기지 평균 금리는 전주 7.21%에서 7.25%로 올랐다.\n• 금리는 15주 연속 7%를 웃돌아 3년 만에 최장 기간을 기록했으며, 1년 전에는 6.15%였다.\n\n📝 `fixed mortgage rate` 고정 모기지 금리 · `15 straight weeks` 15주 연속 · `longest stretch` 최장 기간\n🔗 [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-31/us-mortgage-rates-climb-to-7-25-capping-tough-year-for-home-buyers)",
+          "length": 703,
+          "verified": true,
+          "posted": true,
+          "ts": "1798837722.514719"
+        },
+        {
+          "id": "C0C6NRNGE81+US+모빌리티+1/1",
+          "country": "US",
+          "category": "모빌리티",
+          "text": "🇺🇸 **US · 🚗 Mobility / 미국 · 모빌리티**\n\n**1. Tesla's robotaxis were supposed to be the future. But on New Year's Eve, they couldn't even move.**\n\n• On New Year's Eve, several Tesla robotaxis stopped moving and blocked traffic in Austin, Fort Worth and Miami, riders and bystanders reported.\n• The cause has not been confirmed, and Tesla had not publicly commented as of early Friday.\n\n**미래라던 테슬라 로보택시, 새해 전야엔 움직이지도 못했다**\n\n• 새해 전야에 오스틴·포트워스·마이애미에서 테슬라 로보택시 여러 대가 멈춰 서 교통을 막았다고 승객과 목격자들이 전했다.\n• 원인은 확인되지 않았으며, 테슬라는 금요일 오전까지 공식 입장을 내지 않았다.\n\n📝 `stopped moving` (stop moving) 멈춰 서다 · `blocked traffic` (block traffic) 교통을 막다 · `publicly commented` (publicly comment) 공식 입장을 내다\n🔗 [Yahoo News (IBTimes)](https://www.yahoo.com/news/us/articles/teslas-robotaxis-were-supposed-future-204140131.html)",
+          "length": 785,
+          "verified": true,
+          "posted": true,
+          "ts": "1798837726.068769"
+        }
+      ]
+    }
+  },
+  "verification": {
+    "passed": true,
+    "notes": [
+      "과거 news 2건(12/31, 01/01) 스레드 확인, 중복 없음 (US 정치는 01/01 '추가 공습 검토'의 새 전개: 임박한 조치 없다는 발언)",
+      "US 경제: 최저임금 인상 기사는 12/29 발행으로 기간 밖이라 제외, 유가 급등은 01/01 게시 이슈와 중복이라 제외",
+      "KR 모빌리티: 도메인 지정/미지정 검색 5회 이상 후 모두의카드(교통 정책) 기사 선정",
+      "종료일 예외: 검색 시각 2027-01-02 06:03~06:06 KST(06:30 이전) 기록"
+    ]
+  },
+  "result": {
+    "status": "완료",
+    "parent_link": "https://w1791107191-jny771144.slack.com/archives/C0C6NRNGE81/p1798837677142869",
+    "posted_replies": 10,
+    "errors": []
+  }
+}
